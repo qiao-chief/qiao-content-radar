@@ -6,191 +6,215 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Swyx] @michellechen 分享链接</title>
-    <link>https://x.com/swyx/status/2126528949073453544</link>
-    <guid isPermaLink="false">x-de47fd79193cccd4</guid>
-    <pubDate>Sat, 28 Nov 2026 12:09:45 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126528949073453544">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] Claude + Cloudflare + Namespace 组合真香</title>
+    <link>https://x.com/swyx/status/2126922536336425038</link>
+    <guid isPermaLink="false">x-3bbc0f5264820fd4</guid>
+    <pubDate>Sun, 29 Nov 2026 14:13:43 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126922536336425038">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@michellechen https://t.co/ldgYNSN8lY</p>
+<p>Claude + Cloudflare + Namespace = 爱了爱了</p>
+<p>https://t.co/elUNK6smEL</p>
+<p>不错 https://t.co/On6vl1HkNv</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@michellechen https://t.co/ldgYNSN8lY</p></blockquote>]]></description>
+<blockquote><p>@namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &amp;lt;3</p>
+<p>https://t.co/elUNK6smEL</p>
+<p>nice https://t.co/On6vl1HkNv</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 值得一听：Neolab 重造进展谈</title>
-    <link>https://x.com/swyx/status/2126528882262348003</link>
-    <guid isPermaLink="false">x-713a24f92dd4cd01</guid>
-    <pubDate>Sat, 28 Nov 2026 12:09:29 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126528882262348003">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] YC 已经做到这一步了 ✌️</title>
+    <link>https://x.com/garrytan/status/2126917621669101575</link>
+    <guid isPermaLink="false">x-0137fbf0f884870b</guid>
+    <pubDate>Sun, 29 Nov 2026 13:54:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2126917621669101575">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>关于 Neolab 重造（reinventio）眼下进展的一场值得一听的谈话。</p>
-<p>https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V</p>
+<p>YC 已经做到这一步了 ✌️ https://t.co/PwsIEeQLBf</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>worthwhile talk on whats going on with the neolab reinventions https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V</p></blockquote>]]></description>
+<blockquote><p>YC is already this ✌️ https://t.co/PwsIEeQLBf</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 链接</title>
-    <link>https://x.com/swyx/status/2126522235334832346</link>
-    <guid isPermaLink="false">x-a3c27af61c1a823f</guid>
-    <pubDate>Sat, 28 Nov 2026 11:43:04 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126522235334832346">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 图像生成模型在设计迭代中更显创意</title>
+    <link>https://x.com/swyx/status/2126892227586863557</link>
+    <guid isPermaLink="false">x-1b53400af0855b3b</guid>
+    <pubDate>Sun, 29 Nov 2026 12:13:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126892227586863557">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>https://t.co/utPSHkHtFx</p>
+<p>我有点不同意见：我发现图像生成模型在给现有 UI 提供设计迭代方案时，反而更“有创意”、更“有审美”——这和 Simon 与 Claude 设计那边强调的从 0 到 1 不太一样。你也想得到，现实里“普通”应用的活儿，大多数都是在已有基础上改。</p>
+<p>一个简单的直觉是：用于设计的图像生成模型，在生成新图像素材和做空间推理时，成本是固定的。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/utPSHkHtFx</p></blockquote>]]></description>
+<blockquote><p>mildly disagree in that ive been finding imagegen models more &quot;creative&quot; and &quot;aesthetic&quot; in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of &quot;normal&quot; app work.</p>
+<p>a simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 每天都是突破日</title>
-    <link>https://x.com/rauchg/status/2126503317786530105</link>
-    <guid isPermaLink="false">x-7bd92629e3a5ff62</guid>
-    <pubDate>Sat, 28 Nov 2026 10:27:54 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2126503317786530105">查看 X 原推文 ↗</a></p>
+    <title>[Dan Shipper] 同意</title>
+    <link>https://x.com/danshipper/status/2126858909289947276</link>
+    <guid isPermaLink="false">x-239a4c03db99c1bb</guid>
+    <pubDate>Sun, 29 Nov 2026 10:00:53 +0800</pubDate>
+    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2126858909289947276">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>每天都是突破日。</p>
+<p>同意</p>
+<p>https://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Everyday is breakthrough day</p></blockquote>]]></description>
+<blockquote><p>agree</p>
+<p>https://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 坦白说，感恩节我们没吃火鸡，改吃和牛火锅了</title>
-    <link>https://x.com/petergyang/status/2126494096793760032</link>
-    <guid isPermaLink="false">x-e1c89554d0d4d474</guid>
-    <pubDate>Sat, 28 Nov 2026 09:51:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2126494096793760032">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] Anthropic 的 Edwin 带来最新进展</title>
+    <link>https://x.com/amasad/status/2126858681723887988</link>
+    <guid isPermaLink="false">x-2ee2ae2e99e10a13</guid>
+    <pubDate>Sun, 29 Nov 2026 09:59:59 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2126858681723887988">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>得坦白一下：感恩节我们没吃火鸡，而是吃了和牛火锅。味道真不错。</p>
-<p>（这会儿正在吃剩菜）</p>
+<p>Anthropic 的 Edwin 发来最新消息：https://t.co/cDVuvs6hRf</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I have to confess that instead of turkey we had wagyu hotpot for Thanksgiving. It was delicious.</p>
-<p>(eating the leftovers now)</p></blockquote>]]></description>
+<blockquote><p>Update from Edwin at Anthropic: https://t.co/cDVuvs6hRf</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] GTA 6：露西亚比杰森出彩太多，杰森无聊透顶</title>
-    <link>https://x.com/petergyang/status/2126483723759882600</link>
-    <guid isPermaLink="false">x-0d5daf60629a65b2</guid>
-    <pubDate>Sat, 28 Nov 2026 09:10:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2126483723759882600">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 再次为 @ControlPanelFT 站台</title>
+    <link>https://x.com/thenanyu/status/2126845350178882007</link>
+    <guid isPermaLink="false">x-9afb45dd0db20244</guid>
+    <pubDate>Sun, 29 Nov 2026 09:07:01 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126845350178882007">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>《GTA 6》：露西亚这个角色比杰森强太多了。杰森无聊得要命，感觉他就是为了当玩家化身而设计的。</p>
+<p>再次为 @ControlPanelFT 站台。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>GTA 6: Lucia is a much better character than Jason. Jason is boring as hell and feels like he was meant to be a player avatar.</p></blockquote>]]></description>
+<blockquote><p>Re-endorement of @ControlPanelFT</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] 智能体为何会加速经济，其实一目了然</title>
-    <link>https://x.com/mattturck/status/2126477464947892367</link>
-    <guid isPermaLink="false">x-4239dd04226079d6</guid>
-    <pubDate>Sat, 28 Nov 2026 08:45:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2126477464947892367">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 每隔几个月，我都会重新打开这个网站的“为你推荐”标签</title>
+    <link>https://x.com/thenanyu/status/2126838891537944830</link>
+    <guid isPermaLink="false">x-bbca873c3947bfc3</guid>
+    <pubDate>Sun, 29 Nov 2026 08:41:21 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126838891537944830">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>智能体将加速经济发展，这事儿其实明摆着。</p>
-<p>没有智能体的感恩节：吃撑了犯困，刷刷Netflix，干点活儿，累得不行。</p>
-<p>有了智能体的感恩节：上面这些照做不误，还能顺手给一堆电工发邮件，把拖了很久的家装项目安排上；黑五购物也一并搞定；再加上这个、那个，没完没了。</p>
-<p>再乘上成千上万同样这么干的人，经济影响大得惊人。</p>
+<p>每隔几个月，我都会把这家网站的“为你推荐”标签取消隐藏，然后被气得脑仁疼，再默默切回按时间顺序、只看关注的人。</p>
+<p>在 @nikitabier 掌舵那阵子，这个功能还挺好用的，可惜那段日子已经结束了。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>It’s really quite obvious why agents will accelerate the economy.</p>
-<p>Thanksgiving, without agents: food coma, watch Netflix, some work, too tired</p>
-<p>Thanksgiving, with agents:  that, plus email a bunch of electricians for that long overdue home project, plus Black Friday shopping, plus, plus, plus</p>
-<p>Multiply by millions of others doing the same, the economic impact is gigantic.</p></blockquote>]]></description>
+<blockquote><p>Every couple of months I unhide the &quot;for you&quot; tab on this site, get a minor brain hemorrhage, and go back to chronological following-only.</p>
+<p>It was good once during @nikitabier&#x27;s reign but sadly that time has ended</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 别再演了，真的</title>
-    <link>https://x.com/thenanyu/status/2126468550437261706</link>
-    <guid isPermaLink="false">x-65d0040056436d2a</guid>
-    <pubDate>Sat, 28 Nov 2026 08:09:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126468550437261706">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 希望你今天出门走走了 ✌️</title>
+    <link>https://x.com/nikunj/status/2126833887896887591</link>
+    <guid isPermaLink="false">x-8669d26ce6d543ae</guid>
+    <pubDate>Sun, 29 Nov 2026 08:21:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2126833887896887591">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我真希望这种装模作样的表演能停下来。</p>
+<p>希望你今天出门走走了 ✌️ https://t.co/0ZBdlcoS7A</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I wish the larping would stop</p></blockquote>]]></description>
+<blockquote><p>Hope you got out today ✌️ https://t.co/0ZBdlcoS7A</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 哇！@floraai 太惊艳了，所以这是极高的赞誉</title>
-    <link>https://x.com/rauchg/status/2126434620816384451</link>
-    <guid isPermaLink="false">x-1c927a96aa96113e</guid>
-    <pubDate>Sat, 28 Nov 2026 05:54:55 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2126434620816384451">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 求反馈：链接在此，附他的演讲</title>
+    <link>https://x.com/swyx/status/2126821295296036897</link>
+    <guid isPermaLink="false">x-900f28aa5622f405</guid>
+    <pubDate>Sun, 29 Nov 2026 07:31:25 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2126821295296036897">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>哇！@floraai 简直不可思议，所以这算是很高的评价了 https://t.co/w31uccw3hF</p>
+<p>反馈请点这里：https://t.co/hGxDgbh8B7</p>
+<p>他的演讲在这里：https://t.co/wnqtVH1GzU</p>
+<p>太喜欢他们能分享出来的那些细节了！</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF</p></blockquote>]]></description>
+<blockquote><p>feed back here https://t.co/hGxDgbh8B7</p>
+<p>and his talk here https://t.co/wnqtVH1GzU</p>
+<p>love what detail they were able to share!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 如果我是记者，报道热门创业公司营收时必问的头号问题</title>
-    <link>https://x.com/nikunj/status/2126422715905311210</link>
-    <guid isPermaLink="false">x-5c40912331719202</guid>
-    <pubDate>Sat, 28 Nov 2026 05:07:37 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2126422715905311210">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 万亿美元资本投入，就换来这个？</title>
+    <link>https://x.com/thenanyu/status/2126814733441589457</link>
+    <guid isPermaLink="false">x-63de2a269d050986</guid>
+    <pubDate>Sun, 29 Nov 2026 07:05:21 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126814733441589457">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果我是记者，要发布那些“热门”创业公司的营收数字，这会是我第一个要问的问题。</p>
-<p>但那样一来，我恐怕饭碗就保不住了——因为没人有动力主动把这些告诉我，而且他们大概也再不想搭理我了😂</p>
-<p>不管怎样，我的私信已经炸了！</p>
+<p>万亿美元的资本投入，就为了这个 https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>If I was a journalist posting revenue numbers from “hot” startups, this is the number one question I’d ask.</p>
-<p>But then I won’t have a job anymore since no one is a) incentivized to give this to me and b) ever want to talk to me again 😂</p>
-<p>My DMs are on fire regardless! https://t.co/tHa9KqaGT4</p></blockquote>]]></description>
+<blockquote><p>A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 我喜欢让AI智能体调查并描述它们所处的全新模拟宇宙</title>
-    <link>https://x.com/rauchg/status/2126416639344472142</link>
-    <guid isPermaLink="false">x-0e7084559ee0b782</guid>
-    <pubDate>Sat, 28 Nov 2026 04:43:28 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2126416639344472142">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] AI进步速度正疯狂加速，但别被极端结论带偏</title>
+    <link>https://x.com/levie/status/2126799282208710821</link>
+    <guid isPermaLink="false">x-387fdc6ef116a66e</guid>
+    <pubDate>Sun, 29 Nov 2026 06:03:57 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2126799282208710821">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我喜欢让智能体去调查并描述它们身处的那个此前从未见过的模拟宇宙。https://t.co/pLBfp8Mzxt</p>
+<p>情境意识公开信里有很多相当极端的结论。但其中的输入变量和近期趋势值得注意，因为AI的进步速度绝对在以疯狂的节奏加快。</p>
+<p>一旦模型要么比任何人都更擅长AI研究，要么至少能把任何研究人员的努力放大10倍或100倍，我们显然会经历一种截然不同的能力提升速度。</p>
+<p>除了算力获取（会持续上线）之外，AI进步的速度通常受限于训练数据、评估和新研究思路。而所有这些，AI都将以生成新数据或评估、运行远超人类数量的实验、改进训练流程等方式，大幅加速。</p>
+<p>这显然会对AI进步产生巨大影响。仅在过去一年里，编程就从勉强能用，变成了在多个类别中明显媲美专家工程师。现在想象一下，这在生物、网络、科学、法律、金融以及许多其他领域会怎样。</p>
+<p>即便这也不太可能导致公开信里所有假设的结果，但很明显，我们正在进入一个与过去几年截然不同的AI进步时期。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I love asking agents to investigate and describe the never-seen-before simulated universe they&#x27;re in. https://t.co/pLBfp8Mzxt</p></blockquote>]]></description>
+<blockquote><p>There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.</p>
+<p>Once models are either better AI researchers than any person, or at least able to magnify the effort of any researcher 10X or 100X, we clearly will experience a very different rate of capability improvement.</p>
+<p>Other than access to compute (which will keep coming online), the rate of AI progress generally is rate limited by training data, evals, and new research ideas. All of which AI will help accelerate dramatically, in the form of generating new data or evals, running far more experiments than humans could, improving training pipelines, and so on.</p>
+<p>This is going to clearly have a massive impact on AI progress. Just in the past year alone coding has gone from kind of passable to clearly equivalent to expert engineers in a variety of categories. Now imagine that for bio, cyber, science, legal, finance, and many other fields.</p>
+<p>Even this won’t likely lead to all the hypothesized outcomes in the letter, it’s clear that we’re entering a very different period of AI progress than the past couple of years.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 两条链接：Nanyu 分享的推文与配图</title>
-    <link>https://x.com/thenanyu/status/2126406463803592972</link>
-    <guid isPermaLink="false">x-7a8d4b42f46d30c2</guid>
-    <pubDate>Sat, 28 Nov 2026 04:03:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126406463803592972">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 8岁女儿爱画画，我们一起开了家T恤小店</title>
+    <link>https://x.com/petergyang/status/2126769862618050569</link>
+    <guid isPermaLink="false">x-337bf1edfa485001</guid>
+    <pubDate>Sun, 29 Nov 2026 04:07:03 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2126769862618050569">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这条推文里没有文字说明，只附了两个链接：一个是推文本身的链接，另一个是配图或附件的链接。</p>
-<p>原文就是这两个短链接，没有更多内容可译。</p>
+<p>我8岁的女儿特别喜欢画画，于是我们俩一起开了家T恤小店，卖的都是她设计的角色。</p>
+<p>我们用 @Fourthwall 把这些图案印在柔软的纯棉儿童T恤上，有5种颜色和尺码可选。</p>
+<p>她最早的三款设计是 Stay Cool、Purrfect Hug 和 Nap Time 😅</p>
+<p>每件只要15美元（另加运费）。</p>
+<p>欢迎去她的小店逛逛，给孩子挑件T恤当节日礼物：https://t.co/3B38liJ1au</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/D30u3ko1NB https://t.co/CPVPked3GP</p></blockquote>]]></description>
+<blockquote><p>My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters.</p>
+<p>We&#x27;re using @Fourthwall to print them on soft, cotton kids&#x27; tees in 5 colors and sizes.</p>
+<p>Her first three designs are Stay Cool, Purrfect Hug, and Nap Time 😅</p>
+<p>It&#x27;s just $15 per shirt (+ shipping).</p>
+<p>Go check out her store and get your child a tee for the holidays: https://t.co/3B38liJ1au</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 你遇见我时，正是我人生中很中国的时刻</title>
-    <link>https://x.com/thenanyu/status/2126404412604334391</link>
-    <guid isPermaLink="false">x-98e2415199975bc6</guid>
-    <pubDate>Sat, 28 Nov 2026 03:54:53 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2126404412604334391">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] .@PaulSolt has been testing GP</title>
+    <link>https://x.com/petergyang/status/2126748772466298885</link>
+    <guid isPermaLink="false">x-cc51e0f9dc4606a3</guid>
+    <pubDate>Sun, 29 Nov 2026 02:43:15 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2126748772466298885">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>你遇见我时，正是我人生中很中国的时刻 https://t.co/jIJdhzRmcQ</p>
+<p>.@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence.</p>
+<p>I tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn&#x27;t follow through.</p>
+<p>I think it&#x27;s a degradation for everyday use like how Claude 5 was a degradation.</p>
+<p>Will mostly stick to GPT 6.1 (in addition to Neon/Opus) and wait for 6.3.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>you met me at a very chinese time in my life https://t.co/jIJdhzRmcQ</p></blockquote>]]></description>
+<blockquote><p>.@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence.</p>
+<p>I tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn&#x27;t follow through.</p>
+<p>I think it&#x27;s a degradation for everyday use like how Claude 5 was a degradation.</p>
+<p>Will mostly stick to GPT 6.1 (in addition to Neon/Opus) and wait for 6.3.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Dan Shipper] AI能力指数级增长：实验室里靠谱，预测人类工作却荒谬</title>
-    <link>https://x.com/danshipper/status/2126397711033438535</link>
-    <guid isPermaLink="false">x-814b3a834d38d7dc</guid>
-    <pubDate>Sat, 28 Nov 2026 03:28:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2126397711033438535">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] What is the new business model</title>
+    <link>https://x.com/petergyang/status/2126744236087468258</link>
+    <guid isPermaLink="false">x-d027e60ddc0b76dd</guid>
+    <pubDate>Sun, 29 Nov 2026 02:25:13 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2126744236087468258">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果你和我一样，看到那些图表里AI能力的指数级增长，心里会涌起敬畏、恐惧和不安。</p>
-<p>我写过一篇文章，讲为什么这些曲线在实验室里是衡量AI能力的有效方式，但一旦用来预测人类工作的未来，就纯属胡扯：https://t.co/DTnGiO0SZs</p>
+<p>What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.</p>
+<p>Selling a subscription behind some website or app with a login and a database doesn&#x27;t work anymore (at least for people who are familiar with AI harnesses).</p>
+<p>I think there&#x27;s a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?</p>
+<p>What do folks think? Who&#x27;s doing this well?</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding</p>
-<p>I wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re nonsense when used to predict the future of human work: https://t.co/DTnGiO0SZs</p></blockquote>]]></description>
+<blockquote><p>What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.</p>
+<p>Selling a subscription behind some website or app with a login and a database doesn&#x27;t work anymore (at least for people who are familiar with AI harnesses).</p>
+<p>I think there&#x27;s a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?</p>
+<p>What do folks think? Who&#x27;s doing this well?</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] AI扩散的困局与机会：为什么大多数人会停在第一层</title>
-    <link>https://x.com/levie/status/2126389098227376238</link>
-    <guid isPermaLink="false">x-7e388dc99994afc5</guid>
-    <pubDate>Sat, 28 Nov 2026 02:54:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2126389098227376238">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] I was honestly skeptical of th</title>
+    <link>https://x.com/amasad/status/2126732153560170710</link>
+    <guid isPermaLink="false">x-bf47003d39fadbd8</guid>
+    <pubDate>Sun, 29 Nov 2026 01:37:12 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2126732153560170710">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这就是AI扩散的挑战与机会，一句话就能说清。大多数人很可能会卡在最初让他们惊艳的那几个AI用例上，没什么动力再去尝试下一个能解锁更高生产力水平的东西。</p>
-<p>甚至很多组织也会因为对AI带来的收益感到“满意”而停滞不前——远还没到拥有能在后台干任意量级工作的成熟智能体，或者能接手复杂、模糊问题的智能体集群那一步。</p>
-<p>这很大程度上归结于落地这套架构的技术复杂度。尽管各方花了很多力气去简化交互界面，但要真正把智能体的价值榨出来，仍然有大量系统工作、数据管道、MCP和安全问题需要打通。而且就算这些都做完了，你还得整体重新设计自己的工作流或流程，才能真正拿到智能体带来的全部好处。</p>
-<p>这就是为什么，能早点把这件事搞明白的组织，面前摆着巨大的机会。这也是为什么眼下会有大量服务和FDE（前置部署工程师）的机会——因为大多数公司靠自己根本做不了这件事。</p>
+<p>I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.</p>
+<p>I hope this is some weird artifact of safety training and not some intentional design decision.</p>
+<p>https://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is the diffusion challenge and opportunity in a nutshell. Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing that will unlock another level of productivity.</p>
-<p>Even a large number of organizations can get stuck by being “satisfied” with AI gains, well before having full blown agents that can do any amount of work in the background or agent swarms that can take on complex, ambiguous problems.</p>
-<p>Much of this comes down to the technical complexity of implementing the architectures around this. Despite lots of effort to simplify the UXes, there’s still a lot of system work, data pipelines, MCPs, and security that needs to be worked through to get the most out of agents. But even when you’re done with that, you still need to redesign your workflow or process overall to get the full benefits from agents.</p>
-<p>This is why there’s so much opportunity to be an organization that figures this out early. It’s also why there’s going to be massive services and FDE opportunities right now as well, since most companies can’t do this on their own.</p></blockquote>]]></description>
+<blockquote><p>I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.</p>
+<p>I hope this is some weird artifact of safety training and not some intentional design decision.</p>
+<p>https://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

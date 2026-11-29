@@ -9,38 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 11月29日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-11-29</link>
     <guid isPermaLink="false">qiao-brief-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 15:50:26 +0800</pubDate>
+    <pubDate>Sun, 29 Nov 2026 18:20:09 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 把长文丢给 Claude 直接生成要点幻灯片</h3>
+<h3>1. Claude 接入 Cloudflare 和 Namespace 组合</h3>
+<p><code>Swyx</code> · 2026-11-29 · <a href="https://x.com/swyx/status/2126922536336425038">看推文 ↗</a></p>
+<blockquote><p>Swyx 晒出一个组合玩法：把 Claude 和 Cloudflare、Namespace 串起来用，能自动完成部署和云端环境配置。对不懂代码的人来说，这意味着 AI 不只帮你写东西，还能直接帮你把网站或工具跑上线，省掉找人搭环境这一步。</p></blockquote>
+<h3>2. 用 Claude 把长文一键做成演示文稿</h3>
 <p><code>Nikunj Kothari</code> · 2026-11-28 · <a href="https://x.com/nikunj/status/2126703532082639356">看推文 ↗</a></p>
-<blockquote><p>投资人 Nikunj 读完一份长信后，直接让 Claude 把最关键的论点整理成一份演示文稿，省去自己提炼和排版的时间。适合需要快速消化报告、再向团队或客户汇报的人，把读长文到做 PPT 的流程压缩成一步。</p></blockquote>
-<h3>2. 改现有界面时，图像模型比从零设计更好用</h3>
+<blockquote><p>投资人 Nikunj 读完一份长报告后，直接让 Claude 把要点整理成一份幻灯片，还配了图。做汇报、做培训材料的人可以照搬：把文档丢给 Claude，让它提炼重点并生成演示稿，省掉手工排版和梳理结构的时间。</p></blockquote>
+<h3>3. 改现有界面时，图像模型比代码模型更好用</h3>
 <p><code>Swyx</code> · 2026-11-29 · <a href="https://x.com/swyx/status/2126892227586863557">看推文 ↗</a></p>
-<blockquote><p>Swyx 提出一个实用判断：给已有 App 改界面、出设计稿时，图像生成模型反而更有创意、更懂审美，成本也稳定。因为大多数真实工作都是在现有产品上迭代，而不是从零开始，这给非技术背景的人一个选工具的参考。</p></blockquote>
-<h3>3. 一人公司的新软件生意：软件免费，卖托管服务</h3>
-<p><code>Peter Yang</code> · 2026-11-28 · <a href="https://x.com/petergyang/status/2126744236087468258">看推文 ↗</a></p>
-<blockquote><p>Peter Yang 提出：现在会玩 AI 工具的人自己就能搭出带登录和数据库的应用，靠订阅收费越来越难。新思路是软件免费开放，转而卖托管、部署、维护这类省心服务。给想用 AI 做副业或小生意的人一个商业模式参考。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 让AI写代码之前，先想好怎么验证它</h3>
-<p><code>清华姜学长</code> · 11-28 22:36 · <a href="https://www.iesdouyin.com/share/video/7713231004739144960/">看视频 ↗</a></p>
-<blockquote><p>让AI写代码前先想好怎么验证，改完让AI自己跑一遍拿证据，别信一句改好了</p></blockquote>
-<h3>2. AI 时代的管理学：当我把三个顶级AI组成一个team</h3>
-<p><code>数字生命卡兹克</code> · 11-28 14:24 · <a href="https://www.iesdouyin.com/share/video/7713104223965023522/">看视频 ↗</a></p>
-<blockquote><p>没有最强模型只有合适组合，摸清Claude、Gemini、GPT各自性格后分工调度</p></blockquote>
-<h3>3. 有用乘以被看见</h3>
-<p><code>姜胡说</code> · 11-28 23:20 · <a href="https://www.iesdouyin.com/share/video/7713242683652819647/">看视频 ↗</a></p>
-<blockquote><p>赚钱=有用×被看见，用陌生人付费、收藏回看、主动分享三个标准判断内容是否真有用</p></blockquote>
-<h3>4. 本周AI大事！OpenAI反诉苹果，AI圈又炸了</h3>
-<p><code>FredTalk</code> · 11-28 20:27 · <a href="https://www.iesdouyin.com/share/video/7713197923990768946/">看视频 ↗</a></p>
-<blockquote><p>OpenAI反诉苹果、国产视频模型与Anthropic更新的本周AI新闻汇总</p></blockquote>
+<blockquote><p>Swyx 提出一个实操判断：给已有产品做界面改版时，用图像生成模型出设计方案，比纯代码模型更灵活、更有审美。因为大多数真实工作都是在原有东西上改，而不是从零做，这给非技术的人一个更省力的设计迭代思路。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3606.49</code></td><td>🔴 ▲ +3.73%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4063.06</code></td><td>🔴 ▲ +4.17%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>135.67</code></td><td>🟢 ▼ -0.19%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.94%</code></td><td>🔴 ▲ +1.82%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.441</code></td><td>🔴 ▲ +2.35%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3668.5</code></td><td>🔴 ▲ +3.75%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6542</code></td><td>🟢 ▼ -0.07%</td></tr></tbody></table>
-<h3>1. 中国工厂利润回暖，但AI只让部分人受益</h3>
+<h3>1. 中国工厂利润回暖，但AI只让部分行业受益</h3>
 <p><code>CNBC Economy</code> · 2026-11-27 · <a href="https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html">看原文 ↗</a></p>
-<blockquote><p>专家指出中国经济正“双速”运行：AI相关制造和出口在赚钱，消费和房地产投资却仍低迷。这意味着资金更集中流向科技产业链，而非普通消费。对投资者来说，要看清利润回暖是结构性的，别把AI热当成全面复苏，配置上要区分受益行业和落后行业。</p></blockquote>
-<h3>2. 美国加关税施压，贸易伙伴被迫选边</h3>
+<blockquote><p>专家指出中国经济正呈现两种速度：AI相关制造和出口在拉动增长，而消费和房地产投资仍然疲软。这意味着资金更倾向流向有AI订单的制造业和出口链，传统消费与地产短期难获资金青睐，投资者要分清谁在真正赚钱。</p></blockquote>
+<h3>2. 美国加关税施压，贸易伙伴被迫加速签约</h3>
 <p><code>CNBC Economy</code> · 2026-11-26 · <a href="https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html">看原文 ↗</a></p>
-<blockquote><p>美国计划对14个贸易伙伴加征新关税，同时用降税做交换，逼各国签贸易协议。这会让全球资金更谨慎，企业可能提前囤货或转移供应链。对中国市场而言，出口链条和汇率会承压，投资者要留意贸易谈判进展对美元和风险资产的影响，别只看单一消息。</p></blockquote>]]></description>
+<blockquote><p>美国计划对14个贸易伙伴加征新一轮关税，同时以降低税率为条件换取对方签署贸易协议。这种边打边谈的做法会推高全球贸易不确定性，影响美元流向和供应链布局，中国出口企业需提前准备应对订单和成本波动。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 11月28日</title>

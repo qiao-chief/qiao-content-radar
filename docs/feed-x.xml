@@ -170,17 +170,17 @@
 <p>It would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] This post captures the applied</title>
+    <title>[Aaron Levie] 应用型AI的真正机会：为什么“装完就走”行不通</title>
     <link>https://x.com/levie/status/2127123010494865813</link>
     <guid isPermaLink="false">x-886b830551d264bd</guid>
     <pubDate>Mon, 30 Nov 2026 03:30:20 +0800</pubDate>
     <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2127123010494865813">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.</p>
-<p>Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.</p>
-<p>Platforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical.</p>
-<p>When it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.</p>
-<p>This is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.</p>
+<p>这条帖子把应用型AI的机会讲得很透。除了写代码之外，长时间运行的智能体有一堆问题，导致你很难用通用方式把它设好就不管了。</p>
+<p>集成、升级、评估、上下文腐化、人在回路中的决策等等，几乎每一个AI用例都需要你重新认真想一遍。其中一部分问题会随着模型变好、靠“苦涩的教训”被解决，但另一部分是非确定性系统天生就有的。</p>
+<p>几乎每个工作领域都会出现专门解决智能体集群和后台智能体的平台。这些系统在架构上肯定有重叠，但每个垂直领域都需要大量的领域深度和定制实现。</p>
+<p>当年只是做一个基础聊天系统时，变更管理很简单。但当你去重构贷款流程或保险理赔时，你就得想清楚哪些该交给智能体、哪些该保持确定性，接上各种数据平台，针对每个用例评估模型，在模型升级时可靠地升级系统，决定人在回路中介入的时机，等等。</p>
+<p>这也是为什么未来几年我们会看到大量FDE（前向部署工程师）的工作。智能体能解决的任务越复杂，需要的实施工作和变更管理就越多。即便模型越来越好，这里的机会依然多得数不清。</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.</p>
 <p>Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.</p>
@@ -189,24 +189,24 @@
 <p>This is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thariq] videos like this but for expla</title>
+    <title>[Thariq] 要是有人用这种视频讲解祖传代码就好了</title>
     <link>https://x.com/trq212/status/2127117052590891357</link>
     <guid isPermaLink="false">x-6a3af24a1bbbbc08</guid>
     <pubDate>Mon, 30 Nov 2026 03:06:39 +0800</pubDate>
     <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2127117052590891357">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb</p>
+<p>就像这种视频，但换成讲解祖传代码库的版本 https://t.co/vVXq5nWbBb</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] The emergent creativity result</title>
+    <title>[Guillermo Rauch] uisdk 催生的创造力远超预期，@kostyniuk00 干得漂亮</title>
     <link>https://x.com/rauchg/status/2127116788391616847</link>
     <guid isPermaLink="false">x-ad609181ab762203</guid>
     <pubDate>Mon, 30 Nov 2026 03:05:36 +0800</pubDate>
     <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2127116788391616847">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB</p>
+<p>@uisdk 带来的那种自发涌现的创造力，远远超出了我的预期。@kostyniuk00 干得漂亮：https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB</p></blockquote>]]></description>
   </item>

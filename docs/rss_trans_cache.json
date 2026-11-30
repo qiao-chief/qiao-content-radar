@@ -1,56 +1,4 @@
 {
-  "x:https://x.com/joshwoodward/status/2123943608516792480": {
-    "zh_title": "再次感谢 @UFO2002616 的灵感启发！",
-    "zh_body": "再次感谢 @UFO2002616 带来的灵感！\n\nhttps://t.co/V5BHwpoy9b"
-  },
-  "x:https://x.com/joshwoodward/status/2123943606906138868": {
-    "zh_title": "Gemini Neon 上线：长按模型选择器即可体验",
-    "zh_body": "呼，这一周发版真是够忙的！放假前那个周五下午，我们几个人拿 Gemini Neon 玩得挺开心，看到 @UFO2002616 发的那条帖子实在太喜欢了，干脆直接把它做出来、扔进了生产环境！\n\n在网页版上长按模型选择器，就能体验一下 🙂 https://t.co/9cT7TekxBs"
-  },
-  "x:https://x.com/petergyang/status/2123941250902667762": {
-    "zh_title": "突发：黄仁勋曾想给一只明显吃素的松鼠递牛腩",
-    "zh_body": "突发：@JensenHuang 曾试图把牛腩递给一只一看就是素食主义者的松鼠 https://t.co/VoMGaNDGSh"
-  },
-  "x:https://x.com/trq212/status/2123909358828539965": {
-    "zh_title": "我把它叫作主场优势",
-    "zh_body": "我把它叫作“主场优势”。"
-  },
-  "x:https://x.com/trq212/status/2123909357071159327": {
-    "zh_title": "我好像摸清这游戏的玩法循环了！",
-    "zh_body": "我好像摸清这游戏的玩法循环了！\n\n这是一款体育动漫风格的游戏，只不过这里的“体育”是元素操控。\n\n你和你的小队一起参加锦标赛，比赛间隙他们各自还有自己的故事线可以深入，就像《质量效应》或《龙腾世纪》那样。"
-  },
-  "x:https://x.com/trq212/status/2123895040821071959": {
-    "zh_title": "我现在更反对交接了",
-    "zh_body": "我现在更反对交接了。"
-  },
-  "x:https://x.com/petergyang/status/2123879309463228445": {
-    "zh_title": "Antigravity远程控制小技巧：手机也能聊",
-    "zh_body": "给那些正在用 @antigravity 玩 Neon 的朋友们一个小提示：\n\n1. 打开 https://t.co/GRhlnGkO1i\n2. 点“查看更多”，然后点分享按钮\n3. 点“添加到主屏幕”\n\n这样你就能在手机上通过远程控制，跟所有 Antigravity 的对话线程聊天了。\n\n虽然 Antigravity 还没有手机应用（暂时），但我觉得它的远程控制其实比 Claude 的更好用，因为所有对话线程默认都能用。"
-  },
-  "x:https://x.com/rauchg/status/2123879031049449791": {
-    "zh_title": "从Hello World到可交付产品：用开放智能栈打造你自己的私人购物Agent",
-    "zh_body": "我第一次试用 @eve 的内部预发布版本时，拿一个私人购物助手 agent 当我的「hello world」。它能跑起来，但很多基础设施还缺着。\n\n现在不一样了：@agentcardhq 已经有了，模型更强了，iMessage 和 WhatsApp 的 eve 通道也成熟了，性能大幅提升——而且没有在持久性和加密上做妥协。\n\n结果就是，你可以基于我们的开放智能栈，交付一个 Muse / Instinct 这个水准的平台，而且完全由你自己掌控。体验非常愉悦。我强烈建议你试试：拿这个模板跑起来，改成你自己的东西。"
-  },
-  "x:https://x.com/amasad/status/2123877625915375950": {
-    "zh_title": "太惊艳了",
-    "zh_body": "太惊艳了 https://t.co/ctwhrva2lY"
-  },
-  "x:https://x.com/amasad/status/2123874539218010491": {
-    "zh_title": "AI与人类同时给出黎曼猜想证明，优雅程度对比值得期待",
-    "zh_body": "两份独立的黎曼猜想证明同时问世，一份出自AI，一份出自人类。假设两者都正确，那么对比它们的差异会很有意思，尤其是在优雅程度上。https://t.co/rp4thKnxg7"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/21/muru/": {
-    "zh_title": "Muru：AI辅助的Rust服务器，为Python应用提供开发与生产最佳工具",
-    "zh_body": "Graham Dumpleton在20年前启动了mod_wsgi项目，从那以后，他一直在思考在生产环境中服务Python Web应用的理想方式。\n\nMuru是他新推出的、AI辅助的Rust服务器，旨在为开发和 production 环境中运行ASGI和WSGI Python应用提供尽可能好的工具。\n\n就像他在wrapture项目中所做的那样，他在开发过程中一直极其详细地记录这个项目的进展——这已成为他开发流程的一部分。\n\n以下是他在过去三周内发布的全部内容：\n\n2026-11-04 — mod_wsgi二十年，以及接下来会怎样\n\n2026-11-05 — Muru初探\n\n2026-11-07 — Muru：深入worker内部\n\n2026-11-08 — Muru：如何协同工作\n\n2026-11-09 — Muru：一次导入，多次fork\n\n2026-11-10 — Muru：开发环境中的HTTPS\n\n2026-11-11 — Muru：WSGI与ASGI共存\n\n2026-11-11 — 把AI当作一种生活方式\n\n2026-11-12 — Muru：发布，而非重启\n\n2026-11-13 — Muru：无需服务网格的金丝雀发布\n\n2026-11-14 — Muru：容器中的好租户\n\n2026-11-15 — Muru：与Kubernetes协作，而非绕开它\n\n2026-11-16 — Muru：根据worker报告进行扩展\n\n2026-11-17 — Muru：缩容到零\n\n2026-11-18 — Muru：按计划叠加\n\n2026-11-19 — Muru：感知与响应\n\n2026-11-20 — Muru：每页一个工具栏\n\n2026-11-21 — Muru：工具栏中的追踪\n\n那篇关于“把AI当作一种生活方式”的文章尤其值得一读：\n\n表面上AI可能完成了大量工作，但判断什么还不够好仍然由我负责，而mod_wsgi二十年来犯过的错误对此很有帮助。我愿意付出艰苦努力，不断打磨Muru，直到它成为我信任、你也信任的东西。\n\n标签：graham-dumpleton, modwsgi, python, wsgi, ai, rust, asgi, generative-ai, llms, ai-assisted-programming"
-  },
-  "overseas:https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/": {
-    "zh_title": "黎曼猜想被证明……两次独立证明？",
-    "zh_body": "在几小时内（时间线），两位数学家分别宣称独立证明了黎曼猜想——数学界最著名的未解难题（《科学美国人》报道）。\n\nAnthropic 的 Levent Alpöge 首先发布了一份由 Claude 驱动的证明，以 Lean 代码形式呈现（1.3GB，约相当于25万页），而非完整论文。Elliot Glazer 确认形式化陈述是广义黎曼猜想（GRH），并认为 Lean 出 bug 的概率远低于1%。因此，如果编译完成且没有额外公理，它大概率是正确的，而人类永远没人能读完它……\n\n……这促使 Alessandro Masullo 发布了他940页、100%由人类完成、仍在进行中的证明——他为此已经研究了12年（据 Kevin Hartnett 说，该证明一直在秘密人工评审和修订中）。\n\n这是前沿数学突破三部曲中的第三部，前两部是纳维-斯托克斯方程的解和准黎曼界，但事情似乎还没完。OpenAI 九月份的纳维-斯托克斯声明仍是前车之鉴：批评者认为其 Lean 证明与自然语言结果不符。两项 AI 宣称的千禧年大奖难题成果都需要数年时间来验证。\n\n除了这个数学界最著名问题的惊人成就外，人们无法忽视一个对比：AI 写出的解可能正确但难以理解，而另一个解可能技术上不正确但可以理解。\n\n由 Agentfield.AI 赞助\n开源模型已就绪。大多数编码工具还没准备好。在 DeepSWE 上，CodeAF 在相同开源模型下于十款工具中排名第一，领先于 Claude Code，且每次修复成本最低。\n试试 CodeAF！\n\n正如 Levent 雄辩地指出：“在接近终点线时，Claude 远远超过了我。不，Claude 在终点线附近飞翔、起舞、闪耀。”\n\n这也与我们播客和本通讯中讨论过的其他 AI 主题相关：\n\nSlop 的本质：Levent 说：“我在尚未掌握其数学领域一大片周边知识的情况下，就向世界呈现了一个完整论证。显然，试图发布某种庞大不可读的‘slop’是不合适的，所以我决定只呈现 Lean。” 《No Slop 宣言》的核心原则之一是你应该理解你所交付的东西（“Slop 就是我们在生产某物时投入的精力少于我们要求消费者花在理解它上的精力。”）。然而，这一大堆 Lean 代码可验证正确，且在人类历史上意义重大。我们是否应该仅仅因为我们没有理解它的每一部分，就将其发布推迟十年？\n\n弱到强对齐：使用智能体的典型体验是强到弱——我们作为通用智能，指导不那么聪明的 AI 去做我们擅长的事情。我们也常常期望 AI 自动化大多数……"
-  },
-  "x:https://x.com/rauchg/status/2124386118661738994": {
-    "zh_title": "AI 成就需要专属的「排行榜」",
-    "zh_body": "我们需要一个专门展示 AI 成就的 https://t.co/ooB95fsCDv。"
-  },
   "x:https://x.com/amasad/status/2124345037408686228": {
     "zh_title": "高中生重编译GTA6上PC，用GitHub Issues协调AI代理集群",
     "zh_body": "一个高中生正在重新编译《GTA6》，想让它能在PC上跑起来。\n\n更有意思的是，他们用GitHub Issues来协调多个AI代理集群分工干活。\n\n这会不会是开源协作的一种新模式？"
@@ -798,5 +746,57 @@
   "overseas:https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
     "zh_title": "sqlite-utils 4.2.2 版本发布",
     "zh_body": "sqlite-utils 4.2.2 发布\n\n这是 sqlite-utils 一个规模不小的 bug 修复版本，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。\n\n标签：sqlite-utils、sqlite"
+  },
+  "x:https://x.com/swyx/status/2127281826184265814": {
+    "zh_title": "别拿历史图表预测未来：跟懂行的人聊两句就明白",
+    "zh_body": "我不需要在这儿证明自己有多支持AI，我也知道“市场”现在太悲观了，但算账本来就是他们的活儿。“过去能预测未来”这种图表，幼稚、无知，你完全可以做得更好，也配得上更好的判断。\n\n跟搞金融的人聊上两秒钟就懂了。"
+  },
+  "x:https://x.com/swyx/status/2127263202841182681": {
+    "zh_title": "疯狂",
+    "zh_body": "疯狂 https://t.co/mEjHOajZVp"
+  },
+  "x:https://x.com/nikunj/status/2127261837637148904": {
+    "zh_title": "这周试了一堆产品，就数它最野",
+    "zh_body": "这周试了一大堆产品……但没一个比这个更野的。\n\n这玩意儿会成为下一个 @reatools——能催生出一百万个副业项目 👏 https://t.co/wXiVdEPl9P"
+  },
+  "x:https://x.com/garrytan/status/2127259402340389114": {
+    "zh_title": "向Gemini模型训练团队致敬，Neon确实与众不同",
+    "zh_body": "必须向Gemini模型训练团队脱帽致敬。\n\nNeon 确实很特别。"
+  },
+  "x:https://x.com/garrytan/status/2127257333114036375": {
+    "zh_title": "把智能体集群迁到 Neon，企业版密钥照样撞限流",
+    "zh_body": "我把自己的智能体集群切到了 Neon，结果连企业版密钥都在撞限流，唉。https://t.co/8SrygnVCuY"
+  },
+  "x:https://x.com/adityaag/status/2127254094570029210": {
+    "zh_title": "宇宙不欠我们任何东西：复杂才是真相",
+    "zh_body": "宇宙不欠我们任何东西。那种认为宇宙应该由简单的法则和相互作用来支配的想法，不过是人类自我安慰罢了。\n\n我觉得真正的美，在于我们有能力造出机器、工具和抽象概念，去真正理解如此复杂的事物。"
+  },
+  "x:https://x.com/petergyang/status/2127235086038995064": {
+    "zh_title": "我真正想读的，是那种带情绪的个人随笔",
+    "zh_body": "我觉得，自己真正想读的 newsletter 文章（而不是丢给 AI 助手去读的那种），是那种非常个人化、敢于袒露脆弱的随笔，能让我产生一些情绪上的共鸣。\n\n如果只是纯粹的新闻、建议或技巧，我更愿意让 AI 助手先读一遍，然后我再向它追问细节。\n\n我很少写个人随笔，但我注意到，这类文章往往能收到最多的邮件回复。也许我该多写一些。"
+  },
+  "x:https://x.com/swyx/status/2127227032551792874": {
+    "zh_title": "感恩节周发这张图，真够大胆",
+    "zh_body": "在感恩节这一周把这张图发出来，真是够大胆的。https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG"
+  },
+  "x:https://x.com/amasad/status/2127190298052968806": {
+    "zh_title": "审查、封杀与AI操控唯一还能被接受的议题",
+    "zh_body": "这是唯一一个审查、封杀以及AI/算法操控仍然被默许的议题。\n\n觉醒文化2.0：https://t.co/gmK7LacAbp"
+  },
+  "x:https://x.com/rauchg/status/2127185069630713936": {
+    "zh_title": "高智商者的认知盲区：当智能体超级智能已来",
+    "zh_body": "看着那些我认识、智商确凿很高的人，拒绝①承认、②最大化利用智能体超级智能的压倒性优势，真是耐人寻味。\n\n倒不是说我把智商供上神坛，但这提醒了我：很多人是靠着肩膀上那颗优秀的“经典计算机”建立自我形象的。\n\n如今很清楚的一点是：人脑中那个解谜、走逻辑迷宫的部分，曾经在科学和工程技能上带来显著溢价，现在正在商品化。\n\n杠杆现在在别处，它并没有消失。如果要总结我现在要优化的指标，那就是一个人正确分配token（资本）的能力，以及成功分发其所创造价值的能力。目的是让智能规模化。"
+  },
+  "x:https://x.com/petergyang/status/2127129272435548259": {
+    "zh_title": "好建议",
+    "zh_body": "好建议 https://t.co/kJlswTfR3v"
+  },
+  "x:https://x.com/amasad/status/2127126504438214988": {
+    "zh_title": "AI加速科学的悖论",
+    "zh_body": "我目前对前沿AI的理解是：这些模型非常擅长搜索和重新组合人类已有的知识。它们能把看似不相关领域的想法结合起来，得出人类极难发现的解决方案——尤其是考虑到当今学术界如此壁垒森严。\n\n我们集体的文献中很可能蕴藏着大量有价值的、尚未被发现的知识。AI可能成为科学发展的巨大加速器。\n\n但搜索一个概念空间，与扩展这个空间——或质疑其基本前提——有着本质的不同。\n\n我还没看到多少证据表明大语言模型特别擅长后者。这种发现往往看起来像是神启。\n\n然而，这对科学可能产生有害影响。如果机器在组合现有想法方面变得如此擅长，以至于它们摘光了所有低垂的果实，人类科学家可能会越来越难以竞争。在这个过程中，我们进行根本性发现的能力可能会慢慢萎缩。\n\n如果科学产出的空前加速最终让文明困在一个局部最优解里，那将颇具讽刺意味。"
+  },
+  "macro:https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html": {
+    "zh_title": "日本央行预警2027年月度核心通胀或超3%，加息预期升温",
+    "zh_body": "植田和男指出，受AI相关需求、油价高企以及日元贬值影响，日本生产者价格指数一直维持在7%左右的高位。"
   }
 }

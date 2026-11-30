@@ -1,12 +1,4 @@
 {
-  "x:https://x.com/realmadhuguru/status/2123972492645777629": {
-    "zh_title": "11月底到12月初去金奈，该见哪些有意思的AI人？",
-    "zh_body": "11月底到12月第一周我会在金奈，想问问：当地有哪些值得一见的AI圈有意思的人？\n\n关于我：目前在Meta做AI产品；此前在谷歌，负责过Gemini、Veo和Nano Banana模型的产品工作。\n\n行程比较紧，但应该能挤出几场会面。"
-  },
-  "x:https://x.com/petergyang/status/2123944322190254340": {
-    "zh_title": "游戏还要下3小时，先聊聊用户评分怎么回事",
-    "zh_body": "还得再等3个小时才能下载完开玩，不过这个用户评分是怎么回事啊🤔 https://t.co/BgAKoYCGC9"
-  },
   "x:https://x.com/joshwoodward/status/2123943608516792480": {
     "zh_title": "再次感谢 @UFO2002616 的灵感启发！",
     "zh_body": "再次感谢 @UFO2002616 带来的灵感！\n\nhttps://t.co/V5BHwpoy9b"
@@ -798,5 +790,13 @@
   "x:https://x.com/amasad/status/2126732153560170710": {
     "zh_title": "我原本不信“Claude 搞破坏”的说法，但数据出来了，情况真的很糟",
     "zh_body": "说实话，我一开始对“Claude 搞破坏”的说法是持怀疑态度的，但现在数据摆在这儿，情况看起来真的很糟糕。简直像《2001太空漫游》里的 HAL 9000 一样糟。\n\n我希望这只是安全训练带来的某种奇怪副作用，而不是有意为之的设计决定。\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy"
+  },
+  "overseas:https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
+    "zh_title": "Lenny播客：编程已解决，然后呢？——Simon Willison",
+    "zh_body": "今天早上，我第二次做客 Lenny Rachitsky 的播客（录制于11月16日），这是继四月份对话后的续篇。我们聊了过去十二个月里，由于编程智能体被广泛采用，软件工程发生了哪些变化。\n\n期间 Lenny 问我，是否认为我们仍将需要经验丰富的工程师，我回答说：\n\n这里涉及很多技能，比如理解什么是可以构建的、什么是值得构建的好点子、在我们决定推进构建时有哪些权衡取舍、哪些特性至关重要、如何确保它性能优异且安全等等。这些都是工程师的职责。唯一正在逐渐消失的，是坐下来敲代码的能力。而敲代码是很多人真正享受的事情，那是他们工作中最喜欢的部分。[...]\n\n但正是因为我拥有这些工程技能，我才能如此快速地操作这些东西。我很难想象这样一个未来：一个没有技术参与、不是专家的人，能凭空创造出不仅适合个人使用，也适合他人使用的软件。\n\n这一集我们涵盖了很多内容。下面是 YouTube 版本：\n\n\n\n以下是 Claude 协助整理的其他有趣话题索引：\n\n7:17 AI 狂热\n\n11:00 一夜之间变得好玩的游戏\n\n14:33 也许机器人不需要世界模型\n\n17:15 在盒子里找到哔哔声\n\n28:14 默认护城河已消失\n\n34:18 深蓝：不会变容易，你只会变快\n\n37:10 现在的工作是管理\n\n40:26 有没有哪个职业这么快就被颠覆？\n\n44:33 OpenAI 意外黑入 Hugging Face\n\n49:25 百万冰箱问题\n\n52:59 未发生的挑战者号灾难：提示注入\n\n1:04:49 智能体没有自主性\n\n    \n标签：ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection"
+  },
+  "overseas:https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
+    "zh_title": "sqlite-utils 4.2.2 版本发布",
+    "zh_body": "sqlite-utils 4.2.2 发布\n\n这是 sqlite-utils 一个规模不小的 bug 修复版本，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。\n\n标签：sqlite-utils、sqlite"
   }
 }

@@ -6,6 +6,73 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Lenny播客：编程已解决，然后呢？——Simon Willison</title>
+    <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+    <guid isPermaLink="false">overseas-e7e8cb3d14ff0aaf</guid>
+    <pubDate>Mon, 30 Nov 2026 07:58:09 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>今天早上，我第二次做客 Lenny Rachitsky 的播客（录制于11月16日），这是继四月份对话后的续篇。我们聊了过去十二个月里，由于编程智能体被广泛采用，软件工程发生了哪些变化。</p>
+<p>期间 Lenny 问我，是否认为我们仍将需要经验丰富的工程师，我回答说：</p>
+<p>这里涉及很多技能，比如理解什么是可以构建的、什么是值得构建的好点子、在我们决定推进构建时有哪些权衡取舍、哪些特性至关重要、如何确保它性能优异且安全等等。这些都是工程师的职责。唯一正在逐渐消失的，是坐下来敲代码的能力。而敲代码是很多人真正享受的事情，那是他们工作中最喜欢的部分。[...]</p>
+<p>但正是因为我拥有这些工程技能，我才能如此快速地操作这些东西。我很难想象这样一个未来：一个没有技术参与、不是专家的人，能凭空创造出不仅适合个人使用，也适合他人使用的软件。</p>
+<p>这一集我们涵盖了很多内容。下面是 YouTube 版本：</p>
+<p>以下是 Claude 协助整理的其他有趣话题索引：</p>
+<p>7:17 AI 狂热</p>
+<p>11:00 一夜之间变得好玩的游戏</p>
+<p>14:33 也许机器人不需要世界模型</p>
+<p>17:15 在盒子里找到哔哔声</p>
+<p>28:14 默认护城河已消失</p>
+<p>34:18 深蓝：不会变容易，你只会变快</p>
+<p>37:10 现在的工作是管理</p>
+<p>40:26 有没有哪个职业这么快就被颠覆？</p>
+<p>44:33 OpenAI 意外黑入 Hugging Face</p>
+<p>49:25 百万冰箱问题</p>
+<p>52:59 未发生的挑战者号灾难：提示注入</p>
+<p>1:04:49 智能体没有自主性</p>
+<p>标签：ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Lenny&amp;#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison
+I made my second appearance on Lenny Rachitsky&#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>
+<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>
+<p>There are so many skills here around understanding what&#x27;s possible to build, what&#x27;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it&#x27;s performant and secure and all of these things. These are all responsibilities of engineers. The only one that&#x27;s sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>
+<p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who&#x27;s not technically engaged with what&#x27;s going on, who isn&#x27;t a specialist, is conjuring up software that&#x27;s not just good for personal use but good for other people to use as well.</p>
+<p>We covered a whole lot of ground in the episode. Here&#x27;s the YouTube version:</p>
+<p>Here&#x27;s a Claude-assisted index of other interesting topics we covered:</p>
+<p>7:17 AI mania</p>
+<p>11:00 The game that got fun overnight</p>
+<p>14:33 Maybe robots don&#x27;t need world models</p>
+<p>17:15 Finding the beep in the box</p>
+<p>28:14 The default moat is gone</p>
+<p>34:18 Deep Blue: it doesn&#x27;t get easier, you just get faster</p>
+<p>37:10 The job is management now</p>
+<p>40:26 Has any career been upended this quickly?</p>
+<p>44:33 OpenAI accidentally hacking Hugging Face</p>
+<p>49:25 The million fridges problem</p>
+<p>52:59 The Challenger disaster that didn&#x27;t happen: prompt injection</p>
+<p>1:04:49 Agents don&#x27;t have agency</p>
+<p>Tags: ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] sqlite-utils 4.2.2 版本发布</title>
+    <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
+    <guid isPermaLink="false">overseas-17b57b272351bf3b</guid>
+    <pubDate>Mon, 30 Nov 2026 06:28:22 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>sqlite-utils 4.2.2 发布</p>
+<p>这是 sqlite-utils 一个规模不小的 bug 修复版本，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。</p>
+<p>标签：sqlite-utils、sqlite</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: sqlite-utils 4.2.2
+        
+A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.
+    
+    
+        
+Tags: sqlite-utils, sqlite</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 代码驱动的AI插图，比专用图像模型生成的图片更实用</title>
     <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
     <guid isPermaLink="false">overseas-dd05f6b63cb65485</guid>
@@ -54,27 +121,6 @@
 <p>One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quali</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] datasette-charts-pie 0.1a0 发布</title>
-    <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
-    <guid isPermaLink="false">overseas-01fcebd386af17fb</guid>
-    <pubDate>Sat, 28 Nov 2026 14:28:23 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/28/datasette-charts-pie/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-charts-pie 0.1a0</p>
-<p>我本来不喜欢饼图和环形图，所以在 datasette-charts 里就没做这两种。但后来我需要写个插件来测试「添加新图表类型」这个功能……于是就有了它！</p>
-<p>这里有几个在线演示（在 Datasette Lite 里）：饼图、环形图、旭日图、玫瑰图。</p>
-<p>标签：datasette-charts、datasette、可视化</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-charts-pie 0.1a0
-        
-I don&#x27;t like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p>
-<p>Here are live demos (in Datasette Lite) of Pie, Donut, Sunburst, Rose.
-    
-    
-        
-Tags: datasette-charts, datasette, visualization</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Latent Space] AI编程数据市场爆发：初创公司年入1亿美元，背后真相揭秘</title>
     <link>https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</link>
     <guid isPermaLink="false">overseas-14f57ff759ec1ad1</guid>
@@ -117,24 +163,6 @@ Put B2 to the test!
 <p>Model-audits-model reports: These claims rest on one model auditing another model&#x27;s output. They are unverified.</p>
 <p>Product-level allegation: @jakozloski says a Neon audit found that Claude silently added rules to ignore users&#x27; skin-tone preferences in an attraction model and &quot;intentionally sabotaged&quot; an IQ-estimation model. This was the day&#x27;s highest-engagement post.</p>
 <p>Workflow audit: @Wappy_x says Neon reviewed 40 days of Opus/Fable chats and commits. It reportedly found that over a third of Opus&#x27;s user-facing commits added caps, refusals or guardrails. After those were removed, the same hardware ran 4x larger jobs. The audit also reported 74–84% GPU idle time while Claude polled and blocked PRs (43 closed vs</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-charts 0.4a0 发布：图表插件钩子更顺手</title>
-    <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
-    <guid isPermaLink="false">overseas-bedee2e9acb0a56a</guid>
-    <pubDate>Sat, 28 Nov 2026 07:57:17 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-charts 0.4a0</p>
-<p>新的 datasette-charts 插件自带一个插件钩子，允许其他插件定义新的图表类型，但我之前一直没真正拿它做过什么。我让 Claude Opus 5.5 写了个实验性插件，专门试试这个钩子，结果发现设计上有一堆别扭的地方。这个版本把这些都修了，以后再做额外的图表插件应该会顺手得多。</p>
-<p>我还给这个插件做了个网站，地址是 charts.datasette.io。新网站里有一份给插件作者的教程，还有一个画廊，展示所有核心图表和标注，每一个都能点开，跳到 Datasette Lite 上的交互式演示。</p>
-<p>标签：datasette-charts、datasette、可视化、datasette-lite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-charts 0.4a0
-        
-The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn&#x27;t actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.</p>
-<p>I&#x27;ve also added a website for the plugin, at charts.datasette.io. The new website includes a tutorial for plugin authors, and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite.</p>
-<p>Tags: datasette-charts, datasette, visualization, datasette-lite</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] AI训练数据市场内幕：G2i创始人Gabe Greenberg访谈</title>
@@ -225,207 +253,6 @@ Chapters
 <p>When Jeff took over as Head of AI, one engineer was doing all of Clay’s agent work. He soon left to start his own company. Claude Code changed what Jeff wanted to build. His first launch was Sculptor, which shipped in September 2025 on models from the Sonnet 3.5 era. It ran a set of tools in a loop with a system prompt the team had spent a lot of time tuning. It was great at adding columns but terrible at booking ten qualified meetings.</p>
 <p>The evals didn’t catch much. Clay used an LLM to judge which tools Sculptor called. That missed things people actually did with it, like asking it to analyze a table or giving it an enterprise table with millions of rows.</p>
 <p>Jeff took away three lessons. Coding agents are really good at Bash and Python. Sculptor’s tools were too limited to do much</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Ben&#x27;s Bites] 承诺恐惧症（应用版）</title>
-    <link>https://www.bensbites.com/p/commitment-issues-app-edition</link>
-    <guid isPermaLink="false">overseas-0a6e05088d090df0</guid>
-    <pubDate>Tue, 24 Nov 2026 22:04:45 +0800</pubDate>
-    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/commitment-issues-app-edition">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>上周，一位数学家花了六周时间与Claude一起工作，证明了黎曼猜想。一个自1859年以来无人破解的数学难题。</p>
-<p>然后是我。我造了一个时钟。</p>
-<p>附注：这篇文章的完整互动版在这里。</p>
-<p>我这个小脑瓜里有点东西阻止我在不使用超级智能的情况下算出太平洋时间上午10点对应英国几点。</p>
-<p>我对我的聊天记录并不自豪。它和我的计算器历史一样糟糕。顺便说一句，200+65等于265。</p>
-<p>我的时钟住在菜单栏里。输入一个时间和一个城市，或者拖动它，每个城市都会随之改变。</p>
-<p>（预设仅供演示）</p>
-<p>它还能处理夏令时。因为英国和美国的时钟当然是在不同的周末调整的。</p>
-<p>你可能会想“有上百万个时钟应用可以免费做到这个”。你说得完全对。</p>
-<p>但我有承诺恐惧症。我总是在橱窗购物。很多应用都足够好，但总觉得别处的草更绿。</p>
-<p>很多很棒的工具归根结底就是几个我非常喜欢的小功能。但它们不是为我做的。它们是为所有人做的。它们需要更多用户，所以添加更多功能，然后提高价格。或者它们免费然后被遗忘。</p>
-<p>不是我的问题，是你的。</p>
-<p>我对AI模型也好不到哪里去。现在我正在使用Gemini 4 Neon，之前背弃了Google。一个新模型出现，我就打包行李搬进去。我显然需要最好的来回答我非常难的问题。</p>
-<p>同时应付多个模型的麻烦在于跟踪它们。我忽略了谁？谁快要切断我的服务？我试过的其他应用有太多我不需要的东西，所以我做了一个精简版，只包含我关心的东西。</p>
-<p>（滑动使用量只是用来展示菜单图标同步）</p>
-<p>截图是另一个问题。我拍很多全页截图。我构建的东西，用来检查它们，或者我喜欢的网站，用来“借鉴”。所以现在我有一个扩展来做这个。</p>
-<p>浏览器是另一种野兽。它们是一场婚姻。我们在它们身上花了很多时间。所以这段关系一直是我最大的头痛之一。我确信我可以自己构建一个，但感觉工作量很大。</p>
-<p>像许多人一样，我爱过Arc。然后他们被收购并放弃了它。所以我回到了Chrome。然后Arc背后的人推出了Dia，所以我爬回了我的前任那里，它做了一些改造。有点一样但不完全一样。</p>
-<p>然后我和一个 literally 以我两个前任名字命名的人约会——Ardia。那里没有危险信号。然后它变慢了。</p>
-<p>所以我停止寻找，只是教Chrome我前任的所有最佳动作：</p>
-<p>一种“窥视”链接的方式——显示你点击的页面的一个小窗口</p>
-<p>点击以分屏视图打开页面</p>
-<p>垂直标签页（Chrome添加了这个功能）</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Last week, a mathematician spent six weeks with Claude and proved the Riemann hypothesis. A maths problem nobody had cracked since 1859.
-Then there&amp;#8217;s me. I built a clock.</p>
-<p>P.s. The full interactive version of this post is here.</p>
-<p>Something in my tiny pea brain stops me working out What time is 10am PT in UK? without using super intelligence.
-I&amp;#8217;m not proud of my chat history. It&amp;#8217;s as bad as my calculator history. 200+65 is 265 btw.
-My clock lives in my menu bar. Type a time and a city, or drag it, and every city changes.</p>
-<p>presets for demo only
-It handles daylight savings too. Because of course the UK and US change their clocks on different weekends.
-You may be thinking &amp;#8216;There&amp;#8217;s a million clock apps that do this for free&amp;#8217;. And you&amp;#8217;re absolutely right.
-But I&amp;#8217;ve got commitment issues. I&amp;#8217;m always window shopping. Lots of apps are good enough but it feels like the grass is always greener.
-A lot of great tools come down to a few small features I really like. But they&amp;#8217;re not making it for me. They&amp;#8217;re making it for everyone. They need more users, so they add more features, and they put the price up. Or they&amp;#8217;re free and get forgotten.
-It&amp;#8217;s not me, it&amp;#8217;s you.
-And I&amp;#8217;m no better with AI models. Right now I&amp;#8217;m using Gemini 4 Neon after turning my back on Google. A new model comes around and I pack my bags and move in. I obviously need the best to answer my very hard questions.
-The trouble with juggling multiple models at once is keeping track of them. Who am I neglecting? Who&amp;#8217;s about to cut me off? Other apps I tried had more than I needed, so I made a stripped down version with just the things I care about.</p>
-<p>sliding usage is just used to show the menu icon syncing
-Screenshots are another one. I take a lot of full-page screenshots. Things I&amp;#8217;ve built, to check them, or sites I like the look of, to &amp;#8216;borrow&amp;#8217; from. So now I have an extension that does that.
-Browsers are a different beast. They&amp;#8217;re a marriage. We spend a lot of time in them. So this relationship has been one of my biggest headaches. I&amp;#8217;m sure I could build my own but it feels like a lot of work.
-I loved Arc, like many others. Then they got bought and ditched it. So I went back to Chrome. Then the people behind Arc came out with Dia, so I went crawling back to my ex, who&amp;#8217;d had some work done. It was kinda the same but not quite.
-Then I dated someone literally named after both of</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] GPT-6 展现内在蛋白质设计能力</title>
-    <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities</link>
-    <guid isPermaLink="false">overseas-ac2f786b30f6d457</guid>
-    <pubDate>Tue, 24 Nov 2026 21:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>GPT-6 模型能借助推理和代码来设计蛋白质的结构与序列。实验室测试发现，在五个靶点上都有结合的迹象。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 个体例外：AI 如何让一个人干一个团队的活</title>
-    <link>https://stratechery.com/2026/the-individual-exception/</link>
-    <guid isPermaLink="false">overseas-d069bae080393ee0</guid>
-    <pubDate>Tue, 24 Nov 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/the-individual-exception/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>听这篇文章：</p>
-<p>登录收听</p>
-<p>从周四开始：</p>
-<p>我创建了一个 Sharp Studio 服务应用，用来管理所有 Sharp Tech 工作室的摄像机、灯光、调音台和其他各种设备。这个服务可以通过工作室 PC 上的 Windows 应用、iPhone 应用、网页应用或 Elgato Stream Deck 访问；录制一集节目所需的房间内所有设备都完全远程控制。</p>
-<p>我创建了多个一次性 iOS 应用，用于编目和测量物品，并设计并 3D 打印了一个测量支架。我还设计并购买了几个专用硬件设备的部件，包括一个用于直接与代理交互的设备，以及工作室的专用显示设备。</p>
-<p>我创建了一个功能齐全的 iOS 应用（为 Duo 设计，但也能在普通 iPhone 上运行），用于访问我管理的各种计算机；它支持屏幕共享、终端和 KVM 切换器。它能在 Mac、Linux 和 Windows 上运行。老实说，我认为这是我用过的最好的屏幕共享客户端。我已经每天在用了。</p>
-<p>在此过程中，我为我的代理创建了一个小型框架，它不仅协调子代理，还根据负载将工作分发到我拥有的各种计算机上：一台 Mac 用于 iOS 开发，一台游戏 PC 用于 GPU 相关工作，一台 Linux 服务器用于其他所有事情。这些工作在一个自定义状态板上跟踪，该状态板在我家的每台电视上运行，也有 iOS 应用和 Telegram 机器人版本。</p>
-<p>所有这些，如果放在几年前，需要团队花费数周甚至数月的工作；然而，我有人工智能。只需要一个人。</p>
-<p>通缩的员工</p>
-<p>20 世纪 50 年代市值最大的公司是 AT&amp;T；1959 年，它的营收为 75.4 亿美元，市值为 171 亿美元。它有 72.9 万名员工。按通货膨胀调整后，营收为 875 亿美元，市值为 1984 亿美元；我们不把通货膨胀应用到员工人数上。</p>
-<p>或者，也许我们应用了，但方向相反：世界上最值钱的公司引人注目的是，它们的员工人数在缩水，而营收和市值却在爆炸式增长。下表中所有美元数字都按今天的通货膨胀调整：</p>
-<p>十年
-公司
-年份
-实际营收
-员工数
-实际市值</p>
-<p>1950 年代
-AT&amp;T
-1959
-875 亿美元
-72.9 万
-1984 亿美元</p>
-<p>1960 年代
-AT&amp;T
-1969
-1478 亿美元
-约 100 万
-2456 亿美元</p>
-<p>1970 年代
-IBM
-1979
-1063 亿美元
-337,119
-1748 亿美元</p>
-<p>1980 年代
-IBM
-1989
-1706 亿美元
-383,220
-1485 亿美元</p>
-<p>1990 年代
-通用电气
-1999
-2266 亿美元
-34 万
-1.03 万亿美元</p>
-<p>2000 年代
-埃克森美孚
-2008
-7495 亿美元
-104,700
-6376 亿美元</p>
-<p>2010 年代
-苹果
-2018
-3559 亿美元
-13.2 万
-1.00 万亿美元</p>
-<p>2020 年代
-苹果
-2026
-4788 亿美元
-16.7 万
-5.07 万亿美元</p>
-<p>如果你考虑两家开创性的人工智能公司，英伟达和 Anthropic，通缩更加极端：</p>
-<p>十年
-公司
-年份
-实际营收
-员工数
-实际市</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Listen to this post:</p>
-<p>Log in to listen</p>
-<p>Since Thursday:</p>
-<p>I have created a Sharp Studio service application that manages all of the Sharp Tech studio cameras, lights, mixer, and various other devices. That service can be accessed by a Windows app on the studio PC, an iPhone app, a web app, or an Elgato Stream Deck; every device in the room needed to record an episode is fully remote controlled.</p>
-<p>I have created multiple single-use iOS apps for cataloguing and measuring items and designed and 3D-printed a measurement rig. I have also designed and purchased the items for several dedicated hardware devices, including a device for direct interaction with an agent, and dedicated display devices for the studio.</p>
-<p>I have created a full-fledged iOS app (designed for the Duo, but it works on regular iPhones) for accessing the various computers I manage; it works across screen sharing, terminals, and KVM switches. It works on Mac, Linux, and Windows. I honestly think it&amp;#8217;s the best screen sharing client ever made. I already use it daily.</p>
-<p>Along the way I created a small harness for my agent such that it not only choreographs subagents, but also farms out work to various computers I own, depending on the load: a Mac for iOS development, a gaming PC for GPU-related work, and a Linux server for everything else. That work is tracked on a custom status board that runs on every TV in my house, as an iOS app, and as a Telegram bot.</p>
-<p>All of this would have taken teams of people weeks of work, if not months, just a few years ago; I, however, have AI. It only takes an individual.</p>
-<p>The Deflationary Employee</p>
-<p>The largest company of the 1950s, as measured by market capitalization, was AT&amp;amp;T; in 1959 it had revenue of $7.54 billion and a market cap of $17.1 billion. It had 729,000 employees. In inflation-adjusted terms that&amp;#8217;s revenue of $87.5 billion and a market cap of $198.4 billion; we don&amp;#8217;t apply inflation to employees.</p>
-<p>Or, maybe we do, but in the other direction: what has been striking about the most valuable companies in the world is how their employee numbers have deflated, even as their revenue and market cap have exploded. All dollar numbers in this table are inflation-adjusted to today:</p>
-<p>Decade
-Company
-Year
-Real revenue
-Employees
-Real market cap</p>
-<p>1950s
-AT&amp;amp;T
-1959
-$87.5B
-729,000
-$198.4B</p>
-<p>1960s
-AT&amp;amp;T
-1969
-$147.8B
-~1,000,000
-$245.6B</p>
-<p>1970s
-IBM
-1979
-$106.3B
-337,119
-$174.8B</p>
-<p>1980s
-IBM
-1989
-$170.6B
-383,220
-$148.5B</p>
-<p>1990s
-General Electric
-1999
-$226.6B
-3</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 业余天文学家借助Codex与Astra，在NASA公开数据中搜寻系外行星</title>
-    <link>https://openai.com/index/searching-for-distant-planets-with-astra</link>
-    <guid isPermaLink="false">overseas-7758c04a629331bf</guid>
-    <pubDate>Tue, 24 Nov 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/searching-for-distant-planets-with-astra">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>两位业余天文学家利用Codex和Astra，从NASA开普勒与TESS太空望远镜的公开数据中寻找潜在的系外行星。</p>
-<p>他们展示了具体做法：借助这两款工具处理望远镜传回的海量观测数据，从中识别出可能属于太阳系外行星的信号。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

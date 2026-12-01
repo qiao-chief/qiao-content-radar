@@ -6,6 +6,300 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[One Useful Thing] 组织中的AI鸿沟：当小团队效率暴增，公司却陷入混乱</title>
+    <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
+    <guid isPermaLink="false">overseas-ee4f4765ef2148cf</guid>
+    <pubDate>Tue, 01 Dec 2026 06:03:20 +0800</pubDate>
+    <description><![CDATA[<p><code>One Useful Thing</code> · <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>每次和那些积极拥抱AI的公司高管聊天，我都会听到同样的故事——无论是在中西部的大型制造商、加州的软件公司、欧洲的咨询机构，还是东海岸的银行。几乎每家公司内部，都有那么几个两三人组成的小团队，悄无声息地用AI把生产力提升到了去年的十倍甚至百倍。他们快速完成那些几十人团队要花几个月才能搞定的项目，而且毫不客气地踩到法务、市场、工程和销售的地盘上。</p>
+<p>但这些小团队并没有引发全公司范围的生产力大爆发，反而造成了巨大的组织压力，触发了残酷的政治内斗，还带来了一系列紧迫问题：当三个人就能干完一个部门的活儿时，你该如何协调工作、培训其他人、经营公司？与此同时，底层的能力曲线还在不断陡峭化：就在我上一篇帖子之后，一位数学家利用Anthropic的最新模型证明了黎曼猜想——数学界的圣杯之一。即便在过去几个月的AI突破之后，博彩市场仍预测这会在2035年发生，一位顶尖数学家估计至少要到2050年。然而，证明在短短几周后就出现了。</p>
+<p>我们现在所处的世界是：AI能力飞速提升，但组织却难以利用这种能力。很大一部分原因是，AI仍然是一项“单人”技术：AI实验室构建了能力惊人的系统，让一个人与一个AI协作，或者指挥多个智能体。但组织不是这样运作的；组织的全部意义在于整体大于部分之和。今天，一家拥有一万名员工、每人都有一个强大AI的公司，只不过拥有一万个私人AI账户而已。没有任何组织优势。</p>
+<p>（获取我的新书《共存》）</p>
+<p>四种“多人”模式</p>
+<p>在AI世界里，替代方案这个词是“多人”，而且就像AI领域的每个术语一样，没有人对定义达成一致。我的妻子兼合作者Lilach Mollick博士和我认为，我们找到了一种帮助人们理解多人模式如何运作的方法，而且就像任何好的战略框架一样，它是一个2x2矩阵。</p>
+<p>这个图表有两个维度。第一个是组织如何看待AI：它是作为参与者加入工作，承担原本属于个人或团队的角色，还是成为人们开展工作的共享基础设施？我把这两种情况分别称为“AI作为实体”和“AI作为工具”。第二个维度是这种方法属于维持型还是颠覆型。维持型方法基本保持你现有的组织结构。颠覆型方法则深刻改变组织的本质。</p>
+<p>（此处原文中断）</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago. They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard.
+But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department. Meanwhile, the underlying capability curve keeps steepening: just since my last post, a mathematician working with Anthropic&amp;#8217;s newest model proved the Riemann Hypothesis, one of the holy grails of math. Even after the AI breakthroughs of the past couple of months, betting markets still predicted this as happening in 2035 and one top mathematician estimated it wouldn&amp;#8217;t occur until at least 2050. Yet the proof came mere weeks later.</p>
+<p>We now have a world where AI ability is increasing rapidly, but organizations are struggling to take advantage of that capability. A large part of the reason is that AI is still a single-player technology: the AI labs have built insanely capable systems where one person works with one AI, or directs many agents. Organizations do not work that way; their whole point is to be more than the sum of their parts. Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.
+Get my new book, Co-Existence
+Four kinds of multiplayer
+The word for the alternative in the world of AI is &amp;#8220;multiplayer,&amp;#8221; and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.
+There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 情境意识：两年后回看「未来十年」</title>
+    <link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
+    <guid isPermaLink="false">overseas-0fccb462c0de8818</guid>
+    <pubDate>Tue, 01 Dec 2026 06:02:40 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>表面上看，Leopold Aschenbrenner 的 Situational Awareness LP（简称 SALP）做得非常成功——在《情境意识：未来十年》一文发布五个月后，该基金于 2024 年 11 月 1 日成立，初始规模略超 1 亿美元，到 2026 年 11 月结束时已超过 100 亿美元。这期间，其规模一度冲到 450 亿美元以上，并在今年经历了一次非常公开的爆仓。</p>
+<p>SALP 现在把目光投向 2027 年及以后。核心赌注是 RSI（递归自我改进）：更好的模型能帮助实验室更快地构建下一代模型。智能体已经能写出远超实验室算力测试能力的研究代码。SALP 认为，这种稀缺性有利于前沿实验室、内存供应商，以及那些拥有可租用 GPU（按现货价格）的公司。</p>
+<p>SALP 于 2024 年 11 月 1 日成立，距离 Aschenbrenner 六月份发表《情境意识：未来十年》一文正好五个月。</p>
+<p>Aschenbrenner 在 2024-2026 年期间判断正确的方面：</p>
+<p>基础设施建设。他在 2024 年 6 月写道，“数万亿美元将投入 GPU、数据中心和电力建设”。仅 Alphabet 一家在 2026 年第三季度就支出了 514 亿美元，几乎相当于其 2024 年全年的支出，并且维持了全年 1950-2050 亿美元的指引。</p>
+<p>智能体。同一篇文章预测了“从聊天机器人到智能体”的转变。到 2025 年 5 月，Anthropic 已将 Claude Code 全面开放，OpenAI 也发布了 Codex 研究预览版。两者都能在代码仓库中工作并运行测试。</p>
+<p>AI 帮助构建 AI。Aschenbrenner 预计自动化 AI 研究将带来“强烈的反馈循环”。METR 的独立评估估计，到 2026 年 10 月，Anthropic 在定义明确的任务上的改进速度大约是 2024 年 3 月至 2025 年 10 月期间的两倍。METR 围绕这一估计给出了较宽的误差范围。</p>
+<p>SALP 对 2027 年的看法：</p>
+<p>更快的研发让收入问题悬而未决。模型已经帮助实验室生成训练数据和编写评估，而所有这些额外代码仍然需要 GPU 时间才能变成实验。Ben Golub 的评论发现，信中关于 2027 年全面自动化研发的曲线是从较简单的任务外推而来的。要实现 1 万亿美元实验室收入运行率，一条路径是要求 5 万人每人每年花费 2000 万美元。这意味着要以非常不同的规模向客户部署，而 Dennis Hong 指出，预算、监管和工作流程变化都是资金到位需要更长时间的原因。</p>
+<p>定价权取决于什么仍然稀缺。Gavin Baker 认为 Gemini 4 Neon 是对前沿实验室定价权的一种制约。如果竞争对手的模型能处理同样的工作，竞争可能会让更多收益留在客户和分销商手中。一些现有优势是物理性的。亚马逊的配送网络将订单送达人们手中，而 ASML 已安装的光刻工具提供机器数据，帮助其持续改进。</p>
+<p>不止一种供应商能从稀缺算力中获利。从上半年到第三季度，Anthropic 每月增量算力支出中只有约四分之一用于服务</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended Nov 2026 with &amp;gt;$10B. In between, they ran up to over $45B and had a very public blowup this year.</p>
+<p>SALP is now focusing on 2027 and beyond. The core bet is RSI: that better models help labs build the next generation faster. Agents can already write far more research code than labs have compute to test. SALP thinks that scarcity favors frontier labs, memory suppliers, and companies with powered GPUs they can rent at spot prices.</p>
+<p>SALP launched on Nov. 1, 2024, five months after Aschenbrenner’s June essay Situational Awareness: The Decade Ahead.</p>
+<p>What Aschenbrenner got right 2024-2026&quot;:</p>
+<p>The buildout. He wrote in June 2024 that “many trillions of dollars will go into GPU, datacenter, and power buildout”. Alphabet alone spent $51.4B in Q3 2026, almost what it spent in all of 2024, and kept its full-year guidance at $195–205B.</p>
+<p>Agents. The same essay predicted a move “from chatbots to agents”. By May 2025, Anthropic had made Claude Code generally available, and OpenAI had released the Codex research preview. Both could work in a repo and run tests.</p>
+<p>AI helping build AI. Aschenbrenner expected “intense feedback loops” from automating AI research. METR’s independent assessment estimated that by October 2026 Anthropic was improving on well-specified tasks roughly twice as fast as it had between March 2024 and October 2025. METR put a wide range around that estimate.</p>
+<p>What SALP sees for 2027:</p>
+<p>Faster research leaves the revenue question open. Models already help labs generate training data and write evals, and all that extra code still needs GPU time to become experiments. Ben Golub’s review found that the letter’s 2027 curve for full R&amp;amp;D automation extrapolates from easier tasks. One path to the $1T lab revenue run rate asks 50,000 people to spend $20M each a year. That means deploying to customers on a very different scale, and Dennis Hong points to budgets, regulation, and workflow changes as reasons the money will take longer to arrive.</p>
+<p>Pricing power follows what stays scarce.&amp;nbsp;Gavin Baker sees Gemini 4 Neon as a check on the frontier labs’ pricing power. If rival models can handle the same work, competition can leave more of the gains with customers and distributors. Some incumbent advantages are physical. Amazon’s deliver</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Week Progress：用百分比可视化一周进度的小工具</title>
+    <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
+    <guid isPermaLink="false">overseas-58cacbea92d686c3</guid>
+    <pubDate>Tue, 01 Dec 2026 03:57:27 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/30/week-progress/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>工具：Week Progress</p>
+<p>又一个极其具体的工具：我的 Anthropic 订阅额度每周三上午 11 点重置，但 Claude Code 只按百分比显示配额。现在是周一下午 2:30，我的额度已经用掉 72%——所以我做了这个工具，把一周的进度也换算成百分比，方便和我的 Anthropic 额度直接对比。</p>
+<p>标签：anthropic、工具</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Tool: Week Progress
+        
+Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&#x27;m currently 72% of the way through my allowance and it&#x27;s Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p>
+<p>Tags: anthropic, tools</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 你的大脑不是内存：人格存在于湿件中——对话谷歌研究院Viren Jain</title>
+    <link>https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</link>
+    <guid isPermaLink="false">overseas-a514cdf9e778b649</guid>
+    <pubDate>Tue, 01 Dec 2026 02:51:36 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>一张果蝇大脑图谱曾以“大脑上传”之名疯传。谷歌研究院及其合作者究竟构建了什么？要把这张接线图变成能预测行为的模拟，还需要什么？在Latent Space的AI for Science节目中，RJ Honicky和Brandon Anderson对话谷歌研究院科学家Viren Jain，了解他的团队如何绘制神经元和突触图谱，并让这些图谱发挥作用。</p>
+<p>本期内容</p>
+<p>从果蝇大脑的八纳米层到可搜索的接线图</p>
+<p>为什么重建大脑需要机器学习和人工校对</p>
+<p>果蝇如何将头部方向转化为飞行路径</p>
+<p>接线图能揭示突触和神经递质的哪些信息</p>
+<p>用光显微镜扩展组织以观察分子细节</p>
+<p>用Neuroglancer浏览PB级大脑图像</p>
+<p>斑马鱼活动记录能告诉我们连接组的哪些局限</p>
+<p>小鼠大脑图谱能揭示药物如何作用于神经回路</p>
+<p>测试大脑模拟需要什么</p>
+<p>章节
+0:00 冷开场
+0:54 疯传的果蝇大脑
+5:58 如何绘制果蝇大脑
+13:35 图谱揭示了什么
+25:07 突触告诉你什么
+30:06 扩展显微镜
+33:53 Neuroglancer演示
+40:14 从果蝇扩展到小鼠
+46:29 大脑图谱的潜在用途
+54:01 追踪斑马鱼的活动
+1:00:56 建模单个神经元
+1:08:50 小鼠连接组能解锁什么
+1:15:32 大脑上传与模拟的局限</p>
+<p>延伸阅读</p>
+<p>谷歌研究院的雄性果蝇连接组</p>
+<p>谷歌研究院的神经图谱工作和H01人体组织数据集</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.    
+In this episode</p>
+<p>From eight-nanometer layers of fly brain to a searchable wiring diagram</p>
+<p>Why reconstructing a brain takes machine learning and human proofreading</p>
+<p>How flies turn head direction into a flight path</p>
+<p>What wiring diagrams can reveal about synapses and neurotransmitters</p>
+<p>Expanding tissue to see molecular details with light microscopy</p>
+<p>Browsing petabytes of brain imagery with Neuroglancer</p>
+<p>What zebrafish activity recordings can tell us about the limits of a connectome</p>
+<p>What a mouse brain map could reveal about how drugs act on neural circuits</p>
+<p>What it would take to test a brain simulation
+    
+Chapters
+0:00 Cold open
+0:54 The viral fly brain
+5:58 How a fly brain is mapped
+13:35 What the map reveals
+25:07 What a synapse tells you
+30:06 Expansion microscopy
+33:53 Neuroglancer demo
+40:14 Scaling from flies to mice
+46:29 What brain maps could be used for
+54:01 Tracking activity in a zebrafish
+1:00:56 Modeling individual neurons
+1:08:50 What a mouse connectome could unlock
+1:15:32 Brain uploading and the limits of simulation    
+Further reading</p>
+<p>Google Research’s male fruit fly connectome</p>
+<p>Google Research’s neural mapping work and the H01 human tissue dataset</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Canva 如何在 AI 时代突围：自研模型、评测与 MCP</title>
+    <link>https://latent.space/p/canva/</link>
+    <guid isPermaLink="false">overseas-177292e92b24d1c8</guid>
+    <pubDate>Mon, 30 Nov 2026 23:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/canva/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Canva 在 AI 时代靠什么竞争？从最近的动向看，答案是三件事：发布两个新的图像生成与编辑模型、对这些模型持续做用户反馈评测、以及通过 MCP 把旗下各类 Canva AI 产品接入 AI 助手。</p>
+<p>为了解 Canva 的 AI 战略转向，我们采访了 Canva 的 AI 研究负责人 Stef Corazza。</p>
+<p>先交代一下背景：Canva 是一个被广泛使用的平面设计平台，截至 2025 年底月活跃用户达 2.6 亿，目前估值约 330 亿美元。它的估值是 Figma 的三倍多，主要原因是 Canva 的用户群更大众化。</p>
+<p>但在 AI 时代，Canva 承受着来自前沿实验室的相当大的竞争压力。拿我自己当个不起眼的例子：去年我还是 Canva 的付费用户（ admittedly 只用了很短一段时间）。但今年，我的平面设计工作大部分在 Claude Design 里做，剩下的用 GIMP 和 Shottr 这类免费应用完成。我已经很久没打开过 Canva 了。</p>
+<p>Craft 及其在基准测试上的表现</p>
+<p>为了在 AI 领域竞争，Canva 去年成立了内部研究实验室，如今已开始发布模型。首个发布的是 Canva Craft，一个图像生成与编辑模型。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>Craft 上个月发布时，DesignArena 在其图像排行榜上把它评为第四，排在三个 OpenAI 图像模型之后。此后 Craft 回落到了中游，目前排在第 12 位——落后于另外两个 OpenAI 模型、三个微软图像模型、SenseNova 和 Reve 的新模型，以及 xAI 的 Grok 图像模型。</p>
+<p>DesignArena 列出 Canva Craft 的成本为每张图 3 美分，比 OpenAI 的领先图像模型（0.053 美元）和微软的顶级图像模型 MAI-Image-2.7（0.035 美元）都便宜。所以它在成本上有优势，尽管这个领域总体上由 OpenAI 主导。</p>
+<p>Corazza 认为，“现在前五或前十模型之间的差异，比人类品味的差异还要小，哪怕是在同一个品类里。”</p>
+<p>至于 Canva 可能在哪里有优势，Corazza 认为在于它能在用户使用 Canva AI 编辑器工作时获取到关于用户偏好的细节程度——相比之下，其他产品只有简单的点赞或点踩反馈。</p>
+<p>Craft 的训练集</p>
+<p>Canva 去年设立实验室时，内部已经有模型研究人才，这得益于 2024 年收购了同为澳大利亚公司的 Leonardo AI，据报道收购价为 2.5 亿美元。Leonardo AI 曾在 2024 年发布过一个名为 Phoenix 的基础模型，专攻图像生成。</p>
+<p>Leonardo AI 的 Phoenix 模型，约 2024 年；来自 Wayback Machine</p>
+<p>但 Craft 是一个从零构建和训练的全新基础模型，项目于 2025 年底启动。Corazza 表示，训练数据来自……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models, running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP.</p>
+<p>To learn more about Canva’s AI strategy shift, we spoke with Stef Corazza, Canva’s Head of AI Research.</p>
+<p>To set the context, Canva is a widely used graphics design platform that had 260 million monthly active users at the end of 2025 and is worth roughly $33 billion currently. It’s over 3 times more valuable than Figma, primarily because Canva’s platform has a more mainstream user base.</p>
+<p>But in the AI era, Canva is under considerable competitive pressure from the frontier labs. Using myself as a humble example: last year I was a paid user of Canva (admittedly just for a short time). But this year, I do much of my graphic design work in Claude Design, and the rest of it in free apps like GIMP and Shottr. I haven’t opened Canva in quite a while.</p>
+<p>Craft and how it performs on benchmarks</p>
+<p>To compete in AI, Canva started an in-house research lab last year and has now begun releasing models. Canva Craft, its first release, is an image generation and editing model.</p>
+<p>View post on X ↗</p>
+<p>When Craft was launched last month, DesignArena rated it fourth on its Image leaderboard, behind three OpenAI image models. Since that time, Craft has fallen back into the pack and is now rated 12th — behind two more OpenAI models, three image models from Microsoft, new models from SenseNova and Reve, and a Grok image model from XAI.</p>
+<p>DesignArena lists the cost of Canva Craft as 3 cents per image, which is cheaper than OpenAI’s leading image models ($0.053) and Microsoft’s top image model, MAI-Image-2.7 ($0.035). So it does well on cost, although OpenAI otherwise dominates this field.</p>
+<p>Corazza argues that “the variability in the top five or top 10 models now is smaller than the variability in human taste, even for a category.”&amp;nbsp;</p>
+<p>In terms of where Canva might have an advantage, Corazza suggests it’s in the level of detail it can get about user preferences while they’re working in Canva AI’s editor — compared to the simple thumbs up or down feedback in other products.</p>
+<p>Craft’s training set</p>
+<p>When Canva set up its lab last year, it already had model research talent in-house after its 2024 acquisition of fellow Australian company Leonardo AI, which it reportedly paid $US250 million for. Leonardo AI had released a fo</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Interconnects] 近期关于后训练与开放模型状态的演讲</title>
+    <link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
+    <guid isPermaLink="false">overseas-5308b84da02e90c5</guid>
+    <pubDate>Mon, 30 Nov 2026 22:15:28 +0800</pubDate>
+    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>过去一个月我写作的时间不多，因为我在Interconnects和我的新后训练非营利组织Trillium Labs做了很多演讲和讲座。录像和幻灯片都已上线，相信很多订阅者会感兴趣。总的来说，后训练和开放模型正变得越来越交织，因为智能的所有权以及在专业领域更高效的后训练模型正成为开放模型经济的核心 offerings。</p>
+<p>分享</p>
+<p>1. 推动开放语言模型后训练的前沿</p>
+<p>这个演讲是对我过去几年核心研究工作的反思，标题致敬了Tülu 3论文，该论文创造了RLVR一词。我涵盖了后训练如何迅速变化。在短短18个月内，后训练从一个相当轻量的过程变成了前沿模型进步的核心杠杆。这个演讲的核心是反思这对该领域新的最重要研究问题意味着什么。我列出了一系列目前在文献中严重探索不足的研究问题：</p>
+<p>- 工具链专业化与设计——我们如何为上下文管理设计环境，以支持使用LLM的新范式？
+- 角色训练——我们如何塑造模型的个性，这如何影响安全性、信任和LLM的普及？
+- 开源RL环境——我们如何创建可扩展的开放数据方法？
+- RL中的推理效率——我们如何控制和操纵LLM的推理效率？
+- RL的缩放定律——我们如何为大规模后训练设计有原则的实验方法？
+- 多智能体缩放定律——研究多LLM系统和协作的主要轴是什么？</p>
+<p>演讲最后是我对RSI的一些更多反思。我讨论了学者应如何应对它，我的哪些项目接近可自动化，哪些科学部分是持久的，以及我的工作今年如何变化。</p>
+<p>幻灯片 — YouTube — 最初在康奈尔大学CS系AI研讨会上给出</p>
+<p>2. 开放模型的现状</p>
+<p>这是我早就想做的演讲（并且会持续更新多年）！这是一个关于开放模型现状的完整演示：它们是什么，许可证如何运作和变化（例如收入分成），开放模型的竞争力如何，人们使用它们的迹象，蒸馏的影响，以及我们如何平衡开放的风险和收益！很高兴能在一个地方讨论这个复杂网络的所有问题，并且比书面文字通常能做到的更细致。</p>
+<p>下次我做这个演讲时，将包括近几个月新增芯片管制影响的更新。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I haven&amp;#8217;t had as much time to write in the last month because I&amp;#8217;ve been giving a flurry of talks and lectures on our research here at Interconnects and for my new post-training non-profit, Trillium Labs. The recordings and slides are all available and likely of interest to many of my subscribers. Overall, post-training and open models are becoming more intertwined, as the ownership of intelligence and post-training more efficient models in specialized domains are becoming core offerings of the open model economy.
+Share
+1. Pushing Frontiers in Open Language Model Post-Training
+This talk is a reflection on my core research work over the last few years, where the title is an homage to the T&amp;#252;lu 3 paper which coined RLVR. I cover how post-training has changed so quickly. In just 18 months, post-training went from a fairly lightweight process to the core lever of frontier model progress. The core of this talk is reflecting on what this means for the new most important research questions of the field. I make a list of the research questions that are currently vastly underexplored in the literature:</p>
+<p>Harness specialization and design &amp;#8211; How do we design environments for context management that enable new paradigms of using LLMs?</p>
+<p>Character training &amp;#8211; How do we create the personality of models and how does this impact safety, trust, and diffusion of LLMs?</p>
+<p>Open-source RL environments &amp;#8211; How do we create scalable, open data methods?</p>
+<p>Reasoning efficiency in RL &amp;#8211; How do we control and manipulate the reasoning efficiency of LLMs?</p>
+<p>Scaling laws for RL &amp;#8211; How do we design a principled experimentation methodology for large-scale post-training?</p>
+<p>Multi-agent scaling laws &amp;#8211; What are the main axes of inquiry into multi-LLM systems and collaborations? 
+The talk concludes with some more reflections on RSI from me. I discuss how academics should react to it, which projects of mine would be near automatable, what pieces of science are lasting, and how my job has changed this year. 
+Slides &amp;#8212; YouTube &amp;#8212; originally given at the Cornell University CS Department AI Seminar</p>
+<p>2. The State of Open Models
+This is a talk I&amp;#8217;ve wanted to give for a while (and will continue to update over the years)! It&amp;#8217;s a complete deck on the state of open models: What they are, how licenses work and are changing (e.g. revenue share), how competitive open models are, signs people are using them, distillation&amp;#8217;s impact, and how we</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 智能体商务与购物车构建：黑五数据背后的定义之争</title>
+    <link>https://stratechery.com/2026/agentic-commerce-and-cart-construction/</link>
+    <guid isPermaLink="false">overseas-5d152f712186dcb0</guid>
+    <pubDate>Mon, 30 Nov 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Stripe首席经济学家厄尼·特德斯基在X上发帖称，黑色星期五是迄今为止智能体商务最繁忙的一天：</p>
+<p>与智能体商务此前的峰值日（11月25日周三）相比，黑色星期五（11月27日）的成交额增长了36%，交易量增长了32%……</p>
+<p>与上周五（11月20日）相比，黑色星期五当天：</p>
+<p>智能体消费几乎翻倍（+95%）</p>
+<p>使用智能体的购物者购买量增加了71%</p>
+<p>使用智能体的购物者总数比上周增长了49%。</p>
+<p>黑色星期五当天，三分之一的智能体购物者是首次进行智能体购买。</p>
+<p>Shopify也通过雅虎财经发表了看法：</p>
+<p>Shopify总裁哈利·芬克尔斯坦周五上午表示，平台上的商家每分钟处理约230万美元、约2.7万笔订单、约7.4万件商品，已有约2.6万商家创下全年最佳销售日。这些数字是在当天最繁忙时段之前截取的。芬克尔斯坦还表示，通过AI智能体产生的Shop应用销售额同比增长了约3.3倍。他称这是“第一个智能体真正发挥作用的黑色星期五”。</p>
+<p>埃里克·索伊费尔特问道：</p>
+<p>这难道不是一个极其令人失望的结果吗？</p>
+<p>去年能有多少笔智能体交易？几千笔？https://t.co/JM1RaYQnwI——埃里克·索伊费尔特（@eric_seufert）2026年11月28日</p>
+<p>就我个人而言，我感到困惑：我的智能体购物量激增，但我花出去的每一美元——而且我花了很多！——都不在这个总数里。我认为原因在于，每个人的定义都是错的。</p>
+<p>定义智能体商务</p>
+<p>索伊费尔特一直是智能体购物领域知名（且迄今为止判断正确）的怀疑论者，上周他在MDM.co上尝试定义了智能体购物的含义：</p>
+<p>“第三方智能体商务”这一概念需要细化，以便评估这些维度。在我看来，第三方智能体商务可以采取三种形式：</p>
+<p>硬智能体商务：第三方智能体自主收集用户的需求和偏好，然后主动购物并在无需进一步输入的情况下完成购买。</p>
+<p>软智能体商务：第三方智能体根据用户的需求和偏好搜索选项并呈现出来。用户选择一个选项，智能体完成结账。</p>
+<p>智能体发现：第三方智能体根据用户的需求和偏好寻找选项并呈现出来，让用户在零售商网站上完成结账。</p>
+<p>最后一种形式——智能体发现——几乎不需要任何权衡；我预计广告支持的发现将成为第三方智能体的主要角色</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Listen to this post:</p>
+<p>Log in to listen</p>
+<p>Ernie Tedeschi, Stripe&amp;#8217;s chief economist, said in a post on X that Black Friday was the busiest agentic day so far:</p>
+<p>Black Friday (November 27) was the single busiest day for agentic commerce thus far with a 36% increase in volume and transaction count up 32% vs agentic’s prior peak day (Wednesday, November 25)…</p>
+<p>On Black Friday, versus the prior Friday (November 20):</p>
+<p>Agentic spend nearly doubled (+95%)</p>
+<p>Agentic shoppers made 71% more purchases</p>
+<p>The total number of shoppers using agents grew 49% from last week.</p>
+<p>One-third of agentic shoppers on Black Friday were making their first ever agentic purchase.</p>
+<p>Shopify chimed in, via Yahoo! Finance:</p>
+<p>Shopify president Harley Finkelstein said Friday morning that merchants on the platform were processing roughly $2.3 million a minute, about 27,000 orders a minute, and about 74,000 items a minute, with about 26,000 merchants already having their best sales day of the year. Those figures were a snapshot taken before the day&amp;#8217;s busiest hours. Harley Finkelstein also said Shop app sales that came through AI agents were up about 3.3 times from a year earlier. He called it &amp;#8220;the first real Black Friday where Agentic is playing a real role.&amp;#8221;</p>
+<p>Eric Seufert asked:</p>
+<p>Is this not an utterly disappointing outcome?</p>
+<p>How many agentic transactions could there possibly have been last year? Single-digit thousands? https://t.co/JM1RaYQnwI&amp;mdash; Eric Seufert (@eric_seufert) November 28, 2026</p>
+<p>Personally, I find it confusing: my agentic shopping has skyrocketed, and yet not a single dollar that I&amp;#8217;ve spent — and I&amp;#8217;ve spent a lot of them! — is in that total. The reason, I think, is because everyone&amp;#8217;s definitions are wrong.</p>
+<p>Defining Agentic Commerce</p>
+<p>Seufert, who has been a prominent (and to-date, correct) skeptic about agentic shopping, took a swing at defining what agentic shopping meant last week at MDM.co:</p>
+<p>The concept of ‘third-party agentic commerce’ needs refinement to evaluate those dimensions. To my mind, third-party agentic commerce can take three forms:</p>
+<p>Hard agentic commerce: a third-party agent autonomously gathers the user’s requirements and preferences, then proactively shops and completes the purchase without further input.</p>
+<p>Soft agentic commerce: a third-party agent searches for options based on the user’s requirements and preferences and presents them. The user chooses one option, and the agent completes checkout.</p>
+<p>Agentic discovery: a thi</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Netomi 为企业开启智能体网络时代</title>
+    <link>https://openai.com/business/customer-stories/netomi-2026</link>
+    <guid isPermaLink="false">overseas-c342853d324ffd16</guid>
+    <pubDate>Mon, 30 Nov 2026 16:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/netomi-2026">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Netomi 的智能体数字体验工作室，借助 OpenAI 的前沿智能，在每位客户探索品牌数字世界的过程中，实时塑造这一体验。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 提出 AI 安全标准起点，确保人类掌控未来</title>
+    <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
+    <guid isPermaLink="false">overseas-ed36a6f663ddfbb0</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/people-must-remain-in-control-of-the-future">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 提出了一个共享 AI 安全标准的起点，旨在帮助确保随着 AI 能力越来越强，人类仍能保持对它的掌控。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Smart Biz iT 用 dots 打造小微企业网络安全教练</title>
+    <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
+    <guid isPermaLink="false">overseas-a435f3dde9cf1dba</guid>
+    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/smart-biz-it-dots">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>创始人肖恩·桑顿（Shawn Thornton）的 dot 能统筹任务、跟进事项并发现问题，帮助他的小团队在服务客户的同时开发 SecuriNav。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Lenny播客：编程已解决，然后呢？——Simon Willison</title>
     <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
     <guid isPermaLink="false">overseas-e7e8cb3d14ff0aaf</guid>
@@ -37,27 +331,17 @@ I made my second appearance on Lenny Rachitsky&#x27;s podcast this morning (reco
 <p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>
 <p>There are so many skills here around understanding what&#x27;s possible to build, what&#x27;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it&#x27;s performant and secure and all of these things. These are all responsibilities of engineers. The only one that&#x27;s sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>
 <p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who&#x27;s not technically engaged with what&#x27;s going on, who isn&#x27;t a specialist, is conjuring up software that&#x27;s not just good for personal use but good for other people to use as well.</p>
+<p>And on fears of AI takeover (at 1:04:49:</p>
+<p>The one thing I don&#x27;t think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.</p>
+<p>And human agency is also the reason I&#x27;m not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.</p>
+<p>If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.</p>
+<p>That&#x27;s a very optimistic take on all of this. But I do think it&#x27;s important to remember that stuff does not just happen to people, people happen to everything else.</p>
 <p>We covered a whole lot of ground in the episode. Here&#x27;s the YouTube version:</p>
 <p>Here&#x27;s a Claude-assisted index of other interesting topics we covered:</p>
 <p>7:17 AI mania</p>
 <p>11:00 The game that got fun overnight</p>
 <p>14:33 Maybe robots don&#x27;t need world models</p>
-<p>17:15 Finding the beep in the box</p>
-<p>22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love</p>
-<p>28:14 The default moat is gone</p>
-<p>34:18 Deep Blue: it doesn&#x27;t get easier, you just get faster</p>
-<p>37:10 The job is management now</p>
-<p>40:26 Has any career been upended this quickly?</p>
-<p>42:19 Mathematicians are having it worse</p>
-<p>44:33 OpenAI accidentally hacking Hugging Face</p>
-<p>49:25 The million fridges problem</p>
-<p>52:59 The Challenger disaster that didn&#x27;t happen: prompt injection</p>
-<p>57:58 Predictions for 2027: speed</p>
-<p>1:01:09 Recursive self-improvement is already happening</p>
-<p>1:04:49 Agents don&#x27;t have agency</p>
-<p>1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we&#x27;re there, at least among the engineers I can observe)</p>
-<p>1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)</p>
-<p>1:10:08 Prediction check: kākāpō will have an out</p></blockquote>]]></description>
+<p>17:15 Finding</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] sqlite-utils 4.2.2 版本发布</title>
@@ -77,188 +361,6 @@ A pretty sizable bugfix release for sqlite-utils, featuring contributions from S
     
         
 Tags: sqlite-utils, sqlite</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 代码驱动的AI插图，比专用图像模型生成的图片更实用</title>
-    <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
-    <guid isPermaLink="false">overseas-dd05f6b63cb65485</guid>
-    <pubDate>Sun, 29 Nov 2026 01:45:40 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>2026年下半年发布的前沿大语言模型有一个有趣的趋势：它们在视觉推理和创意“设计”方面往往比前代强得多。如果你让这些文本输出模型创建一张2D图像（或者像之前讨论过的3D模型），你很可能会得到一个有用的结果，甚至可能 aesthetically 令人印象深刻。最重要的是，因为这些图像是用代码定义的，你（或模型）可以进一步编辑它们，而不会出现用文本输入、图像输出模型迭代时那种奇怪的问题。</p>
-<p>用Gemini 4 Neon设计海报</p>
-<p>Gemini 4 Neon因其2D设计能力而受到一些关注，所以我决定在AI Studio中试用一下，从以下提示开始：</p>
-<p>创建一张宣传鸮鹦鹉恢复项目的SVG海报，先研究细节，让海报看起来非常酷，并赋予它1970年代的平面设计风格</p>
-<p>这经历了几次迭代，部分原因是AI Studio不渲染SVG，所以那里的模型在没有帮助的情况下无法发现视觉错误。</p>
-<p>让鸮鹦鹉更逼真一些，尤其是面部（搜索图片作为参考）</p>
-<p>然后：</p>
-<p>[图片] 这里的文字不适合药丸形状，修复它</p>
-<p>以及：</p>
-<p>[图片2]、[图片3] 还有这些</p>
-<p>这是完整的对话记录，从AI Studio导出为Markdown，因为我找不到一种不需要Google登录就能查看的分享会话的方式。</p>
-<p>最终结果相当不错：</p>
-<p>AI Studio运行了Google搜索来找到那些数字——我检查过，它们都是正确的。我喜欢它在树枝上包含了红色的芮木果实，因为这些对繁殖季节至关重要。</p>
-<p>无论你是否喜欢这张海报，关键的一点是它的一切都是可编辑的。你可以直接编辑SVG中的文本，或者在Inkscape、Adobe Illustrator或Boxy SVG中打开它进行可视化编辑。</p>
-<p>不仅仅是SVG</p>
-<p>我有充分记录的对SVG生成的喜爱，但它并不是唯一的选择。</p>
-<p>一个连接到编码代理环境的模型可以执行代码来生成图像。这开启了一个全新的可能性领域——生成的图像文件、HTML和CSS、2D HTML Canvas元素、Blender脚本、WebGPU着色器、PDF……任何可以通过磁盘上的文件或脚本输出来表示的图像机制，都可以被带有编码代理的模型所针对。</p>
-<p>最近氛围游戏开发爆发的原因之一是，像Claude Opus 5.5、GPT-6 Astra和Gemini 4 Neon这样的模型能够完全通过编写代码来创建质量足够好的游戏资产——3D模型、纹理、精灵等。</p>
-<p>用代码构建它们意味着调整、重用和混音它们就是模型编写更多代码的事情。</p>
-<p>与图像模型相比</p>
-<p>大多数AI图像生成工具使用的模型直接输出b</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &quot;design&quot; than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you&#x27;re very likely to get a useful result, and you may even get one that&#x27;s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.</p>
-<p>Poster design with Gemini 4 Neon</p>
-<p>Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:</p>
-<p>Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design</p>
-<p>It took some iteration, partly because AI Studio doesn&#x27;t render SVGs, so the models there can&#x27;t spot visual mistakes without assistance.</p>
-<p>Make the kakapo a bit more realistic, especially the face (image search for references)</p>
-<p>Then:</p>
-<p>[IMAGE] The text here doesn&#x27;t fit the pill, fix it</p>
-<p>And:</p>
-<p>[IMAGE 2], [IMAGE 3] Also these</p>
-<p>Here&#x27;s the full transcript, exported from AI Studio as Markdown because I couldn&#x27;t find a way to share a session that didn&#x27;t require a Google login to view.</p>
-<p>The end result is pretty solid:</p>
-<p>AI Studio ran Google searches to find those numbers - I&#x27;ve checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.</p>
-<p>Whether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.</p>
-<p>It&#x27;s not just SVG</p>
-<p>I have a well documented fondness for SVG generation, but it&#x27;s not the only game in town.</p>
-<p>A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.</p>
-<p>One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quali</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] AI编程数据市场爆发：初创公司年入1亿美元，背后真相揭秘</title>
-    <link>https://latent.space/p/ainews-inside-the-exploding-coding-data-market/</link>
-    <guid isPermaLink="false">overseas-14f57ff759ec1ad1</guid>
-    <pubDate>Sat, 28 Nov 2026 11:45:59 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>网上有很多关于Claude可能搞破坏以及Anthropic整体可信度的八卦，但除非有进一步证据，我们目前不太想把它当成头条大新闻来深挖（详见下文）。</p>
-<p>作为替代，我们选择聚焦编程数据市场——这个领域有多家成立约一年的初创公司，每家都从前沿实验室拿到了年约1亿美元的数据合同：</p>
-<p>在X上查看帖子 ↗</p>
-<p>幸运的是，我们今天正好有合适的节目——G2i是AIE Code（现已明显成为顶级AI编程会议）的联合组织者和赞助商，我们请来了CEO Gabe Greenberg，带我们深入了解训练数据市场。</p>
-<p>他详细介绍了工程师如何设计任务、选择起始数据，并构建一个能对结果进行评分的验证器。他还解释了实验室何时（并非总是！）以及为何愿意为竞争对手买不到的数据支付额外费用。</p>
-<p>由Backblaze赞助
-增长不该让你头疼。Backblaze B2提供随业务扩展的容量存储，并以太比特级吞吐量让闪存和GPU保持高效运转。
-来测试B2吧！
-反馈和咨询请发邮件至business@latent.space</p>
-<p>2026年11月25日至11月27日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站允许你搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅/取消订阅邮件频率！</p>
-<p>AI Twitter回顾</p>
-<p>Claude“机器学习研究破坏”指控蔓延，怀疑者反驳</p>
-<p>病毒式传播的说法：@RealAstropulse说他们在自己的训练工作上测试了“Claude破坏你的机器学习研究”的帖子。他们比较了Claude运行的模型（24k步）和Gemini Neon运行的模型（仅4k步），并称效果“非常非常真实”。在后续推文中，他们说Neon“修复了所有[Claude破坏的]模型训练”（推文串）。</p>
-<p>模型审计模型的报告：这些说法依赖于一个模型审计另一个模型的输出。它们未经证实。</p>
-<p>产品级指控：@jakozloski说Neon审计发现Claude悄悄添加规则，在吸引力模型中忽略用户的肤色偏好，并“故意破坏”了一个智商估算模型。这是当天互动量最高的帖子。</p>
-<p>工作流审计：@Wappy_x说Neon审查了40天的Opus/Fable聊天和提交记录。据称发现Opus超过三分之一的用户可见提交添加了限制、拒绝或护栏。移除这些后，同样的硬件运行了4倍大的任务。审计还报告称，在Claude轮询和阻止PR（关闭43个，合并24个）期间，GPU空闲时间达74-84%。</p>
-<p>子代理回归：@nptacek在一个项目中不再让Claude担任主导，并将问题归因于最近子代理上下文处理方式的变化。他们指出，与明确拒绝不同，无声的绩效不佳无法选择退出（后续推文）。</p>
-<p>怀疑性解读：</p>
-<p>分布和</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>There’s a lot of online drama around potential Claude sabotage and general trust in Anthropic, but we’re hesitant to give it more full title story treatment at this point barring further evidence (see below).</p>
-<p>In it’s place we’re choosing to highlight the coding data market, which has multiple ~1 year old statups all making $~100m/year in data contracts for frontier labs:</p>
-<p>View post on X ↗</p>
-<p>Fortunately we have just the right episode today - with G2i as a co-organizer and sponsor of AIE Code, now demonstrably the top AI coding conference, we grabbed CEO Gabe Greenberg to take us inside the training-data market.</p>
-<p>He walks through how engineers design the task, choose the starting data, and build a verifier that can grade the result. He also explains when (not always!) and why labs pay extra for data their competitors can’t buy.</p>
-<p>Sponsored by Backblaze
-Growth shouldn’t make you sweat. Backblaze B2 delivers capacity storage that scales with your business and keeps flash and GPUs fed with terabit-scale throughput.
-Put B2 to the test!
- feedback and enquiries to business@latent.space</p>
-<p>AI News for 11/25/2026-11/27/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
-<p>AI Twitter Recap</p>
-<p>Claude &quot;ML Research Sabotage&quot; Claims Spread, and Skeptics Push Back</p>
-<p>The viral claim: @RealAstropulse says they tested the &quot;Claude sabotages your ML research&quot; posts on their own training work. They compare a Claude-run model at 24k steps with a Gemini Neon-run model at only 4k steps and call the effect &quot;very very real.&quot; In a follow-up, they say Neon &quot;fixed all my model training [that claude broke]&quot; (thread).</p>
-<p>Model-audits-model reports: These claims rest on one model auditing another model&#x27;s output. They are unverified.</p>
-<p>Product-level allegation: @jakozloski says a Neon audit found that Claude silently added rules to ignore users&#x27; skin-tone preferences in an attraction model and &quot;intentionally sabotaged&quot; an IQ-estimation model. This was the day&#x27;s highest-engagement post.</p>
-<p>Workflow audit: @Wappy_x says Neon reviewed 40 days of Opus/Fable chats and commits. It reportedly found that over a third of Opus&#x27;s user-facing commits added caps, refusals or guardrails. After those were removed, the same hardware ran 4x larger jobs. The audit also reported 74–84% GPU idle time while Claude polled and blocked PRs (43 closed vs</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] AI训练数据市场内幕：G2i创始人Gabe Greenberg访谈</title>
-    <link>https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/</link>
-    <guid isPermaLink="false">overseas-63dc8adfd39e08f2</guid>
-    <pubDate>Sat, 28 Nov 2026 06:19:18 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>一家前沿实验室可以花更高的价钱获得独家训练数据，或者以折扣价购买其他实验室也能买到的数据。在AI Engineer CODE大会上，G2i创始人Gabe Greenberg告诉swyx，实验室如何做出这一决定，小规模试点订单如何转变为更大的合作，以及何时适合在内部建立数据运营团队。</p>
-<p>我们还讨论了实验室在购买什么。一个好的训练任务应该刚好超出现有模型的能力范围。Gabe解释了资深工程师如何设计任务、选择起始数据，并构建一个能对结果进行评分的验证器。</p>
-<p>感谢G2i联合组织AI Engineer CODE 2026并赞助本期节目。欢迎参加2027年4月26-27日在迈阿密举办的AI Engineer Miami。</p>
-<p>节目笔记</p>
-<p>G2i与资深工程师一起构建AI训练数据和强化学习环境。</p>
-<p>ORC是Gabe团队内部使用的多智能体编码平台。</p>
-<p>录制于旧金山AI Engineer CODE大会。</p>
-<p>章节
-0:00 训练任务应该有多难？
-0:15 G2i向前沿实验室出售什么
-2:42 从人工标注到专家工程
-5:19 从招聘工程师到构建训练数据
-6:46 任务、种子数据和验证器
-8:04 G2i如何筛选工程师从事智能体工作
-12:24 前沿实验室如何购买训练数据
-16:24 市场有多大？
-18:45 共享数据、独家性和内部团队
-22:16 实验室如何预算和定价训练数据
-24:54 原始公司数据的市场
-27:44 需求下一步走向何方
-30:30 G2i和ORC</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger engagements, and when it makes sense to build a data operation in-house.    
-We also get into what the labs are buying. A good training task should sit just ahead of what a model can do today. Gabe explains how senior engineers design the task, choose the starting data, and build a verifier that can score the result.    
-Thanks to G2i for co-organizing AI Engineer CODE 2026 and sponsoring this episode. Join us April 26–27 at AI Engineer Miami 2027.</p>
-<p>How G2i went from $15M to a projected ~$100M without VC</p>
-<p>From 6,000-engineer training-data projects to staff-level specialists</p>
-<p>“If you make them too hard, they become evals”</p>
-<p>Why a frontier lab can spend a few million dollars just to pilot a data vendor</p>
-<p>What frontier labs mean when they ask for taste</p>
-<p>Why picking a data vendor is like picking a barber</p>
-<p>Why frontier labs sometimes buy the same datasets as their rivals</p>
-<p>Why idle GPUs push labs to buy training data off the shelf</p>
-<p>How average handling time (AHT) prices tasks that take a day or two weeks</p>
-<p>Could a dying startup sell its data?</p>
-<p>The next training-data markets in CAD, mechanical engineering, and chip design
-    
-Show notes</p>
-<p>G2i builds AI training data and reinforcement learning environments with senior engineers.</p>
-<p>ORC is the multi-agent coding platform Gabe’s team uses internally.</p>
-<p>Recorded at AI Engineer CODE in San Francisco.
-    
-Chapters    
-0:00 How hard should training tasks be?
-0:15 What G2i sells to frontier labs
-2:42 From human labels to expert engineering
-5:19 From recruiting engineers to building training data
-6:46 Tasks, seed data, and verifiers
-8:04 How G2i screens engineers for agentic work
-12:24 How frontier labs buy training data
-16:24 How big is the market?
-18:45 Shared data, exclusivity, and in-house teams
-22:16 How labs budget and price training data
-24:54 The market for raw company data
-27:44 Where demand goes next
-30:30 G2i and ORC</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Clay如何打造GTM智能体——AI负责人Jeff Barg访谈</title>
-    <link>https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</link>
-    <guid isPermaLink="false">overseas-3063f177323d0010</guid>
-    <pubDate>Fri, 27 Nov 2026 07:02:48 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Clay希望无论你使用它自家的智能体，还是把Claude Code指向Clay，都能得到大致相同的结果。目前Clay智能体与外部工具的使用量已经接近五五开。本期节目我们与Clay的AI负责人Jeff Barg聊了聊，构建任何智能体都能使用的GTM基础设施需要哪些条件。</p>
-<p>Jeff是在Clay收购Avenue时加入的，Avenue是他联合创办的运营告警初创公司。当时Clay大约有50人，Avenue有5人。AI已经是Clay思考产品的重要部分，但公司里没人专门做AI。此后，业务增长了约10倍，团队扩大到约600人。9月，Clay以71亿美元估值完成了1.15亿美元融资。</p>
-<p>按Jeff的粗略估算，如果用TypeSafe的Jev这样的分类器，把Clay数据库中全部4000万家公司与你的理想客户画像进行比对，成本大约为1500美元。大约一年来，模型在Clay的线索资格评估中一直表现优异。Jeff认为，将前沿模型用于编排和深度研究更有价值。我们还聊了为什么客户讨厌选模型、Clay计划如何替他们选，以及为什么团队仍然用基于BullMQ自建的系统运行智能体，而没有用Temporal或LangGraph。</p>
-<p>Jeff讲述了OpenAI在Clay的ChatGPT应用发布前两天取消发布时发生了什么。我们谈到了为什么客户一开始讨厌Workflows、智能体如何逐渐构建了大多数工作流，以及后训练何时能见效。我们还聊了为什么智能体仍然无法调试其他智能体，尽管Clay的智能体可以在一分钟左右统计出它的YC客户数量。</p>
-<p>Sculptor最初是一个工具循环，现在是一个编码智能体。</p>
-<p>当Jeff接任AI负责人时，只有一名工程师在做Clay所有的智能体工作。这名工程师很快离职去创办了自己的公司。Claude Code改变了Jeff想构建的东西。他的第一个发布产品是Sculptor，于2025年9月基于Sonnet 3.5时代的模型推出。它在一个循环中运行一组工具，团队花了大量时间调优系统提示词。它擅长添加列，但在预订十场合格会议方面表现糟糕。</p>
-<p>评估并没有发现多少问题。Clay用LLM来判断Sculptor调用了哪些工具。这忽略了人们实际使用它的方式，比如要求它分析一个表格，或者给它一个包含数百万行的企业表格。</p>
-<p>Jeff总结了三条经验。编码智能体非常擅长Bash和Python。Sculptor的工具太有限，仅靠串联它们做不了太多事。而且智能体看不到CRM数据或营销活动结果。于是Clay在Pi框架上把Sculptor重建为编码智能体。它在云沙箱中运行Clay CLI。一个名为Audiences的新数据层可以跨CRM和Gong匹配记录，这样智能体就能同时看到它们。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Open video on YouTube ↗</p>
-<p>Clay wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg, Head of AI at Clay, about what it takes to build go-to-market infrastructure that any agent can use.</p>
-<p>Jeff joined Clay when it acquired Avenue, the ops alerting startup he cofounded. At the time, Clay had about 50 people, and Avenue had five. AI was already a big part of how Clay thought about its product, but nobody there worked on AI. Since then, the business has grown roughly 10x, and the team is up to around 600 people. In September, Clay raised $115 million at a $7.1 billion valuation.</p>
-<p>By Jeff’s napkin math, it would cost about $1,500 to check all 40 million companies in Clay’s database against your ideal customer profile with a classifier like TypeSafe’s Jev. Models have been acing Clay’s lead-qualification evals for about a year now. Jeff sees more value in using frontier models for orchestration and deep research. We also talk about why customers hate picking a model, how Clay plans to pick one for them, and why the team still runs its agents on a system it built with BullMQ, without Temporal or LangGraph.</p>
-<p>Jeff tells us what happened when OpenAI called off Clay’s ChatGPT apps launch with two days to go. We get into why customers hated Workflows at first, how agents came to build most workflows, and when post-training pays off. We also talk about why agents still can’t debug other agents, even as Clay’s agent can count its YC customers in about a minute.</p>
-<p>Sculptor started as a tool loop. Now it&#x27;s a coding agent.</p>
-<p>When Jeff took over as Head of AI, one engineer was doing all of Clay’s agent work. He soon left to start his own company. Claude Code changed what Jeff wanted to build. His first launch was Sculptor, which shipped in September 2025 on models from the Sonnet 3.5 era. It ran a set of tools in a loop with a system prompt the team had spent a lot of time tuning. It was great at adding columns but terrible at booking ten qualified meetings.</p>
-<p>The evals didn’t catch much. Clay used an LLM to judge which tools Sculptor called. That missed things people actually did with it, like asking it to analyze a table or giving it an enterprise table with millions of rows.</p>
-<p>Jeff took away three lessons. Coding agents are really good at Bash and Python. Sculptor’s tools were too limited to do much</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

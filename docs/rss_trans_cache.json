@@ -1,64 +1,4 @@
 {
-  "x:https://x.com/petergyang/status/2124723140437959022": {
-    "zh_title": "刚和家人玩了这款合作游戏，强烈推荐",
-    "zh_body": "刚和家人一起玩了这款游戏，哇，强烈推荐给喜欢合作游戏的朋友。https://t.co/McJsuqNmPN"
-  },
-  "x:https://x.com/petergyang/status/2124695613971603850": {
-    "zh_title": "@grok 按推荐度列出所有推荐，每条一句话说明理由",
-    "zh_body": "@grok 把所有推荐按推荐程度从高到低列出来，每条用一句话说明为什么推荐。"
-  },
-  "x:https://x.com/mattturck/status/2124671699245257037": {
-    "zh_title": "突发：AI未能攻克最难数学难题，风投如何回本？",
-    "zh_body": "突发：AI未能解决那个最棘手的数学难题——当风投所投项目的入场估值在产品尚未问世前就已超过10亿美元，他们究竟要怎么把那些巨额基金赚回来？"
-  },
-  "x:https://x.com/amasad/status/2124671335700091020": {
-    "zh_title": "奇观",
-    "zh_body": "奇观 https://t.co/UFQgu06XJF"
-  },
-  "x:https://x.com/petergyang/status/2124669298191090033": {
-    "zh_title": "智能体是极其苛刻的客户",
-    "zh_body": "“智能体是极其苛刻的客户。”\n\n微软 Copilot 执行副总裁 @clamanna 谈当智能体成为软件的主要用户时会发生什么：\n\n“[智能体]会寻找最佳的性能、价格和可靠性。智能体偏好的东西，不一定和人偏好的一样。\n\n人做搜索时，你给他 10 个链接加一小段摘要。智能体根本不在乎这个。你返回一千条结果都行。\n\n我们的 API 和用户体验会开始演进，出现更好地支持智能体的模式。”\n\n📌 在这里观看我们的完整节目：https://t.co/asVgmPQ9wF"
-  },
-  "x:https://x.com/levie/status/2124658150771188157": {
-    "zh_title": "智能体协作与编排架构的下一站",
-    "zh_body": "完全同意。随着智能体承担越来越多长期运行的项目工作，并且你拥有成群的智能体围绕一个目标并行工作，智能体的运行框架和编排架构必须进化。\n\n最大的转变之一在于这些智能体如何集体共享知识、跟踪任务，以及与人类用户协调。理论上这技术上很直接，但要确保智能体既能访问相关资源，又不会过度或过少暴露，这里有大量的复杂性需要处理好。\n\n我们可以从人们已经如何合作完成这类工作中吸取很多经验（人们共享文件、有电脑可用、在聊天和收件箱中形成社区等等）。但同样，基础构件需要能够以远高于人的吞吐量支持这项工作，并且在一个智能体更容易成为安全风险载体的世界里。\n\n构建下一代智能体运作方式将会非常有趣。这里有很多机会，无论是横向还是纵向的具体方法，都能让这一愿景成为现实。"
-  },
-  "x:https://x.com/rauchg/status/2124654108124848350": {
-    "zh_title": "AI 该帮人理解世界，而不是搞艺术",
-    "zh_body": "与其让 AI 去搞艺术，不如让它帮人类更好地理解和概念化事物。\n\n黎曼猜想的证明应该配上一篇论文、一份通俗讲解，还有新的概念和洞见。\n\n就像高级代码的中间表示一样——哪怕有一天大模型能直接把代码编译成 CPU 指令，这种中间层依然值得保留。"
-  },
-  "x:https://x.com/nikunj/status/2124646168428966181": {
-    "zh_title": "最烂的冷邮件，根本不存在",
-    "zh_body": "最烂的冷邮件，根本不存在—— https://t.co/lgw2iwWFwv"
-  },
-  "x:https://x.com/amasad/status/2124604574606795002": {
-    "zh_title": "桌面AI应用的安全隐私隐患与Replit的应对",
-    "zh_body": "桌面AI应用在安全和隐私方面普遍是个大麻烦。\n\n我们与Windows合作，为Replit Desktop打造了一套世界级的安全模型。\n\n正因如此，全球顶尖的稀有艺术品保管机构佳士得（Christie's）选择了Replit来安全地开展智能体工作！"
-  },
-  "x:https://x.com/nikunj/status/2124597844808196252": {
-    "zh_title": "2026年Docusign股东怕是最得意的一群人",
-    "zh_body": "2026年，Docusign的股东们大概是眼下最得意的一群人了…… https://t.co/wLk0Zs03Kg"
-  },
-  "x:https://x.com/rauchg/status/2124595496849445079": {
-    "zh_title": "这条推文应验得真准",
-    "zh_body": "这条推文应验得真准。\n\n网上有条推文（估计很快会被删），说某家服务商提供“免费”推理，用的是“隐身模型”，还打着“ZDR”（零数据留存）的旗号，浏览量都几百万了。\n\n我强烈怀疑，这些隐身模型就是国家级项目搞工业化大规模数据外泄的手段，而Dragos的研究似乎也证实了这一点。\n\n想象一下你怎么跟老板解释：抱歉啊头儿，我*非得*试试这个特别酷的ZDR免费隐身模型……结果咱们所有的机密、客户数据和代码，现在都跑到另一个大洲去了！\n\nVercel AI Gateway 积累了巨大的真实token量，可没走这些捷径。明天再细说，我们怎么把信任、隐私和安全的门槛再往上抬。"
-  },
-  "x:https://x.com/thenanyu/status/2124592238974156861": {
-    "zh_title": "让所有vibecoded项目更稳更强的秘密提示词：用Postgres",
-    "zh_body": "我发现了一条秘密提示词，能让所有靠vibecoded做出来的项目扩展性更好、性能更强、可靠性更高。\n\n这条提示词就是：“用Postgres”。"
-  },
-  "x:https://x.com/swyx/status/2124590240539259381": {
-    "zh_title": "按这个指标看，今年AI的进步比2022到2025年加起来还大",
-    "zh_body": "按这个指标来看，今年我们在AI上看到的进步，比2022到2025年那几年加起来还多。这是真的吗？感觉上好像没那么夸张，但谁知道呢——说不定我们是被算法给忽悠了，又或者这个指标只在最前沿的数学层面才成立。"
-  },
-  "x:https://x.com/nikunj/status/2124585398362128469": {
-    "zh_title": "已上榜 🫡 感谢特斯拉的朋友（不@了，免得被消息淹没）",
-    "zh_body": "现在已经在名单上了 🫡——多谢那位特斯拉的朋友（就不@他了，免得消息炸锅）。"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/23/glm-54/": {
-    "zh_title": "GLM-5.4：迈向通用编码，首个循环Transformer模型",
-    "zh_body": "GLM-5.4 现已上线，来自中国 AI 实验室 Z.ai。这是他们首个采用循环 Transformer 架构的模型，官方描述如下：\n\n在标准 Transformer 中，每一层在前向传播时只运行一次。而在循环 Transformer 中，一组共享权重的层会运行多次迭代，不断精炼上一轮传递的隐藏状态。这样我们就能在不增加参数量的情况下，获得更深的网络。\n\n这是我过去一周内第二次看到循环 Transformer 的提及——第一次是 11 月 20 日 Thinking Machines Lab 的 Inkling 2 Mini，他们表示：\n\nInkling 2 Mini 是一个循环 Transformer，对每个 token 都会将模型的中间层运行三次。这让模型能够进行更多推理，用更少的 token 就能得出正确答案，尤其是在依赖推理质量的智能体编码等任务上。\n\nGLM 5.4 目前（还？）没有开放权重。我通过 Z.ai 的 API 试用了它，为此不得不订阅他们的 Coding Plan，因为 5.4 目前无法通过常规 API 访问。\n\n结果发现，编码计划和常规 API 共享同一个兼容 OpenAI 的 Responses API（地址为 https://api.z.ai/api/v1），编码计划的 API 密钥在这个接口上也能用，并且让我访问到了新模型。\n\n我写了一个 llm-glm 插件，然后发现 Tommy Hughes 的 llm-zai 已经存在了！我发布自己的插件纯粹是因为 llm-zai 还不支持新模型，但等那个插件跟上后，我大概率会停用自己的。\n\n下面是 GLM-5.4 在低、高、最高三档下的鹈鹕图。这是最高档的那张：\n\n我意识到自己从没跑过 GLM-5.3 的鹈鹕图，所以这里补上相同努力档位的图。它们看起来质量与 5.4 相似。\n\n有意思的是，GLM 5.1 和 GLM 5.2 生成的鹈鹕图与其他模型截然不同。5.3 和 5.4 的鹈鹕图则更接近我从 OpenAI 或 Anthropic 模型得到的结果——前几代有自己独特的风格。\n\n我做了一张对比网格图，把四代 GLM 鹈鹕图放在一起。5.2 到 5.3 之间的风格转变相当明显。\n\n标签：ai, generative-ai, llms, llm, pelican-riding-a-bicycle, llm-release, ai-in-china, glm"
-  },
   "overseas:https://simonwillison.net/2026/Nov/23/ladybird/": {
     "zh_title": "Ladybird 首个 alpha 版发布：2026 年新浏览器，自研核心组件",
     "zh_body": "Ladybird 是一个雄心勃勃到令人惊叹的项目：在 2026 年，它要做一个新浏览器，而且大部分关键组件都是自己实现的——HTML 解析、CSS 引擎、布局、JavaScript，甚至 WebAssembly。它仍然用了少数外部组件，比如 HarfBuzz 处理文字排版、Skia 做 2D 图形、ffmpeg 处理视频，以及 SQLite 用来做那些 SQLite 擅长的事。其余的一切都属于 Ladybird，或者来自 Ladybird 更野心勃勃的前身项目 SerenityOS 的代码。\n\n今天早上，Ladybird 项目发布了首个 alpha 版，这意味着你现在可以安装这个浏览器了（在 macOS 或 Linux 上），不用再自己编译！\n\n我今天一直在试用它，印象非常深刻。它感觉很快，界面轻量且直观，我尝试加载的大多数网站都能正常工作。它看起来是这样的（展示的是我的视频压缩工具）：\n\n这是我在一个窗口打开六个标签页、在另一个窗口再打开一个标签页后的进程树（由这个脚本生成，感谢 Claude）：\n\nLadybird (72925)  [240 MB]\n└── Hub (72926)  [61 MB]\n    ├── RequestServer (72927)  [29 MB]\n    ├── ProcessReaper (72928)  [1 MB]\n    ├── Compositor (72930)  [123 MB]\n    ├── RequestServer (72953)  [36 MB]\n    ├── WebContent (72984)  [819 MB]\n    ├── MediaServer (73006)  [118 MB]\n    ├── VideoDecoderServer (73007)  [20 MB]\n    ├── WebContent (73052)  [144 MB]\n    ├── WebContent (73057)  [73 MB]\n    ├── WebContent (73073)  [166 MB]\n    ├── WebContent (73094)  [70 MB]\n    ├── WebContent (73112)  [116 MB]\n    ├── RequestServer (73113)  [27 MB]\n    └── WebContent (73185)  [60 MB]\n\nLadybird 在不同的进程中运行不同的标签页，这是大多数浏览器都采用的隔离机制（嗯，严格来说 Chrome 用的是每个站点一个进程）。\n\n我拿 Ladybird 试了几个我比较高级的工具示例——比如上面展示的视频压缩器，它运行的是编译成 WebAssembly 的 ffmpeg。我还用它自己的截图，通过我的图片缩放工具调整了大小。它也能愉快地运行我的 Pyodide REPL（编译成 WebAssembly 的 Python）。\n\n唯一没成功的是 Datasette Lite，它在一个由 service worker 和 web worker 组成的复杂安排中运行 Pyodide。尝试启动 Datasette Lite 时显示了这样的错误：\n\nundefined is not a function (evaluated from 'navigator.serviceWorker.startMessages')\n\n我为此提交了一个 issue，然后在源代码中发现了一个 FIXME 注释。\n\n十月大爆发\n\n这个项目今年大量使用了编码智能体。2026 年 2 月 23 日，Andreas Kling 发表了《Ladybird 采用 Rust，在 AI 的帮助下》，描述了他们在两周内使用 Claude Code 和 Codex 将 LibJS JavaScript 引擎的部分代码从 C++ 移植到 25,000 行 Rust 的过程。\n\n这是 Ladybird 的 GitHub 贡献图，在……"
@@ -798,5 +738,65 @@
   "macro:https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html": {
     "zh_title": "印度经济增速达7.9%，为央行加息留出空间",
     "zh_body": "印度经济交出亮眼成绩单，增速达到7.9%，这给印度央行留出了更多收紧货币政策的空间，以抑制不断上升的通胀压力。"
+  },
+  "x:https://x.com/thsottiaux/status/2127647342405054646": {
+    "zh_title": "太平洋时间明天下午4点左右全球重置，我们回来了",
+    "zh_body": "太平洋时间明天下午4点左右，全球重置。我们回来了。"
+  },
+  "x:https://x.com/garrytan/status/2127642910153900324": {
+    "zh_title": "GBrain 开源了，你可以自己部署",
+    "zh_body": "GBrain 已经开源，你可以自己托管部署。\n\n想最快用起来，可以直接用托管版 GBrain：https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ"
+  },
+  "x:https://x.com/thsottiaux/status/2127632122823549130": {
+    "zh_title": "我们该把 Codex 改名叫 Cursor 吗？",
+    "zh_body": "我们该把 Codex 改名叫 Cursor 吗？"
+  },
+  "x:https://x.com/thsottiaux/status/2127630384460668973": {
+    "zh_title": "2027年将是Codex云之年：花5分钟配置，团队效率明显更高",
+    "zh_body": "2027年会是Codex云之年。那些愿意花上5分钟把它配置好的团队，生产效率似乎比在本地开发的团队高出不少。https://t.co/KF8x3YcLoc"
+  },
+  "x:https://x.com/swyx/status/2127626224759714115": {
+    "zh_title": "ChatGPT 四年：我清楚记得当时身在何处、穿着什么",
+    "zh_body": "ChatGPT 四年了。我清清楚楚记得当时自己身在何处、身上穿着什么。\n\n说什么“低调的研究预览”，骗鬼呢 https://t.co/VxGw0wV8gc"
+  },
+  "x:https://x.com/steipete/status/2127619116639162653": {
+    "zh_title": "最惊艳的是全程只用GPT Instant完成",
+    "zh_body": "这个故事最让人惊叹的地方在于，整个过程都是用GPT Instant完成的。https://t.co/N7EjC3pa7M"
+  },
+  "x:https://x.com/petergyang/status/2127608222068695370": {
+    "zh_title": "为什么 The Information 还在投这条蠢广告？",
+    "zh_body": "为什么 @theinformation 还在投这条蠢广告？https://t.co/yM1GdIME6u"
+  },
+  "x:https://x.com/steipete/status/2127601591977164996": {
+    "zh_title": "我做了18个月才明白：大家都在造同一个东西",
+    "zh_body": "这事我干了整整18个月。\n\n后来才想明白：几乎所有人都在造同一个东西，而现在那些又难又慢的活儿，等到下一轮（n+1）就会变得又简单又快。\n\n不过说实话，过程还挺有意思的。https://t.co/wHWWmXuw57"
+  },
+  "x:https://x.com/danshipper/status/2127586565237150117": {
+    "zh_title": "安妮·迪拉德在这里的缺席，令人不安",
+    "zh_body": "安妮·迪拉德在这里的缺席，令人不安 https://t.co/vd7pp86YpI"
+  },
+  "x:https://x.com/danshipper/status/2127563872374796323": {
+    "zh_title": "我把整本书变成3D游戏：Claude与GPT的基准测试对比",
+    "zh_body": "我设计了一个基准测试任务：让模型把一整本书变成一个3D世界加故事。\n\n有点像把书做成“SparkNotes”摘要，但形式是3D游戏。\n\n下面这张图直观对比了Claude和GPT模型各自把时间花在了哪里。\n\n太说明问题了：https://t.co/TPxVGNMm7B"
+  },
+  "x:https://x.com/nikunj/status/2127562833680544097": {
+    "zh_title": "Zoom 新背景上线，开会也能玩点花样",
+    "zh_body": "Zoom 又出新背景了，上班开会直接用上就行。（顺便 @lolawajs 和 @mhdempsey）"
+  },
+  "x:https://x.com/petergyang/status/2127543291755610555": {
+    "zh_title": "人类懒得读长文，AI却乐意啃完100页",
+    "zh_body": "免得说我发得含糊，这里举个具体例子：\n\n人本质上就是懒的，不想读太多东西。他们要的是太长不看版，除非读这东西是为了从中获得某种情绪。\n\n智能体恰恰相反——它们乐意读完100多页，把一切都解析清楚，而且据我所知，它们压根不在乎什么情绪或感受。"
+  },
+  "macro:https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html": {
+    "zh_title": "欧元区通胀自三年高点回落，但加息压力仍未解除",
+    "zh_body": "欧洲遭受了与伊朗战争及持续的俄乌战争相关的能源价格冲击，打击沉重。"
+  },
+  "macro:https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html": {
+    "zh_title": "韩国11月出口同比翻倍，芯片出货量暴涨265%",
+    "zh_body": "韩国11月出口同比翻了一倍多，主要靠半导体出货量猛增265%拉动。"
+  },
+  "macro:https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html": {
+    "zh_title": "中国收紧对外投资监管，企业出海更趋谨慎",
+    "zh_body": "中国已开始执行更严格的对外投资规定，让北京对流出中国的资本、技术和人才拥有更广泛的监管权。"
   }
 }

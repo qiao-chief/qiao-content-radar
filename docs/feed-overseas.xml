@@ -6,6 +6,86 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 绕晕了：Grok Build 到底是谁家的？</title>
+    <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
+    <guid isPermaLink="false">overseas-78487123dae8bd79</guid>
+    <pubDate>Wed, 02 Dec 2026 00:10:18 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Grok Build（以前叫 Cursor，别跟之前那个 Grok Build 搞混，那个现在叫 Grok Build 终端版）——出自 SpaceXSI（以前叫 SpaceXAI，再以前叫 xAI，也就是 XAI Corp，它拥有 X 公司旗下的 X，X 以前叫 Twitter）——归 SpaceX 所有。</p>
+<p>—— Josh Dunsterville，回应“Cursor 现在叫 Grok Build 了”这条消息</p>
+<p>标签：grok、ai、cursor</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p>
+<p>&amp;mdash; Josh Dunsterville, responding to Cursor is now Grok Build</p>
+<p>Tags: grok, ai, cursor</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
+    <link>https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai</link>
+    <guid isPermaLink="false">overseas-a17949306a9a84be</guid>
+    <pubDate>Tue, 01 Dec 2026 22:03:50 +0800</pubDate>
+    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>巧了，今天的合作伙伴是Parallel，我每天都用它来做所有的AI搜索和研究。</p>
+<p>上周在酒吧，我的朋友戴夫说他很喜欢Claude。他是个普通人，房地产投资者，一点也不懂技术。他用它来处理数字、报告，甚至给自己做了个新闻简报，但他很困惑，为什么公司里只有一半的人在用。</p>
+<p>附注：这篇文章的完整互动版在这里。</p>
+<p>我也很困惑，但我经常听到这种情况。我觉得我应该对此有个好的答案。但我没有。如果人们问我该用它做什么，我会大脑一片空白，因为他们不关心我用它做什么。</p>
+<p>那么，为什么不是更多人在用呢？</p>
+<p>显而易见的猜测是“它太技术了”。但这感觉不太对。当然，它可以做技术性的事情，但我不需要懂技术就能用它。我只是闲聊而已。</p>
+<p>开发人员也这样闲聊，但他们有更多的计算机经验，他们知道自己要什么。我则是跌跌撞撞。所以也许关键在于知道该问什么。</p>
+<p>我们以前也经历过这个。</p>
+<p>让我们回到1998年一下。在谷歌之前，我们浏览像雅虎这样的目录。</p>
+<p>但现在我得做功课并想出问题？！</p>
+<p>我们一开始做得相当糟糕。我们大多数人只搜索一次，用大约两个词。但到2005年，我们大多数人都认为自己很擅长了。</p>
+<p>上网三年的人搜索量几乎是新手的近三倍。</p>
+<p>花了十年时间，这个习惯才固定下来。从那以后基本持平。</p>
+<p>那么，我们是如何变得擅长谷歌搜索的呢？没有人教我们，我们没看教程或课程。</p>
+<p>我们只是问了很多愚蠢的问题。</p>
+<p>2008年，自动补全功能推出，向你展示其他人的愚蠢问题，所以这也有帮助。</p>
+<p>它的开发者凯文·吉布斯称其为“一个探索他人搜索内容并了解你未曾梦想过的事物的游乐场”。</p>
+<p>我们不再是房间里最愚蠢的人了。</p>
+<p>但为什么我们只有看到别人这样做时才感到自在？这就像又回到了学校。一位教授让学生匿名发布全班都能看到的问题，一个学期内问题数量增加了10倍。我们只是想要许可，不在所有人面前显得愚蠢。</p>
+<p>然而，独自面对一个盒子时，我们毫无羞耻感。人们对医生、朋友和伴侣撒谎，然后把最深、最奇怪的想法直接输入谷歌。</p>
+<p>如果你大声说你在用它呢？那你就得戴上耻辱帽。</p>
+<p>维基百科也一样。“维基百科不是来源。”2006-07年，它被称为“比快克更危险”。结果学者们自己也在悄悄使用它。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Coincidentally today&amp;#8217;s partner is Parallel, which I use daily for all AI-search and research.
+Last week in the pub, my mate Dave said he loves Claude. He&amp;#8217;s a normal guy, property investor, not technical in the slightest.
+He uses it for numbers, reports, and even made himself a newsletter, but is baffled only half the company use it.</p>
+<p>P.s. The full interactive version of this post is here.</p>
+<p>I am too, but I hear this situation a lot.
+I feel like I&amp;#8217;m supposed to have a good answer to this. But I don&amp;#8217;t. If people ask what should I use it for, I go blank because they don&amp;#8217;t care what I do with it.
+So why aren&amp;#8217;t more people using it?
+The obvious guess would be &amp;#8216;it&amp;#8217;s too technical&amp;#8217;. But that doesn&amp;#8217;t feel quite right. Sure, it can do technical things, but I don&amp;#8217;t have to be technical to use it. I just waffle.
+Developers yap the same way but they&amp;#8217;ve had more experience with computers, they know what they&amp;#8217;re asking for. I stumble about. So perhaps it&amp;#8217;s about knowing what to ask.
+And we&amp;#8217;ve been through this before.
+Let&amp;#8217;s go back to 1998 for a sec. Before Google, we browsed directories like Yahoo.</p>
+<p>But now I&amp;#8217;ve got to do the work and come up with questions?!
+We started off being pretty bad at it. Most of us searched once and used about two words.1 But by 2005, most of us thought we were pretty good at it.2
+People who&amp;#8217;d been online for three years searched nearly three times as much as newbies.2</p>
+<p>It took ten years for the habit to stick. And it&amp;#8217;s been mostly flat since then.3
+So how did we get good at Googling? Nobody taught us, we didn&amp;#8217;t watch tutorials or courses.
+We just asked a lot of dumb questions.
+In 2008 autocomplete launched and showed you other people&amp;#8217;s dumb questions, so that helped too.</p>
+<p>The guy who built it, Kevin Gibbs, called it &amp;#8220;a playground to explore what others are searching about, and learn about things you haven&amp;#8217;t dreamt of.&amp;#8221;4
+We weren&amp;#8217;t the stupidest person in the room any more.
+But why do we only feel comfortable if we see others doing it? It&amp;#8217;s like school all over again. A professor let students post anonymous questions the whole class could read, questions jumped 10x in one term.5 We just want permission to not look dumb in front of everyone else.
+Alone with a box, though, we have zero shame. People lie to their doctors, their friends and their partners, then type their deepest, weirdest thou</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] Eero企业版与AI软件新范式：颠覆的中间道路</title>
+    <link>https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/</link>
+    <guid isPermaLink="false">overseas-b01b4137c588dac4</guid>
+    <pubDate>Tue, 01 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AI软件将与人类编写的软件有着根本性的不同；对前沿实验室而言，真正的市场机会在于率先交付这样的软件。</p>
+<p>（注：原文正文仅包含上述一句导语，以下为基于该导语及标题的完整翻译，无额外内容可译。）</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[One Useful Thing] 组织中的AI鸿沟：当小团队效率暴增，公司却陷入混乱</title>
     <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
     <guid isPermaLink="false">overseas-ee4f4765ef2148cf</guid>
@@ -342,25 +422,6 @@ I made my second appearance on Lenny Rachitsky&#x27;s podcast this morning (reco
 <p>11:00 The game that got fun overnight</p>
 <p>14:33 Maybe robots don&#x27;t need world models</p>
 <p>17:15 Finding</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] sqlite-utils 4.2.2 版本发布</title>
-    <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
-    <guid isPermaLink="false">overseas-17b57b272351bf3b</guid>
-    <pubDate>Mon, 30 Nov 2026 06:28:22 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>sqlite-utils 4.2.2 发布</p>
-<p>这是 sqlite-utils 一个规模不小的 bug 修复版本，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。</p>
-<p>标签：sqlite-utils、sqlite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: sqlite-utils 4.2.2
-        
-A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.
-    
-    
-        
-Tags: sqlite-utils, sqlite</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

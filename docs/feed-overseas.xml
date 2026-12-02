@@ -59,6 +59,24 @@ My open source project Datasette has accumulated a lot of new features this year
 <p>Tags: csv, youtube, datasette, inaturalist</p></blockquote>]]></description>
   </item>
   <item>
+    <title>[Simon Willison] Datasette 1.0a46 发布：支持大型 CSV 导入</title>
+    <link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
+    <guid isPermaLink="false">overseas-5d7d569a229a19e5</guid>
+    <pubDate>Wed, 02 Dec 2026 07:08:10 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/datasette-2/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette 1.0a46</p>
+<p>这个 alpha 版本最大的新功能是支持大型 CSV 导入。我在一个全新的降临节日历系列视频的第一集中演示了这个功能，这个系列我计划一直做到圣诞节。</p>
+<p>此版本还包括：行页面现在会列出指向该行的多对一外键记录，格式与新的多对多功能类似。例如，在 Alexandria Ocasio-Cortez 的立法者数据库页面底部可以看到这样的列表：</p>
+<p>标签：datasette</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette 1.0a46
+        
+The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I&#x27;m planning on running up to Christmas.</p>
+<p>Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez:</p>
+<p>Tags: datasette</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] ty 1.0 正式发布：Astral 的 Python 类型检查器迎来稳定版</title>
     <link>https://simonwillison.net/2026/Dec/1/ty/</link>
     <guid isPermaLink="false">overseas-3e0f5d5d0d5d64ac</guid>
@@ -78,27 +96,6 @@ Astral&#x27;s fast type checker for Python has hit 1.0, and they now &quot;recom
 <p>It has built-in support for Django provided the django-types package is also installed.</p>
 <p>Via Hacker News</p>
 <p>Tags: django, python, openai, astral, ty</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] AT Protocol：Spaces 公测版正式上线</title>
-    <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link>
-    <guid isPermaLink="false">overseas-4f23a24025ba47db</guid>
-    <pubDate>Wed, 02 Dec 2026 04:48:54 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AT Protocol 是 Bluesky 所使用的开放协议标准和网络，如今迎来了一项重大新功能。在此之前，你在 AT Protocol 上发布的所有内容都是公开的（并且在公共网络上被广泛镜像）。这项新工作引入了一种私密和选择性共享数据的模型：</p>
-<p>Spaces 扩展了开放社交互联网，它提供了一种构建应用的方式，让任何人都能与任意群体共享数据，而不是向整个公共互联网公开。一个空间可以像个人日记一样私密，也可以像成千上万人甚至百万人的社区一样庞大。</p>
-<p>你的数据依然存放在你自己的 PDS（个人数据服务器）上，其中由 Bluesky 免费托管的 bsky.social 是目前最流行的选择。</p>
-<p>在新模型下，你可以在自己的 PDS 中存放与某个“空间”绑定的私有数据——空间本质上是一个群组，其他用户可以成为成员，从而获得从你的 PDS 读取这些数据的权限。</p>
-<p>这更像是一个供开发者构建应用的平台，而非面向最终用户的功能，但看看人们会用它做出什么，将会非常有趣。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>AT Protocol: The Spaces Public Beta is Now Live
-Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data:</p>
-<p>Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people.</p>
-<p>Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular.</p>
-<p>Under the new model you can now host private data within that PDS that is attached to a &quot;space&quot; - effectively a group that other users can become members of, which gives them permission to read that data from your PDS.</p>
-<p>This is more of a platform to build things on than an end-user feature, but it&#x27;s going to be very interesting to see what people build with it.</p>
-<p>Tags: bluesky</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈</title>

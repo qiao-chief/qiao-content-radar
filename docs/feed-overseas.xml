@@ -6,6 +6,111 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[OpenAI News] 前沿智能的需求：企业如何用上推理模型</title>
+    <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
+    <guid isPermaLink="false">overseas-b29cd02dde08de01</guid>
+    <pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-demand-for-frontier-intelligence">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 经济研究团队考察了企业对前沿推理模型的使用是如何增长的，以及不同岗位和不同能力水平下，使用情况又有哪些差异。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
+    <link>https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</link>
+    <guid isPermaLink="false">overseas-ba05069178dc3944</guid>
+    <pubDate>Thu, 03 Dec 2026 03:56:47 +0800</pubDate>
+    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Florian Brand和Nathan Lambert现在每月为Interconnects播客一次。我们对AI世界最重要议题的辩论做快速反应。这包括最近的模型，比如亚马逊Ergo和Thinky的Inking 2 Small。随着我们进入这些流程，请告诉我们你喜欢什么、不喜欢什么、我们应该多做些什么等等。（供参考：Nathan正在推动我们俩改进音频/视频设备。等他的新办公室布置好，Nathan的音频和视频也会更好。）</p>
+<p>章节/主题：</p>
+<p>00:00 亚马逊Ergo与美国开放权重模型</p>
+<p>05:42 收入分成 vs. 开放许可证</p>
+<p>09:56 黄仁勋的小插曲与远程访问漏洞</p>
+<p>13:02 预测美国开放-封闭模型差距</p>
+<p>19:00 美国数据公司应该卖给中国吗？</p>
+<p>27:24 前沿评估、PostTrainBench与RSI限制</p>
+<p>38:57 Gemini 4 Neon评测（试试看！！！）</p>
+<p>44:09 与Muse一起升级</p>
+<p>49:16 假期总结（与Phoebe）
+分享
+在Apple Podcasts、Spotify以及你获取播客的任何地方收听。其他Interconnects播客，请到这里。</p>
+<p>我们讨论的链接</p>
+<p>亚马逊Ergo（2026年12月1日）：公告、Hugging Face、Artificial Analysis</p>
+<p>亚马逊AGI实验室关闭与裁员（2026年7月24日）</p>
+<p>Interconnects开放模型仪表板</p>
+<p>Thinking Machines，Inkling 2 Small公告（2026年11月5日）</p>
+<p>NVIDIA Nemotron 4 Super公告（2026年12月1日）</p>
+<p>OpenMDW开放模型许可证（2026年8月31日）</p>
+<p>Reflection AI，介绍Beam（2026年10月5日）</p>
+<p>ChinaTalk关于远程访问漏洞：远程访问规则将减缓中国AI（2026年11月24日），BIS终于表明立场（2026年11月17日）</p>
+<p>The Information关于NVIDIA审查neocloud客户名单（2026年11月29日）</p>
+<p>Pacing the Frontier：公开信（2026年7月28日），Dario Amodei，“我们必须控制前沿”（第二部分）（2026年11月30日）</p>
+<p>Anthropic，“蒸馏防御”（2026年10月12日）</p>
+<p>OpenAI，“对抗性蒸馏”（2026年11月20日）</p>
+<p>PostTrainBench</p>
+<p>Gemini 4 Neon（2026年11月18日）：Google DeepMind模型卡、Google Antigravity博客
+文字记录
+00:00:00 Nathan Lambert：欢迎回来，Florian，在线。你觉得亚马逊的Ergo模型怎么样？美国开放模型回来了吗？
+00:00:10 Florian Brand：嗯，我的意思是，这几周对开放模型来说是一段相当旅程。中国面临很大压力，现在美国每个人似乎都在发布自己的模型。没有人预料到亚马逊会推出一个模型，尤其是在他们砍掉整个亚马逊AGI团队之后。所以大家都以为Nova死了。然后不知从哪儿冒出来，他们创建了那个模型，在现在越来越常见的收入分成许可证下发布，当然上面还有AUP。但看起来相当有趣。
+00:01:01 Nathan Lambert：AUP是可接受使用政策。我们需要从这些实验室获取情报，关于</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We&#x27;re doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky&amp;#8217;s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don&#x27;t, what we should do more of, etc. (FYI Nathan is pushing for better audio/video setups for both of us. Nathan&#x27;s audio &amp;amp; video will also be better as his new office gets furnished).
+Chapters / Topics:</p>
+<p>00:00 Amazon Ergo and American open-weights</p>
+<p>05:42 Revenue-share vs. open licenses</p>
+<p>09:56 Jensen&amp;#8217;s blip and the remote access loophole</p>
+<p>13:02 Forecasting the US open-closed model gap</p>
+<p>19:00 Should US data companies sell to China?</p>
+<p>27:24 Frontier evals, PostTrainBench, and RSI limits</p>
+<p>38:57 Gemini 4 Neon review (TRY IT!!!)</p>
+<p>44:09 Leveling up with Muse</p>
+<p>49:16 Holiday wrap-up (with Phoebe)
+Share
+Listen on Apple Podcasts, Spotify, and wherever you get your podcasts. For other Interconnects podcasts, go here.</p>
+<p>Links we discuss</p>
+<p>Amazon Ergo (Dec 1, 2026): announcement, Hugging Face, Artificial Analysis</p>
+<p>Amazon AGI lab shutdown and layoffs (Jul 24, 2026)</p>
+<p>Interconnects Open Models Dashboard</p>
+<p>Thinking Machines, Inkling 2 Small announcement (Nov 5, 2026)</p>
+<p>NVIDIA Nemotron 4 Super announcement (Dec 1, 2026)</p>
+<p>OpenMDW open model license (Aug 31, 2026)</p>
+<p>Reflection AI, introducing Beam (Oct 5, 2026)</p>
+<p>ChinaTalk on the remote access loophole: The Remote Access Rule Will Slow China&amp;#8217;s AI (Nov 24, 2026), BIS Finally Takes a Stand (Nov 17, 2026)</p>
+<p>The Information on NVIDIA vetting neocloud customer lists (Nov 29, 2026)</p>
+<p>Pacing the Frontier: open letter (Jul 28, 2026), Dario Amodei, &amp;#8220;We Must Pace the Frontier&amp;#8221; (Part 2) (Nov 30, 2026)</p>
+<p>Anthropic, &amp;#8220;Distillation defenses&amp;#8221; (Oct 12, 2026)</p>
+<p>OpenAI, &amp;#8220;Combatting adversarial distillation&amp;#8221; (Nov 20, 2026)</p>
+<p>PostTrainBench</p>
+<p>Gemini 4 Neon (Nov 18, 2026): Google DeepMind model card, Google Antigravity blog
+Transcript
+00:00:00 Nathan Lambert: Welcome back, Florian, here on the line. What do you think of Amazon&amp;#8217;s Ergo model? Are US open models back?
+00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team. So everyone tho</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] AWS re:Invent：结构性安全与智能体管控</title>
+    <link>https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/</link>
+    <guid isPermaLink="false">overseas-22357cf39176ddb6</guid>
+    <pubDate>Wed, 02 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>AWS&#x27; big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 和 dots</title>
+    <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
+    <guid isPermaLink="false">overseas-1e64b36b869d8d72</guid>
+    <pubDate>Wed, 02 Dec 2026 09:05:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/expanding-our-salesforce-partnership">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 和 Salesforce 正在扩大双方的合作，通过更新后的插件，把销售、营销和营收运营方面的工作流接入 ChatGPT 和 dots。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？</title>
     <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
     <guid isPermaLink="false">overseas-d5f9bacdb37fd7d5</guid>
@@ -40,6 +145,17 @@
 <p>Anthropic&#x27;s assessment: Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices.</p>
 <p>Disclosure: Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release.</p>
 <p>Independent review:</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] ChatGPT 向全球 Plus 用户开放 Dots 功能</title>
+    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
+    <guid isPermaLink="false">overseas-02aec8b53abe4b23</guid>
+    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>现在，ChatGPT Plus 用户在全球范围内都能用上 Dots 了。它就像一个主动帮你干活的助手：日常琐事它能处理，你常用的各种应用它能打通，无论在家还是在工作场合，都能搭把手。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）</title>
@@ -154,17 +270,6 @@ Chapters
 22:27 TPUs and Gemma
 25:22 FelonyBench and model behavior
 26:06 The Decisions API</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI与AWS在re:Invent大会扩大合作</title>
-    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
-    <guid isPermaLink="false">overseas-0578a492dd719d53</guid>
-    <pubDate>Wed, 02 Dec 2026 00:30:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/openai-aws-reinvent-2026">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI和AWS正在扩大双方的合作，帮企业加强网络安全防御，并把AI真正用到生产环境里。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
@@ -322,78 +427,6 @@ The talk concludes with some more reflections on RSI from me. I discuss how acad
 Slides &amp;#8212; YouTube &amp;#8212; originally given at the Cornell University CS Department AI Seminar</p>
 <p>2. The State of Open Models
 This is a talk I&amp;#8217;ve wanted to give for a while (and will continue to update over the years)! It&amp;#8217;s a complete deck on the state of open models: What they are, how licenses work and are changing (e.g. revenue share), how competitive open models are, signs people are using them, distillation&amp;#8217;s impact, and how we</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 智能体商务与购物车构建：黑五数据背后的定义之争</title>
-    <link>https://stratechery.com/2026/agentic-commerce-and-cart-construction/</link>
-    <guid isPermaLink="false">overseas-5d152f712186dcb0</guid>
-    <pubDate>Mon, 30 Nov 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Stripe首席经济学家厄尼·特德斯基在X上发帖称，黑色星期五是迄今为止智能体商务最繁忙的一天：</p>
-<p>与智能体商务此前的峰值日（11月25日周三）相比，黑色星期五（11月27日）的成交额增长了36%，交易量增长了32%……</p>
-<p>与上周五（11月20日）相比，黑色星期五当天：</p>
-<p>智能体消费几乎翻倍（+95%）</p>
-<p>使用智能体的购物者购买量增加了71%</p>
-<p>使用智能体的购物者总数比上周增长了49%。</p>
-<p>黑色星期五当天，三分之一的智能体购物者是首次进行智能体购买。</p>
-<p>Shopify也通过雅虎财经发表了看法：</p>
-<p>Shopify总裁哈利·芬克尔斯坦周五上午表示，平台上的商家每分钟处理约230万美元、约2.7万笔订单、约7.4万件商品，已有约2.6万商家创下全年最佳销售日。这些数字是在当天最繁忙时段之前截取的。芬克尔斯坦还表示，通过AI智能体产生的Shop应用销售额同比增长了约3.3倍。他称这是“第一个智能体真正发挥作用的黑色星期五”。</p>
-<p>埃里克·索伊费尔特问道：</p>
-<p>这难道不是一个极其令人失望的结果吗？</p>
-<p>去年能有多少笔智能体交易？几千笔？https://t.co/JM1RaYQnwI——埃里克·索伊费尔特（@eric_seufert）2026年11月28日</p>
-<p>就我个人而言，我感到困惑：我的智能体购物量激增，但我花出去的每一美元——而且我花了很多！——都不在这个总数里。我认为原因在于，每个人的定义都是错的。</p>
-<p>定义智能体商务</p>
-<p>索伊费尔特一直是智能体购物领域知名（且迄今为止判断正确）的怀疑论者，上周他在MDM.co上尝试定义了智能体购物的含义：</p>
-<p>“第三方智能体商务”这一概念需要细化，以便评估这些维度。在我看来，第三方智能体商务可以采取三种形式：</p>
-<p>硬智能体商务：第三方智能体自主收集用户的需求和偏好，然后主动购物并在无需进一步输入的情况下完成购买。</p>
-<p>软智能体商务：第三方智能体根据用户的需求和偏好搜索选项并呈现出来。用户选择一个选项，智能体完成结账。</p>
-<p>智能体发现：第三方智能体根据用户的需求和偏好寻找选项并呈现出来，让用户在零售商网站上完成结账。</p>
-<p>最后一种形式——智能体发现——几乎不需要任何权衡；我预计广告支持的发现将成为第三方智能体的主要角色</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Listen to this post:</p>
-<p>Log in to listen</p>
-<p>Ernie Tedeschi, Stripe&amp;#8217;s chief economist, said in a post on X that Black Friday was the busiest agentic day so far:</p>
-<p>Black Friday (November 27) was the single busiest day for agentic commerce thus far with a 36% increase in volume and transaction count up 32% vs agentic’s prior peak day (Wednesday, November 25)…</p>
-<p>On Black Friday, versus the prior Friday (November 20):</p>
-<p>Agentic spend nearly doubled (+95%)</p>
-<p>Agentic shoppers made 71% more purchases</p>
-<p>The total number of shoppers using agents grew 49% from last week.</p>
-<p>One-third of agentic shoppers on Black Friday were making their first ever agentic purchase.</p>
-<p>Shopify chimed in, via Yahoo! Finance:</p>
-<p>Shopify president Harley Finkelstein said Friday morning that merchants on the platform were processing roughly $2.3 million a minute, about 27,000 orders a minute, and about 74,000 items a minute, with about 26,000 merchants already having their best sales day of the year. Those figures were a snapshot taken before the day&amp;#8217;s busiest hours. Harley Finkelstein also said Shop app sales that came through AI agents were up about 3.3 times from a year earlier. He called it &amp;#8220;the first real Black Friday where Agentic is playing a real role.&amp;#8221;</p>
-<p>Eric Seufert asked:</p>
-<p>Is this not an utterly disappointing outcome?</p>
-<p>How many agentic transactions could there possibly have been last year? Single-digit thousands? https://t.co/JM1RaYQnwI&amp;mdash; Eric Seufert (@eric_seufert) November 28, 2026</p>
-<p>Personally, I find it confusing: my agentic shopping has skyrocketed, and yet not a single dollar that I&amp;#8217;ve spent — and I&amp;#8217;ve spent a lot of them! — is in that total. The reason, I think, is because everyone&amp;#8217;s definitions are wrong.</p>
-<p>Defining Agentic Commerce</p>
-<p>Seufert, who has been a prominent (and to-date, correct) skeptic about agentic shopping, took a swing at defining what agentic shopping meant last week at MDM.co:</p>
-<p>The concept of ‘third-party agentic commerce’ needs refinement to evaluate those dimensions. To my mind, third-party agentic commerce can take three forms:</p>
-<p>Hard agentic commerce: a third-party agent autonomously gathers the user’s requirements and preferences, then proactively shops and completes the purchase without further input.</p>
-<p>Soft agentic commerce: a third-party agent searches for options based on the user’s requirements and preferences and presents them. The user chooses one option, and the agent completes checkout.</p>
-<p>Agentic discovery: a thi</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Netomi 为企业开启智能体网络时代</title>
-    <link>https://openai.com/business/customer-stories/netomi-2026</link>
-    <guid isPermaLink="false">overseas-c342853d324ffd16</guid>
-    <pubDate>Mon, 30 Nov 2026 16:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/netomi-2026">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Netomi 的智能体数字体验工作室，借助 OpenAI 的前沿智能，在每位客户探索品牌数字世界的过程中，实时塑造这一体验。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 提出 AI 安全标准起点，确保人类掌控未来</title>
-    <link>https://openai.com/index/people-must-remain-in-control-of-the-future</link>
-    <guid isPermaLink="false">overseas-ed36a6f663ddfbb0</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/people-must-remain-in-control-of-the-future">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 提出了一个共享 AI 安全标准的起点，旨在帮助确保随着 AI 能力越来越强，人类仍能保持对它的掌控。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

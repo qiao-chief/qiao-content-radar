@@ -1,56 +1,4 @@
 {
-  "overseas:https://www.bensbites.com/p/commitment-issues-app-edition": {
-    "zh_title": "承诺恐惧症（应用版）",
-    "zh_body": "上周，一位数学家花了六周时间与Claude一起工作，证明了黎曼猜想。一个自1859年以来无人破解的数学难题。\n\n然后是我。我造了一个时钟。\n\n附注：这篇文章的完整互动版在这里。\n\n我这个小脑瓜里有点东西阻止我在不使用超级智能的情况下算出太平洋时间上午10点对应英国几点。\n\n我对我的聊天记录并不自豪。它和我的计算器历史一样糟糕。顺便说一句，200+65等于265。\n\n我的时钟住在菜单栏里。输入一个时间和一个城市，或者拖动它，每个城市都会随之改变。\n\n（预设仅供演示）\n\n它还能处理夏令时。因为英国和美国的时钟当然是在不同的周末调整的。\n\n你可能会想“有上百万个时钟应用可以免费做到这个”。你说得完全对。\n\n但我有承诺恐惧症。我总是在橱窗购物。很多应用都足够好，但总觉得别处的草更绿。\n\n很多很棒的工具归根结底就是几个我非常喜欢的小功能。但它们不是为我做的。它们是为所有人做的。它们需要更多用户，所以添加更多功能，然后提高价格。或者它们免费然后被遗忘。\n\n不是我的问题，是你的。\n\n我对AI模型也好不到哪里去。现在我正在使用Gemini 4 Neon，之前背弃了Google。一个新模型出现，我就打包行李搬进去。我显然需要最好的来回答我非常难的问题。\n\n同时应付多个模型的麻烦在于跟踪它们。我忽略了谁？谁快要切断我的服务？我试过的其他应用有太多我不需要的东西，所以我做了一个精简版，只包含我关心的东西。\n\n（滑动使用量只是用来展示菜单图标同步）\n\n截图是另一个问题。我拍很多全页截图。我构建的东西，用来检查它们，或者我喜欢的网站，用来“借鉴”。所以现在我有一个扩展来做这个。\n\n浏览器是另一种野兽。它们是一场婚姻。我们在它们身上花了很多时间。所以这段关系一直是我最大的头痛之一。我确信我可以自己构建一个，但感觉工作量很大。\n\n像许多人一样，我爱过Arc。然后他们被收购并放弃了它。所以我回到了Chrome。然后Arc背后的人推出了Dia，所以我爬回了我的前任那里，它做了一些改造。有点一样但不完全一样。\n\n然后我和一个 literally 以我两个前任名字命名的人约会——Ardia。那里没有危险信号。然后它变慢了。\n\n所以我停止寻找，只是教Chrome我前任的所有最佳动作：\n\n一种“窥视”链接的方式——显示你点击的页面的一个小窗口\n\n点击以分屏视图打开页面\n\n垂直标签页（Chrome添加了这个功能）"
-  },
-  "overseas:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": {
-    "zh_title": "GPT-6 展现内在蛋白质设计能力",
-    "zh_body": "GPT-6 模型能借助推理和代码来设计蛋白质的结构与序列。实验室测试发现，在五个靶点上都有结合的迹象。"
-  },
-  "overseas:https://stratechery.com/2026/the-individual-exception/": {
-    "zh_title": "个体例外：AI 如何让一个人干一个团队的活",
-    "zh_body": "听这篇文章：\n\n登录收听\n\n从周四开始：\n\n我创建了一个 Sharp Studio 服务应用，用来管理所有 Sharp Tech 工作室的摄像机、灯光、调音台和其他各种设备。这个服务可以通过工作室 PC 上的 Windows 应用、iPhone 应用、网页应用或 Elgato Stream Deck 访问；录制一集节目所需的房间内所有设备都完全远程控制。\n\n我创建了多个一次性 iOS 应用，用于编目和测量物品，并设计并 3D 打印了一个测量支架。我还设计并购买了几个专用硬件设备的部件，包括一个用于直接与代理交互的设备，以及工作室的专用显示设备。\n\n我创建了一个功能齐全的 iOS 应用（为 Duo 设计，但也能在普通 iPhone 上运行），用于访问我管理的各种计算机；它支持屏幕共享、终端和 KVM 切换器。它能在 Mac、Linux 和 Windows 上运行。老实说，我认为这是我用过的最好的屏幕共享客户端。我已经每天在用了。\n\n在此过程中，我为我的代理创建了一个小型框架，它不仅协调子代理，还根据负载将工作分发到我拥有的各种计算机上：一台 Mac 用于 iOS 开发，一台游戏 PC 用于 GPU 相关工作，一台 Linux 服务器用于其他所有事情。这些工作在一个自定义状态板上跟踪，该状态板在我家的每台电视上运行，也有 iOS 应用和 Telegram 机器人版本。\n\n所有这些，如果放在几年前，需要团队花费数周甚至数月的工作；然而，我有人工智能。只需要一个人。\n\n通缩的员工\n\n20 世纪 50 年代市值最大的公司是 AT&T；1959 年，它的营收为 75.4 亿美元，市值为 171 亿美元。它有 72.9 万名员工。按通货膨胀调整后，营收为 875 亿美元，市值为 1984 亿美元；我们不把通货膨胀应用到员工人数上。\n\n或者，也许我们应用了，但方向相反：世界上最值钱的公司引人注目的是，它们的员工人数在缩水，而营收和市值却在爆炸式增长。下表中所有美元数字都按今天的通货膨胀调整：\n\n十年\n公司\n年份\n实际营收\n员工数\n实际市值\n\n1950 年代\nAT&T\n1959\n875 亿美元\n72.9 万\n1984 亿美元\n\n1960 年代\nAT&T\n1969\n1478 亿美元\n约 100 万\n2456 亿美元\n\n1970 年代\nIBM\n1979\n1063 亿美元\n337,119\n1748 亿美元\n\n1980 年代\nIBM\n1989\n1706 亿美元\n383,220\n1485 亿美元\n\n1990 年代\n通用电气\n1999\n2266 亿美元\n34 万\n1.03 万亿美元\n\n2000 年代\n埃克森美孚\n2008\n7495 亿美元\n104,700\n6376 亿美元\n\n2010 年代\n苹果\n2018\n3559 亿美元\n13.2 万\n1.00 万亿美元\n\n2020 年代\n苹果\n2026\n4788 亿美元\n16.7 万\n5.07 万亿美元\n\n如果你考虑两家开创性的人工智能公司，英伟达和 Anthropic，通缩更加极端：\n\n十年\n公司\n年份\n实际营收\n员工数\n实际市"
-  },
-  "overseas:https://openai.com/index/searching-for-distant-planets-with-astra": {
-    "zh_title": "业余天文学家借助Codex与Astra，在NASA公开数据中搜寻系外行星",
-    "zh_body": "两位业余天文学家利用Codex和Astra，从NASA开普勒与TESS太空望远镜的公开数据中寻找潜在的系外行星。\n\n他们展示了具体做法：借助这两款工具处理望远镜传回的海量观测数据，从中识别出可能属于太阳系外行星的信号。"
-  },
-  "overseas:https://openai.com/business/customer-stories/intentful-dots": {
-    "zh_title": "Intentful如何用dots腾出更多时间搞增长",
-    "zh_body": "Marina Petrova的dot助手Aria能帮人调研网站、撰写方案，还会主动提醒消息、解决问题。"
-  },
-  "x:https://x.com/swyx/status/2125448165197570547": {
-    "zh_title": "说白了，这时候你要是关掉脑子，就等于选择不听",
-    "zh_body": "说白了，到这一步，你要是把脑子一关，那就等于选择不去听了。https://t.co/1bR6AwZlSf"
-  },
-  "x:https://x.com/swyx/status/2125444028527468699": {
-    "zh_title": "硅谷还好吗？这操作我真看不懂了",
-    "zh_body": "嘿，硅谷你还好吗？因为说真的，这都什么跟什么啊 https://t.co/XM7o4KRgQt https://t.co/Rk9n9G5peG"
-  },
-  "x:https://x.com/levie/status/2125442246543814686": {
-    "zh_title": "AI采用差距：同公司内团队产出可差10倍",
-    "zh_body": "一年前这话听着像天方夜谭，但如今随着AI模型和工具链的最新进展，实现10倍产出提升已经合理得多。结果是，同一家公司内部，不同团队因为AI采用方式不同，产出水平天差地别。\n\n这跟以往的技术普及不太一样。通常在经济里，我们看技术采用率是按公司整体算的，因为公司一般会用相对标准化的方式去落地新技术。比如“那家公司已经数字化了”或者“上了云”。所以团队之间的提升幅度大体差不多。\n\nAI开始变得很不一样。哪怕在同一家公司，AI采用程度最低和最高的团队之间，产出和影响也能差出10倍。那些真正能重新设计流程、把智能体最好地嵌入工作流的团队，根据岗位不同，生产力最多能跳一个数量级。\n\n目前这主要集中在编程领域，但更多工作会变得跟编程相邻，所以其他领域也能期待类似的结果。这肯定会在公司内部引发一些剧烈的动态变化。"
-  },
-  "x:https://x.com/petergyang/status/2125436963645952307": {
-    "zh_title": "喜欢这篇？订阅我的免费通讯，获取最佳 AI 与产品指南",
-    "zh_body": "@antigravity 如果你觉得这篇内容不错，欢迎免费订阅我的通讯，获取我最实用的 AI 和产品指南。\n\n已有 11 万+ 订阅者，点这里加入：\nhttps://t.co/yz9xcsfrhF"
-  },
-  "x:https://x.com/swyx/status/2125431392226148670": {
-    "zh_title": "John 分享的实用清单：本地云环境、沙箱与用户审批收件箱",
-    "zh_body": "John 这里也提到了一些有用的东西：\n\n- 本地云环境与沙箱\n- 会话存储与对话存储的区别\n- 用户审批收件箱\n- 流监听器\n- 面向所有人的产物（artifacts）\n- 仪表盘的各种配置\n\nhttps://t.co/Udf0Ex5Znn"
-  },
-  "x:https://x.com/thenanyu/status/2125427566647640288": {
-    "zh_title": "更多 . 域名，称霸全场",
-    "zh_body": "更多 . 域名，称霸全场\n\nhttps://t.co/m3UZ4uDEDv"
-  },
-  "x:https://x.com/rauchg/status/2125426206183239770": {
-    "zh_title": "开源了背景特效生成器",
-    "zh_body": "开源了背景特效生成器：\n\nhttps://t.co/1kXz8ojcCK（🔉）\n\nhttps://t.co/k5GSmXawpm\n\nhttps://t.co/4KO6zJjq5n"
-  },
-  "x:https://x.com/steipete/status/2125422797304549672": {
-    "zh_title": "这一年太精彩了！是时候复盘写篇博客了",
-    "zh_body": "这一年过得真快！趁着假期，正好静下心来复盘一下，写篇博客。\n\nOC 现在状态很好，我们在专业消费者和企业级市场找到了自己的位置。多人协作团队功能绝对是同类里最顶尖的。\n\n但要把可靠又免费的开源项目做出来，真的真的很难。每天一睁眼就要面对无数用户的抱怨，这对心态是极大的考验。好在现在团队已经接手了大部分工作，我轻松多了。\n\n我们大部分精力都花在了那些“无聊”但重要的事情上——确保产品够快、够稳、够安全。当然也有例外，比如全新的记忆系统，还有即将推出的 OpenClaw ID。\n\n希望未来还有很多年可以一起走下去！"
-  },
   "x:https://x.com/amasad/status/2125414100692041797": {
     "zh_title": "3B 本地版 Muse 来了 🤯",
     "zh_body": "3B 本地版 Muse 来了 🤯 https://t.co/psL7dzZOiu"
@@ -798,5 +746,57 @@
   "macro:https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html": {
     "zh_title": "澳大利亚第三季度GDP增长1.9%创一年多新低，不及预期",
     "zh_body": "澳大利亚第三季度经济增速放缓至1.9%，创下一年多以来的最低水平，且低于市场预期。\n\n这一弱于预期的增长数据，让央行在继续收紧货币政策以遏制通胀的问题上更加进退两难。"
+  },
+  "overseas:https://openai.com/index/the-demand-for-frontier-intelligence": {
+    "zh_title": "前沿智能的需求：企业如何用上推理模型",
+    "zh_body": "OpenAI 经济研究团队考察了企业对前沿推理模型的使用是如何增长的，以及不同岗位和不同能力水平下，使用情况又有哪些差异。"
+  },
+  "overseas:https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
+    "zh_title": "播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测",
+    "zh_body": "Florian Brand和Nathan Lambert现在每月为Interconnects播客一次。我们对AI世界最重要议题的辩论做快速反应。这包括最近的模型，比如亚马逊Ergo和Thinky的Inking 2 Small。随着我们进入这些流程，请告诉我们你喜欢什么、不喜欢什么、我们应该多做些什么等等。（供参考：Nathan正在推动我们俩改进音频/视频设备。等他的新办公室布置好，Nathan的音频和视频也会更好。）\n\n章节/主题：\n\n00:00 亚马逊Ergo与美国开放权重模型\n\n05:42 收入分成 vs. 开放许可证\n\n09:56 黄仁勋的小插曲与远程访问漏洞\n\n13:02 预测美国开放-封闭模型差距\n\n19:00 美国数据公司应该卖给中国吗？\n\n27:24 前沿评估、PostTrainBench与RSI限制\n\n38:57 Gemini 4 Neon评测（试试看！！！）\n\n44:09 与Muse一起升级\n\n49:16 假期总结（与Phoebe）\n分享\n在Apple Podcasts、Spotify以及你获取播客的任何地方收听。其他Interconnects播客，请到这里。\n\n我们讨论的链接\n\n亚马逊Ergo（2026年12月1日）：公告、Hugging Face、Artificial Analysis\n\n亚马逊AGI实验室关闭与裁员（2026年7月24日）\n\nInterconnects开放模型仪表板\n\nThinking Machines，Inkling 2 Small公告（2026年11月5日）\n\nNVIDIA Nemotron 4 Super公告（2026年12月1日）\n\nOpenMDW开放模型许可证（2026年8月31日）\n\nReflection AI，介绍Beam（2026年10月5日）\n\nChinaTalk关于远程访问漏洞：远程访问规则将减缓中国AI（2026年11月24日），BIS终于表明立场（2026年11月17日）\n\nThe Information关于NVIDIA审查neocloud客户名单（2026年11月29日）\n\nPacing the Frontier：公开信（2026年7月28日），Dario Amodei，“我们必须控制前沿”（第二部分）（2026年11月30日）\n\nAnthropic，“蒸馏防御”（2026年10月12日）\n\nOpenAI，“对抗性蒸馏”（2026年11月20日）\n\nPostTrainBench\n\nGemini 4 Neon（2026年11月18日）：Google DeepMind模型卡、Google Antigravity博客\n文字记录\n00:00:00 Nathan Lambert：欢迎回来，Florian，在线。你觉得亚马逊的Ergo模型怎么样？美国开放模型回来了吗？\n00:00:10 Florian Brand：嗯，我的意思是，这几周对开放模型来说是一段相当旅程。中国面临很大压力，现在美国每个人似乎都在发布自己的模型。没有人预料到亚马逊会推出一个模型，尤其是在他们砍掉整个亚马逊AGI团队之后。所以大家都以为Nova死了。然后不知从哪儿冒出来，他们创建了那个模型，在现在越来越常见的收入分成许可证下发布，当然上面还有AUP。但看起来相当有趣。\n00:01:01 Nathan Lambert：AUP是可接受使用政策。我们需要从这些实验室获取情报，关于"
+  },
+  "overseas:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/": {
+    "zh_title": "AWS re:Invent：结构性安全与智能体管控",
+    "zh_body": "AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。"
+  },
+  "overseas:https://openai.com/index/expanding-our-salesforce-partnership": {
+    "zh_title": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 和 dots",
+    "zh_body": "OpenAI 和 Salesforce 正在扩大双方的合作，通过更新后的插件，把销售、营销和营收运营方面的工作流接入 ChatGPT 和 dots。"
+  },
+  "overseas:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
+    "zh_title": "ChatGPT 向全球 Plus 用户开放 Dots 功能",
+    "zh_body": "现在，ChatGPT Plus 用户在全球范围内都能用上 Dots 了。它就像一个主动帮你干活的助手：日常琐事它能处理，你常用的各种应用它能打通，无论在家还是在工作场合，都能搭把手。"
+  },
+  "x:https://x.com/mattturck/status/2127927515377455187": {
+    "zh_title": "Quiet Capital 为何不是这笔投资的领投方？",
+    "zh_body": "Quiet Capital 怎么就不是这笔投资的领投方呢？https://t.co/bzCJXSI85R"
+  },
+  "x:https://x.com/garrytan/status/2127922763222622336": {
+    "zh_title": "我在2022年创造了「小科技」一词，如今它比以往更重要",
+    "zh_body": "我在2022年创造了「小科技」（Little Tech）这个词。如今，让创新和新创公司「有可能」发生，比以往任何时候都更重要。\n\n怎么做？靠公平地获取这些资源：\n前沿模型\n应用商店\n广告网络\n搜索引擎\n智能体推荐"
+  },
+  "x:https://x.com/garrytan/status/2127914981224312908": {
+    "zh_title": "大家都在聊 @AsideAI",
+    "zh_body": "大家都在聊 @AsideAI https://t.co/BTGQ3mJ3MH"
+  },
+  "macro:https://www.project-syndicate.org/commentary/us-democrats-need-a-strategy-based-on-wage-led-growth-by-teresa-ghilarducci-and-rick-mcgahey-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "美国需要工资驱动的增长",
+    "zh_body": "经济学家早就指出，工资驱动的增长比利润驱动的增长效果更好——收入普遍上涨会带动消费、投资和生产力。过去四十年，美国的公共政策造就了利润驱动的增长；今天，同样的政策手段也能培育出工资驱动的增长。"
+  },
+  "macro:https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html": {
+    "zh_title": "美国11月私营部门新增就业7.6万，接近预期",
+    "zh_body": "美国自动数据处理公司（ADP）发布的报告显示，11月美国私营部门就业人数增加7.6万，与市场预期基本持平。\n\n这份ADP报告被视为非农就业数据的前瞻指标。美国劳工统计局将于周五发布官方的非农就业人数统计。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI热潮不是泡沫",
+    "zh_body": "尽管人们对“循环融资”、利率上升以及大型科技公司频频爆出的丑闻的担忧不无道理，但认为AI是不可持续的泡沫，这种风险被大大夸大了。把过去真正的泡沫与今天的宏观数据做个对比，这一点就清楚多了。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/democrats-first-100-days-strategy-for-2027-by-laura-tyson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "民主党人的头100天",
+    "zh_body": "通过迅速通过一系列反映中期选举选民最关心问题的新法案，并尽快将它们送到美国总统唐纳德·特朗普的办公桌上，新一届国会可以表明它是认真的。但它首先应该做什么？"
+  },
+  "macro:https://www.project-syndicate.org/commentary/economic-drivers-of-spain-right-turn-by-xavier-vives-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "西班牙右转的经济根源",
+    "zh_body": "西班牙首相佩德罗·桑切斯之所以提前举行大选，是因为他以为选民会拒绝刚刚阻挠他降低住房成本企图的右翼政治力量。但到那时，桑切斯已经执政八年，而住房危机——和西班牙的其他经济问题一样——只是进一步恶化了。"
   }
 }

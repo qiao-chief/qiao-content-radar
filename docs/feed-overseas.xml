@@ -6,19 +6,168 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Simon Willison] 绕晕了：Grok Build 到底是谁家的？</title>
-    <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
-    <guid isPermaLink="false">overseas-78487123dae8bd79</guid>
-    <pubDate>Wed, 02 Dec 2026 00:10:18 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/">查看网页原文 ↗</a></p>
+    <title>[Latent Space] 亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？</title>
+    <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
+    <guid isPermaLink="false">overseas-d5f9bacdb37fd7d5</guid>
+    <pubDate>Wed, 02 Dec 2026 08:02:51 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>Grok Build（以前叫 Cursor，别跟之前那个 Grok Build 搞混，那个现在叫 Grok Build 终端版）——出自 SpaceXSI（以前叫 SpaceXAI，再以前叫 xAI，也就是 XAI Corp，它拥有 X 公司旗下的 X，X 以前叫 Twitter）——归 SpaceX 所有。</p>
-<p>—— Josh Dunsterville，回应“Cursor 现在叫 Grok Build 了”这条消息</p>
-<p>标签：grok、ai、cursor</p>
+<p>黑色星期五和网络星期一过后，周二成了开源权重日。</p>
+<p>在年度re:Invent大会的第四天，亚马逊出人意料地发布了Ergo——一个1.1万亿参数、每token激活550亿参数、支持高达100万token上下文的模型。Artificial Analysis给它打出了38分的智能指数，比Inkling 2 Small高出7分，在其对比中是美国开源权重模型的最高分，仅次于 reigning 开源权重冠军Kimi K3.1 Pro。</p>
+<p>在整体指数上，Ergo在中等推理水平下与GPT-6.1 Terra持平。但每个任务它大约输出13.9万token（包括推理token），而Terra只有约1.1万token。</p>
+<p>或许更重要的的是定制芯片上的速度：AWS宣称在Trainium3上每秒输出超过400个token，在Bedrock上输入token每百万1美元、输出token每百万3美元。其有限的Turbo预览版宣称在Trainium3SR上每秒输出2200个token——这是他们新的基于SRAM芯片的解耦推理，该芯片可能是也可能不是Cerebras。</p>
+<p>许可证要求，若要通过模型即服务业务提供Ergo，且该业务的运营方及关联方在12个月内总营收超过2000万美元，则需另行签订协议。</p>
+<p>2026年12月1日-2026年12月1日AI新闻。我们检查了12个子版块、544个推特账号，没有进一步检查Discord。AINews网站允许搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅或退订邮件频率！</p>
+<p>AI推特回顾</p>
+<p>Anthropic发布格密码攻击；目前实际风险排除</p>
+<p>发布了什么：Anthropic发表了四篇关于格密码的理论论文，结果是用未发布的Claude模型发现的（公告）。</p>
+<p>主要结果：一种量子算法攻击Module-LWE——即ML-KEM和ML-DSA所基于的问题——其渐近速度比已知方法更快。但仅在密钥尺寸远大于实际使用的情况下成立。对于部署的参数，它仍然比现有攻击“慢得多”。</p>
+<p>Anthropic的评估：Anthropic表示，他们针对部署的方案测试了攻击的扩展，未发现实际威胁。他们仍然认为ML-KEM和ML-DSA是强壮的。这些结果降低了他们对结构化格的长期信心。另外三篇论文提高了他们对非结构化格的信心。</p>
+<p>披露：草稿在发表前提供给了外部密码学家和美国政府。@kimmonismus报道称这大约发生在发布前两周。</p>
+<p>独立审查：密码事件审查小组表示，该攻击需要大型量子计算机和巨大计算量。他们称该攻击为“银河级”，在当前参数下比已知攻击更不实用（Polymarket，@badlogicgames）。</p>
+<p>理论重于实践：@ElliotGlazer称其“更像是TC</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p>
-<p>&amp;mdash; Josh Dunsterville, responding to Cursor is now Grok Build</p>
-<p>Tags: grok, ai, cursor</p></blockquote>]]></description>
+<blockquote><p>After Black Friday/Cyber Monday, it is open weights Tuesday.</p>
+<p>In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro, the ruling Open Weights leader.</p>
+<p>Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task, including reasoning tokens, compared with about 11K for Terra.</p>
+<p>Perhaps speed on custom silicon is even more important: AWS advertises more than 400 output tokens per second on Trainium3, at $1 per million input tokens and $3 per million output tokens on Bedrock. Its limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, their new disaggregated inference with an SRAM based chip that may or may not be Cerebras.</p>
+<p>The license calls for a separate agreement to offer Ergo through a model-as-a-service business whose operator and affiliates exceed $20M in aggregate gross revenue over 12 months.</p>
+<p>AI News for 12/1/2026-12/1/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
+<p>AI Twitter Recap</p>
+<p>Anthropic Publishes Lattice-Cryptography Attacks; Practical Risk Ruled Out for Now</p>
+<p>What was released: Anthropic published four theoretical papers on lattice cryptography, with results found using unreleased Claude models (announcement).</p>
+<p>Main result: A quantum algorithm attacks Module-LWE, the problem underlying ML-KEM and ML-DSA, asymptotically faster than known methods. It does so only at key sizes far larger than those used in practice. For deployed parameters, it remains &quot;dramatically slower&quot; than existing attacks.</p>
+<p>Anthropic&#x27;s assessment: Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices.</p>
+<p>Disclosure: Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release.</p>
+<p>Independent review:</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）</title>
+    <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
+    <guid isPermaLink="false">overseas-8fdf28f61edc302e</guid>
+    <pubDate>Wed, 02 Dec 2026 07:59:01 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我的开源项目 Datasette 今年攒了不少新功能，但我一直没好好讲过。这个十二月我打算用圣诞倒数日历的方式补上：到圣诞节为止，每天发一个短视频，演示 Datasette 或整个 Datasette 插件生态里的一个新功能。</p>
+<p>今天这期讲的是我几小时前刚在 Datasette 1.0a46 里上线的功能：超大 CSV 导入。现在你可以用浏览器上传工具，把任意大小的 CSV 或 TSV 文件导进 Datasette 的一张表里——文件会在你的浏览器里边流式读取边解析，然后分批发送到 Datasette 的插入 API。</p>
+<p>视频里我导入了一份 26,000 行的 iNaturalist 观测数据，只花了几秒钟。接着我演示了用分面（faceting）来分析数据，还展示了一个新界面，可以在表里选择列并调整列的顺序。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Large CSV imports in Datasette (Datasette Advent Day 1)
+My open source project Datasette has accumulated a lot of new features this year that I haven&#x27;t done a great job in explaining. I&#x27;ve decided to fix that this December through an advent calendar format: every day up to Christmas I&#x27;ll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p>
+<p>Today&#x27;s covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>
+<p>In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.</p>
+<p>Tags: csv, youtube, datasette, inaturalist</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] ty 1.0 正式发布：Astral 的 Python 类型检查器迎来稳定版</title>
+    <link>https://simonwillison.net/2026/Dec/1/ty/</link>
+    <guid isPermaLink="false">overseas-3e0f5d5d0d5d64ac</guid>
+    <pubDate>Wed, 02 Dec 2026 05:53:09 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/ty/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>ty 1.0</p>
+<p>Astral 出品的快速 Python 类型检查器 ty 终于发布了 1.0 版本，官方现在「推荐在生产环境中使用」。</p>
+<p>ty 目前已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖了数百万行关键 Python 代码。据 OpenAI 透露，迁移到 ty 后，类型检查速度中位数提升了 24 倍，峰值内存占用降低了 73%。</p>
+<p>ty 内置了对 Django 的支持，前提是同时安装了 django-types 这个包。</p>
+<p>消息来源：Hacker News</p>
+<p>标签：django、python、openai、astral、ty</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>ty 1.0
+Astral&#x27;s fast type checker for Python has hit 1.0, and they now &quot;recommend it for production use&quot;.</p>
+<p>ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage.</p>
+<p>It has built-in support for Django provided the django-types package is also installed.</p>
+<p>Via Hacker News</p>
+<p>Tags: django, python, openai, astral, ty</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] AT Protocol：Spaces 公测版正式上线</title>
+    <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link>
+    <guid isPermaLink="false">overseas-4f23a24025ba47db</guid>
+    <pubDate>Wed, 02 Dec 2026 04:48:54 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/at-protocol-spaces/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AT Protocol 是 Bluesky 所使用的开放协议标准和网络，如今迎来了一项重大新功能。在此之前，你在 AT Protocol 上发布的所有内容都是公开的（并且在公共网络上被广泛镜像）。这项新工作引入了一种私密和选择性共享数据的模型：</p>
+<p>Spaces 扩展了开放社交互联网，它提供了一种构建应用的方式，让任何人都能与任意群体共享数据，而不是向整个公共互联网公开。一个空间可以像个人日记一样私密，也可以像成千上万人甚至百万人的社区一样庞大。</p>
+<p>你的数据依然存放在你自己的 PDS（个人数据服务器）上，其中由 Bluesky 免费托管的 bsky.social 是目前最流行的选择。</p>
+<p>在新模型下，你可以在自己的 PDS 中存放与某个“空间”绑定的私有数据——空间本质上是一个群组，其他用户可以成为成员，从而获得从你的 PDS 读取这些数据的权限。</p>
+<p>这更像是一个供开发者构建应用的平台，而非面向最终用户的功能，但看看人们会用它做出什么，将会非常有趣。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>AT Protocol: The Spaces Public Beta is Now Live
+Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data:</p>
+<p>Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people.</p>
+<p>Your data continues to live on your own PDS - Personal Data Server - of which the free Bluesky-hosted bsky.social is by far the most popular.</p>
+<p>Under the new model you can now host private data within that PDS that is attached to a &quot;space&quot; - effectively a group that other users can become members of, which gives them permission to read that data from your PDS.</p>
+<p>This is more of a platform to build things on than an end-user feature, but it&#x27;s going to be very interesting to see what people build with it.</p>
+<p>Tags: bluesky</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈</title>
+    <link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
+    <guid isPermaLink="false">overseas-69fb8dff93e93bb6</guid>
+    <pubDate>Wed, 02 Dec 2026 04:18:12 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>谷歌DeepMind的梅尔文·约翰逊和奥马尔·桑塞维耶罗在AI Engineer CODE大会上与我们分享Gemini 4如何学会做真正的工程工作。</p>
+<p>如果方便观看，请到YouTube查看带注释的视频，里面有我们讨论的演示、幻灯片和基准图表。</p>
+<p>Gemini 4 Neon是在这次对话录制之后发布的。主持人开场白中包含了它的Blender演示。</p>
+<p>碳、氢，以及哪个任务用哪个模型</p>
+<p>为什么一个正确的补丁仍然可能通不过可合并性测试</p>
+<p>当智能体承担多天的工程任务时，会发生什么变化</p>
+<p>超过10万名内部Antigravity用户如何影响后训练</p>
+<p>TPU协同设计与Gemma 3n的逐层嵌入</p>
+<p>由Atlassian的Jira赞助。</p>
+<p>梅尔文在AI Engineer CODE大会上的演讲</p>
+<p>章节
+00:00 冷开场
+00:18 主持人介绍
+02:21 Atlassian的Jira
+02:40 Gemini发布周
+04:09 后训练负责什么
+06:16 能力、行为和可用性
+09:38 像工程评审一样评分
+13:09 Kaggle与基准设计
+18:27 Antigravity与模型训练
+21:05 谷歌内部测试
+22:27 TPU与Gemma
+25:22 FelonyBench与模型行为
+26:06 决策API</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.    
+If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss.    
+Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.</p>
+<p>Carbon, Hydrogen, and which model to use for which job</p>
+<p>Why a correct patch can still fail the mergeability test</p>
+<p>What changes when agents take on multi-day engineering tasks</p>
+<p>How 100,000+ internal Antigravity users shape post-training</p>
+<p>TPU co-design and Gemma 3n’s per-layer embeddings
+    
+Sponsored by Jira by Atlassian.    
+Melvin’s AI Engineer CODE talk    
+Chapters    
+00:00 Cold open
+00:18 Host intro
+02:21 Jira by Atlassian
+02:40 Gemini’s launch week
+04:09 What post-training owns
+06:16 Capability, behavior, and usability
+09:38 Grading like an engineering reviewer
+13:09 Kaggle and benchmark design
+18:27 Antigravity and model training
+21:05 Internal testing at Google
+22:27 TPUs and Gemma
+25:22 FelonyBench and model behavior
+26:06 The Decisions API</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI与AWS在re:Invent大会扩大合作</title>
+    <link>https://openai.com/index/openai-aws-reinvent-2026</link>
+    <guid isPermaLink="false">overseas-0578a492dd719d53</guid>
+    <pubDate>Wed, 02 Dec 2026 00:30:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/openai-aws-reinvent-2026">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI和AWS正在扩大双方的合作，帮企业加强网络安全防御，并把AI真正用到生产环境里。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
@@ -140,125 +289,6 @@ There are two dimensions to this chart. The first is how the organization views 
 <p>Pricing power follows what stays scarce.&amp;nbsp;Gavin Baker sees Gemini 4 Neon as a check on the frontier labs’ pricing power. If rival models can handle the same work, competition can leave more of the gains with customers and distributors. Some incumbent advantages are physical. Amazon’s deliver</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Week Progress：用百分比可视化一周进度的小工具</title>
-    <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
-    <guid isPermaLink="false">overseas-58cacbea92d686c3</guid>
-    <pubDate>Tue, 01 Dec 2026 03:57:27 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/30/week-progress/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>工具：Week Progress</p>
-<p>又一个极其具体的工具：我的 Anthropic 订阅额度每周三上午 11 点重置，但 Claude Code 只按百分比显示配额。现在是周一下午 2:30，我的额度已经用掉 72%——所以我做了这个工具，把一周的进度也换算成百分比，方便和我的 Anthropic 额度直接对比。</p>
-<p>标签：anthropic、工具</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Tool: Week Progress
-        
-Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&#x27;m currently 72% of the way through my allowance and it&#x27;s Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p>
-<p>Tags: anthropic, tools</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 你的大脑不是内存：人格存在于湿件中——对话谷歌研究院Viren Jain</title>
-    <link>https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/</link>
-    <guid isPermaLink="false">overseas-a514cdf9e778b649</guid>
-    <pubDate>Tue, 01 Dec 2026 02:51:36 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>一张果蝇大脑图谱曾以“大脑上传”之名疯传。谷歌研究院及其合作者究竟构建了什么？要把这张接线图变成能预测行为的模拟，还需要什么？在Latent Space的AI for Science节目中，RJ Honicky和Brandon Anderson对话谷歌研究院科学家Viren Jain，了解他的团队如何绘制神经元和突触图谱，并让这些图谱发挥作用。</p>
-<p>本期内容</p>
-<p>从果蝇大脑的八纳米层到可搜索的接线图</p>
-<p>为什么重建大脑需要机器学习和人工校对</p>
-<p>果蝇如何将头部方向转化为飞行路径</p>
-<p>接线图能揭示突触和神经递质的哪些信息</p>
-<p>用光显微镜扩展组织以观察分子细节</p>
-<p>用Neuroglancer浏览PB级大脑图像</p>
-<p>斑马鱼活动记录能告诉我们连接组的哪些局限</p>
-<p>小鼠大脑图谱能揭示药物如何作用于神经回路</p>
-<p>测试大脑模拟需要什么</p>
-<p>章节
-0:00 冷开场
-0:54 疯传的果蝇大脑
-5:58 如何绘制果蝇大脑
-13:35 图谱揭示了什么
-25:07 突触告诉你什么
-30:06 扩展显微镜
-33:53 Neuroglancer演示
-40:14 从果蝇扩展到小鼠
-46:29 大脑图谱的潜在用途
-54:01 追踪斑马鱼的活动
-1:00:56 建模单个神经元
-1:08:50 小鼠连接组能解锁什么
-1:15:32 大脑上传与模拟的局限</p>
-<p>延伸阅读</p>
-<p>谷歌研究院的雄性果蝇连接组</p>
-<p>谷歌研究院的神经图谱工作和H01人体组织数据集</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky and Brandon Anderson ask Google Research scientist Viren Jain how his team maps neurons and synapses, then puts those maps to work.    
-In this episode</p>
-<p>From eight-nanometer layers of fly brain to a searchable wiring diagram</p>
-<p>Why reconstructing a brain takes machine learning and human proofreading</p>
-<p>How flies turn head direction into a flight path</p>
-<p>What wiring diagrams can reveal about synapses and neurotransmitters</p>
-<p>Expanding tissue to see molecular details with light microscopy</p>
-<p>Browsing petabytes of brain imagery with Neuroglancer</p>
-<p>What zebrafish activity recordings can tell us about the limits of a connectome</p>
-<p>What a mouse brain map could reveal about how drugs act on neural circuits</p>
-<p>What it would take to test a brain simulation
-    
-Chapters
-0:00 Cold open
-0:54 The viral fly brain
-5:58 How a fly brain is mapped
-13:35 What the map reveals
-25:07 What a synapse tells you
-30:06 Expansion microscopy
-33:53 Neuroglancer demo
-40:14 Scaling from flies to mice
-46:29 What brain maps could be used for
-54:01 Tracking activity in a zebrafish
-1:00:56 Modeling individual neurons
-1:08:50 What a mouse connectome could unlock
-1:15:32 Brain uploading and the limits of simulation    
-Further reading</p>
-<p>Google Research’s male fruit fly connectome</p>
-<p>Google Research’s neural mapping work and the H01 human tissue dataset</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Canva 如何在 AI 时代突围：自研模型、评测与 MCP</title>
-    <link>https://latent.space/p/canva/</link>
-    <guid isPermaLink="false">overseas-177292e92b24d1c8</guid>
-    <pubDate>Mon, 30 Nov 2026 23:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/canva/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Canva 在 AI 时代靠什么竞争？从最近的动向看，答案是三件事：发布两个新的图像生成与编辑模型、对这些模型持续做用户反馈评测、以及通过 MCP 把旗下各类 Canva AI 产品接入 AI 助手。</p>
-<p>为了解 Canva 的 AI 战略转向，我们采访了 Canva 的 AI 研究负责人 Stef Corazza。</p>
-<p>先交代一下背景：Canva 是一个被广泛使用的平面设计平台，截至 2025 年底月活跃用户达 2.6 亿，目前估值约 330 亿美元。它的估值是 Figma 的三倍多，主要原因是 Canva 的用户群更大众化。</p>
-<p>但在 AI 时代，Canva 承受着来自前沿实验室的相当大的竞争压力。拿我自己当个不起眼的例子：去年我还是 Canva 的付费用户（ admittedly 只用了很短一段时间）。但今年，我的平面设计工作大部分在 Claude Design 里做，剩下的用 GIMP 和 Shottr 这类免费应用完成。我已经很久没打开过 Canva 了。</p>
-<p>Craft 及其在基准测试上的表现</p>
-<p>为了在 AI 领域竞争，Canva 去年成立了内部研究实验室，如今已开始发布模型。首个发布的是 Canva Craft，一个图像生成与编辑模型。</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>Craft 上个月发布时，DesignArena 在其图像排行榜上把它评为第四，排在三个 OpenAI 图像模型之后。此后 Craft 回落到了中游，目前排在第 12 位——落后于另外两个 OpenAI 模型、三个微软图像模型、SenseNova 和 Reve 的新模型，以及 xAI 的 Grok 图像模型。</p>
-<p>DesignArena 列出 Canva Craft 的成本为每张图 3 美分，比 OpenAI 的领先图像模型（0.053 美元）和微软的顶级图像模型 MAI-Image-2.7（0.035 美元）都便宜。所以它在成本上有优势，尽管这个领域总体上由 OpenAI 主导。</p>
-<p>Corazza 认为，“现在前五或前十模型之间的差异，比人类品味的差异还要小，哪怕是在同一个品类里。”</p>
-<p>至于 Canva 可能在哪里有优势，Corazza 认为在于它能在用户使用 Canva AI 编辑器工作时获取到关于用户偏好的细节程度——相比之下，其他产品只有简单的点赞或点踩反馈。</p>
-<p>Craft 的训练集</p>
-<p>Canva 去年设立实验室时，内部已经有模型研究人才，这得益于 2024 年收购了同为澳大利亚公司的 Leonardo AI，据报道收购价为 2.5 亿美元。Leonardo AI 曾在 2024 年发布过一个名为 Phoenix 的基础模型，专攻图像生成。</p>
-<p>Leonardo AI 的 Phoenix 模型，约 2024 年；来自 Wayback Machine</p>
-<p>但 Craft 是一个从零构建和训练的全新基础模型，项目于 2025 年底启动。Corazza 表示，训练数据来自……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>How does Canva compete in the AI era? Judging by recent developments, by releasing two new image generation and editing models, running constant user feedback evals on those models, and connecting its range of Canva AI products to AI assistants via MCP.</p>
-<p>To learn more about Canva’s AI strategy shift, we spoke with Stef Corazza, Canva’s Head of AI Research.</p>
-<p>To set the context, Canva is a widely used graphics design platform that had 260 million monthly active users at the end of 2025 and is worth roughly $33 billion currently. It’s over 3 times more valuable than Figma, primarily because Canva’s platform has a more mainstream user base.</p>
-<p>But in the AI era, Canva is under considerable competitive pressure from the frontier labs. Using myself as a humble example: last year I was a paid user of Canva (admittedly just for a short time). But this year, I do much of my graphic design work in Claude Design, and the rest of it in free apps like GIMP and Shottr. I haven’t opened Canva in quite a while.</p>
-<p>Craft and how it performs on benchmarks</p>
-<p>To compete in AI, Canva started an in-house research lab last year and has now begun releasing models. Canva Craft, its first release, is an image generation and editing model.</p>
-<p>View post on X ↗</p>
-<p>When Craft was launched last month, DesignArena rated it fourth on its Image leaderboard, behind three OpenAI image models. Since that time, Craft has fallen back into the pack and is now rated 12th — behind two more OpenAI models, three image models from Microsoft, new models from SenseNova and Reve, and a Grok image model from XAI.</p>
-<p>DesignArena lists the cost of Canva Craft as 3 cents per image, which is cheaper than OpenAI’s leading image models ($0.053) and Microsoft’s top image model, MAI-Image-2.7 ($0.035). So it does well on cost, although OpenAI otherwise dominates this field.</p>
-<p>Corazza argues that “the variability in the top five or top 10 models now is smaller than the variability in human taste, even for a category.”&amp;nbsp;</p>
-<p>In terms of where Canva might have an advantage, Corazza suggests it’s in the level of detail it can get about user preferences while they’re working in Canva AI’s editor — compared to the simple thumbs up or down feedback in other products.</p>
-<p>Craft’s training set</p>
-<p>When Canva set up its lab last year, it already had model research talent in-house after its 2024 acquisition of fellow Australian company Leonardo AI, which it reportedly paid $US250 million for. Leonardo AI had released a fo</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Interconnects] 近期关于后训练与开放模型状态的演讲</title>
     <link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
     <guid isPermaLink="false">overseas-5308b84da02e90c5</guid>
@@ -367,61 +397,6 @@ This is a talk I&amp;#8217;ve wanted to give for a while (and will continue to u
 <p>OpenAI 提出了一个共享 AI 安全标准的起点，旨在帮助确保随着 AI 能力越来越强，人类仍能保持对它的掌控。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Smart Biz iT 用 dots 打造小微企业网络安全教练</title>
-    <link>https://openai.com/business/customer-stories/smart-biz-it-dots</link>
-    <guid isPermaLink="false">overseas-a435f3dde9cf1dba</guid>
-    <pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/smart-biz-it-dots">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>创始人肖恩·桑顿（Shawn Thornton）的 dot 能统筹任务、跟进事项并发现问题，帮助他的小团队在服务客户的同时开发 SecuriNav。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Lenny播客：编程已解决，然后呢？——Simon Willison</title>
-    <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-    <guid isPermaLink="false">overseas-e7e8cb3d14ff0aaf</guid>
-    <pubDate>Mon, 30 Nov 2026 07:58:09 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今天早上，我第二次做客 Lenny Rachitsky 的播客（录制于11月16日），这是继四月份对话后的续篇。我们聊了过去十二个月里，由于编程智能体被广泛采用，软件工程发生了哪些变化。</p>
-<p>期间 Lenny 问我，是否认为我们仍将需要经验丰富的工程师，我回答说：</p>
-<p>这里涉及很多技能，比如理解什么是可以构建的、什么是值得构建的好点子、在我们决定推进构建时有哪些权衡取舍、哪些特性至关重要、如何确保它性能优异且安全等等。这些都是工程师的职责。唯一正在逐渐消失的，是坐下来敲代码的能力。而敲代码是很多人真正享受的事情，那是他们工作中最喜欢的部分。[...]</p>
-<p>但正是因为我拥有这些工程技能，我才能如此快速地操作这些东西。我很难想象这样一个未来：一个没有技术参与、不是专家的人，能凭空创造出不仅适合个人使用，也适合他人使用的软件。</p>
-<p>这一集我们涵盖了很多内容。下面是 YouTube 版本：</p>
-<p>以下是 Claude 协助整理的其他有趣话题索引：</p>
-<p>7:17 AI 狂热</p>
-<p>11:00 一夜之间变得好玩的游戏</p>
-<p>14:33 也许机器人不需要世界模型</p>
-<p>17:15 在盒子里找到哔哔声</p>
-<p>28:14 默认护城河已消失</p>
-<p>34:18 深蓝：不会变容易，你只会变快</p>
-<p>37:10 现在的工作是管理</p>
-<p>40:26 有没有哪个职业这么快就被颠覆？</p>
-<p>44:33 OpenAI 意外黑入 Hugging Face</p>
-<p>49:25 百万冰箱问题</p>
-<p>52:59 未发生的挑战者号灾难：提示注入</p>
-<p>1:04:49 智能体没有自主性</p>
-<p>标签：ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Lenny&amp;#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison
-I made my second appearance on Lenny Rachitsky&#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>
-<p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>
-<p>There are so many skills here around understanding what&#x27;s possible to build, what&#x27;s a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it&#x27;s performant and secure and all of these things. These are all responsibilities of engineers. The only one that&#x27;s sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>
-<p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who&#x27;s not technically engaged with what&#x27;s going on, who isn&#x27;t a specialist, is conjuring up software that&#x27;s not just good for personal use but good for other people to use as well.</p>
-<p>And on fears of AI takeover (at 1:04:49:</p>
-<p>The one thing I don&#x27;t think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.</p>
-<p>And human agency is also the reason I&#x27;m not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.</p>
-<p>If AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.</p>
-<p>That&#x27;s a very optimistic take on all of this. But I do think it&#x27;s important to remember that stuff does not just happen to people, people happen to everything else.</p>
-<p>We covered a whole lot of ground in the episode. Here&#x27;s the YouTube version:</p>
-<p>Here&#x27;s a Claude-assisted index of other interesting topics we covered:</p>
-<p>7:17 AI mania</p>
-<p>11:00 The game that got fun overnight</p>
-<p>14:33 Maybe robots don&#x27;t need world models</p>
-<p>17:15 Finding</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

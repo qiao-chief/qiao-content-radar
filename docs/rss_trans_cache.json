@@ -1,40 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/ai-bubble-why-fallout-will-be-severe-by-desmond-lachman-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI泡沫若破裂，后果将很严重",
-    "zh_body": "标普500指数跟随以科技股为主的纳斯达克指数进入回调区间，与此同时Anthropic却以创纪录的规模完成首次公开募股——眼下正是把AI股票估值与以往资产价格泡沫做比较的好时机。回顾上世纪90年代末互联网泡沫的兴衰，足以让人忧心忡忡。"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/24/datasette-charts/": {
-    "zh_title": "datasette-charts 0.2a0 发布：图表插件接入 Datasette Agent",
-    "zh_body": "发布：datasette-charts 0.2a0\n\n我昨天刚介绍了这个给 Datasette 用的新图表插件。今天它就和 Datasette Agent 打通了——现在你可以直接在聊天里要一张图，它会用同一套底层的图表推荐和生成工具帮你做出来。\n\n下面是一段演示视频，录制于 agent.datasette.io，你可以用 GitHub 登录，自己上手试试这个插件：\n\n下载视频（MP4）\n\n我给 Datasette Agent 的提示词是「用 #stats 把 sqlite-utils 的下载量随时间的变化画成图表」——输入「#stats」会弹出一个表格搜索框。它在聊天里直接给我显示了一张图，我点「在图表构建器中打开」，图表就和表格页面一起在侧边面板里打开了。我在表格页面把图表切换成「datasette」的数据，然后问 agent「这张图显示的是什么？」，它注意到我在面板里换了内容，就给我描述了新的 Datasette 图表。\n\n这里是视频中那段对话的 Markdown 导出。\n\n标签：datasette-agent、datasette、可视化"
-  },
-  "overseas:https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/": {
-    "zh_title": "黄仁勋回归！OpenAI 亮出预训练曲线，微软加入",
-    "zh_body": "恭喜 Sierra 估值达到去年的三倍，达到 100 亿美元；也恭喜 Z.ai 发布 GLM 5.4，这是他们首个循环 Transformer，紧随上周 Thinking Machine 小得多的 Inkling Mini 2 之后。不过，所有这些都被今天的两大头条盖过了……\n\n黄仁勋回来了。在宣布辞职十一天后，英伟达宣布他回归担任 CEO、总裁兼董事会成员。\n\n在 X 上查看帖子 ↗\n\n董事会周日与黄仁勋又开了几次会后一致投票通过，并表示收到了美国高级官员的意见（也就是财政部长和总统打电话接入董事会会议）。Colette Kress 继续担任 CFO，独立董事的调查仍在继续，黄仁勋的参议院听证会仍将在 8 天后举行。英伟达还成立了一个董事会委员会，负责国家安全和出口管制。\n\n正如 Matt Levine 指出的，董事会这次解雇又重新聘用，还有政府参与，现在调查人员被置于一个结果某种程度上已经预先确定的位置，因为两者都表明他们不需要等待任何进一步的证据出现。\n\nOpenAI 公布了其预训练损失曲线。在《困惑度与智能》一文中，首席科学家 Jakub Pachocki 绘制了从 GPT-3.5 开始的基础模型对数困惑度（基于他们内部的留出编码数据集……这有值得注意的注意事项）：\n\n在 X 上查看帖子 ↗\n\n可以把它理解为模型在留出数据集上对下一个 token 有多惊讶。越低越好。GPT-3.5 大约在 0.99，GPT-4 大约在 0.91。当 OpenAI 让一个大约 0.76 的模型（GPT6 Astra）去解决开放数学问题时，数百个前沿数学问题开始迅速被攻克。Pachocki 推测，能力的下一次跃升可能会在 0.68–0.70 左右出现。\n\n这一切都关乎前沿节奏的把控。Pachocki 提议，实验室应就开发的第一个限制达成一致，并阐明什么条件能让他们跨越它，比如思维链监控的继任者。微软的 Mustafa Suleyman 给出了第一个支持，联署并加入，在 OpenAI 的评估集上运行 MAI-2 Base，报告结果为 0.819。我们需要至少再有几个顶级实验室加入这一努力，它才能作为真正的自我监管限制形成势头，最值得注意的是 Anthropic。\n\n由 Backblaze B2 赞助\n\n如果你的数据增长快于计划，你需要能随业务增长的存储，以太比特级吞吐量为闪存和 GPU 提供数据，并且不收取出口费用。\nBackblaze B2 提供容量层存储已有二十年，管理超过 6 EB 数据，受到领先的新云、实验室和生成式 AI 公司的信赖。\n增长不应让你烦恼。无论你在构建什么，我们都有空间。\n试试看！\n咨询与费用"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/24/datasette-agent/": {
-    "zh_title": "datasette-agent 0.7a1 发布",
-    "zh_body": "发布：datasette-agent 0.7a1\n\n对 Datasette Agent 做了一点小改进：聊天会话现在可以打开一个 iframe 侧边面板，这个面板还能跳转到不同页面。这一版改进了通过片段哈希（fragment hash）进行导航的能力，从而能与其他 Datasette 插件更深度地集成——当用户与插件交互并改变状态时，这些插件会更新片段哈希。\n\n我做这个改动，是为了修复更令人兴奋的 datasette-charts 0.2a0 版本中的一些 bug。\n\n标签：datasette-agent、datasette"
-  },
-  "x:https://x.com/adityaag/status/2125112140260638905": {
-    "zh_title": "挺过生死危机的公司，往往会变得更狠",
-    "zh_body": "大多数优秀的组织，在经历一场没有把自己击垮的生死危机之后，都会变得更狠、更有攻击性，恨不得见血。\n\n它们已经见识过失败可能是什么样子，于是准备好拼尽全力去打仗，确保那种事永远不会再发生。\n\n在 Meta，我一次又一次地感受到这一点。\n\n英伟达现在不会再收着打了。"
-  },
-  "x:https://x.com/realmadhuguru/status/2125102190196859156": {
-    "zh_title": "“数据”这个词，严重低估了它在模型开发中的真正价值",
-    "zh_body": "很多人对模型开发的理解有偏差，一部分原因在于“数据”这个名字，严重低估了它在模型开发中真正代表的东西。\n\n不贴近模型开发的人，会把数据当成一种惰性的商品——就像煤炭一样，买来直接铲进模型里就行。\n\n但实际上，优质数据编码的是价值极高的知识、品味和专业能力，而且往往是以此前从未有过的方式被表达和结构化的。\n\n这使它成为打造跨领域、能力越来越强的智能的核心基石之一。\n\n数据将继续在智能产业中占据绝对核心的位置。"
-  },
-  "x:https://x.com/adityaag/status/2125096073228439683": {
-    "zh_title": "出国才懂：美国创业精神为何令世界向往",
-    "zh_body": "有时候，你得走出国门，才能真正体会到美国对世界其他地方有多大的感召力。\n\n许多国家和个人都渴望拥有像我们这样的创业生态，像我们这样的资本市场基础。\n\n他们不想成为下一个中国、英国或丹麦。\n\n他们想成为美国。\n\n这一点在每个国家最有抱负的人身上体现得尤为明显。他们都在认真研究美国是如何建设的。\n\n当然，这不意味着我们自己不能做得更好。我们必须做得更好，也一定会做得更好。"
-  },
-  "x:https://x.com/levie/status/2125089009018040779": {
-    "zh_title": "关键洞察：AI代理如何重塑服务业",
-    "zh_body": "这是一个非常关键的洞察。服务业总是受限于向客户交付成果的能力。\n\n这种扩展本质上只能来自员工数量的增加，而且无论你看到多少需求，针对你要解决的问题，你总是只能获得有限的人才。更不用说，客户通常总是希望工作完成得更快、价格更低或质量更高。\n\nAI代理完全改变了这里的计算方式，因为现在我们可以以一种与投入时间脱钩的方式来扩展产出。一个工程师可以拥有以前几十个工程师的产出。一个设计师可能就能构建出你的整个设计系统和品牌。等等。\n\n那么为什么这不全是AI代理呢？因为关键是要仍然在前端拥有专家，他们实际上能够确保从AI代理那里交付正确的结果。\n\n我们很可能会在广泛的类别中看到这一点。你会在网络安全、广告和营销、法律、会计、IT转型以及许多其他历史上仅由人提供的服务行业中看到这一点。\n\n如果你正在创办这类企业，或者你有能力转型现有企业，现在是一个伟大的时代。"
-  },
-  "x:https://x.com/zarazhangrui/status/2125074988210463019": {
-    "zh_title": "不懂设计也能避免AI味设计",
-    "zh_body": "不懂设计，也能防止AI生成的设计变得千篇一律、毫无灵魂：https://t.co/xKfBQTQXns https://t.co/49RO5JiyR1"
-  },
   "x:https://x.com/petergyang/status/2125060785667969399": {
     "zh_title": "ChatGPT Dots 用起来还是bug一堆：邮件没让我确认就发，还动不动没反应",
     "zh_body": ".@ChatGPT Dots 用起来还是bug一堆——它发邮件都不让我先看一眼，还动不动就没反应了。\n\n我真的很想喜欢这个产品，但也许是我提示词写得不对？"
@@ -798,5 +762,41 @@
   "macro:https://www.project-syndicate.org/commentary/ai-firms-must-earn-public-trust-by-addressing-legitimate-fears-about-its-consequences-by-dambisa-moyo-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "对AI的恐惧不容忽视",
     "zh_body": "行业领袖们在解释AI快速发展的影响方面做得并不好，这让普通民众几乎没有理由相信，AI的潜在好处大于风险。要赢得公众的信任，AI公司必须首先正视美国人感到愤怒和惊恐的诸多合理原因。"
+  },
+  "overseas:https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/": {
+    "zh_title": "亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？",
+    "zh_body": "黑色星期五和网络星期一过后，周二成了开源权重日。\n\n在年度re:Invent大会的第四天，亚马逊出人意料地发布了Ergo——一个1.1万亿参数、每token激活550亿参数、支持高达100万token上下文的模型。Artificial Analysis给它打出了38分的智能指数，比Inkling 2 Small高出7分，在其对比中是美国开源权重模型的最高分，仅次于 reigning 开源权重冠军Kimi K3.1 Pro。\n\n在整体指数上，Ergo在中等推理水平下与GPT-6.1 Terra持平。但每个任务它大约输出13.9万token（包括推理token），而Terra只有约1.1万token。\n\n或许更重要的的是定制芯片上的速度：AWS宣称在Trainium3上每秒输出超过400个token，在Bedrock上输入token每百万1美元、输出token每百万3美元。其有限的Turbo预览版宣称在Trainium3SR上每秒输出2200个token——这是他们新的基于SRAM芯片的解耦推理，该芯片可能是也可能不是Cerebras。\n\n许可证要求，若要通过模型即服务业务提供Ergo，且该业务的运营方及关联方在12个月内总营收超过2000万美元，则需另行签订协议。\n\n2026年12月1日-2026年12月1日AI新闻。我们检查了12个子版块、544个推特账号，没有进一步检查Discord。AINews网站允许搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅或退订邮件频率！\n\nAI推特回顾\n\nAnthropic发布格密码攻击；目前实际风险排除\n\n发布了什么：Anthropic发表了四篇关于格密码的理论论文，结果是用未发布的Claude模型发现的（公告）。\n\n主要结果：一种量子算法攻击Module-LWE——即ML-KEM和ML-DSA所基于的问题——其渐近速度比已知方法更快。但仅在密钥尺寸远大于实际使用的情况下成立。对于部署的参数，它仍然比现有攻击“慢得多”。\n\nAnthropic的评估：Anthropic表示，他们针对部署的方案测试了攻击的扩展，未发现实际威胁。他们仍然认为ML-KEM和ML-DSA是强壮的。这些结果降低了他们对结构化格的长期信心。另外三篇论文提高了他们对非结构化格的信心。\n\n披露：草稿在发表前提供给了外部密码学家和美国政府。@kimmonismus报道称这大约发生在发布前两周。\n\n独立审查：密码事件审查小组表示，该攻击需要大型量子计算机和巨大计算量。他们称该攻击为“银河级”，在当前参数下比已知攻击更不实用（Polymarket，@badlogicgames）。\n\n理论重于实践：@ElliotGlazer称其“更像是TC"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": {
+    "zh_title": "Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）",
+    "zh_body": "我的开源项目 Datasette 今年攒了不少新功能，但我一直没好好讲过。这个十二月我打算用圣诞倒数日历的方式补上：到圣诞节为止，每天发一个短视频，演示 Datasette 或整个 Datasette 插件生态里的一个新功能。\n\n今天这期讲的是我几小时前刚在 Datasette 1.0a46 里上线的功能：超大 CSV 导入。现在你可以用浏览器上传工具，把任意大小的 CSV 或 TSV 文件导进 Datasette 的一张表里——文件会在你的浏览器里边流式读取边解析，然后分批发送到 Datasette 的插入 API。\n\n视频里我导入了一份 26,000 行的 iNaturalist 观测数据，只花了几秒钟。接着我演示了用分面（faceting）来分析数据，还展示了一个新界面，可以在表里选择列并调整列的顺序。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/1/ty/": {
+    "zh_title": "ty 1.0 正式发布：Astral 的 Python 类型检查器迎来稳定版",
+    "zh_body": "ty 1.0\n\nAstral 出品的快速 Python 类型检查器 ty 终于发布了 1.0 版本，官方现在「推荐在生产环境中使用」。\n\nty 目前已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖了数百万行关键 Python 代码。据 OpenAI 透露，迁移到 ty 后，类型检查速度中位数提升了 24 倍，峰值内存占用降低了 73%。\n\nty 内置了对 Django 的支持，前提是同时安装了 django-types 这个包。\n\n消息来源：Hacker News\n\n标签：django、python、openai、astral、ty"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
+    "zh_title": "AT Protocol：Spaces 公测版正式上线",
+    "zh_body": "AT Protocol 是 Bluesky 所使用的开放协议标准和网络，如今迎来了一项重大新功能。在此之前，你在 AT Protocol 上发布的所有内容都是公开的（并且在公共网络上被广泛镜像）。这项新工作引入了一种私密和选择性共享数据的模型：\n\nSpaces 扩展了开放社交互联网，它提供了一种构建应用的方式，让任何人都能与任意群体共享数据，而不是向整个公共互联网公开。一个空间可以像个人日记一样私密，也可以像成千上万人甚至百万人的社区一样庞大。\n\n你的数据依然存放在你自己的 PDS（个人数据服务器）上，其中由 Bluesky 免费托管的 bsky.social 是目前最流行的选择。\n\n在新模型下，你可以在自己的 PDS 中存放与某个“空间”绑定的私有数据——空间本质上是一个群组，其他用户可以成为成员，从而获得从你的 PDS 读取这些数据的权限。\n\n这更像是一个供开发者构建应用的平台，而非面向最终用户的功能，但看看人们会用它做出什么，将会非常有趣。"
+  },
+  "overseas:https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/": {
+    "zh_title": "Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈",
+    "zh_body": "谷歌DeepMind的梅尔文·约翰逊和奥马尔·桑塞维耶罗在AI Engineer CODE大会上与我们分享Gemini 4如何学会做真正的工程工作。\n\n如果方便观看，请到YouTube查看带注释的视频，里面有我们讨论的演示、幻灯片和基准图表。\n\nGemini 4 Neon是在这次对话录制之后发布的。主持人开场白中包含了它的Blender演示。\n\n碳、氢，以及哪个任务用哪个模型\n\n为什么一个正确的补丁仍然可能通不过可合并性测试\n\n当智能体承担多天的工程任务时，会发生什么变化\n\n超过10万名内部Antigravity用户如何影响后训练\n\nTPU协同设计与Gemma 3n的逐层嵌入\n\n由Atlassian的Jira赞助。\n\n梅尔文在AI Engineer CODE大会上的演讲\n\n章节\n00:00 冷开场\n00:18 主持人介绍\n02:21 Atlassian的Jira\n02:40 Gemini发布周\n04:09 后训练负责什么\n06:16 能力、行为和可用性\n09:38 像工程评审一样评分\n13:09 Kaggle与基准设计\n18:27 Antigravity与模型训练\n21:05 谷歌内部测试\n22:27 TPU与Gemma\n25:22 FelonyBench与模型行为\n26:06 决策API"
+  },
+  "overseas:https://openai.com/index/openai-aws-reinvent-2026": {
+    "zh_title": "OpenAI与AWS在re:Invent大会扩大合作",
+    "zh_body": "OpenAI和AWS正在扩大双方的合作，帮企业加强网络安全防御，并把AI真正用到生产环境里。"
+  },
+  "macro:https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html": {
+    "zh_title": "报告：特朗普移民收紧政策拖累经济并致人口缩水",
+    "zh_body": "据该团队称，由于来美国的移民减少、离开的人增多，今年美国GDP增长将减少约0.2个百分点。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/republicans-need-a-pro-worker-agenda-after-trump-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "共和党需要一份真正亲劳工的议程",
+    "zh_body": "MAGA的“亲劳工”愿景，动力来自对一种想象中过去的怀旧，与之配套的政策议程则试图让时钟倒转、向内收缩。一个更具建设性的愿景应当强调对经济生活的参与，其出发点则是承认美国梦依然鲜活而有效。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/governments-breaking-encryption-poses-rights-democratic-risks-by-silkie-carlo-and-luiza-dutra-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "民主需要数字加密",
+    "zh_body": "各国政府和情报机构越来越频繁地主张，只要让他们能通过“后门”访问数十亿人的数字通信内容，就能保障我们当下和未来的安全。然而，赋予他们如此宽泛的权力，引发了人们对权力可能被不断扩张滥用的严重担忧，也给民主治理带来了风险。"
   }
 }

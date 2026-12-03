@@ -6,6 +6,76 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] NSA、前沿实验室与超大规模云厂商拉响最高警报：立即转向后量子密码</title>
+    <link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link>
+    <guid isPermaLink="false">overseas-4b7a3d5c885b7ca6</guid>
+    <pubDate>Thu, 03 Dec 2026 14:03:43 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>距离我们首次警告“至少需要一年时间来发现此类关键漏洞”的PHP2Shell和黑色十月事件，已经过去一个多月了。虽然最近像P=NP解决方案的传闻和CIRG这类头条更多是理论层面的，但这件事极其真实且紧迫，程度前所未有：</p>
+<p>在X上查看帖子 ↗</p>
+<p>美国国家安全局（NSA）刚刚告诉美国国家安全系统的所有者和供应商，“立即”加速向后量子（PQ）密码学迁移。它引用了前沿AI实验室私下披露的关于当今所用密码学的发现。这一警告紧跟在Anthropic昨天发布CIRG格密码学论文之后，但Cloudflare CEO Matthew Prince表示两者无关。</p>
+<p>尽管如此，前沿实验室在密码学上取得突破的传闻现在已被证实为真，尽管可能略有过度推断。这是最好的传闻时间线：</p>
+<p>当然，从纳维-斯托克斯方程到黎曼猜想的最新进展表明，AI在以前未解决的数学问题上正变得越来越超人类。</p>
+<p>Prince提出用“后AI”作为这次迁移的更佳名称。Cloudflare、亚马逊、Anthropic、苹果、谷歌、微软、OpenAI和甲骨文联合支持加快采用NIST的后量子标准。NSA、CISA和白宫的另一份声明认为当前风险尚未达到“立即且广泛的威胁”，但正朝着那个方向发展：</p>
+<p>我们与这些科技公司协商后的当前评估是，最近的SI进展并未对那种密码学构成立即且广泛的威胁。然而，随着SI的快速演进和正在开发的巨大能力，行业和政府有责任共同努力，迅速升级我们的数字基础设施和网络安全能力，将美国人民的利益放在首位。</p>
+<p>受影响的算法仍未具体说明——大多数人认为这并不意味着RSA/ECDSA被完全破解。NSA的商业国家安全算法套件2.0“为寻求缓解措施的客户提供了抗量子算法”——除AES-256和SHA-384/512之外的任何算法都不再允许用于一般用途。具体来说，像ML-KEM和ML-DSA这样的PQ算法也可以——密码学事件审查组的几位成员已经审查并得出结论，新的量子算法所需的计算量远超现有攻击。</p>
+<p>Filippo Valsorda将新建议解读为可能对广泛使用的256位椭圆曲线的警告。一位HN评论者指出了“立即”过渡的推广难题。加密库、证书颁发者、操作系统和浏览器都必须在大多数运营商能够使用之前发布更改。Cl</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a level unlike we have ever seen:</p>
+<p>View post on X ↗</p>
+<p>The NSA just told owners and vendors of US national security systems to accelerate their move to post-quantum (PQ) cryptography “immediately.” It cited discoveries that frontier AI labs disclosed privately about cryptography in use today. The warning landed right after Anthropic’s CIRG lattice cryptography paper from yesterday, but Cloudflare CEO Matthew Prince said they are unrelated.</p>
+<p>Still, the rumors that frontier labs have made a cryptography breakthrough now have been confirmed to be correct, though perhaps slightly overextrapolated. This is the best rumor timeline:</p>
+<p>And of course recent advancements from Navier Stokes to Riemann have given signs that AI is increasingly superhuman at previously unsolved math problems.</p>
+<p>Prince floated “post-AI” as a better name for the migration. Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle jointly backed faster adoption of NIST’s post-quantum standards. A separate statement from the NSA, CISA and the White House puts the current risk short of an “immediate and widespread threat”, but are on the trajectory to:</p>
+<p>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.</p>
+<p>The affected algorithms remain unspecified — most believe that this doesn’t lean to a full RSA/ECDSA breakage. The NSA’s Commercial National Security Algorithm Suite 2.0 “provides quantum-resistant algorithms for customers looking for mitigations to perform” — anything less than AES-256 and SHA-384/512 are no longer permitted for general use. Specifically PQ algorithms like ML-KEM and ML-DSA are also fine — Several members of the Cryptography Incident Review Group have reviewed and concluded that the new quantum algorithm required vastly more computation than existing attacks.</p>
+<p>Filippo Val</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Cloudflare CEO 马修·普林斯：别忽视，赶紧把加密系统迁到后量子标准</title>
+    <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+    <guid isPermaLink="false">overseas-992686e9c7cda3b9</guid>
+    <pubDate>Thu, 03 Dec 2026 13:06:41 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>别不当回事，别低估它。是的，我们确实被通报了一些情况。是的，这是件大事。不，我们现在还不能把细节全告诉你们。但有一点很急：得赶紧把加密系统迁移到后量子（也许叫“后AI”更贴切）标准上。</p>
+<p>——马修·普林斯，Cloudflare CEO，就亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文关于向后量子密码学过渡的联合声明所言</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p>
+<p>&amp;mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>
+<p>Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] LLM可能先掌握科学方法，再理解生物学？Octant创始人Sri Kosuri解读</title>
+    <link>https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</link>
+    <guid isPermaLink="false">overseas-93f1db290cb2584a</guid>
+    <pubDate>Thu, 03 Dec 2026 10:15:24 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AI能否在理解细胞内部机制之前，就擅长选择下一个实验？Octant联合创始人兼CEO Sri Kosuri与Brandon Anderson和RJ Honicky一起探讨，为什么他认为答案可能是肯定的，以及这对为药物发现构建软件的人们意味着什么。</p>
+<p>如果你能观看，请在YouTube上查看本集：https://youtu.be/lOqm7UGEbwo</p>
+<p>• 虚拟细胞的“神谕测试”：完美的预测能让你做什么？</p>
+<p>• 为什么LLM学习科学方法可能比学习生物学更容易</p>
+<p>• SwabSeq：Octant和UCLA如何将测序变成COVID检测平台</p>
+<p>• Octant内部的实验室仪器应用商店</p>
+<p>• Sri所说的500次设计循环是什么意思，以及为什么选择下一步测量什么仍然很难</p>
+<p>• OpenADMET如何利用盲数据评估药物发现模型</p>
+<p>Octant: https://www.octant.bio/</p>
+<p>OpenADMET: https://www.openadmet.org/blindchallenges/</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.    
+If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo    
+• The oracle test for a virtual cell: what would a perfect prediction let you do?    
+• Why the scientific method might be easier for LLMs to learn than biology    
+• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform    
+• Octant’s internal app store for lab instruments    
+• What Sri means by 500 design cycles, and why choosing what to measure next is still hard    
+• How OpenADMET uses blinded data to evaluate drug discovery models    
+Octant: https://www.octant.bio/    
+OpenADMET: https://www.openadmet.org/blindchallenges/</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Datasette Charts：Datasette 降临节日历第 2 天</title>
     <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
     <guid isPermaLink="false">overseas-70f15eaf69d2d8ff</guid>
@@ -19,7 +89,7 @@
 <blockquote><p>Datasette Charts: Datasette Advent Day 2
 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>
 <p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>
-<p>Tags: visualization, datasette, datasette-charts</p></blockquote>]]></description>
+<p>Tags: visualization, youtube, datasette, datasette-charts</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette 1.0a47 发布：列排序、关系行展示与标签模板新特性</title>
@@ -204,81 +274,6 @@ Transcript
 <p>Independent review:</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）</title>
-    <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
-    <guid isPermaLink="false">overseas-8fdf28f61edc302e</guid>
-    <pubDate>Wed, 02 Dec 2026 07:59:01 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我的开源项目 Datasette 今年攒了不少新功能，但我一直没好好讲过。这个十二月我打算用圣诞倒数日历的方式补上：到圣诞节为止，每天发一个短视频，演示 Datasette 或整个 Datasette 插件生态里的一个新功能。</p>
-<p>今天这期讲的是我几小时前刚在 Datasette 1.0a46 里上线的功能：超大 CSV 导入。现在你可以用浏览器上传工具，把任意大小的 CSV 或 TSV 文件导进 Datasette 的一张表里——文件会在你的浏览器里边流式读取边解析，然后分批发送到 Datasette 的插入 API。</p>
-<p>视频里我导入了一份 26,000 行的 iNaturalist 观测数据，只花了几秒钟。接着我演示了用分面（faceting）来分析数据，还展示了一个新界面，可以在表里选择列并调整列的顺序。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Large CSV imports in Datasette (Datasette Advent Day 1)
-My open source project Datasette has accumulated a lot of new features this year that I haven&#x27;t done a great job in explaining. I&#x27;ve decided to fix that this December through an advent calendar format: every day up to Christmas I&#x27;ll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p>
-<p>Today&#x27;s covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>
-<p>In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.</p>
-<p>Tags: csv, youtube, datasette, inaturalist</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈</title>
-    <link>https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/</link>
-    <guid isPermaLink="false">overseas-69fb8dff93e93bb6</guid>
-    <pubDate>Wed, 02 Dec 2026 04:18:12 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>谷歌DeepMind的梅尔文·约翰逊和奥马尔·桑塞维耶罗在AI Engineer CODE大会上与我们分享Gemini 4如何学会做真正的工程工作。</p>
-<p>如果方便观看，请到YouTube查看带注释的视频，里面有我们讨论的演示、幻灯片和基准图表。</p>
-<p>Gemini 4 Neon是在这次对话录制之后发布的。主持人开场白中包含了它的Blender演示。</p>
-<p>碳、氢，以及哪个任务用哪个模型</p>
-<p>为什么一个正确的补丁仍然可能通不过可合并性测试</p>
-<p>当智能体承担多天的工程任务时，会发生什么变化</p>
-<p>超过10万名内部Antigravity用户如何影响后训练</p>
-<p>TPU协同设计与Gemma 3n的逐层嵌入</p>
-<p>由Atlassian的Jira赞助。</p>
-<p>梅尔文在AI Engineer CODE大会上的演讲</p>
-<p>章节
-00:00 冷开场
-00:18 主持人介绍
-02:21 Atlassian的Jira
-02:40 Gemini发布周
-04:09 后训练负责什么
-06:16 能力、行为和可用性
-09:38 像工程评审一样评分
-13:09 Kaggle与基准设计
-18:27 Antigravity与模型训练
-21:05 谷歌内部测试
-22:27 TPU与Gemma
-25:22 FelonyBench与模型行为
-26:06 决策API</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work.    
-If you can watch, see the annotated video on YouTube for the demos, slides, and benchmark charts we discuss.    
-Gemini 4 Neon launched after this conversation was recorded. The host intro includes a look at its Blender demo.</p>
-<p>Carbon, Hydrogen, and which model to use for which job</p>
-<p>Why a correct patch can still fail the mergeability test</p>
-<p>What changes when agents take on multi-day engineering tasks</p>
-<p>How 100,000+ internal Antigravity users shape post-training</p>
-<p>TPU co-design and Gemma 3n’s per-layer embeddings
-    
-Sponsored by Jira by Atlassian.    
-Melvin’s AI Engineer CODE talk    
-Chapters    
-00:00 Cold open
-00:18 Host intro
-02:21 Jira by Atlassian
-02:40 Gemini’s launch week
-04:09 What post-training owns
-06:16 Capability, behavior, and usability
-09:38 Grading like an engineering reviewer
-13:09 Kaggle and benchmark design
-18:27 Antigravity and model training
-21:05 Internal testing at Google
-22:27 TPUs and Gemma
-25:22 FelonyBench and model behavior
-26:06 The Decisions API</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
     <link>https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai</link>
     <guid isPermaLink="false">overseas-a17949306a9a84be</guid>
@@ -366,36 +361,6 @@ Get my new book, Co-Existence
 Four kinds of multiplayer
 The word for the alternative in the world of AI is &amp;#8220;multiplayer,&amp;#8221; and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.
 There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 情境意识：两年后回看「未来十年」</title>
-    <link>https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/</link>
-    <guid isPermaLink="false">overseas-0fccb462c0de8818</guid>
-    <pubDate>Tue, 01 Dec 2026 06:02:40 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>表面上看，Leopold Aschenbrenner 的 Situational Awareness LP（简称 SALP）做得非常成功——在《情境意识：未来十年》一文发布五个月后，该基金于 2024 年 11 月 1 日成立，初始规模略超 1 亿美元，到 2026 年 11 月结束时已超过 100 亿美元。这期间，其规模一度冲到 450 亿美元以上，并在今年经历了一次非常公开的爆仓。</p>
-<p>SALP 现在把目光投向 2027 年及以后。核心赌注是 RSI（递归自我改进）：更好的模型能帮助实验室更快地构建下一代模型。智能体已经能写出远超实验室算力测试能力的研究代码。SALP 认为，这种稀缺性有利于前沿实验室、内存供应商，以及那些拥有可租用 GPU（按现货价格）的公司。</p>
-<p>SALP 于 2024 年 11 月 1 日成立，距离 Aschenbrenner 六月份发表《情境意识：未来十年》一文正好五个月。</p>
-<p>Aschenbrenner 在 2024-2026 年期间判断正确的方面：</p>
-<p>基础设施建设。他在 2024 年 6 月写道，“数万亿美元将投入 GPU、数据中心和电力建设”。仅 Alphabet 一家在 2026 年第三季度就支出了 514 亿美元，几乎相当于其 2024 年全年的支出，并且维持了全年 1950-2050 亿美元的指引。</p>
-<p>智能体。同一篇文章预测了“从聊天机器人到智能体”的转变。到 2025 年 5 月，Anthropic 已将 Claude Code 全面开放，OpenAI 也发布了 Codex 研究预览版。两者都能在代码仓库中工作并运行测试。</p>
-<p>AI 帮助构建 AI。Aschenbrenner 预计自动化 AI 研究将带来“强烈的反馈循环”。METR 的独立评估估计，到 2026 年 10 月，Anthropic 在定义明确的任务上的改进速度大约是 2024 年 3 月至 2025 年 10 月期间的两倍。METR 围绕这一估计给出了较宽的误差范围。</p>
-<p>SALP 对 2027 年的看法：</p>
-<p>更快的研发让收入问题悬而未决。模型已经帮助实验室生成训练数据和编写评估，而所有这些额外代码仍然需要 GPU 时间才能变成实验。Ben Golub 的评论发现，信中关于 2027 年全面自动化研发的曲线是从较简单的任务外推而来的。要实现 1 万亿美元实验室收入运行率，一条路径是要求 5 万人每人每年花费 2000 万美元。这意味着要以非常不同的规模向客户部署，而 Dennis Hong 指出，预算、监管和工作流程变化都是资金到位需要更长时间的原因。</p>
-<p>定价权取决于什么仍然稀缺。Gavin Baker 认为 Gemini 4 Neon 是对前沿实验室定价权的一种制约。如果竞争对手的模型能处理同样的工作，竞争可能会让更多收益留在客户和分销商手中。一些现有优势是物理性的。亚马逊的配送网络将订单送达人们手中，而 ASML 已安装的光刻工具提供机器数据，帮助其持续改进。</p>
-<p>不止一种供应商能从稀缺算力中获利。从上半年到第三季度，Anthropic 每月增量算力支出中只有约四分之一用于服务</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead, it launched on Nov. 1, 2024 with just over $100M, and ended Nov 2026 with &amp;gt;$10B. In between, they ran up to over $45B and had a very public blowup this year.</p>
-<p>SALP is now focusing on 2027 and beyond. The core bet is RSI: that better models help labs build the next generation faster. Agents can already write far more research code than labs have compute to test. SALP thinks that scarcity favors frontier labs, memory suppliers, and companies with powered GPUs they can rent at spot prices.</p>
-<p>SALP launched on Nov. 1, 2024, five months after Aschenbrenner’s June essay Situational Awareness: The Decade Ahead.</p>
-<p>What Aschenbrenner got right 2024-2026&quot;:</p>
-<p>The buildout. He wrote in June 2024 that “many trillions of dollars will go into GPU, datacenter, and power buildout”. Alphabet alone spent $51.4B in Q3 2026, almost what it spent in all of 2024, and kept its full-year guidance at $195–205B.</p>
-<p>Agents. The same essay predicted a move “from chatbots to agents”. By May 2025, Anthropic had made Claude Code generally available, and OpenAI had released the Codex research preview. Both could work in a repo and run tests.</p>
-<p>AI helping build AI. Aschenbrenner expected “intense feedback loops” from automating AI research. METR’s independent assessment estimated that by October 2026 Anthropic was improving on well-specified tasks roughly twice as fast as it had between March 2024 and October 2025. METR put a wide range around that estimate.</p>
-<p>What SALP sees for 2027:</p>
-<p>Faster research leaves the revenue question open. Models already help labs generate training data and write evals, and all that extra code still needs GPU time to become experiments. Ben Golub’s review found that the letter’s 2027 curve for full R&amp;amp;D automation extrapolates from easier tasks. One path to the $1T lab revenue run rate asks 50,000 people to spend $20M each a year. That means deploying to customers on a very different scale, and Dennis Hong points to budgets, regulation, and workflow changes as reasons the money will take longer to arrive.</p>
-<p>Pricing power follows what stays scarce.&amp;nbsp;Gavin Baker sees Gemini 4 Neon as a check on the frontier labs’ pricing power. If rival models can handle the same work, competition can leave more of the gains with customers and distributors. Some incumbent advantages are physical. Amazon’s deliver</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 近期关于后训练与开放模型状态的演讲</title>

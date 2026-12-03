@@ -6,6 +6,52 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette Charts：Datasette 降临节日历第 2 天</title>
+    <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+    <guid isPermaLink="false">overseas-70f15eaf69d2d8ff</guid>
+    <pubDate>Thu, 03 Dec 2026 07:59:03 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Charts 是 Datasette 的一个全新插件，它能根据你的数据形态自动推荐图表。</p>
+<p>我录制了一个新的视频演示，在视频中，我获取了 iNaturalist 上关于褐鹈鹕的观测记录，并用地图、折线图、柱状图、日历热力图和箱线图对它们进行了探索。</p>
+<p>标签：可视化、datasette、datasette-charts</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Datasette Charts: Datasette Advent Day 2
+Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>
+<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>
+<p>Tags: visualization, datasette, datasette-charts</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette 1.0a47 发布：列排序、关系行展示与标签模板新特性</title>
+    <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+    <guid isPermaLink="false">overseas-e08fbd48b04ee7ac</guid>
+    <pubDate>Thu, 03 Dec 2026 04:09:05 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/2/datasette/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>今天发布的 Datasette alpha 版本带来了几个不错的新功能：</p>
+<p>在表格页面中，传入的多对一行现在会以与 Datasette 1.046 中多对多行相同的方式展示。</p>
+<p>现在你可以重新排列表格中列的显示顺序，并且可以将关系列与常规表格内容混合排列。以前，关系列总是出现在最后。</p>
+<p>在桌面端，表格列可以直接相互拖动调整顺序，而不必使用单独的排序模态框。</p>
+<p>新的列排序会反映在 URL 中，同时也会保存到 localStorage，这样当你回到某个表格时，它会记住你的偏好。</p>
+<p>关联行使用标签来显示。Datasette 默认使用名称或列表格，但本次发布引入了配置模板的能力，例如 {first_name} {last_name}，从而可以从多个列中引入标签数据。</p>
+<p>现在也可以通过 UI 设置标签模板，让 Datasette 用户自定义不同表格作为关联行时的呈现方式。</p>
+<p>下面是一个短视频，展示了新的列排序界面如何工作：</p>
+<p>（视频嵌入）</p>
+<p>标签：datasette</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette 1.0a47
+        
+Several neat new features in today&#x27;s Datasette alpha:</p>
+<p>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.</p>
+<p>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</p>
+<p>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</p>
+<p>This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences.</p>
+<p>Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column.</p>
+<p>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</p>
+<p>Here&#x27;s a short video showing how the new column sorting interface works:</p>
+<p>Tags: datasette</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[OpenAI News] 前沿智能的需求：企业如何用上推理模型</title>
     <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
     <guid isPermaLink="false">overseas-b29cd02dde08de01</guid>
@@ -15,6 +61,17 @@
 <p>OpenAI 经济研究团队考察了企业对前沿推理模型的使用是如何增长的，以及不同岗位和不同能力水平下，使用情况又有哪些差异。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Leave a Nest CIO用Dot在研讨会前发现过时幻灯片</title>
+    <link>https://openai.com/business/customer-stories/leave-a-nest</link>
+    <guid isPermaLink="false">overseas-cb268dfcb2ffdabc</guid>
+    <pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/leave-a-nest">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>研讨会前一天，George Yoshida的Dot发现了一张过时的幻灯片。这位Leave a Nest的首席信息官分享了Dot如何还帮助他在Slack中处理IT请求。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
@@ -147,17 +204,6 @@ Transcript
 <p>Independent review:</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] ChatGPT 向全球 Plus 用户开放 Dots 功能</title>
-    <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-    <guid isPermaLink="false">overseas-02aec8b53abe4b23</guid>
-    <pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>现在，ChatGPT Plus 用户在全球范围内都能用上 Dots 了。它就像一个主动帮你干活的助手：日常琐事它能处理，你常用的各种应用它能打通，无论在家还是在工作场合，都能搭把手。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Simon Willison] Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）</title>
     <link>https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/</link>
     <guid isPermaLink="false">overseas-8fdf28f61edc302e</guid>
@@ -173,45 +219,6 @@ My open source project Datasette has accumulated a lot of new features this year
 <p>Today&#x27;s covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. You can now import CSV or TSV files of any size into a Datasette table using the browser upload tool - the files are streamed and parsed in your browser and sent to the Datasette insert API in batches.</p>
 <p>In the video I import 26,000 rows of iNaturalist observation data in just a few seconds. I then go on to show faceting to analyze data, plus a new UI for selecting and reordering the columns in a table.</p>
 <p>Tags: csv, youtube, datasette, inaturalist</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette 1.0a46 发布：支持大型 CSV 导入</title>
-    <link>https://simonwillison.net/2026/Dec/1/datasette-2/</link>
-    <guid isPermaLink="false">overseas-5d7d569a229a19e5</guid>
-    <pubDate>Wed, 02 Dec 2026 07:08:10 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/datasette-2/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette 1.0a46</p>
-<p>这个 alpha 版本最大的新功能是支持大型 CSV 导入。我在一个全新的降临节日历系列视频的第一集中演示了这个功能，这个系列我计划一直做到圣诞节。</p>
-<p>此版本还包括：行页面现在会列出指向该行的多对一外键记录，格式与新的多对多功能类似。例如，在 Alexandria Ocasio-Cortez 的立法者数据库页面底部可以看到这样的列表：</p>
-<p>标签：datasette</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette 1.0a46
-        
-The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I&#x27;m planning on running up to Christmas.</p>
-<p>Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature, e.g. at the bottom of this legislators database page for Alexandria Ocasio-Cortez:</p>
-<p>Tags: datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] ty 1.0 正式发布：Astral 的 Python 类型检查器迎来稳定版</title>
-    <link>https://simonwillison.net/2026/Dec/1/ty/</link>
-    <guid isPermaLink="false">overseas-3e0f5d5d0d5d64ac</guid>
-    <pubDate>Wed, 02 Dec 2026 05:53:09 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/1/ty/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>ty 1.0</p>
-<p>Astral 出品的快速 Python 类型检查器 ty 终于发布了 1.0 版本，官方现在「推荐在生产环境中使用」。</p>
-<p>ty 目前已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖了数百万行关键 Python 代码。据 OpenAI 透露，迁移到 ty 后，类型检查速度中位数提升了 24 倍，峰值内存占用降低了 73%。</p>
-<p>ty 内置了对 Django 的支持，前提是同时安装了 django-types 这个包。</p>
-<p>消息来源：Hacker News</p>
-<p>标签：django、python、openai、astral、ty</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>ty 1.0
-Astral&#x27;s fast type checker for Python has hit 1.0, and they now &quot;recommend it for production use&quot;.</p>
-<p>ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage.</p>
-<p>It has built-in support for Django provided the django-types package is also installed.</p>
-<p>Via Hacker News</p>
-<p>Tags: django, python, openai, astral, ty</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈</title>

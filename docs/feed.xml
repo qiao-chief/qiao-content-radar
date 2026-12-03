@@ -9,25 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月3日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-03</link>
     <guid isPermaLink="false">qiao-brief-2026-12-03</guid>
-    <pubDate>Thu, 03 Dec 2026 05:54:42 +0800</pubDate>
+    <pubDate>Thu, 03 Dec 2026 08:29:14 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Gemini Neon 被称最强性能工程师</h3>
+<h3>1. Gemini Neon 被赞最强性能工程师</h3>
 <p><code>Swyx</code> · 2026-12-01 · <a href="https://x.com/swyx/status/2127851987467444559">看推文 ↗</a></p>
-<blockquote><p>Swyx 实测后说，Gemini Neon 是他见过最好的性能工程师，只需两句提示词「找出速度问题」「修复性能与感知性能」，就能自动排查并优化代码卡顿。每月 200 美元基本不限量，非技术管理者也能用它给产品提速。</p></blockquote>
-<h3>2. Codex 自动填表订酒店，处理杂活</h3>
-<p><code>Peter Yang</code> · 2026-12-02 · <a href="https://x.com/petergyang/status/2127991805526634948">看推文 ↗</a></p>
-<blockquote><p>Peter Yang 用 Codex 处理订酒店、订餐厅这类琐碎网页操作，称它是救星。OpenAI 模型在浏览器和电脑操作上仍最强，能自动填各种老旧网站的随机表单，对 99% 普通人处理日常杂活很实用。</p></blockquote>
-<h3>3. 给 AI 写指令改成写「产品理念」</h3>
+<blockquote><p>Swyx 说用两句提示词「找出速度问题」「修复性能」就能让 Gemini Neon 自动排查并优化应用卡顿，速度快、覆盖全，每月 200 美元基本不限量，相当于请了个随叫随到的性能工程师。</p></blockquote>
+<h3>2. 给 AI 写指令改成写「产品理念」</h3>
 <p><code>Thariq</code> · 2026-12-01 · <a href="https://x.com/trq212/status/2127804892097994848">看推文 ↗</a></p>
-<blockquote><p>Claude Code 工程师 Thariq 说，他现在在 Agents.MD 里不再写具体指令，而是写自己在做什么产品的核心理念和目标。这样 AI 替你做设计决策时能理解方向，避免做出想法互相冲突的产品。</p></blockquote>
+<blockquote><p>Claude Code 工程师 Thariq 建议：Agents.MD 里别再堆具体指令，改写成你在做什么、核心目标是什么。这样 AI 自己做设计决策时能对齐你的思路，不会做出互相打架的功能。</p></blockquote>
+<h3>3. Vercel CEO：跑这个命令查代码漏洞</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-02 · <a href="https://x.com/rauchg/status/2127953419788865985">看推文 ↗</a></p>
+<blockquote><p>Guillermo Rauch 提醒所有人在代码库里跑一条安全检查命令，结果大概率会让你吃惊，并建议立刻把安全列为公司头等大事。适合用 AI 写过程序、但没做过安全审查的人先自查一遍。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3667.76</code></td><td>🔴 ▲ +0.40%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4076.09</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.33</code></td><td>🔴 ▲ +0.05%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.08%</code></td><td>🔴 ▲ +0.44%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.348</code></td><td>🟢 ▼ -0.85%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3685.9</code></td><td>🔴 ▲ +1.60%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6632</code></td><td>🟢 ▼ -0.01%</td></tr></tbody></table>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3667.76</code></td><td>🔴 ▲ +0.40%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4076.09</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.33</code></td><td>🔴 ▲ +0.05%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.08%</code></td><td>🔴 ▲ +0.44%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.348</code></td><td>🟢 ▼ -0.85%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3668.0</code></td><td>🔴 ▲ +1.11%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6617</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
 <h3>1. AI热潮不是泡沫，别被恐慌带偏</h3>
 <p><code>Project Syndicate</code> · 2026-12-02 · <a href="https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，市场担心的循环融资、利率上升和科技公司丑闻确实存在，但把AI说成不可持续的泡沫是夸大其词。对比历史上真正的泡沫和当前宏观数据，AI投资有真实盈利和需求支撑。对国内投资者来说，这意味着美股科技股回调更像挤水分而非崩盘，资金不会大规模撤离美元资产，A股相关板块的联动风险也可控。</p></blockquote>
-<h3>2. 中国收紧对外投资，出海要算细账</h3>
+<blockquote><p>专家认为，市场担心的循环融资、利率上升和科技公司丑闻确实存在，但把AI说成不可持续的泡沫是夸大其词。他拿历史上真正的泡沫和当前宏观数据对比，说明AI投资有真实盈利和需求支撑。对国内投资者来说，这意味着美股科技股回调更像挤水分而非崩盘，资金不会因恐慌大规模撤离，A股相关算力、芯片板块的情绪冲击也偏短期。</p></blockquote>
+<h3>2. 中国收紧对外投资，出海企业要算新账</h3>
 <p><code>CNBC Economy</code> · 2026-12-01 · <a href="https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html">看原文 ↗</a></p>
-<blockquote><p>中国开始执行更严格的对外投资规则，对资金、技术和人才外流加强审查。专家提示，企业出海变得更谨慎，资本流出通道收窄。对国内投资者而言，这意味着人民币汇率压力减小，但企业海外扩张节奏放缓，相关出海概念股短期承压；同时监管趋严可能让部分资金留在境内，利好国内资产配置。</p></blockquote>]]></description>
+<blockquote><p>中国开始执行更严的对外投资规则，对资金、技术和人才出境加强审查。专家提示，这不是禁止出海，而是让企业更谨慎地评估合规成本和资金回流路径。对做外贸、海外设厂或配置海外资产的企业主来说，未来跨境资金调度会更慢、更透明，美元资产配置要提前留出审批时间，别把出海当成绕开监管的捷径。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月2日</title>

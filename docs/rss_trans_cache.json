@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/amasad/status/2125414100692041797": {
-    "zh_title": "3B 本地版 Muse 来了 🤯",
-    "zh_body": "3B 本地版 Muse 来了 🤯 https://t.co/psL7dzZOiu"
-  },
-  "x:https://x.com/mattturck/status/2125395139581657558": {
-    "zh_title": "他确实改变了时代",
-    "zh_body": "他确实改变了时代 https://t.co/Ptoa5sdBZF"
-  },
-  "x:https://x.com/thenanyu/status/2125388928647880795": {
-    "zh_title": "DOT 霸权",
-    "zh_body": "DOT 霸权 https://t.co/tpmPV5Gmfr"
-  },
   "x:https://x.com/danshipper/status/2125380245461045492": {
     "zh_title": "拿到新模型内测权限后，我的第一个提示词",
     "zh_body": "拿到新模型的内测权限后，我发的第一个提示词 https://t.co/StoFkQ5Loh"
@@ -798,5 +786,17 @@
   "macro:https://www.project-syndicate.org/commentary/economic-drivers-of-spain-right-turn-by-xavier-vives-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "西班牙右转的经济根源",
     "zh_body": "西班牙首相佩德罗·桑切斯之所以提前举行大选，是因为他以为选民会拒绝刚刚阻挠他降低住房成本企图的右翼政治力量。但到那时，桑切斯已经执政八年，而住房危机——和西班牙的其他经济问题一样——只是进一步恶化了。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
+    "zh_title": "Datasette Charts：Datasette 降临节日历第 2 天",
+    "zh_body": "Datasette Charts 是 Datasette 的一个全新插件，它能根据你的数据形态自动推荐图表。\n\n我录制了一个新的视频演示，在视频中，我获取了 iNaturalist 上关于褐鹈鹕的观测记录，并用地图、折线图、柱状图、日历热力图和箱线图对它们进行了探索。\n\n标签：可视化、datasette、datasette-charts"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/2/datasette/": {
+    "zh_title": "Datasette 1.0a47 发布：列排序、关系行展示与标签模板新特性",
+    "zh_body": "今天发布的 Datasette alpha 版本带来了几个不错的新功能：\n\n在表格页面中，传入的多对一行现在会以与 Datasette 1.046 中多对多行相同的方式展示。\n\n现在你可以重新排列表格中列的显示顺序，并且可以将关系列与常规表格内容混合排列。以前，关系列总是出现在最后。\n\n在桌面端，表格列可以直接相互拖动调整顺序，而不必使用单独的排序模态框。\n\n新的列排序会反映在 URL 中，同时也会保存到 localStorage，这样当你回到某个表格时，它会记住你的偏好。\n\n关联行使用标签来显示。Datasette 默认使用名称或列表格，但本次发布引入了配置模板的能力，例如 {first_name} {last_name}，从而可以从多个列中引入标签数据。\n\n现在也可以通过 UI 设置标签模板，让 Datasette 用户自定义不同表格作为关联行时的呈现方式。\n\n下面是一个短视频，展示了新的列排序界面如何工作：\n\n（视频嵌入）\n\n标签：datasette"
+  },
+  "overseas:https://openai.com/business/customer-stories/leave-a-nest": {
+    "zh_title": "Leave a Nest CIO用Dot在研讨会前发现过时幻灯片",
+    "zh_body": "研讨会前一天，George Yoshida的Dot发现了一张过时的幻灯片。这位Leave a Nest的首席信息官分享了Dot如何还帮助他在Slack中处理IT请求。"
   }
 }

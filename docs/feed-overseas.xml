@@ -6,6 +6,26 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette 建表与数据录入（Datasette 降临节第三天）</title>
+    <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
+    <guid isPermaLink="false">overseas-be1b86c481c302c6</guid>
+    <pubDate>Fri, 04 Dec 2026 07:59:21 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>今天的视频涵盖在 Datasette 中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了为表设置“标签列”的新功能（在 Datasette 1.0a47 中新增），这样当该表被包含在关系中时，Datasette 就知道该用哪些列来概括它。</p>
+<p>在这个视频中，我用了这个 uvx 命令来启动 Datasette，无需事先安装：</p>
+<p>uvx --pre datasette sightings.db --create --root</p>
+<p>--pre 让我获取最新的 Datasette alpha 版本，--create 会让它在 sightings.db 数据库不存在时创建它，而 --root 选项会在终端中给我一个 URL，我可以用它作为 root 登录，确保我有创建和修改表以及插入数据所需的权限。</p>
+<p>标签：youtube, datasette</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Creating tables and data entry in Datasette (Datasette Advent Day 3)
+Today&#x27;s video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the &quot;label column&quot; for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>
+<p>In this video I used this uvx command to launch Datasette without needing to first install it:</p>
+<p>uvx --pre datasette sightings.db --create --root</p>
+<p>The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.</p>
+<p>Tags: youtube, datasette</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] datasette-graphql 3.1a0 发布：GraphQL 查询支持认证，升级 GraphiQL</title>
     <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
     <guid isPermaLink="false">overseas-6244588b32d4dc9c</guid>
@@ -182,22 +202,6 @@ If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo
 • How OpenADMET uses blinded data to evaluate drug discovery models    
 Octant: https://www.octant.bio/    
 OpenADMET: https://www.openadmet.org/blindchallenges/</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette Charts：Datasette 降临节日历第 2 天</title>
-    <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
-    <guid isPermaLink="false">overseas-70f15eaf69d2d8ff</guid>
-    <pubDate>Thu, 03 Dec 2026 07:59:03 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/2/datasette-charts/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Charts 是 Datasette 的一个全新插件，它能根据你的数据形态自动推荐图表。</p>
-<p>我录制了一个新的视频演示，在视频中，我获取了 iNaturalist 上关于褐鹈鹕的观测记录，并用地图、折线图、柱状图、日历热力图和箱线图对它们进行了探索。</p>
-<p>标签：可视化、datasette、datasette-charts</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Charts: Datasette Advent Day 2
-Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p>
-<p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p>
-<p>Tags: visualization, youtube, datasette, datasette-charts</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>

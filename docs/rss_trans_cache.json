@@ -1,8 +1,4 @@
 {
-  "x:https://x.com/trq212/status/2125750153609163075": {
-    "zh_title": "跟我一模一样，真的",
-    "zh_body": "跟我一模一样，真的 https://t.co/8lTxaWoUvw"
-  },
   "x:https://x.com/joshwoodward/status/2125740026915152382": {
     "zh_title": "Gemini App 势头正猛，用户都在拿它干这些活",
     "zh_body": "📈 @GeminiApp 现在势头正猛！大家正用它来完成各种各样的任务。来分享几个你最喜欢的用法吧！"
@@ -798,5 +794,9 @@
   "macro:https://www.project-syndicate.org/commentary/sovereign-ai-an-illusion-no-one-can-control-whole-supply-chain-by-siyi-liu-and-aleksei-turobov-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "AI主权是幻觉：一张全景图揭示各国为何难以自主",
     "zh_body": "各国政府虽然清楚AI供应链上的一些关键卡点，却忽视了另外几十个潜在脆弱环节和相互依赖关系。一张覆盖整个AI经济的新图谱表明，追求对这项技术的国家自主权，不过是一厢情愿。\n\n从表面看，AI主权似乎触手可及：各国纷纷出台战略，要建自己的大模型、自己的芯片、自己的数据中心。但AI经济远比政策文件描绘的复杂。算力、数据、人才、能源、关键矿产、开源社区、云服务、标准制定——每一个环节都交织着跨国依赖，没有哪个国家能在所有节点上自给自足。\n\n这张新图谱把AI经济拆解成数十个相互咬合的环节，标出了真正的瓶颈所在。有些卡点广为人知，比如先进制程芯片和光刻设备；但更多环节藏在暗处：训练数据标注的全球外包网络、冷却数据中心所需的水资源、稀土永磁材料、支撑模型部署的云基础设施，以及决定技术走向的开源生态。任何一处受阻，整条链条都会震颤。\n\n对政策制定者而言，这意味着“主权”二字需要重新定义。与其幻想全面自主，不如认清哪些依赖可以接受、哪些必须分散风险、哪些需要通过盟友合作来加固。真正的战略不是关起门来造一切，而是看清这张网，找到自己在网中的位置，并确保关键节点不被单一力量掐住。\n\n对企业和普通人来说，这张图谱同样有现实意义：它解释了为什么AI工具的价格、可用性和能力会突然变化，也提醒我们，技术自主的口号背后，是一张谁也逃不开的全球协作网。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
+    "zh_title": "Datasette 建表与数据录入（Datasette 降临节第三天）",
+    "zh_body": "今天的视频涵盖在 Datasette 中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了为表设置“标签列”的新功能（在 Datasette 1.0a47 中新增），这样当该表被包含在关系中时，Datasette 就知道该用哪些列来概括它。\n\n在这个视频中，我用了这个 uvx 命令来启动 Datasette，无需事先安装：\n\nuvx --pre datasette sightings.db --create --root\n\n--pre 让我获取最新的 Datasette alpha 版本，--create 会让它在 sightings.db 数据库不存在时创建它，而 --root 选项会在终端中给我一个 URL，我可以用它作为 root 登录，确保我有创建和修改表以及插入数据所需的权限。\n\n标签：youtube, datasette"
   }
 }

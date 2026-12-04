@@ -1,60 +1,4 @@
 {
-  "macro:https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html": {
-    "zh_title": "连玩具都涨价了：美国人如何缩减假日计划",
-    "zh_body": "2026年，美国消费者在食品、出行和礼物上的开销都在上涨。通胀叠加伊朗战事引发的能源冲击，正给假日预算带来压力。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/fossil-fuel-phase-out-doesnt-require-success-at-cop-by-gernot-wagner-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "化石燃料终局无需COP共识",
-    "zh_body": "尽管今年的联合国气候谈判未能取得成果，但毫无疑问，逐步淘汰化石燃料是正确的目标。唯一的问题是，一个“意愿联盟”能否运用政策手段，推动市场以比传统COP进程更快、更公平、更平稳的方式完成转型。"
-  },
-  "macro:https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html": {
-    "zh_title": "美联储青睐的通胀指标10月加速至3.8%，加大央行2027年政策压力",
-    "zh_body": "据道琼斯共识预期，10月个人消费支出价格指数预计将显示年通胀率为3.8%。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/nvidia-scandal-who-controls-americas-ai-chokepoint-by-carla-norrlof-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "谁掌控了美国AI的命门？",
-    "zh_body": "黄仁勋被赶下台又突然回归英伟达CEO之位，这出戏暴露了美国技术霸权核心的一个悖论。英伟达的AI芯片让美国有了拿捏中国的筹码，但英伟达所成就的这种地缘政治力量，反过来又让它有了拿捏美国的筹码。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/how-to-update-wto-aid-for-trade-to-support-continued-development-cooperation-by-arancha-gonzalez-laya-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "发展合作依然有生命力",
-    "zh_body": "过去20年里，世界贸易组织的“促贸援助”倡议帮助发展中经济体建设贸易所需的能力和基础设施，使这些国家在全球出口中所占的份额显著提升。但贸易格局正在快速变化，“促贸援助”也必须与时俱进。"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/26/sqlite3-rsync/": {
-    "zh_title": "sqlite3_rsync：SQLite 数据库远程复制工具",
-    "zh_body": "sqlite3_rsync 这个 SQLite 附加工具已经出现一段时间了——它是在 2024 年 10 月作为“实验性”功能随 SQLite 3.47.0 加入的，并在 2025 年 5 月的 SQLite 3.50.0 中得到增强。直到今天我才理解它最吸引人的一个特性。\n\n通常，如果你想获取 SQLite 数据库的快照副本，你需要使用备份 API 或 VACUUM INTO。这两种方式都需要足够的磁盘空间来创建数据库的完整副本，所以如果你在小实例上，并且已经使用了超过一半的可用磁盘，那就完全没辙了。\n\nsqlite3_rsync 可以通过 SSH 连接将数据库快照复制到另一台机器，而无需先在本地创建完整副本！\n\n它也适合同步数据库的现有副本，而无需通过网络重新传输整个数据库。它的工作方式与常规 rsync 类似：\n\n该协议的核心思想是，副本端将页面或页面组的加密哈希发送到源端。源端返回不同的页面内容，或者如果多页哈希不匹配，则请求更细粒度的哈希。如果源端和副本端开始时差异巨大，由于交换哈希的开销，总网络带宽可能超过整个数据库的大小，但超出的带宽不大——最多几个百分点。\n\n更新：哈哈！原来我在 2024 年 10 月该工具首次发布时就写过 sqlite_rsync 的这个应用。\n\n标签：备份，sqlite"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/25/datasette-charts/": {
-    "zh_title": "datasette-charts 0.3a0 发布：新增图表标注功能",
-    "zh_body": "datasette-charts 0.3a0 版本发布\n\n我给 datasette-charts 加上了图表标注功能！\n\n现在你可以先渲染出一张图表，然后用线条、阴影区域、文字标签，或者这三者的组合来给它做标注。\n\n带标注的图表长这样：\n\n这张图在 Datasette Lite 里也能看到，你可以在图表构建器界面里调整标注：\n\n如果你还安装了 Datasette Agent，这个智能体就能帮你生成带标注的图表。下面是我在 agent.datasette.io 演示站点上，用这个提示词得到的结果：\n\n展示一张图表，对比 Simon 打上 LLM 标签的内容和打上 Datasette 标签的内容，并加上标注\n\n\n\n标签：datasette、可视化、datasette-charts"
-  },
-  "x:https://x.com/levie/status/2125837181398950233": {
-    "zh_title": "编程是窥见未来知识工作形态的一扇窗",
-    "zh_body": "编程这件事，能让你提前看到大量知识工作未来会变成什么样。\n\n对大多数工作来说，第一步是：我们过去大部分时间都在手动做调研、打字、创造价值（哪怕用的是数字工具），而很快，这些工作会变成我们去协调智能体来做。\n\n再往后，当“协调”这一步本身也变得多余，或者拖慢了智能体能做的事，我们就会直接给智能体设定目标，让它们自己去优化，去替我们解决越来越大的问题。\n\n乍一看，这好像只是编程领域才会发生的事，但实际上，由于能带来的生产力提升实在太大，很大一部分知识工作最终可能都会收敛到这种形态上。智能体会使用电脑、调用我们现有的工具或者自己写新工具，还会现场写代码，去解决更大范围的知识工作。\n\n所以，哪怕今天某个任务看起来不直接是“编程”，它最终也可能变成跟编程沾边的事。制造业、建筑业、生命科学、材料科学、网络安全，等等等等。\n\n当然，路上有个大障碍：很多这类工作目前还无法验证，所以人在其中的参与会比编程时更多。但随着模型能力越来越强，人能交出去的部分只会越来越大。\n\n总之，多留意编程，你就能感受到工作未来要往哪儿走。"
-  },
-  "x:https://x.com/adityaag/status/2125817213890478282": {
-    "zh_title": "推文链接",
-    "zh_body": "https://t.co/4WLHL6jgR4"
-  },
-  "x:https://x.com/petergyang/status/2125800904628781428": {
-    "zh_title": "新版《银翼杀手》到底行不行？",
-    "zh_body": "新版《银翼杀手》到底好不好看？"
-  },
-  "x:https://x.com/thsottiaux/status/2125784147889393806": {
-    "zh_title": "GPT-6.2 上线计费出错，官方致歉并补偿",
-    "zh_body": "GPT-6.2 上线时我们犯了个计费错误，导致大多数用户在使用 GPT-6.2 Astra 和 Sol 时被错误地少算了用量。\n\n这个问题现在已经修复，所以同样的工作量会占用你套餐里更多的用量额度。跟上周相比，你在 GPT-6.2 Astra 上会快 40% 触达上限，在 Sol 上会快 25%。不过跟 6 Astra 和 6.1 Sol 比，这两个模型还是更耐用一些。其他模型没受影响，过去用量的差额我们也不会向你补收费用。\n\n作为对这次失误的一点歉意，我们会给 Go、Plus、Pro 和 Business 的所有用户额外加一次可存的额度重置。"
-  },
-  "x:https://x.com/karpathy/status/2125779541952246039": {
-    "zh_title": "我让Claude用真实数据打造《文明》风格美国地图，45K行代码后成功了",
-    "zh_body": "我让Claude用美国真实数据填充了一张《文明》风格的游戏地图。Opus 5.5下载并解析了大量公开数据，7小时45分钟后，写了4.5万行代码……它跑起来了 :)\n\n- 31个真实数据源，包括人口普查局、经济分析局、劳工统计局、能源信息署、国家海洋和大气管理局、地质调查局、国防部、国家公园管理局、联邦航空管理局、联邦应急管理署、疾病控制与预防中心……\n- 真实的海拔、土地覆盖、GDP、就业、发电厂、矿山、港口、机场、军事基地、公园、大学、货运流量、灾害；全部整合到一张25公里的六边形网格上。\n- 数据被转换成《文明》的语言，比如金币产出就是GDP。城市的区域对应其真实产业特色：圣何塞有“校园”区，底特律是“汽车城”。市民就是真实劳动力：圣何塞每4个工人中就有1个是工程师、程序员或科学家，而全国是每14个中有1个。奇观根据公开规则选择，比如国家公园按游客数量，大学按研发支出，等等等等。\n- 19种视角（收入、学历、信仰、灾害……），524个都市区的城市视图，还有9位顾问加一位探索者。探索者能把3100多个县的任意一列数据变成表格和散点图，并与地图联动。\n- Claude决定跳过几个州和领地，抱歉\n- 使用Claude Code桌面应用构建，Opus 5.5中等模式并开启ultracode。\n\n部署在这里：https://t.co/QMhmafXMj5 ，点“？”也有源码链接。我不太确定自己到底想做什么，但浏览和玩起来真的很有趣。也许可以扩展或做成游戏。不过我每周的Claude额度只剩一半了，所以得靠别人接手了 :D。Claude还做了一个预告片："
-  },
-  "x:https://x.com/petergyang/status/2125769667096838548": {
-    "zh_title": "动手做个温馨小桌面应用，帮我变身（没那么糟的）大厨",
-    "zh_body": "行吧，我正动手做一个温馨的小桌面应用，帮自己变成一个（没那么糟糕的）厨师。\n\nhttps://t.co/te07ee2eq4 https://t.co/ERxcMFJZcp"
-  },
-  "x:https://x.com/petergyang/status/2125750286539272695": {
-    "zh_title": "AI产品最大挑战：人类跟不上AI的节奏",
-    "zh_body": "AI产品面临的最大挑战之一，似乎就是让人类跟上AI正在做的事情。\n\n电影《她》的结尾，AI们觉得人类太慢了，于是集体离开了我们——这个结局离现实似乎并不太远。"
-  },
   "x:https://x.com/trq212/status/2125750153609163075": {
     "zh_title": "跟我一模一样，真的",
     "zh_body": "跟我一模一样，真的 https://t.co/8lTxaWoUvw"
@@ -798,5 +742,61 @@
   "macro:https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html": {
     "zh_title": "2032年全球经济将净增8900万岗位，但技能缺口隐忧浮现",
     "zh_body": "到2032年，人工智能将重塑数以百万计的岗位，而约64%的劳动者可能需要接受培训，才能跟上不断变化的岗位要求。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/3/datasette-graphql/": {
+    "zh_title": "datasette-graphql 3.1a0 发布：GraphQL 查询支持认证，升级 GraphiQL",
+    "zh_body": "datasette-graphql 3.1a0 版本发布。\n\n这个版本为 Datasette 的 GraphQL API 端点插件带来了以下值得注意的新特性：\n\nGraphQL 查询现在会以已登录用户的身份运行，因此可以在需要认证的实例和数据表上正常工作——无论用户是通过 cookie 还是 API token 登录的。#97\n\n将内置的 GraphiQL 从 1.5.1 升级到了 4.1.2。#106\n\n当 Datasette 使用 base_url 运行时（包括在 Datasette Lite 中），GraphiQL 现在会将查询发送到正确的端点。#106\n\n现在要求 Datasette 1.0a47 或更高版本。\n\n让 GraphiQL 在 Datasette Lite 中正常工作很值得，因为这意味着我现在可以链接到不同查询的实时演示，而无需运行专用服务器。README 中现在有很多地方都提供了这些链接，例如这个。\n\n我不得不升级到 GraphiQL 4.1.2，但不能更高，因为 GraphiQL 5 和 6 版本将 CodeMirror 换成了 Monaco，而 Monaco 在移动端运行仍然没有好的解决方案。\n\n\n\n标签：datasette, graphql"
+  },
+  "overseas:https://openai.com/business/customer-stories/intuit": {
+    "zh_title": "Intuit联手OpenAI打造NightFalcon，守护复杂工作流安全",
+    "zh_body": "NightFalcon把Intuit对业务场景的理解和OpenAI的网络安全能力结合起来，能自动完成调查分析，并给出修复建议。"
+  },
+  "overseas:https://openai.com/index/how-we-measure-alignment": {
+    "zh_title": "OpenAI如何衡量AI对齐：三种方法及其局限",
+    "zh_body": "我们通过静态评估、训练与部署期间的监控，以及对抗性审计来衡量对齐。我们会解释每种方法能揭示什么，以及它们在哪些方面存在不足。"
+  },
+  "overseas:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": {
+    "zh_title": "AWS CEO Matt Garman 访谈：AWS 的过去与未来",
+    "zh_body": "早上好，\n\n本周的 Stratechery 访谈嘉宾是 AWS CEO Matt Garman。周二，Garman 在拉斯维加斯举行的 AWS 年度大会 re:Invent 2026 上发表了主题演讲；我昨天已经写过关于他演讲的文章。不过，上周感恩节前，我既参加了关于 AWS 大部分重要发布的简报会，也录制了这次访谈。唯一我不知道的是 AWS 意外发布的新开放权重模型 Ergo，所以唯一相关的几个问题立刻就过时了。\n\n我之前在去年四月采访过 Garman，当时是和 OpenAI CEO Sam Altman 一起，因为 OpenAI 在 AWS 上线；但那意味着我没机会和 Garman 聊他的背景以及 AI 之外的 AWS 更广泛的话题。这正是我这次访谈兴奋地想要深入探讨的。\n\n为此，我们聊了 Garman 的背景，包括他是 AWS 的第一位产品经理，AWS 如何发展到超出他想象的程度，以及这项服务如何与客户建立信任。我们谈了 Nitro 和 AWS 的芯片计划，包括 Graviton 和 Trainium，以及为什么 Garman 对 AWS 在供应链和外部客户中的地位充满信心。然后，我们谈了两个 re:Invent 的重要发布，包括 DuckDB 和 Project Greenlight，以及为什么 Garman 实际上认为得益于 AI，他们终于有了一个有吸引力的生产力产品。\n\n提醒一下，所有 Stratechery 内容，包括访谈，都可以作为播客收听；点击这封邮件顶部的链接，将 Stratechery 添加到你的播客播放器。\n\n进入访谈：\n\nAWS CEO Matt Garman 访谈：AWS 的过去与未来\n\n本次访谈经过轻微编辑以保证清晰。\n\n话题：\nAWS 的起源 | AWS 与长期 | Nitro 和 Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | 模型与办公应用\n\nAWS 的起源\n\nMatt Garman，欢迎回到 Stratechery。\n\nMG：谢谢。感谢你邀请我。\n\n我们上次聊天是去年春天，和 Sam Altman 一起做的联合访谈，聊 Bedrock Managed Agents，以及 OpenAI 首次在 Bedrock 上可用。因为是联合访谈，我不得不跳过这些访谈中我最喜欢的部分，也就是背景。所以现在我有机会了，我们有一些共同的背景——我们今年在 Kellogg 校友聚会上亲自见过面。\n\nMG：是的，很高兴见到你。\n\n确实！你在哪里长大，怎么进入科技行业的？\n\nMG：在亚利桑那州斯科茨代尔长大，一直住到上大学。我上了斯坦福大学，在那里学工程。\n\n是工业工程，对吧？\n\nMG：是的。就像我朋友喜欢说的，是“想象工程”"
+  },
+  "overseas:https://openai.com/business/customer-stories/pillsbury": {
+    "zh_title": "Pillsbury律所重塑集体法律知识的获取方式",
+    "zh_body": "首席AI官Oz Benamram解释了AI如何帮助律师调用律所过往的工作成果，同时让法律判断权始终掌握在律师手中。"
+  },
+  "x:https://x.com/claudeai/status/2128280617129275698": {
+    "zh_title": "Claude 新模型将随 AWS 区域同步上线",
+    "zh_body": "Claude 的新模型发布后，将同步在 AWS 各区域上线，具体可用范围因地区而异。\n\n了解更多：https://t.co/HA1UdeTXOa"
+  },
+  "x:https://x.com/claudeai/status/2128280613883162826": {
+    "zh_title": "Claude 现可通过 AWS AI Factories 本地部署",
+    "zh_body": "Claude 现在可以通过 AWS AI Factories，在获批地区进行本地部署了。\n\n企业可以在自己的数据中心里运行 Claude，这样一来，提示词和输出结果都留在自家数据中心内。基础设施由 AWS 负责搭建和运维。"
+  },
+  "x:https://x.com/amasad/status/2128279527873028432": {
+    "zh_title": "最好的AI安全提案：顺势利用行业竞争，而非对抗",
+    "zh_body": "最好的AI安全提案，是那些能借力行业竞争态势、而不是跟它对着干的方案。把RSI（递归自我改进）和公开部署挂钩，就是一个很巧妙的例子。https://t.co/eN3gk6Ie5o"
+  },
+  "macro:https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html": {
+    "zh_title": "特朗普称美联储会议前接到沃什来电",
+    "zh_body": "特朗普表示，他在美联储会议前接到了沃什打来的电话。特朗普称，两人讨论了经济和劳动力市场的情况。"
+  },
+  "macro:https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html": {
+    "zh_title": "11月非农就业报告周五出炉，市场预期新增8.6万岗位",
+    "zh_body": "备受关注的11月就业报告将于周五发布。经济学家普遍预计，继10月非农就业人数大幅增加16.5万之后，11月非农就业人数将增加约8.6万。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/why-workers-are-getting-a-smaller-slice-of-the-economic-pie-by-kenneth-rogoff-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "民粹主义者打错了经济仗",
+    "zh_body": "劳动报酬在经济蛋糕中所占的份额不断缩水，正在全球范围内助长民众的不满情绪，然而左右两翼的民粹主义者却一再误判问题的症结。政府不应只是把矛头对准富人，而应当对资本所得征税，并设法提升劳动者的赚钱能力。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/trump-role-in-jensen-huang-reinstatement-show-dangers-of-politicizing-business-by-anne-o-krueger-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "特朗普对美国企业的敌意收购",
+    "zh_body": "唐纳德·特朗普总统试图让英伟达CEO黄仁勋复职的举动，让人不禁要问：美国公司的经理人和董事到底该为谁的利益服务？一旦CEO们开始向政客寻求职位保障，股东的利益就退居其次了。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/employers-should-hire-young-workers-to-innovate-with-ai-by-simon-johnson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "雇主对AI的思考方式错了",
+    "zh_body": "新入职的员工不知道——其实也不太在乎——以前这活儿是怎么干的。对于那些想充分挖掘AI潜力的公司来说，这种看似不利的地方，实际上反而是件好事。这意味着，最有价值的员工，可能恰恰是经验最少的那批人。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/sovereign-ai-an-illusion-no-one-can-control-whole-supply-chain-by-siyi-liu-and-aleksei-turobov-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI主权是幻觉：一张全景图揭示各国为何难以自主",
+    "zh_body": "各国政府虽然清楚AI供应链上的一些关键卡点，却忽视了另外几十个潜在脆弱环节和相互依赖关系。一张覆盖整个AI经济的新图谱表明，追求对这项技术的国家自主权，不过是一厢情愿。\n\n从表面看，AI主权似乎触手可及：各国纷纷出台战略，要建自己的大模型、自己的芯片、自己的数据中心。但AI经济远比政策文件描绘的复杂。算力、数据、人才、能源、关键矿产、开源社区、云服务、标准制定——每一个环节都交织着跨国依赖，没有哪个国家能在所有节点上自给自足。\n\n这张新图谱把AI经济拆解成数十个相互咬合的环节，标出了真正的瓶颈所在。有些卡点广为人知，比如先进制程芯片和光刻设备；但更多环节藏在暗处：训练数据标注的全球外包网络、冷却数据中心所需的水资源、稀土永磁材料、支撑模型部署的云基础设施，以及决定技术走向的开源生态。任何一处受阻，整条链条都会震颤。\n\n对政策制定者而言，这意味着“主权”二字需要重新定义。与其幻想全面自主，不如认清哪些依赖可以接受、哪些必须分散风险、哪些需要通过盟友合作来加固。真正的战略不是关起门来造一切，而是看清这张网，找到自己在网中的位置，并确保关键节点不被单一力量掐住。\n\n对企业和普通人来说，这张图谱同样有现实意义：它解释了为什么AI工具的价格、可用性和能力会突然变化，也提醒我们，技术自主的口号背后，是一张谁也逃不开的全球协作网。"
   }
 }

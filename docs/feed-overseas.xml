@@ -6,6 +6,114 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] datasette-graphql 3.1a0 发布：GraphQL 查询支持认证，升级 GraphiQL</title>
+    <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+    <guid isPermaLink="false">overseas-6244588b32d4dc9c</guid>
+    <pubDate>Fri, 04 Dec 2026 03:04:57 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>datasette-graphql 3.1a0 版本发布。</p>
+<p>这个版本为 Datasette 的 GraphQL API 端点插件带来了以下值得注意的新特性：</p>
+<p>GraphQL 查询现在会以已登录用户的身份运行，因此可以在需要认证的实例和数据表上正常工作——无论用户是通过 cookie 还是 API token 登录的。#97</p>
+<p>将内置的 GraphiQL 从 1.5.1 升级到了 4.1.2。#106</p>
+<p>当 Datasette 使用 base_url 运行时（包括在 Datasette Lite 中），GraphiQL 现在会将查询发送到正确的端点。#106</p>
+<p>现在要求 Datasette 1.0a47 或更高版本。</p>
+<p>让 GraphiQL 在 Datasette Lite 中正常工作很值得，因为这意味着我现在可以链接到不同查询的实时演示，而无需运行专用服务器。README 中现在有很多地方都提供了这些链接，例如这个。</p>
+<p>我不得不升级到 GraphiQL 4.1.2，但不能更高，因为 GraphiQL 5 和 6 版本将 CodeMirror 换成了 Monaco，而 Monaco 在移动端运行仍然没有好的解决方案。</p>
+<p>标签：datasette, graphql</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-graphql 3.1a0
+        
+The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>
+<p>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97</p>
+<p>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106</p>
+<p>GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106</p>
+<p>Now requires Datasette 1.0a47 or later.</p>
+<p>Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one.</p>
+<p>I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn&#x27;t have a good story for running on a mobile phone.
+    
+    
+        
+Tags: datasette, graphql</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Intuit联手OpenAI打造NightFalcon，守护复杂工作流安全</title>
+    <link>https://openai.com/business/customer-stories/intuit</link>
+    <guid isPermaLink="false">overseas-4cb875fa8c036c79</guid>
+    <pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/intuit">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>NightFalcon把Intuit对业务场景的理解和OpenAI的网络安全能力结合起来，能自动完成调查分析，并给出修复建议。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI如何衡量AI对齐：三种方法及其局限</title>
+    <link>https://openai.com/index/how-we-measure-alignment</link>
+    <guid isPermaLink="false">overseas-945434b71ed25cba</guid>
+    <pubDate>Thu, 03 Dec 2026 20:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/how-we-measure-alignment">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我们通过静态评估、训练与部署期间的监控，以及对抗性审计来衡量对齐。我们会解释每种方法能揭示什么，以及它们在哪些方面存在不足。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] AWS CEO Matt Garman 访谈：AWS 的过去与未来</title>
+    <link>https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/</link>
+    <guid isPermaLink="false">overseas-1f7919489a4b91c5</guid>
+    <pubDate>Thu, 03 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>早上好，</p>
+<p>本周的 Stratechery 访谈嘉宾是 AWS CEO Matt Garman。周二，Garman 在拉斯维加斯举行的 AWS 年度大会 re:Invent 2026 上发表了主题演讲；我昨天已经写过关于他演讲的文章。不过，上周感恩节前，我既参加了关于 AWS 大部分重要发布的简报会，也录制了这次访谈。唯一我不知道的是 AWS 意外发布的新开放权重模型 Ergo，所以唯一相关的几个问题立刻就过时了。</p>
+<p>我之前在去年四月采访过 Garman，当时是和 OpenAI CEO Sam Altman 一起，因为 OpenAI 在 AWS 上线；但那意味着我没机会和 Garman 聊他的背景以及 AI 之外的 AWS 更广泛的话题。这正是我这次访谈兴奋地想要深入探讨的。</p>
+<p>为此，我们聊了 Garman 的背景，包括他是 AWS 的第一位产品经理，AWS 如何发展到超出他想象的程度，以及这项服务如何与客户建立信任。我们谈了 Nitro 和 AWS 的芯片计划，包括 Graviton 和 Trainium，以及为什么 Garman 对 AWS 在供应链和外部客户中的地位充满信心。然后，我们谈了两个 re:Invent 的重要发布，包括 DuckDB 和 Project Greenlight，以及为什么 Garman 实际上认为得益于 AI，他们终于有了一个有吸引力的生产力产品。</p>
+<p>提醒一下，所有 Stratechery 内容，包括访谈，都可以作为播客收听；点击这封邮件顶部的链接，将 Stratechery 添加到你的播客播放器。</p>
+<p>进入访谈：</p>
+<p>AWS CEO Matt Garman 访谈：AWS 的过去与未来</p>
+<p>本次访谈经过轻微编辑以保证清晰。</p>
+<p>话题：
+AWS 的起源 | AWS 与长期 | Nitro 和 Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | 模型与办公应用</p>
+<p>AWS 的起源</p>
+<p>Matt Garman，欢迎回到 Stratechery。</p>
+<p>MG：谢谢。感谢你邀请我。</p>
+<p>我们上次聊天是去年春天，和 Sam Altman 一起做的联合访谈，聊 Bedrock Managed Agents，以及 OpenAI 首次在 Bedrock 上可用。因为是联合访谈，我不得不跳过这些访谈中我最喜欢的部分，也就是背景。所以现在我有机会了，我们有一些共同的背景——我们今年在 Kellogg 校友聚会上亲自见过面。</p>
+<p>MG：是的，很高兴见到你。</p>
+<p>确实！你在哪里长大，怎么进入科技行业的？</p>
+<p>MG：在亚利桑那州斯科茨代尔长大，一直住到上大学。我上了斯坦福大学，在那里学工程。</p>
+<p>是工业工程，对吧？</p>
+<p>MG：是的。就像我朋友喜欢说的，是“想象工程”</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Good morning,</p>
+<p>This week&amp;#8217;s Stratechery Interview is with AWS CEO Matt Garman. On Tuesday, Garman gave the keynote at AWS re:Invent 2026, AWS&amp;#8217;s annual conference in Las Vegas; I wrote about Garman&amp;#8217;s keynote yesterday. However, last week, before Thanksgiving, I both had a briefing about most of AWS&amp;#8217;s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS&amp;#8217;s new open weights model, so the only relevant questions were immediately out of date.</p>
+<p>I did interview Garman previously, in April of this year, alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn&amp;#8217;t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That&amp;#8217;s exactly what I was excited to get into in this interview.</p>
+<p>To that end, we talk about Garman&amp;#8217;s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS&amp;#8217;s chip program, including Graviton and Trainium, and why Garman is confident about AWS&amp;#8217;s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.</p>
+<p>As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.</p>
+<p>On to the Interview:</p>
+<p>An Interview With AWS CEO Matt Garman About AWS&amp;#8217;s Past and Future</p>
+<p>This interview is lightly edited for clarity.</p>
+<p>Topics:
+The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | Models and Office Apps</p>
+<p>The Genesis of AWS</p>
+<p>Matt Garman, welcome back to Stratechery.</p>
+<p>MG: Thank you. Appreciate you having me here.</p>
+<p>So we first talked last spring, in a joint interview with Sam Altman about Bedrock Managed Agents, and OpenAI being available on Bedrock for the first time. Given it was a joint interview, I had to skip my favorite part of these interviews, which is background. So now I get my chance, we have some shared background — we actually met in person at the Kellogg reunion this year.</p>
+<p>MG: Yeah, it was great meeting you.</p>
+<p>It was! Where did you grow u</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Pillsbury律所重塑集体法律知识的获取方式</title>
+    <link>https://openai.com/business/customer-stories/pillsbury</link>
+    <guid isPermaLink="false">overseas-3e66faa090f5761e</guid>
+    <pubDate>Thu, 03 Dec 2026 16:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/pillsbury">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>首席AI官Oz Benamram解释了AI如何帮助律师调用律所过往的工作成果，同时让法律判断权始终掌握在律师手中。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] NSA、前沿实验室与超大规模云厂商拉响最高警报：立即转向后量子密码</title>
     <link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link>
     <guid isPermaLink="false">overseas-4b7a3d5c885b7ca6</guid>
@@ -92,58 +200,6 @@ Datasette Charts is a brand new plugin for Datasette, which suggests charts auto
 <p>Tags: visualization, youtube, datasette, datasette-charts</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Datasette 1.0a47 发布：列排序、关系行展示与标签模板新特性</title>
-    <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
-    <guid isPermaLink="false">overseas-e08fbd48b04ee7ac</guid>
-    <pubDate>Thu, 03 Dec 2026 04:09:05 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/2/datasette/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今天发布的 Datasette alpha 版本带来了几个不错的新功能：</p>
-<p>在表格页面中，传入的多对一行现在会以与 Datasette 1.046 中多对多行相同的方式展示。</p>
-<p>现在你可以重新排列表格中列的显示顺序，并且可以将关系列与常规表格内容混合排列。以前，关系列总是出现在最后。</p>
-<p>在桌面端，表格列可以直接相互拖动调整顺序，而不必使用单独的排序模态框。</p>
-<p>新的列排序会反映在 URL 中，同时也会保存到 localStorage，这样当你回到某个表格时，它会记住你的偏好。</p>
-<p>关联行使用标签来显示。Datasette 默认使用名称或列表格，但本次发布引入了配置模板的能力，例如 {first_name} {last_name}，从而可以从多个列中引入标签数据。</p>
-<p>现在也可以通过 UI 设置标签模板，让 Datasette 用户自定义不同表格作为关联行时的呈现方式。</p>
-<p>下面是一个短视频，展示了新的列排序界面如何工作：</p>
-<p>（视频嵌入）</p>
-<p>标签：datasette</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette 1.0a47
-        
-Several neat new features in today&#x27;s Datasette alpha:</p>
-<p>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046.</p>
-<p>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end.</p>
-<p>On desktop, table columns can be dragged relative to each other, rather than having to use a separate ordering modal.</p>
-<p>This new column ordering is reflected in the URL, but is also be saved to localStorage so that when you return to a table it remembers your preferences.</p>
-<p>Related rows are displayed using a label. Datasette defaults to using a name or column table, but this release introduces the ability to configure a template like {first_name} {last_name} which brings in label data from more than one column.</p>
-<p>The label template can also now be set through the UI, allowing Datasette users to customize how different tables are presented as related rows.</p>
-<p>Here&#x27;s a short video showing how the new column sorting interface works:</p>
-<p>Tags: datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 前沿智能的需求：企业如何用上推理模型</title>
-    <link>https://openai.com/index/the-demand-for-frontier-intelligence</link>
-    <guid isPermaLink="false">overseas-b29cd02dde08de01</guid>
-    <pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-demand-for-frontier-intelligence">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 经济研究团队考察了企业对前沿推理模型的使用是如何增长的，以及不同岗位和不同能力水平下，使用情况又有哪些差异。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Leave a Nest CIO用Dot在研讨会前发现过时幻灯片</title>
-    <link>https://openai.com/business/customer-stories/leave-a-nest</link>
-    <guid isPermaLink="false">overseas-cb268dfcb2ffdabc</guid>
-    <pubDate>Thu, 03 Dec 2026 04:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/leave-a-nest">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>研讨会前一天，George Yoshida的Dot发现了一张过时的幻灯片。这位Leave a Nest的首席信息官分享了Dot如何还帮助他在Slack中处理IT请求。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
     <link>https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</link>
     <guid isPermaLink="false">overseas-ba05069178dc3944</guid>
@@ -225,17 +281,6 @@ Transcript
 <p>AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>AWS&#x27; big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 和 dots</title>
-    <link>https://openai.com/index/expanding-our-salesforce-partnership</link>
-    <guid isPermaLink="false">overseas-1e64b36b869d8d72</guid>
-    <pubDate>Wed, 02 Dec 2026 09:05:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/expanding-our-salesforce-partnership">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 和 Salesforce 正在扩大双方的合作，通过更新后的插件，把销售、营销和营收运营方面的工作流接入 ChatGPT 和 dots。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？</title>
@@ -361,44 +406,6 @@ Get my new book, Co-Existence
 Four kinds of multiplayer
 The word for the alternative in the world of AI is &amp;#8220;multiplayer,&amp;#8221; and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.
 There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] 近期关于后训练与开放模型状态的演讲</title>
-    <link>https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post</link>
-    <guid isPermaLink="false">overseas-5308b84da02e90c5</guid>
-    <pubDate>Mon, 30 Nov 2026 22:15:28 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>过去一个月我写作的时间不多，因为我在Interconnects和我的新后训练非营利组织Trillium Labs做了很多演讲和讲座。录像和幻灯片都已上线，相信很多订阅者会感兴趣。总的来说，后训练和开放模型正变得越来越交织，因为智能的所有权以及在专业领域更高效的后训练模型正成为开放模型经济的核心 offerings。</p>
-<p>分享</p>
-<p>1. 推动开放语言模型后训练的前沿</p>
-<p>这个演讲是对我过去几年核心研究工作的反思，标题致敬了Tülu 3论文，该论文创造了RLVR一词。我涵盖了后训练如何迅速变化。在短短18个月内，后训练从一个相当轻量的过程变成了前沿模型进步的核心杠杆。这个演讲的核心是反思这对该领域新的最重要研究问题意味着什么。我列出了一系列目前在文献中严重探索不足的研究问题：</p>
-<p>- 工具链专业化与设计——我们如何为上下文管理设计环境，以支持使用LLM的新范式？
-- 角色训练——我们如何塑造模型的个性，这如何影响安全性、信任和LLM的普及？
-- 开源RL环境——我们如何创建可扩展的开放数据方法？
-- RL中的推理效率——我们如何控制和操纵LLM的推理效率？
-- RL的缩放定律——我们如何为大规模后训练设计有原则的实验方法？
-- 多智能体缩放定律——研究多LLM系统和协作的主要轴是什么？</p>
-<p>演讲最后是我对RSI的一些更多反思。我讨论了学者应如何应对它，我的哪些项目接近可自动化，哪些科学部分是持久的，以及我的工作今年如何变化。</p>
-<p>幻灯片 — YouTube — 最初在康奈尔大学CS系AI研讨会上给出</p>
-<p>2. 开放模型的现状</p>
-<p>这是我早就想做的演讲（并且会持续更新多年）！这是一个关于开放模型现状的完整演示：它们是什么，许可证如何运作和变化（例如收入分成），开放模型的竞争力如何，人们使用它们的迹象，蒸馏的影响，以及我们如何平衡开放的风险和收益！很高兴能在一个地方讨论这个复杂网络的所有问题，并且比书面文字通常能做到的更细致。</p>
-<p>下次我做这个演讲时，将包括近几个月新增芯片管制影响的更新。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I haven&amp;#8217;t had as much time to write in the last month because I&amp;#8217;ve been giving a flurry of talks and lectures on our research here at Interconnects and for my new post-training non-profit, Trillium Labs. The recordings and slides are all available and likely of interest to many of my subscribers. Overall, post-training and open models are becoming more intertwined, as the ownership of intelligence and post-training more efficient models in specialized domains are becoming core offerings of the open model economy.
-Share
-1. Pushing Frontiers in Open Language Model Post-Training
-This talk is a reflection on my core research work over the last few years, where the title is an homage to the T&amp;#252;lu 3 paper which coined RLVR. I cover how post-training has changed so quickly. In just 18 months, post-training went from a fairly lightweight process to the core lever of frontier model progress. The core of this talk is reflecting on what this means for the new most important research questions of the field. I make a list of the research questions that are currently vastly underexplored in the literature:</p>
-<p>Harness specialization and design &amp;#8211; How do we design environments for context management that enable new paradigms of using LLMs?</p>
-<p>Character training &amp;#8211; How do we create the personality of models and how does this impact safety, trust, and diffusion of LLMs?</p>
-<p>Open-source RL environments &amp;#8211; How do we create scalable, open data methods?</p>
-<p>Reasoning efficiency in RL &amp;#8211; How do we control and manipulate the reasoning efficiency of LLMs?</p>
-<p>Scaling laws for RL &amp;#8211; How do we design a principled experimentation methodology for large-scale post-training?</p>
-<p>Multi-agent scaling laws &amp;#8211; What are the main axes of inquiry into multi-LLM systems and collaborations? 
-The talk concludes with some more reflections on RSI from me. I discuss how academics should react to it, which projects of mine would be near automatable, what pieces of science are lasting, and how my job has changed this year. 
-Slides &amp;#8212; YouTube &amp;#8212; originally given at the Cornell University CS Department AI Seminar</p>
-<p>2. The State of Open Models
-This is a talk I&amp;#8217;ve wanted to give for a while (and will continue to update over the years)! It&amp;#8217;s a complete deck on the state of open models: What they are, how licenses work and are changing (e.g. revenue share), how competitive open models are, signs people are using them, distillation&amp;#8217;s impact, and how we</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

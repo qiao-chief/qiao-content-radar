@@ -1,64 +1,4 @@
 {
-  "x:https://x.com/joshwoodward/status/2125740026915152382": {
-    "zh_title": "Gemini App 势头正猛，用户都在拿它干这些活",
-    "zh_body": "📈 @GeminiApp 现在势头正猛！大家正用它来完成各种各样的任务。来分享几个你最喜欢的用法吧！"
-  },
-  "x:https://x.com/danshipper/status/2125725124535927221": {
-    "zh_title": "就爱看这种场面",
-    "zh_body": "就爱看这种场面 https://t.co/oqGDBzc19K"
-  },
-  "x:https://x.com/thenanyu/status/2125718932741120476": {
-    "zh_title": "别再说聊天不是AI的正确界面了",
-    "zh_body": "每次有人抛出“聊天并不是AI的正确交互界面”这种说法，我就知道，接下来准是一堆含糊其辞的搪塞。"
-  },
-  "x:https://x.com/nikunj/status/2125709379303588068": {
-    "zh_title": "旧金山新宠咖啡店，样样A+",
-    "zh_body": "这是我最近在旧金山最爱的一家咖啡店……\n\n> 咖啡\n> 音乐\n> 灯光\n> 座位\n> 咖啡师\n> 插座\n\n全是A+。\n\n谁来给这地方做个“雨滴”式测评？https://t.co/Gi5eRg9ZjY"
-  },
-  "macro:https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html": {
-    "zh_title": "美国加征关税施压贸易伙伴，催促尽快签协议",
-    "zh_body": "美国计划对14个贸易伙伴发起新一轮关税攻势，同时向部分国家抛出橄榄枝：只要与华盛顿达成贸易协议，就能享受较低税率。"
-  },
-  "x:https://x.com/danshipper/status/2125687688066199721": {
-    "zh_title": "想提升工作方式？现在就是最佳时机",
-    "zh_body": "想改善你在工作中的运作方式，没有比现在更好的时机了！！\n\n@bran_don_gell 用他的 dot 工具成为了 @every 更出色的领导者，这让我惊叹不已。https://t.co/3I887vO3o4"
-  },
-  "x:https://x.com/thenanyu/status/2125685928819884378": {
-    "zh_title": "Nanyu 推文分享的两个链接",
-    "zh_body": "https://t.co/42SQgiRdwM https://t.co/sNnB3rjAC6"
-  },
-  "x:https://x.com/rauchg/status/2125685667833520237": {
-    "zh_title": "工作流再提速10倍：延迟大降，无需改代码",
-    "zh_body": "我们又把工作流提速了10倍。不过说实话，工作流本来就已经够快了！\n\n对于harness的持久性（@eve、libfx、pi、opencode……）来说，这可是件大事，因为它把轮次之间的延迟压到了极低。\n\n升级到 𝚠𝚘𝚛𝚔𝚏𝚕𝚘𝚠@𝚕𝚊𝚝𝚎𝚜𝚝 即可，不用改任何代码。https://t.co/GmvGi7Ryh9"
-  },
-  "overseas:https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/": {
-    "zh_title": "Clay如何打造GTM智能体——AI负责人Jeff Barg访谈",
-    "zh_body": "Clay希望无论你使用它自家的智能体，还是把Claude Code指向Clay，都能得到大致相同的结果。目前Clay智能体与外部工具的使用量已经接近五五开。本期节目我们与Clay的AI负责人Jeff Barg聊了聊，构建任何智能体都能使用的GTM基础设施需要哪些条件。\n\nJeff是在Clay收购Avenue时加入的，Avenue是他联合创办的运营告警初创公司。当时Clay大约有50人，Avenue有5人。AI已经是Clay思考产品的重要部分，但公司里没人专门做AI。此后，业务增长了约10倍，团队扩大到约600人。9月，Clay以71亿美元估值完成了1.15亿美元融资。\n\n按Jeff的粗略估算，如果用TypeSafe的Jev这样的分类器，把Clay数据库中全部4000万家公司与你的理想客户画像进行比对，成本大约为1500美元。大约一年来，模型在Clay的线索资格评估中一直表现优异。Jeff认为，将前沿模型用于编排和深度研究更有价值。我们还聊了为什么客户讨厌选模型、Clay计划如何替他们选，以及为什么团队仍然用基于BullMQ自建的系统运行智能体，而没有用Temporal或LangGraph。\n\nJeff讲述了OpenAI在Clay的ChatGPT应用发布前两天取消发布时发生了什么。我们谈到了为什么客户一开始讨厌Workflows、智能体如何逐渐构建了大多数工作流，以及后训练何时能见效。我们还聊了为什么智能体仍然无法调试其他智能体，尽管Clay的智能体可以在一分钟左右统计出它的YC客户数量。\n\nSculptor最初是一个工具循环，现在是一个编码智能体。\n\n当Jeff接任AI负责人时，只有一名工程师在做Clay所有的智能体工作。这名工程师很快离职去创办了自己的公司。Claude Code改变了Jeff想构建的东西。他的第一个发布产品是Sculptor，于2025年9月基于Sonnet 3.5时代的模型推出。它在一个循环中运行一组工具，团队花了大量时间调优系统提示词。它擅长添加列，但在预订十场合格会议方面表现糟糕。\n\n评估并没有发现多少问题。Clay用LLM来判断Sculptor调用了哪些工具。这忽略了人们实际使用它的方式，比如要求它分析一个表格，或者给它一个包含数百万行的企业表格。\n\nJeff总结了三条经验。编码智能体非常擅长Bash和Python。Sculptor的工具太有限，仅靠串联它们做不了太多事。而且智能体看不到CRM数据或营销活动结果。于是Clay在Pi框架上把Sculptor重建为编码智能体。它在云沙箱中运行Clay CLI。一个名为Audiences的新数据层可以跨CRM和Gong匹配记录，这样智能体就能同时看到它们。"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/26/jack-despain-zhou/": {
-    "zh_title": "AI 正在抹去个人风格：从 YouTube 到邮件，处处是 Claude 的影子",
-    "zh_body": "AI 已经带来的诸多影响之一，就是极大的“去个人化”。我打开一个 YouTube 视频，听到的是 Claude 的声音；我坐在会议现场，听到的也是 Claude 的声音；我打开邮箱，发现那些来自看似严肃的机构、有着看似严肃头衔的看似严肃的人发来的推介和文章——他们想发表东西，把自己的名声和我的名声绑在一起——而我看到的，还是 Claude。\n\n—— Jack Despain Zhou，《Spitting in the Face of Glaude》\n\n\n标签：ai-misuse, claude, generative-ai, ai, llms"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/26/hn-50651685/": {
-    "zh_title": "纽约时报警告摄影师：别因AI功能升级Photoshop",
-    "zh_body": "我对《纽约时报》警告摄影师不要因AI功能而升级Photoshop一事的评论——来自Hacker News。\n\n今年早些时候，我请了一位《纽约时报》的摄影师到我家给我拍照（说来奇怪，是为了一个关于Moltbook的报道）。期间我问，如果我衬衫上有个污渍，他们能不能修一下，对方说绝对不行——他们呈现照片的原始样貌，只做裁剪和调色，除此之外不做任何编辑。\n\n他确实花了不少时间，努力为想要的镜头找到最佳的自然光线。\n\nhttps://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... 顶部的那张照片，拍的是我放在花园里的笔记本电脑，当时为了找到屏幕反光不太强的最佳位置，可是费了一番功夫。你也能看到我的屏幕有多脏！\n\n报纸的摄影是新闻摄影，他们对此非常认真。\n\n（幸好我衬衫上没有明显的污渍。）\n\n\n\n标签：摄影、纽约时报、Hacker News、新闻业"
-  },
-  "macro:https://www.project-syndicate.org/commentary/congress-can-and-must-reassert-its-authority-over-us-tariff-policy-and-war-by-josh-waldman-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "美国国会如何回应民众诉求",
-    "zh_body": "美国普通家庭正在为特朗普总统的关税政策和伊朗战争买单——通过更高的物价和借贷成本。国会完全有能力制止这一切：收回关税政策制定权和对军事行动的主导权，并要求对未来战争的开支进行公开核算。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/rise-of-oligarchy-fueling-global-backlash-youth-protests-by-jayati-ghosh-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "反抗寡头：亿万富翁的权力威胁与民众觉醒",
-    "zh_body": "如今亿万富翁掌握的惊人权力，对民主和地球都构成了威胁。令人鼓舞的是，世界各地的人们因生活负担不起、就业前景恶化而感到沮丧，正开始发现他们能够掌握多大的政治权力。"
-  },
-  "macro:https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html": {
-    "zh_title": "西班牙的巴勃罗·埃尔南德斯·德科斯将执掌欧洲央行",
-    "zh_body": "德科斯已赢得所需支持，将于明年接替克里斯蒂娜·拉加德，带领欧洲央行进入一个政治不确定、增长起伏不定的时期。"
-  },
-  "x:https://x.com/swyx/status/2126201671026180469": {
-    "zh_title": "上线首日就击败Cursor和t3code，开局强劲",
-    "zh_body": "第一天就干翻了Cursor和t3code，开局相当猛。https://t.co/2xa4bNqUnB https://t.co/QYzyfs0hhV"
-  },
   "x:https://x.com/adityaag/status/2126201584094748886": {
     "zh_title": "这事真不是编的",
     "zh_body": "这事真不是编的。https://t.co/0c9oC3KxZm"
@@ -798,5 +738,65 @@
   "overseas:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
     "zh_title": "Datasette 建表与数据录入（Datasette 降临节第三天）",
     "zh_body": "今天的视频涵盖在 Datasette 中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了为表设置“标签列”的新功能（在 Datasette 1.0a47 中新增），这样当该表被包含在关系中时，Datasette 就知道该用哪些列来概括它。\n\n在这个视频中，我用了这个 uvx 命令来启动 Datasette，无需事先安装：\n\nuvx --pre datasette sightings.db --create --root\n\n--pre 让我获取最新的 Datasette alpha 版本，--create 会让它在 sightings.db 数据库不存在时创建它，而 --root 选项会在终端中给我一个 URL，我可以用它作为 root 登录，确保我有创建和修改表以及插入数据所需的权限。\n\n标签：youtube, datasette"
+  },
+  "overseas:https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/": {
+    "zh_title": "机器人业务火爆：Cognition估值780亿，Baseten达300亿",
+    "zh_body": "我们通常的选题原则是，把十角兽（估值超百亿美元）级别的融资当作本领域最重要公司的里程碑来报道。但现在越来越难这么做，原因有二：1）多家公司在同一天宣布这种巨额融资；2）每一轮融资还伴随着数百亿美元的估值增长。\n\n今天的这两轮融资里都有 Cognition 的身影：\n\nCognition 以 780 亿美元估值融资超过 30 亿美元。\n\nBaseten 分两批融资 30 亿美元，估值 300 亿美元——公开的客户包括 Canva、Coinbase、Datadog、HubSpot 和 Cognition。\n\n（披露：自 Cognition 估值 100 亿美元那轮起，我们一直与其保持顾问关系。）\n\nCognition 在 9 月的估值是 480 亿美元。公司称，自那以后其年化收入运行率从近 9 亿美元增长到超过 14 亿美元，Devin 每日合并的 PR 数量上升了 95%。它对 Devin Bots 的卖点是：那些团队只需交接一次的持续性工作。\n\nWalden 和 Scott Wu 过去一年都上过我们的播客。\n\nBaseten 表示，自上次融资以来其年化运行率增长了两倍，过去一年的净收入留存率超过 400%。\n\n我们上次报道 AI 基础设施领域的十角兽是在 5 月，当时 Baseten 的估值为 110 亿美元。\n\n想了解更多关于 Bot 这种产品形态为何能驱动如此多的推理需求和收入，Cognition 的新产品 Devin Bots 曾在 AIE CODE 上做过预览：\n\n而今天的录制恰好是在 Grok Bot 1.0 上进行的，嘉宾是 Matt Palmer 和 Lauren Tan，这场对话目前是 AIE 有史以来观看量最高的演讲。\n\nBaseten 的 G 轮融资分两批完成，定价分别为 260 亿美元和 300 亿美元。图表显示的是最后一批的估值。\n\n由 Deepgram 赞助\nDeepgram 构建了对话式语音 AI 背后的模型和基础设施——为使用语音 AI 的团队提供语音转文字、面向语音的大语言模型、文字转语音和智能体。\n了解更多！\n\nAI 推特回顾\n\n后量子迁移警报：行业联合声明、Cloudflare 简报会与有争议的威胁评估\n\n联合声明：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府的指导意见，敦促各组织“尽快”迁移到 NIST 的后量子密码算法（Anthropic、OpenAI）。\n\nCloudflare 的信号：CEO Matthew Prince 表示，Cloudflare 已“听取了某件事的简报”，这件事“事关重大”，但无法分享细节。他随后告诉用户，“假设任何使用 RSA 或椭圆曲线加密的东西都受到影响”（帖子，来源）。\n\n时间表变化：Cloudflare 将其全面后量子切换从 2029 年提前到 2027 年，理由是 AI 加速了相关研究（摘要）。一位批评者称，随附的博客文章是一份 SASE/零信任产品的推销。该批评者表示，文章没有增加任何密码学细节，只是重复了 CISA 的“目前没有迫在眉睫的广泛威胁”的说法（批评）。\n\n目前实际已知的情况：观察人士称，这次简报与 Anthropic 早先的格密码论文无关，后者的量子……"
+  },
+  "overseas:https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/": {
+    "zh_title": "Grok Bot 1.0深度解析：当AI加入你的Slack和会议",
+    "zh_body": "当Matt Palmer（@mattyp）加入Cursor时，他给自己定了个小目标：不麻烦新经理Lee Robinson，自己能学多少东西？他让早期版本的Grok Bot接入团队知识库，然后开始问它那些平时会问同事的问题。结果令人惊讶：很多答案其实早就藏在Slack里了。\n\n这是进入本期节目最容易的方式。但更有意思的问题是：当同一个机器人加入你和同事的Slack讨论串、参与会议，并且能在会后接着推进工作，会发生什么？我们在AI Engineer CODE大会上与Matt和Lauren Tan（@poteto）坐下来聊了聊，看看他们在Grok Bot 1.0中把这个想法推进到了多远。\n\n如果方便看视频，可以到YouTube观看带注释的版本，里面有会议演示、Matt的更新日志片段，以及Lauren演讲中的原始图表。\n\n机器人也能在会议中占一席之地\n\nLauren举了个客户工程的例子。假设她正在处理性能问题，错过了一个会议，会上有人提出了加速方案。一个旁听会议的机器人可以捕捉到这个想法，理解它为什么对她的工作重要，然后带回来给她。最后这一步正是会议演示值得一看的原因。一旦你知道某个人在做什么，你就有理由去关注一场45分钟会议里的某一句话。\n\nMatt更进一步。一个机器人可以在X上寻找反馈，然后交给第二个机器人，由后者在Cursor Projects中启动云端编码代理。这种交接很重要，因为机器人可以从回答问题，转变为在团队已经使用的工具中分配一项工作。\n\n11000个拉取请求，你打算怎么办？\n\nLauren的团队在十月份合并了大约11000个PR。她估计其中不到五分之一用于新功能。大部分工作都花在了bug修复、打磨、可靠性和速度上。她在CODE大会的演讲展示了这个数量，以及回滚率和应用性能指标。在单纯为PR数量兴奋之前，我更想看到这些数字。\n\n本期节目内容\n\n一个月合并11000个PR，以及这个数字背后的回滚率\n\n机器人加入你的Slack讨论串或团队会议后能做什么\n\n为什么一项技能在开始工作前应该先重述任务\n\n用于评估代理技能的盲测比较和评分标准\n\n随着模型变得更好，测试框架仍然负责什么\n\n专用计算机为常驻代理提供了什么\n\n真实工作流程如何变成Grok Bot更新日志视频\n\n感谢Atlassian的Jira对本节目的支持。\n\nGrok Bot 1.0 · Lauren在AI Engineer CODE的演讲 · Matt和Sarah谈开发者视频\n\n0:00 冷开场\n0:20 Grok Bot迈向1.0之路\n4:30 认识Lauren Tan和Matt Palmer\n7:20 Slack中的团队机器人\n11:32 Grok Bot更新日志\n13:57 机器人加入通话\n15:27 11000个拉取请求与回滚率\n17:22 让……"
+  },
+  "x:https://x.com/swyx/status/2128728823843958893": {
+    "zh_title": "关于 @poteto 与 @mattyp 的推文分享",
+    "zh_body": "@poteto @mattyp https://t.co/iV39khWbJy"
+  },
+  "x:https://x.com/swyx/status/2128724609763877013": {
+    "zh_title": "Grok Bot 1.0 深度解析：当团队人手一个机器人",
+    "zh_body": "🆕 Grok Bot 1.0 深度解析\n\n@poteto 让她的机器人去 Slack 上找同事的机器人聊一聊，搞清楚改动内容，然后带着一个 PR 回来。\n\n我们请来了 Lauren 和 @mattyp 在 AI Engineer CODE 上，给大家展示当团队里每个人都有了一个机器人之后会发生什么。\n\n02:35 为什么 agent 会以机器人的形式出现\n04:10 Atlassian 的 Jira\n07:22 当整个团队在 Slack 里都有机器人时会怎样\n09:05 在 Cursor 入职，不用再 Slack 你的经理\n09:38 你工作里的哪部分，你愿意雇个机器人来做？\n09:49 把 X 上的反馈变成机器人的工作\n11:36 Grok Bot 1.0 发布了什么\n12:37 机器人抓到了 Lauren 在会上漏掉的一个性能点子\n13:45 那个带着武士刀来开会的机器人\n15:28 一个月 11000 个 PR，其中新功能可能不到 20%\n17:24 Lauren 一句话版的“用你自己的话说”技能\n24:13 把过去的会话变成技能\n26:58 如何给同一个技能在不同模型上打分\n31:44 harness 还得负责什么\n34:24 两个同事的机器人一起搞定一个 PR\n44:00 为什么机器人要有自己的虚拟机\n51:38 为什么 Matt 边走边讲的演示，比精修过的视频更好\n58:05 为什么这次重写把功劳算在团队学到的东西上\n1:01:19 反馈如何直达工程师"
+  },
+  "x:https://x.com/thsottiaux/status/2128718792188703039": {
+    "zh_title": "干脆加到100万美元，到时候见",
+    "zh_body": "干脆加到100万美元吧。到时候见。https://t.co/wl6cKHPpD4"
+  },
+  "x:https://x.com/amasad/status/2128710373033619560": {
+    "zh_title": "Replit 托管应用默认启用后量子加密",
+    "zh_body": "Replit 上托管的应用，现在默认就带后量子加密了。https://t.co/8tBp9gdEof"
+  },
+  "x:https://x.com/thenanyu/status/2128665631012872646": {
+    "zh_title": "Claude又从我这儿学了一手",
+    "zh_body": "Claude又从我这儿学了一手 https://t.co/XTpi9cFHtd"
+  },
+  "x:https://x.com/thenanyu/status/2128662615358611567": {
+    "zh_title": "第三次创业者：聊聊我的新项目",
+    "zh_body": "这是我第三次创业了。https://t.co/zy959i2ftp"
+  },
+  "x:https://x.com/swyx/status/2128659841426325550": {
+    "zh_title": "辟谣！我们正在招人：全职记者、制片和研究员",
+    "zh_body": "不是真的！我们（主要是 @latentspacepod 的 @ricmac）正在招聘全职记者、制片人和研究员，负责报道三个方向：1）初创公司，2）企业级应用，3）模型与产品评测。\n\n完整计划即将公布，但我们急需有才华的写作者！优先考虑旧金山湾区，美国境内远程也可以。"
+  },
+  "x:https://x.com/levie/status/2128654817367363949": {
+    "zh_title": "Box加速推进后量子安全，路还长但已在提速",
+    "zh_body": "要做的事还有很多，不过我们正在加快Box向后量子安全迁移的步伐。https://t.co/xniZZIDBw2"
+  },
+  "x:https://x.com/petergyang/status/2128651430152335718": {
+    "zh_title": "YouTube给孩子推的AI垃圾短视频，换成大人版也一样烂",
+    "zh_body": "这基本上就跟YouTube给我孩子推的那些AI垃圾短视频一个样，只不过受众换成了成年人。\n\n两者都烂得不行。https://t.co/0u3G84EQpQ"
+  },
+  "x:https://x.com/nikunj/status/2128648091540865518": {
+    "zh_title": "4%的Ramp企业用户都在用Railway，太惊人了",
+    "zh_body": "说真的，用Ramp的企业里居然有4%都在用Railway，这数字让我有点震惊。\n\n明年，我们要把这个数字往上拉一大截。\n\n给这支了不起的团队点个赞👏"
+  },
+  "x:https://x.com/GoogleLabs/status/2128643929201586491": {
+    "zh_title": "Google Labs喊你来玩Pillowfort：额度已重置，快晒作品",
+    "zh_body": "嗨！看到你在试玩 Pillowfort，我们特别开心。为了让你更有动力继续折腾，我们已经把你的额度重置了，这样你就能接着做游戏、反复打磨。\n\n把链接甩过来吧！我们也想玩啊啊啊啊啊！🥺 https://t.co/rdQR5s50mh"
+  },
+  "x:https://x.com/petergyang/status/2128634684859097546": {
+    "zh_title": "Ramp榜单最意外之处：OpenAI增速竟落后Anthropic 12位",
+    "zh_body": "@tryramp 这份榜单最让我意外的是，OpenAI 在增长上竟然比 Anthropic 落后了 12 个位次。https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy"
+  },
+  "macro:https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html": {
+    "zh_title": "印度央行意外加息50个基点，通胀风险升温",
+    "zh_body": "印度10月零售通胀率达到6.09%，多位经济学家预计，这一水平将一直维持到2027年年中。"
   }
 }

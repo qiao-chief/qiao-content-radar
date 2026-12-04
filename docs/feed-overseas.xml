@@ -6,6 +6,110 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 机器人业务火爆：Cognition估值780亿，Baseten达300亿</title>
+    <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
+    <guid isPermaLink="false">overseas-122d7921fcafc6a2</guid>
+    <pubDate>Fri, 04 Dec 2026 12:47:10 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我们通常的选题原则是，把十角兽（估值超百亿美元）级别的融资当作本领域最重要公司的里程碑来报道。但现在越来越难这么做，原因有二：1）多家公司在同一天宣布这种巨额融资；2）每一轮融资还伴随着数百亿美元的估值增长。</p>
+<p>今天的这两轮融资里都有 Cognition 的身影：</p>
+<p>Cognition 以 780 亿美元估值融资超过 30 亿美元。</p>
+<p>Baseten 分两批融资 30 亿美元，估值 300 亿美元——公开的客户包括 Canva、Coinbase、Datadog、HubSpot 和 Cognition。</p>
+<p>（披露：自 Cognition 估值 100 亿美元那轮起，我们一直与其保持顾问关系。）</p>
+<p>Cognition 在 9 月的估值是 480 亿美元。公司称，自那以后其年化收入运行率从近 9 亿美元增长到超过 14 亿美元，Devin 每日合并的 PR 数量上升了 95%。它对 Devin Bots 的卖点是：那些团队只需交接一次的持续性工作。</p>
+<p>Walden 和 Scott Wu 过去一年都上过我们的播客。</p>
+<p>Baseten 表示，自上次融资以来其年化运行率增长了两倍，过去一年的净收入留存率超过 400%。</p>
+<p>我们上次报道 AI 基础设施领域的十角兽是在 5 月，当时 Baseten 的估值为 110 亿美元。</p>
+<p>想了解更多关于 Bot 这种产品形态为何能驱动如此多的推理需求和收入，Cognition 的新产品 Devin Bots 曾在 AIE CODE 上做过预览：</p>
+<p>而今天的录制恰好是在 Grok Bot 1.0 上进行的，嘉宾是 Matt Palmer 和 Lauren Tan，这场对话目前是 AIE 有史以来观看量最高的演讲。</p>
+<p>Baseten 的 G 轮融资分两批完成，定价分别为 260 亿美元和 300 亿美元。图表显示的是最后一批的估值。</p>
+<p>由 Deepgram 赞助
+Deepgram 构建了对话式语音 AI 背后的模型和基础设施——为使用语音 AI 的团队提供语音转文字、面向语音的大语言模型、文字转语音和智能体。
+了解更多！</p>
+<p>AI 推特回顾</p>
+<p>后量子迁移警报：行业联合声明、Cloudflare 简报会与有争议的威胁评估</p>
+<p>联合声明：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府的指导意见，敦促各组织“尽快”迁移到 NIST 的后量子密码算法（Anthropic、OpenAI）。</p>
+<p>Cloudflare 的信号：CEO Matthew Prince 表示，Cloudflare 已“听取了某件事的简报”，这件事“事关重大”，但无法分享细节。他随后告诉用户，“假设任何使用 RSA 或椭圆曲线加密的东西都受到影响”（帖子，来源）。</p>
+<p>时间表变化：Cloudflare 将其全面后量子切换从 2029 年提前到 2027 年，理由是 AI 加速了相关研究（摘要）。一位批评者称，随附的博客文章是一份 SASE/零信任产品的推销。该批评者表示，文章没有增加任何密码学细节，只是重复了 CISA 的“目前没有迫在眉睫的广泛威胁”的说法（批评）。</p>
+<p>目前实际已知的情况：观察人士称，这次简报与 Anthropic 早先的格密码论文无关，后者的量子……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens of billions of increase in valuation.</p>
+<p>Cognition shows up in both of today’s rounds:</p>
+<p>Cognition raised more than $3B at a $78B valuation</p>
+<p>Baseten raised $3B at $30B in two tranches — with Canva, Coinbase, Datadog, HubSpot and Cognition as named customers</p>
+<p>(Disclosure: we have had an advisory relationship with Cognition since the $10B round.)</p>
+<p>Cognition was valued at $48B in September. Since then, the company says its annualized revenue run rate went from nearly $900M to over $1.4B and daily merged Devin PRs rose 95%. Its pitch for Devin Bots is ongoing work that a team can hand off once.</p>
+<p>Walden and Scott Wu have both been on the pod in the past year</p>
+<p>Baseten says its annualized run rate tripled since its last raise and net dollar retention exceeded 400% over the past year.</p>
+<p>we last covered the AI infra decacorns in May, when Baseten was worth $11B</p>
+<p>For more on why the Bot form factor is driving so much inference and revenue, Cognition’s new Devin Bots were previewed at AIE CODE:</p>
+<p>and today’s recording happens to be on Grok Bot 1.0, with Matt Palmer and Lauren Tan, now with the highest viewed AIE talk of all time.</p>
+<p>Baseten’s Series G raised $3B in two tranches priced at $26B and $30B. The chart shows the final tranche valuation.</p>
+<p>Sponsored by Deepgram
+Deepgram builds the models and infrastructure behind conversational voice AI—bringing speech-to-text, voice-focused LLMs, text-to-speech, and agents to teams building with voice AI.
+Learn more!</p>
+<p>AI Twitter Recap</p>
+<p>Post-Quantum Migration Alarm: Joint Industry Statement, Cloudflare Briefing and Contested Threat Assessments</p>
+<p>Joint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed US government guidance urging organizations to move to NIST PQC algorithms &quot;as soon as possible&quot; (Anthropic, OpenAI).</p>
+<p>Cloudflare signal: CEO Matthew Prince said Cloudflare was &quot;briefed on something&quot; that is &quot;a big deal&quot; but could not share details. He later told users to &quot;assume anything that uses RSA or Elliptic Curve cryptography is affected&quot; (post, via).</p>
+<p>Timeline change: Cloudflare moved its full post-quantum switch from 2029 to 2027, citing AI-accelerated research (summary). One critic ca</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Grok Bot 1.0深度解析：当AI加入你的Slack和会议</title>
+    <link>https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</link>
+    <guid isPermaLink="false">overseas-44105b8a9691b697</guid>
+    <pubDate>Fri, 04 Dec 2026 12:16:07 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>当Matt Palmer（@mattyp）加入Cursor时，他给自己定了个小目标：不麻烦新经理Lee Robinson，自己能学多少东西？他让早期版本的Grok Bot接入团队知识库，然后开始问它那些平时会问同事的问题。结果令人惊讶：很多答案其实早就藏在Slack里了。</p>
+<p>这是进入本期节目最容易的方式。但更有意思的问题是：当同一个机器人加入你和同事的Slack讨论串、参与会议，并且能在会后接着推进工作，会发生什么？我们在AI Engineer CODE大会上与Matt和Lauren Tan（@poteto）坐下来聊了聊，看看他们在Grok Bot 1.0中把这个想法推进到了多远。</p>
+<p>如果方便看视频，可以到YouTube观看带注释的版本，里面有会议演示、Matt的更新日志片段，以及Lauren演讲中的原始图表。</p>
+<p>机器人也能在会议中占一席之地</p>
+<p>Lauren举了个客户工程的例子。假设她正在处理性能问题，错过了一个会议，会上有人提出了加速方案。一个旁听会议的机器人可以捕捉到这个想法，理解它为什么对她的工作重要，然后带回来给她。最后这一步正是会议演示值得一看的原因。一旦你知道某个人在做什么，你就有理由去关注一场45分钟会议里的某一句话。</p>
+<p>Matt更进一步。一个机器人可以在X上寻找反馈，然后交给第二个机器人，由后者在Cursor Projects中启动云端编码代理。这种交接很重要，因为机器人可以从回答问题，转变为在团队已经使用的工具中分配一项工作。</p>
+<p>11000个拉取请求，你打算怎么办？</p>
+<p>Lauren的团队在十月份合并了大约11000个PR。她估计其中不到五分之一用于新功能。大部分工作都花在了bug修复、打磨、可靠性和速度上。她在CODE大会的演讲展示了这个数量，以及回滚率和应用性能指标。在单纯为PR数量兴奋之前，我更想看到这些数字。</p>
+<p>本期节目内容</p>
+<p>一个月合并11000个PR，以及这个数字背后的回滚率</p>
+<p>机器人加入你的Slack讨论串或团队会议后能做什么</p>
+<p>为什么一项技能在开始工作前应该先重述任务</p>
+<p>用于评估代理技能的盲测比较和评分标准</p>
+<p>随着模型变得更好，测试框架仍然负责什么</p>
+<p>专用计算机为常驻代理提供了什么</p>
+<p>真实工作流程如何变成Grok Bot更新日志视频</p>
+<p>感谢Atlassian的Jira对本节目的支持。</p>
+<p>Grok Bot 1.0 · Lauren在AI Engineer CODE的演讲 · Matt和Sarah谈开发者视频</p>
+<p>0:00 冷开场
+0:20 Grok Bot迈向1.0之路
+4:30 认识Lauren Tan和Matt Palmer
+7:20 Slack中的团队机器人
+11:32 Grok Bot更新日志
+13:57 机器人加入通话
+15:27 11000个拉取请求与回滚率
+17:22 让……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack.    
+That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto) at AI Engineer CODE to see how far they’ve pushed that idea in Grok Bot 1.0.    
+If you can watch, see the annotated video on YouTube for the meeting demo, Matt’s changelog clips, and the original charts from Lauren’s talk.    
+A bot gets a seat in the meeting    
+Lauren gives an example from client engineering. Say she’s working on performance and misses a meeting where someone proposes a speedup. A bot sitting in on the call can pick up the idea, recognize why it matters to her work, and bring it back to her. That last step is what makes the meeting demo worth watching. Once you know what a person is working on, you have a reason to pay attention to one sentence in a 45-minute meeting.    
+Matt takes it a step further. One bot can look for feedback on X and hand it to a second bot that kicks off cloud coding agents in Cursor Projects. The handoff matters because the bot can go from answering a question to assigning a piece of work in the tools the team already uses.    
+What do you do with 11,000 pull requests?    
+Lauren’s team merged about 11,000 PRs in October. She estimates that less than a fifth went toward new features. Most of the work went into bugs, polish, reliability, and speed. Her CODE talk shows the volume alongside the revert rate and app-performance measurements. Those are the numbers I’d want to see before getting excited about the PR count on its own.    
+In the episode</p>
+<p>11,000 merged PRs in a month and the revert rate behind the number</p>
+<p>What a bot can do after joining your Slack thread or team call</p>
+<p>Why a skill should restate the task before it gets to work</p>
+<p>Blind comparisons and rubrics for grading agent skills</p>
+<p>What the harness still owns as the models get better</p>
+<p>What a dedicated computer gives an always-on agent</p>
+<p>How real workflows become Grok Bot changelog videos
+    
+Thanks to Jira from Atlassian for supporting this episode.    
+Grok B</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Datasette 建表与数据录入（Datasette 降临节第三天）</title>
     <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
     <guid isPermaLink="false">overseas-be1b86c481c302c6</guid>
@@ -105,7 +209,8 @@ AWS 的起源 | AWS 与长期 | Nitro 和 Annapurna Labs | Trainium | re:Invent 
 <p>是工业工程，对吧？</p>
 <p>MG：是的。就像我朋友喜欢说的，是“想象工程”</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Good morning,</p>
+<blockquote><p>Listen to this post:</p>
+<p>Good morning,</p>
 <p>This week&amp;#8217;s Stratechery Interview is with AWS CEO Matt Garman. On Tuesday, Garman gave the keynote at AWS re:Invent 2026, AWS&amp;#8217;s annual conference in Las Vegas; I wrote about Garman&amp;#8217;s keynote yesterday. However, last week, before Thanksgiving, I both had a briefing about most of AWS&amp;#8217;s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS&amp;#8217;s new open weights model, so the only relevant questions were immediately out of date.</p>
 <p>I did interview Garman previously, in April of this year, alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn&amp;#8217;t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That&amp;#8217;s exactly what I was excited to get into in this interview.</p>
 <p>To that end, we talk about Garman&amp;#8217;s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS&amp;#8217;s chip program, including Graviton and Trainium, and why Garman is confident about AWS&amp;#8217;s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.</p>
@@ -120,7 +225,7 @@ The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium
 <p>MG: Thank you. Appreciate you having me here.</p>
 <p>So we first talked last spring, in a joint interview with Sam Altman about Bedrock Managed Agents, and OpenAI being available on Bedrock for the first time. Given it was a joint interview, I had to skip my favorite part of these interviews, which is background. So now I get my chance, we have some shared background — we actually met in person at the Kellogg reunion this year.</p>
 <p>MG: Yeah, it was great meeting you.</p>
-<p>It was! Where did you grow u</p></blockquote>]]></description>
+<p>It was</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] Pillsbury律所重塑集体法律知识的获取方式</title>
@@ -173,35 +278,6 @@ The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium
 <blockquote><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p>
 <p>&amp;mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>
 <p>Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] LLM可能先掌握科学方法，再理解生物学？Octant创始人Sri Kosuri解读</title>
-    <link>https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/</link>
-    <guid isPermaLink="false">overseas-93f1db290cb2584a</guid>
-    <pubDate>Thu, 03 Dec 2026 10:15:24 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AI能否在理解细胞内部机制之前，就擅长选择下一个实验？Octant联合创始人兼CEO Sri Kosuri与Brandon Anderson和RJ Honicky一起探讨，为什么他认为答案可能是肯定的，以及这对为药物发现构建软件的人们意味着什么。</p>
-<p>如果你能观看，请在YouTube上查看本集：https://youtu.be/lOqm7UGEbwo</p>
-<p>• 虚拟细胞的“神谕测试”：完美的预测能让你做什么？</p>
-<p>• 为什么LLM学习科学方法可能比学习生物学更容易</p>
-<p>• SwabSeq：Octant和UCLA如何将测序变成COVID检测平台</p>
-<p>• Octant内部的实验室仪器应用商店</p>
-<p>• Sri所说的500次设计循环是什么意思，以及为什么选择下一步测量什么仍然很难</p>
-<p>• OpenADMET如何利用盲数据评估药物发现模型</p>
-<p>Octant: https://www.octant.bio/</p>
-<p>OpenADMET: https://www.openadmet.org/blindchallenges/</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the people building software for drug discovery.    
-If you can watch, see the episode on YouTube: https://youtu.be/lOqm7UGEbwo    
-• The oracle test for a virtual cell: what would a perfect prediction let you do?    
-• Why the scientific method might be easier for LLMs to learn than biology    
-• SwabSeq: how Octant and UCLA turned sequencing into a COVID testing platform    
-• Octant’s internal app store for lab instruments    
-• What Sri means by 500 design cycles, and why choosing what to measure next is still hard    
-• How OpenADMET uses blinded data to evaluate drug discovery models    
-Octant: https://www.octant.bio/    
-OpenADMET: https://www.openadmet.org/blindchallenges/</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
@@ -285,42 +361,6 @@ Transcript
 <p>AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>AWS&#x27; big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？</title>
-    <link>https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/</link>
-    <guid isPermaLink="false">overseas-d5f9bacdb37fd7d5</guid>
-    <pubDate>Wed, 02 Dec 2026 08:02:51 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>黑色星期五和网络星期一过后，周二成了开源权重日。</p>
-<p>在年度re:Invent大会的第四天，亚马逊出人意料地发布了Ergo——一个1.1万亿参数、每token激活550亿参数、支持高达100万token上下文的模型。Artificial Analysis给它打出了38分的智能指数，比Inkling 2 Small高出7分，在其对比中是美国开源权重模型的最高分，仅次于 reigning 开源权重冠军Kimi K3.1 Pro。</p>
-<p>在整体指数上，Ergo在中等推理水平下与GPT-6.1 Terra持平。但每个任务它大约输出13.9万token（包括推理token），而Terra只有约1.1万token。</p>
-<p>或许更重要的的是定制芯片上的速度：AWS宣称在Trainium3上每秒输出超过400个token，在Bedrock上输入token每百万1美元、输出token每百万3美元。其有限的Turbo预览版宣称在Trainium3SR上每秒输出2200个token——这是他们新的基于SRAM芯片的解耦推理，该芯片可能是也可能不是Cerebras。</p>
-<p>许可证要求，若要通过模型即服务业务提供Ergo，且该业务的运营方及关联方在12个月内总营收超过2000万美元，则需另行签订协议。</p>
-<p>2026年12月1日-2026年12月1日AI新闻。我们检查了12个子版块、544个推特账号，没有进一步检查Discord。AINews网站允许搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅或退订邮件频率！</p>
-<p>AI推特回顾</p>
-<p>Anthropic发布格密码攻击；目前实际风险排除</p>
-<p>发布了什么：Anthropic发表了四篇关于格密码的理论论文，结果是用未发布的Claude模型发现的（公告）。</p>
-<p>主要结果：一种量子算法攻击Module-LWE——即ML-KEM和ML-DSA所基于的问题——其渐近速度比已知方法更快。但仅在密钥尺寸远大于实际使用的情况下成立。对于部署的参数，它仍然比现有攻击“慢得多”。</p>
-<p>Anthropic的评估：Anthropic表示，他们针对部署的方案测试了攻击的扩展，未发现实际威胁。他们仍然认为ML-KEM和ML-DSA是强壮的。这些结果降低了他们对结构化格的长期信心。另外三篇论文提高了他们对非结构化格的信心。</p>
-<p>披露：草稿在发表前提供给了外部密码学家和美国政府。@kimmonismus报道称这大约发生在发布前两周。</p>
-<p>独立审查：密码事件审查小组表示，该攻击需要大型量子计算机和巨大计算量。他们称该攻击为“银河级”，在当前参数下比已知攻击更不实用（Polymarket，@badlogicgames）。</p>
-<p>理论重于实践：@ElliotGlazer称其“更像是TC</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>After Black Friday/Cyber Monday, it is open weights Tuesday.</p>
-<p>In a surprising move on Day 4 of its annual re:Invent conference, Amazon released Ergo, a 1.1T parameters, uses 55B per token, and takes up to 1M tokens of context. Artificial Analysis scored it 38 on its Intelligence Index, seven points ahead of Inkling 2 Small and the highest score among US open-weights models in its comparison, ranking just behind Kimi K3.1 Pro, the ruling Open Weights leader.</p>
-<p>Ergo matches GPT-6.1 Terra at medium reasoning on the overall index. It does so with about 139K output tokens per task, including reasoning tokens, compared with about 11K for Terra.</p>
-<p>Perhaps speed on custom silicon is even more important: AWS advertises more than 400 output tokens per second on Trainium3, at $1 per million input tokens and $3 per million output tokens on Bedrock. Its limited Turbo preview advertises 2,200 output tokens per second on Trainium3SR, their new disaggregated inference with an SRAM based chip that may or may not be Cerebras.</p>
-<p>The license calls for a separate agreement to offer Ergo through a model-as-a-service business whose operator and affiliates exceed $20M in aggregate gross revenue over 12 months.</p>
-<p>AI News for 12/1/2026-12/1/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
-<p>AI Twitter Recap</p>
-<p>Anthropic Publishes Lattice-Cryptography Attacks; Practical Risk Ruled Out for Now</p>
-<p>What was released: Anthropic published four theoretical papers on lattice cryptography, with results found using unreleased Claude models (announcement).</p>
-<p>Main result: A quantum algorithm attacks Module-LWE, the problem underlying ML-KEM and ML-DSA, asymptotically faster than known methods. It does so only at key sizes far larger than those used in practice. For deployed parameters, it remains &quot;dramatically slower&quot; than existing attacks.</p>
-<p>Anthropic&#x27;s assessment: Anthropic says it tested extensions of the attack against deployed schemes and found no practical threat. It still regards ML-KEM and ML-DSA as strong. The results lower its long-term confidence in structured lattices. The other three papers raise its confidence in unstructured lattices.</p>
-<p>Disclosure: Drafts went to outside cryptographers and the US government before publication. @kimmonismus reports this happened about two weeks before release.</p>
-<p>Independent review:</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>

@@ -6,193 +6,230 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Swyx] 隆重介绍：微软未来的CEO</title>
-    <link>https://x.com/swyx/status/2128377580181233756</link>
-    <guid isPermaLink="false">x-74e937287daea848</guid>
-    <pubDate>Thu, 03 Dec 2026 14:35:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128377580181233756">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 关于 @poteto 与 @mattyp 的推文分享</title>
+    <link>https://x.com/swyx/status/2128728823843958893</link>
+    <guid isPermaLink="false">x-ce679cfeb73d9ce3</guid>
+    <pubDate>Fri, 04 Dec 2026 13:51:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128728823843958893">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>隆重介绍：微软未来的CEO https://t.co/sjH3tDyR5d</p>
+<p>@poteto @mattyp https://t.co/iV39khWbJy</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>presenting: the future CEO of Microsoft https://t.co/sjH3tDyR5d</p></blockquote>]]></description>
+<blockquote><p>@poteto @mattyp https://t.co/iV39khWbJy</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] e/acc 把 ecc 玩明白了 🙈</title>
-    <link>https://x.com/nikunj/status/2128367939468587512</link>
-    <guid isPermaLink="false">x-f246869aabfffde7</guid>
-    <pubDate>Thu, 03 Dec 2026 13:57:14 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2128367939468587512">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] Grok Bot 1.0 深度解析：当团队人手一个机器人</title>
+    <link>https://x.com/swyx/status/2128724609763877013</link>
+    <guid isPermaLink="false">x-b236bc24eb05f6c0</guid>
+    <pubDate>Fri, 04 Dec 2026 13:34:31 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128724609763877013">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>e/acc 已经把 ecc 搞定了 🙈 https://t.co/5k6ZkVkLlD</p>
+<p>🆕 Grok Bot 1.0 深度解析</p>
+<p>@poteto 让她的机器人去 Slack 上找同事的机器人聊一聊，搞清楚改动内容，然后带着一个 PR 回来。</p>
+<p>我们请来了 Lauren 和 @mattyp 在 AI Engineer CODE 上，给大家展示当团队里每个人都有了一个机器人之后会发生什么。</p>
+<p>02:35 为什么 agent 会以机器人的形式出现
+04:10 Atlassian 的 Jira
+07:22 当整个团队在 Slack 里都有机器人时会怎样
+09:05 在 Cursor 入职，不用再 Slack 你的经理
+09:38 你工作里的哪部分，你愿意雇个机器人来做？
+09:49 把 X 上的反馈变成机器人的工作
+11:36 Grok Bot 1.0 发布了什么
+12:37 机器人抓到了 Lauren 在会上漏掉的一个性能点子
+13:45 那个带着武士刀来开会的机器人
+15:28 一个月 11000 个 PR，其中新功能可能不到 20%
+17:24 Lauren 一句话版的“用你自己的话说”技能
+24:13 把过去的会话变成技能
+26:58 如何给同一个技能在不同模型上打分
+31:44 harness 还得负责什么
+34:24 两个同事的机器人一起搞定一个 PR
+44:00 为什么机器人要有自己的虚拟机
+51:38 为什么 Matt 边走边讲的演示，比精修过的视频更好
+58:05 为什么这次重写把功劳算在团队学到的东西上
+1:01:19 反馈如何直达工程师</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD</p></blockquote>]]></description>
+<blockquote><p>🆕 Deep Dive on Grok Bot 1.0</p>
+<p>@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.</p>
+<p>We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.</p>
+<p>02:35 Why agents are showing up as bots
+04:10 Jira from Atlassian
+07:22 What happens when the whole team has bots in Slack
+09:05 Onboarding at Cursor without having to Slack your manager
+09:38 What part of your job would you hire a bot for?
+09:49 Turning feedback on X into work for a bot
+11:36 What shipped in Grok Bot 1.0
+12:37 The bot catches a performance idea Lauren missed in a meeting
+13:45 The bot that brought a katana to a meeting
+15:28 11,000 PRs in a month, and maybe fewer than 20% were new features
+17:24 Lauren’s one-sentence “In Your Own Words” skill
+24:13 Turn past sessions into skills
+26:58 How to grade the same skill across models
+31:44 What the harness still has to do
+34:24 Two coworkers’ bots figure out a PR together
+44:00 Why the bot gets its own VM
+51:38 Why Matt’s walking demos beat more polished videos
+58:05 Why the rewrite gets credit for what the team learned
+1:01:19 How feedback gets straight to the engineers</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 测测你的审美：你该活在哪个设计年代？</title>
-    <link>https://x.com/zarazhangrui/status/2128364360297005093</link>
-    <guid isPermaLink="false">x-0a4c372ca103be36</guid>
-    <pubDate>Thu, 03 Dec 2026 13:43:01 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128364360297005093">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 干脆加到100万美元，到时候见</title>
+    <link>https://x.com/thsottiaux/status/2128718792188703039</link>
+    <guid isPermaLink="false">x-0ce456bd9cdc917a</guid>
+    <pubDate>Fri, 04 Dec 2026 13:11:24 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2128718792188703039">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>一个测试，看看你的品味：你最适合生活在哪个设计年代？ https://t.co/AwpXamPwvj</p>
+<p>干脆加到100万美元吧。到时候见。https://t.co/wl6cKHPpD4</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>A quiz to find out your taste: which design era should you live in? https://t.co/AwpXamPwvj</p></blockquote>]]></description>
+<blockquote><p>Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 中美俄三年级数学题对比：差距一目了然</title>
-    <link>https://x.com/petergyang/status/2128338342727360672</link>
-    <guid isPermaLink="false">x-f4750e7ca376ff80</guid>
-    <pubDate>Thu, 03 Dec 2026 11:59:38 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128338342727360672">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] Replit 托管应用默认启用后量子加密</title>
+    <link>https://x.com/amasad/status/2128710373033619560</link>
+    <guid isPermaLink="false">x-b7a16c714d9a5356</guid>
+    <pubDate>Fri, 04 Dec 2026 12:37:57 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128710373033619560">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>美国公立学校三年级数学题：</p>
-<p>281 + 115 = ？</p>
-<p>俄罗斯三年级数学题：</p>
-<p>所有两位奇数的和是多少？</p>
-<p>俄罗斯人可真不含糊。</p>
+<p>Replit 上托管的应用，现在默认就带后量子加密了。https://t.co/8tBp9gdEof</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Grade 3 US public school math:</p>
-<p>281 + 115 = ?</p>
-<p>Grade 3 Russian math:</p>
-<p>What the sum of all the two-digit odd numbers?</p>
-<p>Russians don’t mess around.</p></blockquote>]]></description>
+<blockquote><p>Replit-hosted apps now come with post-quantum encryption by default. https://t.co/8tBp9gdEof</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] @asha_shar 让我采访你一下 :)</title>
-    <link>https://x.com/petergyang/status/2128332484366750082</link>
-    <guid isPermaLink="false">x-14a142405b6d8a96</guid>
-    <pubDate>Thu, 03 Dec 2026 11:36:21 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128332484366750082">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] Claude又从我这儿学了一手</title>
+    <link>https://x.com/thenanyu/status/2128665631012872646</link>
+    <guid isPermaLink="false">x-77cb07db60338c8c</guid>
+    <pubDate>Fri, 04 Dec 2026 09:40:09 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128665631012872646">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@asha_shar 让我采访你一下 :)</p>
+<p>Claude又从我这儿学了一手 https://t.co/XTpi9cFHtd</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@asha_shar let me interview you :)</p></blockquote>]]></description>
+<blockquote><p>Once again Claude learned it from me https://t.co/XTpi9cFHtd</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 给创始人的提醒：拿投资前先问VC这个问题</title>
-    <link>https://x.com/nikunj/status/2128331561821184437</link>
-    <guid isPermaLink="false">x-7e1db89fecb868cc</guid>
-    <pubDate>Thu, 03 Dec 2026 11:32:41 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2128331561821184437">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 第三次创业者：聊聊我的新项目</title>
+    <link>https://x.com/thenanyu/status/2128662615358611567</link>
+    <guid isPermaLink="false">x-767cdbd66a0f8d4c</guid>
+    <pubDate>Fri, 04 Dec 2026 09:28:10 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128662615358611567">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>给创始人的小建议：在投资人掏钱之前，你应该先问他们这个问题。</p>
-<p>另外，我还是很难相信，居然有人不去读自己的 trace（调用链路记录）。</p>
-<p>读 trace、尤其是读开源模型的原始推理过程，里面还藏着大量 alpha（超额信息/优势）😅 https://t.co/SN8HfjCv4i</p>
+<p>这是我第三次创业了。https://t.co/zy959i2ftp</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Tip for founders: you should ask your VC this before they invest.</p>
-<p>Also, I really still can’t believe people don’t read their traces.</p>
-<p>There’s so much alpha still in reading traces and the raw reasoning especially of open source models 😅 https://t.co/SN8HfjCv4i</p></blockquote>]]></description>
+<blockquote><p>3-timer here https://t.co/zy959i2ftp</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Steinberger] 自然正在自愈</title>
-    <link>https://x.com/steipete/status/2128313928493195622</link>
-    <guid isPermaLink="false">x-d5e7604ffe7c4c07</guid>
-    <pubDate>Thu, 03 Dec 2026 10:22:37 +0800</pubDate>
-    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2128313928493195622">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 辟谣！我们正在招人：全职记者、制片和研究员</title>
+    <link>https://x.com/swyx/status/2128659841426325550</link>
+    <guid isPermaLink="false">x-301ee10ecbdac461</guid>
+    <pubDate>Fri, 04 Dec 2026 09:17:09 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128659841426325550">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>自然正在自愈 https://t.co/NEeBuiy5ni</p>
+<p>不是真的！我们（主要是 @latentspacepod 的 @ricmac）正在招聘全职记者、制片人和研究员，负责报道三个方向：1）初创公司，2）企业级应用，3）模型与产品评测。</p>
+<p>完整计划即将公布，但我们急需有才华的写作者！优先考虑旧金山湾区，美国境内远程也可以。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>nature is healing https://t.co/NEeBuiy5ni</p></blockquote>]]></description>
+<blockquote><p>not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews</p>
+<p>https://t.co/PmtIXEaQU2</p>
+<p>full plan coming but we need talented writers! SF preferred, US remote ok https://t.co/VSVyZLCNeb https://t.co/YsRZpOIfaQ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 福布斯顶级投资人里，有几个能同时跻身GitHub月度开源贡献前十？</title>
-    <link>https://x.com/garrytan/status/2128313838764544295</link>
-    <guid isPermaLink="false">x-b3107d97895bc971</guid>
-    <pubDate>Thu, 03 Dec 2026 10:22:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2128313838764544295">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] Box加速推进后量子安全，路还长但已在提速</title>
+    <link>https://x.com/levie/status/2128654817367363949</link>
+    <guid isPermaLink="false">x-69e0f473016f3561</guid>
+    <pubDate>Fri, 04 Dec 2026 08:57:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2128654817367363949">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>有多少人既在福布斯迈达斯榜单（Forbes Midas List）前十，又能同时进入GitHub当月开源贡献者前十？</p>
-<p>感谢使用gstack :-) https://t.co/KF6qm1CjXd</p>
+<p>要做的事还有很多，不过我们正在加快Box向后量子安全迁移的步伐。https://t.co/xniZZIDBw2</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month?</p>
-<p>Thanks for using gstack :-) https://t.co/KF6qm1CjXd</p></blockquote>]]></description>
+<blockquote><p>Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box. https://t.co/xniZZIDBw2</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 没错，Codex 之类的代码工具……但真正的前沿模型领先好几代，公众还用不上</title>
-    <link>https://x.com/garrytan/status/2128295393352200618</link>
-    <guid isPermaLink="false">x-bbc788b89645f578</guid>
-    <pubDate>Thu, 03 Dec 2026 09:08:58 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2128295393352200618">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] YouTube给孩子推的AI垃圾短视频，换成大人版也一样烂</title>
+    <link>https://x.com/petergyang/status/2128651430152335718</link>
+    <guid isPermaLink="false">x-c2b17b1193e9326f</guid>
+    <pubDate>Fri, 04 Dec 2026 08:43:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128651430152335718">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>没错，Codex 或者随便什么代码工具都行……但真正的前沿模型比公开可用的领先好几代，普通人根本接触不到。https://t.co/CX1jXim4jE</p>
+<p>这基本上就跟YouTube给我孩子推的那些AI垃圾短视频一个样，只不过受众换成了成年人。</p>
+<p>两者都烂得不行。https://t.co/0u3G84EQpQ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE</p></blockquote>]]></description>
+<blockquote><p>This is basically like the AI slop shorts @YouTube shows my kids except for adults.</p>
+<p>Both are very bad. https://t.co/0u3G84EQpQ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 纽约亚裔需组织起来：旧金山发生的事正逼近纽约</title>
-    <link>https://x.com/garrytan/status/2128295066825625763</link>
-    <guid isPermaLink="false">x-36af960f45002351</guid>
-    <pubDate>Thu, 03 Dec 2026 09:07:40 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2128295066825625763">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 4%的Ramp企业用户都在用Railway，太惊人了</title>
+    <link>https://x.com/nikunj/status/2128648091540865518</link>
+    <guid isPermaLink="false">x-dd7a4ab78ed9a33d</guid>
+    <pubDate>Fri, 04 Dec 2026 08:30:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2128648091540865518">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>纽约的亚裔美国人需要组织起来，因为旧金山在切萨·布丁治下发生在亚裔身上的事，正朝纽约袭来。</p>
-<p>我们组织起来了，你们也需要这么做。https://t.co/FDGgBnPhnk</p>
+<p>说真的，用Ramp的企业里居然有4%都在用Railway，这数字让我有点震惊。</p>
+<p>明年，我们要把这个数字往上拉一大截。</p>
+<p>给这支了不起的团队点个赞👏</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.</p>
-<p>We organized, and you need to also. https://t.co/FDGgBnPhnk</p></blockquote>]]></description>
+<blockquote><p>It IS wild to me that 4% of all businesses using @tryramp (?) use Railway..</p>
+<p>Next year, we get these numbers way way up.</p>
+<p>Kudos to the incredible team 👏 https://t.co/lbuE7OxzEV https://t.co/drQp4VVZM8</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thariq] 内部模型强过公开模型，有违公平与丰裕精神</title>
-    <link>https://x.com/trq212/status/2128294166715380114</link>
-    <guid isPermaLink="false">x-3c4007e7151b73d5</guid>
-    <pubDate>Thu, 03 Dec 2026 09:04:05 +0800</pubDate>
-    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2128294166715380114">查看 X 原推文 ↗</a></p>
+    <title>[Google Labs] Google Labs喊你来玩Pillowfort：额度已重置，快晒作品</title>
+    <link>https://x.com/GoogleLabs/status/2128643929201586491</link>
+    <guid isPermaLink="false">x-35f5446d2bb0981d</guid>
+    <pubDate>Fri, 04 Dec 2026 08:13:55 +0800</pubDate>
+    <description><![CDATA[<p><code>@GoogleLabs</code> · <a href="https://x.com/GoogleLabs/status/2128643929201586491">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这看起来是个好主意。除了能带来 RSI 节奏上的好处之外，拥有比公开模型更强大的内部模型，一直让人觉得有违公平与丰裕的精神。</p>
-<p>不过，在定价和分类器方面，还有一些棘手的问题需要解决。https://t.co/S6vJDApjbW</p>
+<p>嗨！看到你在试玩 Pillowfort，我们特别开心。为了让你更有动力继续折腾，我们已经把你的额度重置了，这样你就能接着做游戏、反复打磨。</p>
+<p>把链接甩过来吧！我们也想玩啊啊啊啊啊！🥺 https://t.co/rdQR5s50mh</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance</p>
-<p>though there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW</p></blockquote>]]></description>
+<blockquote><p>Hi! We&#x27;re so excited that you&#x27;ve been trying Pillowfort. To inspire you to keep tinkering, we&#x27;ve reset your credits so you can continue building and iterating on your games.</p>
+<p>Drop your links! We want to play tooooooo! 🥺 https://t.co/rdQR5s50mh</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 追随大神多年后，听 Jeff Weinstein 聊基础设施真过瘾</title>
-    <link>https://x.com/nikunj/status/2128287792371503303</link>
-    <guid isPermaLink="false">x-92d4794a9ed2ab23</guid>
-    <pubDate>Thu, 03 Dec 2026 08:38:46 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2128287792371503303">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] Ramp榜单最意外之处：OpenAI增速竟落后Anthropic 12位</title>
+    <link>https://x.com/petergyang/status/2128634684859097546</link>
+    <guid isPermaLink="false">x-c14c02c5e5370874</guid>
+    <pubDate>Fri, 04 Dec 2026 07:37:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128634684859097546">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>追随这位大神这么多年，这次能请到 @jeff_weinstein 畅聊基础设施的方方面面、说出他的真实想法，实在太有意思了。谢谢你来！</p>
-<p>附注：他本人比线上还有趣 😅</p>
+<p>@tryramp 这份榜单最让我意外的是，OpenAI 在增长上竟然比 Anthropic 落后了 12 个位次。https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming!</p>
-<p>PS: he’s even funnier IRL 😅 https://t.co/GjU2h9xW7x https://t.co/IxVJ8d8ELK</p></blockquote>]]></description>
+<blockquote><p>The most surprising thing about @tryramp&#x27;s list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Claude] Claude 新模型将随 AWS 区域同步上线</title>
-    <link>https://x.com/claudeai/status/2128280617129275698</link>
-    <guid isPermaLink="false">x-ce7a74a1e6f8fcb9</guid>
-    <pubDate>Thu, 03 Dec 2026 08:10:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@claudeai</code> · <a href="https://x.com/claudeai/status/2128280617129275698">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] uh-oh https://t.co/XsmbYQT0Tt</title>
+    <link>https://x.com/thenanyu/status/2128621372033339544</link>
+    <guid isPermaLink="false">x-c8fac66921f73f4f</guid>
+    <pubDate>Fri, 04 Dec 2026 06:44:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128621372033339544">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Claude 的新模型发布后，将同步在 AWS 各区域上线，具体可用范围因地区而异。</p>
-<p>了解更多：https://t.co/HA1UdeTXOa</p>
+<p>uh-oh https://t.co/XsmbYQT0Tt</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>New Claude models will be available as they launch in AWS Regions, with availability varying by geography.</p>
-<p>Read more: https://t.co/HA1UdeTXOa</p></blockquote>]]></description>
+<blockquote><p>uh-oh https://t.co/XsmbYQT0Tt</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Claude] Claude 现可通过 AWS AI Factories 本地部署</title>
-    <link>https://x.com/claudeai/status/2128280613883162826</link>
-    <guid isPermaLink="false">x-ea7ba40d941bc3d4</guid>
-    <pubDate>Thu, 03 Dec 2026 08:10:14 +0800</pubDate>
-    <description><![CDATA[<p><code>@claudeai</code> · <a href="https://x.com/claudeai/status/2128280613883162826">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] We&#x27;re testing the rollout of P</title>
+    <link>https://x.com/rauchg/status/2128619417483592118</link>
+    <guid isPermaLink="false">x-fa11ef22d9490fd4</guid>
+    <pubDate>Fri, 04 Dec 2026 06:36:31 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2128619417483592118">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Claude 现在可以通过 AWS AI Factories，在获批地区进行本地部署了。</p>
-<p>企业可以在自己的数据中心里运行 Claude，这样一来，提示词和输出结果都留在自家数据中心内。基础设施由 AWS 负责搭建和运维。</p>
+<p>We&#x27;re testing the rollout of P-384 certificates on Vercel CDN.</p>
+<p>https://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉</p>
+<p>What is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber&#x27;s interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it&#x27;s the strongest TLS setup you can ship on the open web today.</p>
+<p>The last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.</p>
+<p>PS: if you want to enroll in this experiment and help us with feedback, reply on this post and I&#x27;ll reach out on X dms.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Claude is now available on premises through AWS AI Factories in approved geographies.</p>
-<p>Organizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt</p></blockquote>]]></description>
+<blockquote><p>We&#x27;re testing the rollout of P-384 certificates on Vercel CDN.</p>
+<p>https://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉</p>
+<p>What is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber&#x27;s interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it&#x27;s the strongest TLS setup you can ship on the open web today.</p>
+<p>The last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.</p>
+<p>PS: if you want to enroll in this experiment and help us with feedback, reply on this post and I&#x27;ll reach out on X dms.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] 最好的AI安全提案：顺势利用行业竞争，而非对抗</title>
-    <link>https://x.com/amasad/status/2128279527873028432</link>
-    <guid isPermaLink="false">x-392fa32d4d39fef2</guid>
-    <pubDate>Thu, 03 Dec 2026 08:05:55 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128279527873028432">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] Replit users are starting to p</title>
+    <link>https://x.com/amasad/status/2128602747851116555</link>
+    <guid isPermaLink="false">x-6ab7cb3c8b8e1c28</guid>
+    <pubDate>Fri, 04 Dec 2026 05:30:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128602747851116555">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>最好的AI安全提案，是那些能借力行业竞争态势、而不是跟它对着干的方案。把RSI（递归自我改进）和公开部署挂钩，就是一个很巧妙的例子。https://t.co/eN3gk6Ie5o</p>
+<p>Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this. https://t.co/eN3gk6Ie5o</p></blockquote>]]></description>
+<blockquote><p>Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

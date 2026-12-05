@@ -6,6 +6,228 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了</title>
+    <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+    <guid isPermaLink="false">overseas-c973dd454d97bfb1</guid>
+    <pubDate>Sat, 05 Dec 2026 07:54:46 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/talk-python/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了</p>
+<p>我上了最新一期的 Talk Python 播客，和主持人 Michael Kennedy 聊了聊。这期聊了不少话题——Datasette Lite 和 Datasette Agent，还有我之前写的那篇「为什么 Python 3.15 意味着我可以开始用 Python 3.11 了」的文章，另外还扯了不少有意思的题外话。</p>
+<p>节目最后我还顺带宣传了一下 PSF 的年度募捐活动，以及 PyCon US 2027 的议题征集（截止日期是 12 月 19 日）。</p>
+<p>标签：python、datasette、datasette-lite、psf、播客出镜、datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Talk Python: Hello Python 3.15, now we can use 3.11
+I&#x27;m the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.</p>
+<p>I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.</p>
+<p>Tags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 用 WebAssembly 在浏览器中运行 Datasette：Datasette Lite 简介（Datasette 降临节日历第4天）</title>
+    <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+    <guid isPermaLink="false">overseas-bd25c335c971292a</guid>
+    <pubDate>Sat, 05 Dec 2026 07:34:10 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Lite 是一个在浏览器中运行 Datasette 的工具，地址是 lite.datasette.io。它借助 WebAssembly 和 Pyodide，把原本需要服务器端运行的 Datasette Python Web 应用完全搬到了浏览器里。下面这个视频介绍了它能做什么，以及为什么有用。</p>
+<p>视频里还展示了 2019 年松鼠普查的数据！在 Datasette Lite 里，这些松鼠被标在了地图上。</p>
+<p>关于这个工具支持的各种选项的完整说明，请参阅 Datasette Lite 文档。</p>
+<p>标签：youtube, datasette, webassembly, pyodide, datasette-lite</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
+Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here&#x27;s a video intro to what that can do and why it&#x27;s useful.</p>
+<p>Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.</p>
+<p>See the Datasette Lite documentation for full coverage of the different options supported by the tool.</p>
+<p>Tags: youtube, datasette, webassembly, pyodide, datasette-lite</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Anthropic豪赌15亿：Ode如何用AI重塑服务生意</title>
+    <link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
+    <guid isPermaLink="false">overseas-b3cc91b365aa6a3c</guid>
+    <pubDate>Sat, 05 Dec 2026 03:48:56 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Ode与Anthropic相信，你现在就能打造一家万亿美元的服务公司。Anthropic、黑石和赫尔曼·弗里德曼等投资者为此押注15亿美元。在本期节目中，我们与Ode的CTO兼联合创始人Eddie Siegel以及资深软件工程师Hugh Wimberly聊了聊，当代码和智能变得廉价，服务行业会发生什么。</p>
+<p>Eddie和CEO Chris Taylor花了两年半时间默默打造Fractional AI。后来消息在私募圈传开，今年5月，Anthropic选择Fractional作为团队来构建其新的服务业务。Ode于7月成立，从Anthropic、黑石、赫尔曼·弗里德曼等投资者那里获得了总计15亿美元的资金。</p>
+<p>有几件事出乎我的意料。Ode接手了一个服务公司的项目，那家公司有30多人在做这个项目。到了交接源代码的时候，那家公司发来了一份Word文档。Eddie从未见过AI代码现代化项目成功过，但Ode即将接手一个，因为客户说这个项目对他们每年价值超过30亿美元。而且Ode没有构建平台的计划。在他们看来，模型就是平台。</p>
+<p>我们还讨论了为什么基于结果的定价在实践中会变得棘手，为什么按小时收费的公司会遇到麻烦，Ode是否会开始收购公司，以及什么样的工程师能在前置部署工作中茁壮成长。</p>
+<p>最大的AI机会卡在现有巨头内部</p>
+<p>Eddie和Chris最初并没打算成立服务公司。他们一直在产品创意之间跳来跳去。每当他们考虑构建跨行业适用的东西时，他们认为实验室最终会自己构建它。如果他们选择一个行业，他们将面对那些花了几十年学习行业运作方式、拥有数千名员工并且已经认识所有客户的公司。</p>
+<p>他们的第三位联合创始人Travis May（创立了Datavant）帮助他们看到了另一条路。他认为医疗保健领域最大的AI机会在大型支付方和医院系统内部。这些公司无法独自建立世界级的应用AI团队，所以Fractional成为了那个团队。Eddie说，一想到要经营服务业务他就呻吟。改变他想法的是，他意识到即使有很好的模型可用，企业内部的工程师仍要承担大量工作。</p>
+<p>跳转到起源故事讨论 →</p>
+<p>超预期交付就是销售团队</p>
+<p>Fractional在私募圈没有人脉。后来它接手了一个对其首个私募支持客户CEO至关重要的项目。工作进展顺利，客户在董事会会议上提到了它。很快投资者纷纷打电话来问Fractional能否为其他公司做同样的事情</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Open video on YouTube ↗</p>
+<p>Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman &amp;amp; Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence.</p>
+<p>Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional AI. Then word got around in private equity, and in May, Anthropic chose Fractional as the team to build its new services venture around. Ode launched in July with $1.5 billion in total funding from Anthropic, Blackstone, Hellman &amp;amp; Friedman and other investors.</p>
+<p>A few things I didn’t expect. Ode took over a project from a services firm that had more than 30 people working on it. When it came time to hand over the source code, the firm sent a Word document. Eddie’s never seen an AI code modernization project work, but Ode’s about to take one on because the client says it’s worth over $3 billion a year to them. And Ode has no plans to build a platform. As they see it, the model is the platform.</p>
+<p>We also got into why outcome-based pricing gets messy in practice, why firms that bill by the hour are in trouble, whether Ode will start buying companies, and what kind of engineer thrives in forward deployed work.</p>
+<p>The biggest AI opportunity is stuck inside the incumbents</p>
+<p>Eddie and Chris didn’t set out to build a services company. They kept bouncing between product ideas. Whenever they looked at building something that worked across industries, they figured the labs would eventually build it themselves. If they picked one industry, they’d be up against companies that had spent decades learning how it worked, had thousands of employees and already knew all the customers.</p>
+<p>Their third cofounder, Travis May, who founded Datavant, helped them see another way in. He thought the biggest AI opportunity in healthcare was inside the giant payers and hospital systems. Those companies couldn’t build world-class applied AI teams on their own, so Fractional became that team. Eddie says he groaned at the idea of running a services business. What changed his mind was realizing how much of the work falls to the engineers inside a business, even when they have a great model to work with.</p>
+<p>Jump to the origin story discussion →</p>
+<p>Over-delivery is the sales team</p>
+<p>Fractional</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Simon Willison 十一月赞助者专属通讯</title>
+    <link>https://simonwillison.net/2026/Dec/4/november/</link>
+    <guid isPermaLink="false">overseas-3b30c8abc8c2eb38</guid>
+    <pubDate>Sat, 05 Dec 2026 02:48:52 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/november/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我刚发出了十一月那期只面向赞助者的月度通讯。如果你是赞助者（或者现在开始赞助），可以在这里查看。本月内容：</p>
+<p>AIE Code Summit 上的 LLM 拐点</p>
+<p>LLM 对工程的影响——做客 Lenny&#x27;s Podcast</p>
+<p>我与 Claude Fable 5.2 相处的一个月</p>
+<p>为编程智能体做外部沙箱</p>
+<p>Claude 帮忙解决了黎曼猜想</p>
+<p>十一月的模型发布</p>
+<p>我十月的通讯现在可以在这里看到，当作你能获得内容的预览。每月付 10 美元，就能比免费版提前一个月看到内容！</p>
+<p>标签：newsletter</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:</p>
+<p>LLM inflection points at AIE Code Summit</p>
+<p>Engineering impact of LLMs on Lenny&#x27;s Podcast</p>
+<p>My month of Claude Fable 5.2</p>
+<p>External sandboxing for coding agents</p>
+<p>Claude helped solve the Riemann hypothesis</p>
+<p>Model releases in November</p>
+<p>My October newsletter can now be seen here, as a preview of what you&#x27;ll get. Pay $10/month to stay a month ahead of the free copy!</p>
+<p>Tags: newsletter</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Artificial Analysis v5 揭秘：AI 排行榜如何重建</title>
+    <link>https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</link>
+    <guid isPermaLink="false">overseas-6635470ecc37986f</guid>
+    <pubDate>Sat, 05 Dec 2026 02:24:42 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我们第一次邀请 Artificial Analysis 做客时，聊了一个悉尼的副业项目如何变成工程师们每次新模型发布都要查看的排行榜。这次回访，我们问了联合创始人 Micah Hill-Smith（@micahhsmith）和 George Cameron（@georgecameron）：当实验室都开始针对大家用来评判进展的同一套公开测试进行训练时，会发生什么？</p>
+<p>在 Intelligence Index v5 中，60% 的权重来自使用私有测试集或留出答案的评估。编码、科学、知识工作和通用能力各占相同份额。我们详细讨论了这次重新设计，包括团队可以公开什么，同时保持实际评分任务私密。</p>
+<p>了解测试有多重要的最好方法，是观看一个智能体构建投资委员会演示文稿的过程。在一次 AA-Briefcase 运行中，智能体花了大约两个小时，在数据室中走了数百步，才产出一份可供评分的演示文稿。你可以预先计算 token 成本。但轮次数量、上下文复用程度，以及最终演示文稿的质量，才是让比较有意义的关键。</p>
+<p>录制后的新消息。Artificial Analysis 推出了 Tokedex，一个开源的 token 路由器和网关。你可以利用他们的基准分数设定质量下限，并路由到符合条件的最低成本模型。这是利用我们在本期节目中讨论的权衡取舍的一种具体方式。</p>
+<p>如果方便观看，请到 YouTube 查看带注释的节目，里面有成本明细、投资演示文稿和机械臂演示。</p>
+<p>本期节目内容</p>
+<p>为什么更便宜的 token 可能导致更昂贵的智能体运行</p>
+<p>单个 Intelligence Index 分数掩盖了什么</p>
+<p>如何在保持评分任务私密的同时公开示例</p>
+<p>更多推理何时能换来更好的答案</p>
+<p>比较两个模型时，为什么测试框架很重要</p>
+<p>AA-Briefcase 如何给投资委员会演示文稿评分</p>
+<p>为什么 Artificial Analysis 将训练数据销售排除在基准测试业务之外</p>
+<p>当物理基准允许模型运行代码时，会发生什么变化</p>
+<p>何时需要每秒 20、200 或 2000 个 token</p>
+<p>如何在你自己的工作负载上对模型进行基准测试</p>
+<p>模型要用真实机械臂写出“Hello World”需要什么</p>
+<p>赞助商：Deepgram</p>
+<p>Deepgram。上下文就是一切。</p>
+<p>章节</p>
+<p>0:00 介绍
+1:48 Deepgram
+3:33 冷开场
+4:25 任务成本
+11:14 指数内部
+15:22 模型个性
+25:01 私有测试集
+30:03 针对测试训练
+38:33 推理努力
+44:11 参考测试框架
+50:02 网关与预算
+58:33 Briefcase
+1:05:10 评估者独立性
+1:08:13 构建指数 v5
+1:23:33 随时间进展
+1:30:59 成本前沿
+1:37:43 决策模型
+1:46:03 自定义评估
+1:54:13 机器人技术
+2:01:18 下一步测量什么</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress.    
+In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.    
+The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.    
+New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.    
+If you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo.    
+In the episode</p>
+<p>Why cheaper tokens can make for a more expensive agent run</p>
+<p>What a single Intelligence Index score hides</p>
+<p>How to publish examples while keeping scoring tasks private</p>
+<p>When more reasoning buys a better answer</p>
+<p>Why the harness matters when comparing two models</p>
+<p>How AA-Briefcase grades an investment-committee deck</p>
+<p>Why Artificial Analysis keeps training data sales out of its benchmarking business</p>
+<p>What changes when a physics benchmark lets models run code</p>
+<p>When you want 20, 200 or 2,000 tokens per second</p>
+<p>How to benchmark models on your own workload</p>
+<p>What it takes for a model to write “Hello World” with a real robot arm
+    
+Sponsored by Deepgram    
+Deepgram. Context is everything.    
+Chapters    
+0:00 Introduction
+1:48 Deepgram
+3:33 Cold open
+4:25 The cost of a task
+11:14 Inside the index
+15:22 Model personality
+25:01 Private test sets
+30:03 Training to the test
+38:33 Reasoning effort
+44:11 Reference harnesses
+50:02 Gateways &amp;amp; budgets
+58:33 Briefcase
+1:05:</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 2026.49：智能体之问</title>
+    <link>https://stratechery.com/2026/agent-questions/</link>
+    <guid isPermaLink="false">overseas-f6047a27b8cb8d6e</guid>
+    <pubDate>Sat, 05 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/agent-questions/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>（图片来源：Noah Berger/Getty Images for Amazon Web Services）</p>
+<p>欢迎回到本周的 Stratechery 精选！</p>
+<p>提醒一下，每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。此外，您完全可以控制我们发送给您的邮件。如果您不想收到 This Week in Stratechery 的邮件（没有播客），请在投递设置中取消勾选。</p>
+<p>言归正传，以下是本周我们最喜欢的几篇内容。</p>
+<p>商业与定义。我最喜欢的 Stratechery 文章之一是 2022 年的《数据与定义》，当时 Ben 通过剖析苹果广告政策中的精确措辞，探讨了 ATT 变化的广泛影响。与 2022 年的那次练习不同，本周的 Stratechery 文章接受了另一个挑战：在一个所有语言都不完美的“智能体商务”类别中，我们应如何理解消费者行为？Ben 认为，当前的定义过于狭窄，依赖当代指标是短视的。我们在本周 Sharp Tech 的第一小时里讨论了所有这些——包括各种机构、分析师和听众，他们怀疑“智能体商务”是否或将会是一件大事。—— Andrew Sharp</p>
+<p>亚马逊的全栈策略。本周对 AWS CEO Matt Garman 的 Stratechery 采访提前一周录制，这意味着它涵盖了亚马逊智能体基础设施方法的每一个组成部分，只差一个：本周出人意料地发布了 Ergo，一个看似非常强大的新开放权重模型。周三的更新补上了这个缺口，不仅报道了 Ergo 的到来，还涵盖了 AWS 战略逻辑的整体连贯性。如果提供计算最终成为商品化业务，这与 AWS 过去 20 年主导的业务并无不同，而该公司已经在为未来几十年部署类似的策略。—— AS</p>
+<p>清洗与政治。本周的 Sharp China 是一期繁忙的节目，我们将其放在付费墙外，Bill 和我首先带您一窥中共各级持续进行的清洗。与经济长期低迷的报道并行的是，中国官僚体系可能陷入瘫痪，反馈回路可能断裂，干部反腐运动无疑让人想起 50 年前的毛泽东时代。然后：美国的动荡，本周黄仁勋的回忆（或缺乏回忆）成为焦点，两党对芯片的愤怒可能引发地缘政治不稳定，因为漏洞被突然关闭，中国 AI 进展受挫，而中国可能别无选择，只能部署自己的政策升级。—— AS</p>
+<p>呈现：</p>
+<p>T</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>(Photo by Noah Berger/Getty Images for Amazon Web Services)</p>
+<p>Welcome back to This Week in Stratechery!</p>
+<p>As a reminder, each week, every Friday, we&amp;#8217;re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over what we send to you. If you don&amp;#8217;t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings.</p>
+<p>On that note, here were a few of our favorites this week.</p>
+<p>Commerce and Definitions. One of my favorite Stratechery posts ever was 2022’s Data and Definitions, where Ben explored the broad implications of Apple’s ATT changes by parsing the precise language in the company&amp;#8217;s advertising policy. In contrast to that exercise in 2022, this week’s Stratechery Article embraces a different challenge: how should we understand consumer behavior in an &amp;#8220;agentic commerce&amp;#8221; category where all the language is imperfect? Ben’s argues that current definitions are too narrow, and reliance on contemporary metrics is myopic. We discussed all of it for the first hour of this week’s Sharp Tech—including a variety of institutions, analysts, and listeners who are skeptical that &amp;#8220;agentic commerce&amp;#8221; is, or will be, a big deal.&amp;nbsp;— Andrew Sharp</p>
+<p>Amazon’s Full Stack Approach. This week’s Stratechery Interview with AWS CEO Matt Garman was recorded one week early, which meant it hit on every component of Amazon’s approach to agentic infrastructure except one: this week’s surprise release of Ergo, a new open weights model that appears to be very capable. Wednesday’s Update closed that loop with coverage of not only Ergo’s arrival, but also the coherence of the AWS strategic logic generally. If serving compute ultimately becomes a commodity business, that’s not altogether different from the business that AWS has dominated for the past 20 years, and the company is already working to deploy a similar playbook for the decades to come. — AS</p>
+<p>Purges and Politics. We were outside the paywall for a busy episode of Sharp China this week, where Bill and I began with a window into the continued purges throughout all levels of the CCP. In parallel to stories of prolonged economic malaise, the Chinese bureaucracy may be paralyzed, feedback loops may be broken, and cadre corruption crackdowns definitely call back to Mao’s reign 50 years ago. Then: upheaval in the United States, where Jensen Huang&amp;#8217;s recoll</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI扩大加州公务员AI使用权限</title>
+    <link>https://openai.com/index/expanding-ai-access-california-government</link>
+    <guid isPermaLink="false">overseas-7dd96501f27b5a89</guid>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/expanding-ai-access-california-government">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>符合条件的加州州级和地方机构可以免费使用ChatGPT企业版，无需支付每用户每月的平台费用，使用费还可享受五折优惠。了解如何申请报价。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] Sharp Tech视频版：购物未来、亚马逊障碍与加密隐忧</title>
+    <link>https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/</link>
+    <guid isPermaLink="false">overseas-6087c49c1b3ade6b</guid>
+    <pubDate>Fri, 04 Dec 2026 19:34:51 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Sharp Tech 现已推出视频版。你可以通过三种方式观看：YouTube、Spotify，以及 Stratechery 网站。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 机器人业务火爆：Cognition估值780亿，Baseten达300亿</title>
     <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
     <guid isPermaLink="false">overseas-122d7921fcafc6a2</guid>
@@ -56,120 +278,15 @@ Learn more!</p>
 <p>Timeline change: Cloudflare moved its full post-quantum switch from 2029 to 2027, citing AI-accelerated research (summary). One critic ca</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Latent Space] Grok Bot 1.0深度解析：当AI加入你的Slack和会议</title>
-    <link>https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/</link>
-    <guid isPermaLink="false">overseas-44105b8a9691b697</guid>
-    <pubDate>Fri, 04 Dec 2026 12:16:07 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">查看网页原文 ↗</a></p>
+    <title>[OpenAI News] Sierra借助Codex两天完成三个月工作量</title>
+    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
+    <guid isPermaLink="false">overseas-d5586bff1aad9fb6</guid>
+    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>当Matt Palmer（@mattyp）加入Cursor时，他给自己定了个小目标：不麻烦新经理Lee Robinson，自己能学多少东西？他让早期版本的Grok Bot接入团队知识库，然后开始问它那些平时会问同事的问题。结果令人惊讶：很多答案其实早就藏在Slack里了。</p>
-<p>这是进入本期节目最容易的方式。但更有意思的问题是：当同一个机器人加入你和同事的Slack讨论串、参与会议，并且能在会后接着推进工作，会发生什么？我们在AI Engineer CODE大会上与Matt和Lauren Tan（@poteto）坐下来聊了聊，看看他们在Grok Bot 1.0中把这个想法推进到了多远。</p>
-<p>如果方便看视频，可以到YouTube观看带注释的版本，里面有会议演示、Matt的更新日志片段，以及Lauren演讲中的原始图表。</p>
-<p>机器人也能在会议中占一席之地</p>
-<p>Lauren举了个客户工程的例子。假设她正在处理性能问题，错过了一个会议，会上有人提出了加速方案。一个旁听会议的机器人可以捕捉到这个想法，理解它为什么对她的工作重要，然后带回来给她。最后这一步正是会议演示值得一看的原因。一旦你知道某个人在做什么，你就有理由去关注一场45分钟会议里的某一句话。</p>
-<p>Matt更进一步。一个机器人可以在X上寻找反馈，然后交给第二个机器人，由后者在Cursor Projects中启动云端编码代理。这种交接很重要，因为机器人可以从回答问题，转变为在团队已经使用的工具中分配一项工作。</p>
-<p>11000个拉取请求，你打算怎么办？</p>
-<p>Lauren的团队在十月份合并了大约11000个PR。她估计其中不到五分之一用于新功能。大部分工作都花在了bug修复、打磨、可靠性和速度上。她在CODE大会的演讲展示了这个数量，以及回滚率和应用性能指标。在单纯为PR数量兴奋之前，我更想看到这些数字。</p>
-<p>本期节目内容</p>
-<p>一个月合并11000个PR，以及这个数字背后的回滚率</p>
-<p>机器人加入你的Slack讨论串或团队会议后能做什么</p>
-<p>为什么一项技能在开始工作前应该先重述任务</p>
-<p>用于评估代理技能的盲测比较和评分标准</p>
-<p>随着模型变得更好，测试框架仍然负责什么</p>
-<p>专用计算机为常驻代理提供了什么</p>
-<p>真实工作流程如何变成Grok Bot更新日志视频</p>
-<p>感谢Atlassian的Jira对本节目的支持。</p>
-<p>Grok Bot 1.0 · Lauren在AI Engineer CODE的演讲 · Matt和Sarah谈开发者视频</p>
-<p>0:00 冷开场
-0:20 Grok Bot迈向1.0之路
-4:30 认识Lauren Tan和Matt Palmer
-7:20 Slack中的团队机器人
-11:32 Grok Bot更新日志
-13:57 机器人加入通话
-15:27 11000个拉取请求与回滚率
-17:22 让……</p>
+<p>Sierra利用Codex搭建并扩展了一个内部AI平台，帮助员工查找答案、准备会议、交付代码等。</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and started asking it the questions he would normally ask a coworker. A surprising amount of the answer was already in Slack.    
-That’s the easiest way into this episode. The more interesting question is what happens when the same bot joins a Slack thread with your coworkers, comes to a meeting, and can pick up the work afterward. We sat down with Matt and Lauren Tan (@poteto) at AI Engineer CODE to see how far they’ve pushed that idea in Grok Bot 1.0.    
-If you can watch, see the annotated video on YouTube for the meeting demo, Matt’s changelog clips, and the original charts from Lauren’s talk.    
-A bot gets a seat in the meeting    
-Lauren gives an example from client engineering. Say she’s working on performance and misses a meeting where someone proposes a speedup. A bot sitting in on the call can pick up the idea, recognize why it matters to her work, and bring it back to her. That last step is what makes the meeting demo worth watching. Once you know what a person is working on, you have a reason to pay attention to one sentence in a 45-minute meeting.    
-Matt takes it a step further. One bot can look for feedback on X and hand it to a second bot that kicks off cloud coding agents in Cursor Projects. The handoff matters because the bot can go from answering a question to assigning a piece of work in the tools the team already uses.    
-What do you do with 11,000 pull requests?    
-Lauren’s team merged about 11,000 PRs in October. She estimates that less than a fifth went toward new features. Most of the work went into bugs, polish, reliability, and speed. Her CODE talk shows the volume alongside the revert rate and app-performance measurements. Those are the numbers I’d want to see before getting excited about the PR count on its own.    
-In the episode</p>
-<p>11,000 merged PRs in a month and the revert rate behind the number</p>
-<p>What a bot can do after joining your Slack thread or team call</p>
-<p>Why a skill should restate the task before it gets to work</p>
-<p>Blind comparisons and rubrics for grading agent skills</p>
-<p>What the harness still owns as the models get better</p>
-<p>What a dedicated computer gives an always-on agent</p>
-<p>How real workflows become Grok Bot changelog videos
-    
-Thanks to Jira from Atlassian for supporting this episode.    
-Grok B</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette 建表与数据录入（Datasette 降临节第三天）</title>
-    <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
-    <guid isPermaLink="false">overseas-be1b86c481c302c6</guid>
-    <pubDate>Fri, 04 Dec 2026 07:59:21 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今天的视频涵盖在 Datasette 中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了为表设置“标签列”的新功能（在 Datasette 1.0a47 中新增），这样当该表被包含在关系中时，Datasette 就知道该用哪些列来概括它。</p>
-<p>在这个视频中，我用了这个 uvx 命令来启动 Datasette，无需事先安装：</p>
-<p>uvx --pre datasette sightings.db --create --root</p>
-<p>--pre 让我获取最新的 Datasette alpha 版本，--create 会让它在 sightings.db 数据库不存在时创建它，而 --root 选项会在终端中给我一个 URL，我可以用它作为 root 登录，确保我有创建和修改表以及插入数据所需的权限。</p>
-<p>标签：youtube, datasette</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Creating tables and data entry in Datasette (Datasette Advent Day 3)
-Today&#x27;s video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the &quot;label column&quot; for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.</p>
-<p>In this video I used this uvx command to launch Datasette without needing to first install it:</p>
-<p>uvx --pre datasette sightings.db --create --root</p>
-<p>The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.</p>
-<p>Tags: youtube, datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-graphql 3.1a0 发布：GraphQL 查询支持认证，升级 GraphiQL</title>
-    <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
-    <guid isPermaLink="false">overseas-6244588b32d4dc9c</guid>
-    <pubDate>Fri, 04 Dec 2026 03:04:57 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/datasette-graphql/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>datasette-graphql 3.1a0 版本发布。</p>
-<p>这个版本为 Datasette 的 GraphQL API 端点插件带来了以下值得注意的新特性：</p>
-<p>GraphQL 查询现在会以已登录用户的身份运行，因此可以在需要认证的实例和数据表上正常工作——无论用户是通过 cookie 还是 API token 登录的。#97</p>
-<p>将内置的 GraphiQL 从 1.5.1 升级到了 4.1.2。#106</p>
-<p>当 Datasette 使用 base_url 运行时（包括在 Datasette Lite 中），GraphiQL 现在会将查询发送到正确的端点。#106</p>
-<p>现在要求 Datasette 1.0a47 或更高版本。</p>
-<p>让 GraphiQL 在 Datasette Lite 中正常工作很值得，因为这意味着我现在可以链接到不同查询的实时演示，而无需运行专用服务器。README 中现在有很多地方都提供了这些链接，例如这个。</p>
-<p>我不得不升级到 GraphiQL 4.1.2，但不能更高，因为 GraphiQL 5 和 6 版本将 CodeMirror 换成了 Monaco，而 Monaco 在移动端运行仍然没有好的解决方案。</p>
-<p>标签：datasette, graphql</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-graphql 3.1a0
-        
-The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p>
-<p>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97</p>
-<p>Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106</p>
-<p>GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106</p>
-<p>Now requires Datasette 1.0a47 or later.</p>
-<p>Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one.</p>
-<p>I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn&#x27;t have a good story for running on a mobile phone.
-    
-    
-        
-Tags: datasette, graphql</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Intuit联手OpenAI打造NightFalcon，守护复杂工作流安全</title>
-    <link>https://openai.com/business/customer-stories/intuit</link>
-    <guid isPermaLink="false">overseas-4cb875fa8c036c79</guid>
-    <pubDate>Thu, 03 Dec 2026 22:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/intuit">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>NightFalcon把Intuit对业务场景的理解和OpenAI的网络安全能力结合起来，能自动完成调查分析，并给出修复建议。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</p></blockquote>]]></description>
+<blockquote><p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI如何衡量AI对齐：三种方法及其局限</title>
@@ -226,58 +343,6 @@ The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium
 <p>So we first talked last spring, in a joint interview with Sam Altman about Bedrock Managed Agents, and OpenAI being available on Bedrock for the first time. Given it was a joint interview, I had to skip my favorite part of these interviews, which is background. So now I get my chance, we have some shared background — we actually met in person at the Kellogg reunion this year.</p>
 <p>MG: Yeah, it was great meeting you.</p>
 <p>It was</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Pillsbury律所重塑集体法律知识的获取方式</title>
-    <link>https://openai.com/business/customer-stories/pillsbury</link>
-    <guid isPermaLink="false">overseas-3e66faa090f5761e</guid>
-    <pubDate>Thu, 03 Dec 2026 16:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/pillsbury">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>首席AI官Oz Benamram解释了AI如何帮助律师调用律所过往的工作成果，同时让法律判断权始终掌握在律师手中。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] NSA、前沿实验室与超大规模云厂商拉响最高警报：立即转向后量子密码</title>
-    <link>https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/</link>
-    <guid isPermaLink="false">overseas-4b7a3d5c885b7ca6</guid>
-    <pubDate>Thu, 03 Dec 2026 14:03:43 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>距离我们首次警告“至少需要一年时间来发现此类关键漏洞”的PHP2Shell和黑色十月事件，已经过去一个多月了。虽然最近像P=NP解决方案的传闻和CIRG这类头条更多是理论层面的，但这件事极其真实且紧迫，程度前所未有：</p>
-<p>在X上查看帖子 ↗</p>
-<p>美国国家安全局（NSA）刚刚告诉美国国家安全系统的所有者和供应商，“立即”加速向后量子（PQ）密码学迁移。它引用了前沿AI实验室私下披露的关于当今所用密码学的发现。这一警告紧跟在Anthropic昨天发布CIRG格密码学论文之后，但Cloudflare CEO Matthew Prince表示两者无关。</p>
-<p>尽管如此，前沿实验室在密码学上取得突破的传闻现在已被证实为真，尽管可能略有过度推断。这是最好的传闻时间线：</p>
-<p>当然，从纳维-斯托克斯方程到黎曼猜想的最新进展表明，AI在以前未解决的数学问题上正变得越来越超人类。</p>
-<p>Prince提出用“后AI”作为这次迁移的更佳名称。Cloudflare、亚马逊、Anthropic、苹果、谷歌、微软、OpenAI和甲骨文联合支持加快采用NIST的后量子标准。NSA、CISA和白宫的另一份声明认为当前风险尚未达到“立即且广泛的威胁”，但正朝着那个方向发展：</p>
-<p>我们与这些科技公司协商后的当前评估是，最近的SI进展并未对那种密码学构成立即且广泛的威胁。然而，随着SI的快速演进和正在开发的巨大能力，行业和政府有责任共同努力，迅速升级我们的数字基础设施和网络安全能力，将美国人民的利益放在首位。</p>
-<p>受影响的算法仍未具体说明——大多数人认为这并不意味着RSA/ECDSA被完全破解。NSA的商业国家安全算法套件2.0“为寻求缓解措施的客户提供了抗量子算法”——除AES-256和SHA-384/512之外的任何算法都不再允许用于一般用途。具体来说，像ML-KEM和ML-DSA这样的PQ算法也可以——密码学事件审查组的几位成员已经审查并得出结论，新的量子算法所需的计算量远超现有攻击。</p>
-<p>Filippo Valsorda将新建议解读为可能对广泛使用的256位椭圆曲线的警告。一位HN评论者指出了“立即”过渡的推广难题。加密库、证书颁发者、操作系统和浏览器都必须在大多数运营商能够使用之前发布更改。Cl</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>It’s been a bit over a month since PHP2Shell and Black October when we first warned of a “at least a year of finding such critical vulnerabilities”; and while recent headlines like rumors of P=NP solutions and CIRG were more theoretical, this is extremely real and urgent on a level unlike we have ever seen:</p>
-<p>View post on X ↗</p>
-<p>The NSA just told owners and vendors of US national security systems to accelerate their move to post-quantum (PQ) cryptography “immediately.” It cited discoveries that frontier AI labs disclosed privately about cryptography in use today. The warning landed right after Anthropic’s CIRG lattice cryptography paper from yesterday, but Cloudflare CEO Matthew Prince said they are unrelated.</p>
-<p>Still, the rumors that frontier labs have made a cryptography breakthrough now have been confirmed to be correct, though perhaps slightly overextrapolated. This is the best rumor timeline:</p>
-<p>And of course recent advancements from Navier Stokes to Riemann have given signs that AI is increasingly superhuman at previously unsolved math problems.</p>
-<p>Prince floated “post-AI” as a better name for the migration. Cloudflare, Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and Oracle jointly backed faster adoption of NIST’s post-quantum standards. A separate statement from the NSA, CISA and the White House puts the current risk short of an “immediate and widespread threat”, but are on the trajectory to:</p>
-<p>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.</p>
-<p>The affected algorithms remain unspecified — most believe that this doesn’t lean to a full RSA/ECDSA breakage. The NSA’s Commercial National Security Algorithm Suite 2.0 “provides quantum-resistant algorithms for customers looking for mitigations to perform” — anything less than AES-256 and SHA-384/512 are no longer permitted for general use. Specifically PQ algorithms like ML-KEM and ML-DSA are also fine — Several members of the Cryptography Incident Review Group have reviewed and concluded that the new quantum algorithm required vastly more computation than existing attacks.</p>
-<p>Filippo Val</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Cloudflare CEO 马修·普林斯：别忽视，赶紧把加密系统迁到后量子标准</title>
-    <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
-    <guid isPermaLink="false">overseas-992686e9c7cda3b9</guid>
-    <pubDate>Thu, 03 Dec 2026 13:06:41 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/3/matthew-prince/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>别不当回事，别低估它。是的，我们确实被通报了一些情况。是的，这是件大事。不，我们现在还不能把细节全告诉你们。但有一点很急：得赶紧把加密系统迁移到后量子（也许叫“后AI”更贴切）标准上。</p>
-<p>——马修·普林斯，Cloudflare CEO，就亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文关于向后量子密码学过渡的联合声明所言</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p>
-<p>&amp;mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography</p>
-<p>Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
@@ -352,17 +417,6 @@ Transcript
 00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team. So everyone tho</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Stratechery] AWS re:Invent：结构性安全与智能体管控</title>
-    <link>https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/</link>
-    <guid isPermaLink="false">overseas-22357cf39176ddb6</guid>
-    <pubDate>Wed, 02 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>AWS&#x27; big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
     <link>https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai</link>
     <guid isPermaLink="false">overseas-a17949306a9a84be</guid>
@@ -414,18 +468,6 @@ In 2008 autocomplete launched and showed you other people&amp;#8217;s dumb quest
 We weren&amp;#8217;t the stupidest person in the room any more.
 But why do we only feel comfortable if we see others doing it? It&amp;#8217;s like school all over again. A professor let students post anonymous questions the whole class could read, questions jumped 10x in one term.5 We just want permission to not look dumb in front of everyone else.
 Alone with a box, though, we have zero shame. People lie to their doctors, their friends and their partners, then type their deepest, weirdest thou</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] Eero企业版与AI软件新范式：颠覆的中间道路</title>
-    <link>https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/</link>
-    <guid isPermaLink="false">overseas-b01b4137c588dac4</guid>
-    <pubDate>Tue, 01 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AI软件将与人类编写的软件有着根本性的不同；对前沿实验室而言，真正的市场机会在于率先交付这样的软件。</p>
-<p>（注：原文正文仅包含上述一句导语，以下为基于该导语及标题的完整翻译，无额外内容可译。）</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[One Useful Thing] 组织中的AI鸿沟：当小团队效率暴增，公司却陷入混乱</title>

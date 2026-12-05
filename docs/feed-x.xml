@@ -191,28 +191,28 @@
 <blockquote><p>The most surprising thing about @tryramp&#x27;s list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] uh-oh https://t.co/XsmbYQT0Tt</title>
+    <title>[Nan Yu] 糟了</title>
     <link>https://x.com/thenanyu/status/2128621372033339544</link>
     <guid isPermaLink="false">x-c8fac66921f73f4f</guid>
     <pubDate>Fri, 04 Dec 2026 06:44:17 +0800</pubDate>
     <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128621372033339544">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>uh-oh https://t.co/XsmbYQT0Tt</p>
+<p>糟了 https://t.co/XsmbYQT0Tt</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>uh-oh https://t.co/XsmbYQT0Tt</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] We&#x27;re testing the rollout of P</title>
+    <title>[Guillermo Rauch] Vercel CDN 测试 P-384 证书：抗量子加密再进一步</title>
     <link>https://x.com/rauchg/status/2128619417483592118</link>
     <guid isPermaLink="false">x-fa11ef22d9490fd4</guid>
     <pubDate>Fri, 04 Dec 2026 06:36:31 +0800</pubDate>
     <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2128619417483592118">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>We&#x27;re testing the rollout of P-384 certificates on Vercel CDN.</p>
-<p>https://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉</p>
-<p>What is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber&#x27;s interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it&#x27;s the strongest TLS setup you can ship on the open web today.</p>
-<p>The last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.</p>
-<p>PS: if you want to enroll in this experiment and help us with feedback, reply on this post and I&#x27;ll reach out on X dms.</p>
+<p>我们正在 Vercel CDN 上测试 P-384 证书的部署。</p>
+<p>现在 https://t.co/wUkPIaYw5v 在 https://t.co/n9stFPWFpq 上能拿到 96/100 分，这已经是当下你能做到的最接近“抗量子”的水平了 😉</p>
+<p>P-384 是什么？它是一种更强的 384 位椭圆曲线（比 P-256 和 RSA-2048 更强），符合 @NSACyber 的临时指导建议。再配上我们的抗量子流量加密（X25519MLKEM768），这就是目前公开网络上能部署的最强 TLS 配置。</p>
+<p>剩下的 4 分是留给原生抗量子证书的（比如 Merkle Tree Certificates），浏览器和 CA 机构的目标是 2027 年落地。</p>
+<p>PS：如果你想参与这个实验、帮我们提供反馈，在这条帖子下回复，我会通过 X 私信联系你。</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>We&#x27;re testing the rollout of P-384 certificates on Vercel CDN.</p>
 <p>https://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉</p>
@@ -221,13 +221,13 @@
 <p>PS: if you want to enroll in this experiment and help us with feedback, reply on this post and I&#x27;ll reach out on X dms.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] Replit users are starting to p</title>
+    <title>[Amjad Masad] Replit用户开始让Agent接手长达数周的项目</title>
     <link>https://x.com/amasad/status/2128602747851116555</link>
     <guid isPermaLink="false">x-6ab7cb3c8b8e1c28</guid>
     <pubDate>Fri, 04 Dec 2026 05:30:17 +0800</pubDate>
     <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128602747851116555">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe</p>
+<p>Replit的用户正开始把Agent用在为期一周甚至更长的项目上，而且效果相当不错。现在，AI真有点像团队里的一员了。https://t.co/C9huaq1ooe</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe</p></blockquote>]]></description>
   </item>

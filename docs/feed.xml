@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月5日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-05</link>
     <guid isPermaLink="false">qiao-brief-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 08:29:13 +0800</pubDate>
+    <pubDate>Sat, 05 Dec 2026 16:15:26 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 给团队每人配个AI机器人，在Slack里干活</h3>
-<p><code>Swyx</code> · 2026-12-04 · <a href="https://x.com/swyx/status/2128724609763877013">看推文 ↗</a></p>
-<blockquote><p>Cursor团队演示：让AI机器人直接在Slack里找同事的机器人对接，查清改动后自动提交代码PR。整支团队都有机器人时会怎样、新人怎么上手，视频里都讲了，适合想了解AI如何变成团队同事的人。</p></blockquote>
-<h3>2. Google Labs新玩具：画个草图变可玩游戏</h3>
-<p><code>Google Labs</code> · 2026-12-03 · <a href="https://x.com/GoogleLabs/status/2128554301614420249">看推文 ↗</a></p>
-<blockquote><p>Pillowfort是Google Labs的实验产品，把想法或手绘草图变成能玩的2D、3D游戏，每一步都能手动调整，还能让别人接着改。适合培训师、内容创作者做互动小游戏，不用写代码，目前限18岁以上部分地区。</p></blockquote>
-<h3>3. Replit用户开始让AI跑为期一周的项目</h3>
-<p><code>Amjad Masad</code> · 2026-12-03 · <a href="https://x.com/amasad/status/2128602747851116555">看推文 ↗</a></p>
-<blockquote><p>Replit的Agent现在能接手长达一周的项目并跑出好结果，AI更像真正的队友而不是一次性问答。对不懂代码的人来说，这意味着可以把一整块工作交给它，自己只做判断和验收，值得关注这种用法。</p></blockquote>
+<h3>1. DSPy：让工具自动帮你写提示词</h3>
+<p><code>Dan Shipper</code> · 2026-12-04 · <a href="https://x.com/danshipper/status/2128932460205388143">看推文 ↗</a></p>
+<blockquote><p>Dan Shipper 推荐 DSPy：不用每次出新模型就手动改提示词。你只需给它几个示例和打分标准，它自动生成并优化提示词。适合反复调 prompt 却总调不好的非技术用户，把试错交给工具。</p></blockquote>
+<h3>2. Google 开放 Genie 项目，文字生成互动世界</h3>
+<p><code>Google Labs</code> · 2026-12-04 · <a href="https://x.com/GoogleLabs/status/2128938416318677249">看推文 ↗</a></p>
+<blockquote><p>Google Labs 的 Project Genie 已向 AI Ultra 订阅者开放，Pro 用户可排队。它面向创作者，用文字描述就能生成可探索的互动场景，官方还和电影人合作打磨，适合做内容创意和故事分镜的人先试。</p></blockquote>
+<h3>3. 三人团队靠智能体做到 8000 万美元年收入</h3>
+<p><code>Garry Tan</code> · 2026-12-04 · <a href="https://x.com/garrytan/status/2128996104624832709">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 举例：3 个创始人加一支 AI 智能体队伍，7 个月做到 8000 万美元年化收入。重点不是数字，而是“agentmaxxing”思路——把重复工作交给智能体批量执行，人只负责定方向和检查，管理者可借鉴这套分工。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 短视频就是众筹</h3>
+<p><code>姜胡说</code> · 12-04 23:37 · <a href="https://www.iesdouyin.com/share/video/7715473483602834346/">看视频 ↗</a></p>
+<blockquote><p>众筹思维：先验证需求再投入，降低创业风险。</p></blockquote>
+<h3>2. 用 AI 赌牌把房子赔掉了！！！！！！ AI 大战生死牌桌！到底是赌狗还是赌神？</h3>
+<p><code>林亦LYi</code> · 12-04 19:54 · <a href="https://www.iesdouyin.com/share/video/7715415966749904179/">看视频 ↗</a></p>
+<blockquote><p>AI玩牌游戏实测，展示AI决策与翻车过程。</p></blockquote>
+<h3>3. 抖音官方CLI上线了！实测70条只读到2条</h3>
+<p><code>FredTalk</code> · 12-04 19:00 · <a href="https://www.iesdouyin.com/share/video/7715275635031018779/">看视频 ↗</a></p>
+<blockquote><p>抖音官方CLI实测：安装简单但数据读取严重不全。</p></blockquote>
+<h3>4. 谷歌 「Antigravity智能体」零基础教程！ 从安装到智能体蜂群，一次吃透</h3>
+<p><code>木子不写代码</code> · 12-04 18:00 · <a href="https://www.iesdouyin.com/share/video/7715115261870738698/">看视频 ↗</a></p>
+<blockquote><p>谷歌Antigravity智能体零基础安装与订阅指南。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3618.69</code></td><td>🟢 ▼ -1.24%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4005.79</code></td><td>🟢 ▼ -1.33%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.29</code></td><td>🟢 ▼ -0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.02%</code></td><td>🟢 ▼ -1.06%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.428</code></td><td>🟢 ▼ -0.95%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3820.1</code></td><td>🔴 ▲ +1.30%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6650</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
-<h3>1. OECD警告：AI抛售或拖累全球增长</h3>
-<p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">看原文 ↗</a></p>
-<blockquote><p>OECD上调全球增长预期，但提醒通胀、高债务和金融市场风险让经济缓冲垫越来越薄，尤其AI概念股一旦大幅回调，会通过财富效应拖累投资和消费。对国内投资者来说，海外科技股波动会传导到A股和港股相关板块，美元资产短期更受避险资金青睐，需留意仓位。</p></blockquote>
-<h3>2. 就业骤降6000人，美联储降息路径添变数</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3618.69</code></td><td>🟢 ▼ -1.24%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4005.79</code></td><td>🟢 ▼ -1.33%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.29</code></td><td>🟢 ▼ -0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.02%</code></td><td>🟢 ▼ -1.06%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.428</code></td><td>🟢 ▼ -0.95%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3783.3</code></td><td>🔴 ▲ +0.33%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6650</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
+<h3>1. 美国就业骤降，美联储降息预期升温</h3>
 <p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">看原文 ↗</a></p>
-<blockquote><p>11月非农就业意外减少6000人，和此前劳动力市场企稳的信号相反，失业率虽略降但数据打架，让美联储下一步降息更犹豫。利率预期摇摆会直接放大美元和美股波动，进而影响人民币汇率和外资流向中国资产的节奏，做全球配置的人要盯紧后续修正数据。</p></blockquote>]]></description>
+<blockquote><p>美国11月就业人数意外减少6000人，和之前看似稳定的就业市场完全相反，失业率虽略降但整体走弱。专家认为这给美联储下一步降息提供了理由，美元可能走弱，资金更愿意流向新兴市场包括中国，对A股和人民币资产是偏暖信号。</p></blockquote>
+<h3>2. OECD警告：AI抛售或拖累全球增长</h3>
+<p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">看原文 ↗</a></p>
+<blockquote><p>OECD上调了全球增长预测，但同时警告通胀、高债务和金融市场风险让经济缓冲垫越来越薄，尤其AI相关股票一旦大幅回调可能拖累全球增长。对中国投资者来说，这意味着外部需求和外资金融环境可能更动荡，大类资产波动加大，需要留好安全垫。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月4日</title>

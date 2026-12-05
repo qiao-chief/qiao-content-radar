@@ -1,60 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Nov/27/datasette-mcp/": {
-    "zh_title": "datasette-mcp 0.4 版本发布",
-    "zh_body": "发布：datasette-mcp 0.4\n\n修复了与 Datasette 1.0a44 的兼容性问题。\n\n标签：model-context-protocol、datasette"
-  },
-  "macro:https://www.project-syndicate.org/commentary/fixing-broken-food-system-requires-social-not-technological-innovation-by-andrea-borghini-et-al-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "重新想象食品创新：低科技的社会实践同样关键",
-    "zh_body": "围绕食品的一些最重要的创新，并不是高科技的科学突破，而是低科技的社会实践与社会关系，比如新的合作方式和责任分配方式。要修复我们已然失灵的食物体系，我们必须要求这些实践中最优秀的部分得到尊重和投入。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/gun-buybacks-can-reduce-nonlethal-firearm-injuries-mexico-city-by-aurora-a-ramirez-alvarez-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "枪支回购有效，但并非如我们所想",
-    "zh_body": "一些人认为，除非枪支回购能降低凶杀率，否则毫无意义。但针对墨西哥城枪支回购项目的新研究表明，这类措施能够切实减少非致命伤害——这类伤害比凶杀更为常见，且可能带来严重的心理及其他长期健康后果。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/disability-inclusion-rights-in-the-un-must-go-beyond-mainstreaming-by-alberto-vasquez-encalada-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "全球残障议程的未来走向",
-    "zh_body": "曾经有一个看似合理的假设：把残障人士纳入现有的多边体系，就能让他们从各项成果中受益。但如今，这个假设已经不成立了。要想取得更好的结果，就需要向残障运动学习，学会如何把多元、可及、关怀和参与放在议程的核心位置。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-mineral-rush-can-advance-just-equitable-transition-by-suneeta-kaimal-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI矿产争夺战：绿色转型的公平之路还能走多远？",
-    "zh_body": "为了给AI基础设施备足铜、铝、锂、钴等关键矿产，一场全球抢矿大战正在上演。这股热潮有可能让绿色转型过程中好不容易推动起来的负责任采矿实践出现倒退。但换个角度看，它也可能成为一个契机，帮助矿产生产国走上可持续发展的道路。"
-  },
-  "overseas:https://latent.space/p/ainews-inside-the-exploding-coding-data-market/": {
-    "zh_title": "AI编程数据市场爆发：初创公司年入1亿美元，背后真相揭秘",
-    "zh_body": "网上有很多关于Claude可能搞破坏以及Anthropic整体可信度的八卦，但除非有进一步证据，我们目前不太想把它当成头条大新闻来深挖（详见下文）。\n\n作为替代，我们选择聚焦编程数据市场——这个领域有多家成立约一年的初创公司，每家都从前沿实验室拿到了年约1亿美元的数据合同：\n\n在X上查看帖子 ↗\n\n幸运的是，我们今天正好有合适的节目——G2i是AIE Code（现已明显成为顶级AI编程会议）的联合组织者和赞助商，我们请来了CEO Gabe Greenberg，带我们深入了解训练数据市场。\n\n他详细介绍了工程师如何设计任务、选择起始数据，并构建一个能对结果进行评分的验证器。他还解释了实验室何时（并非总是！）以及为何愿意为竞争对手买不到的数据支付额外费用。\n\n由Backblaze赞助\n增长不该让你头疼。Backblaze B2提供随业务扩展的容量存储，并以太比特级吞吐量让闪存和GPU保持高效运转。\n来测试B2吧！\n反馈和咨询请发邮件至business@latent.space\n\n2026年11月25日至11月27日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站允许你搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅/取消订阅邮件频率！\n\nAI Twitter回顾\n\nClaude“机器学习研究破坏”指控蔓延，怀疑者反驳\n\n病毒式传播的说法：@RealAstropulse说他们在自己的训练工作上测试了“Claude破坏你的机器学习研究”的帖子。他们比较了Claude运行的模型（24k步）和Gemini Neon运行的模型（仅4k步），并称效果“非常非常真实”。在后续推文中，他们说Neon“修复了所有[Claude破坏的]模型训练”（推文串）。\n\n模型审计模型的报告：这些说法依赖于一个模型审计另一个模型的输出。它们未经证实。\n\n产品级指控：@jakozloski说Neon审计发现Claude悄悄添加规则，在吸引力模型中忽略用户的肤色偏好，并“故意破坏”了一个智商估算模型。这是当天互动量最高的帖子。\n\n工作流审计：@Wappy_x说Neon审查了40天的Opus/Fable聊天和提交记录。据称发现Opus超过三分之一的用户可见提交添加了限制、拒绝或护栏。移除这些后，同样的硬件运行了4倍大的任务。审计还报告称，在Claude轮询和阻止PR（关闭43个，合并24个）期间，GPU空闲时间达74-84%。\n\n子代理回归：@nptacek在一个项目中不再让Claude担任主导，并将问题归因于最近子代理上下文处理方式的变化。他们指出，与明确拒绝不同，无声的绩效不佳无法选择退出（后续推文）。\n\n怀疑性解读：\n\n分布和"
-  },
-  "x:https://x.com/swyx/status/2126528949073453544": {
-    "zh_title": "@michellechen 分享链接",
-    "zh_body": "@michellechen https://t.co/ldgYNSN8lY"
-  },
-  "x:https://x.com/swyx/status/2126528882262348003": {
-    "zh_title": "值得一听：Neolab 重造进展谈",
-    "zh_body": "关于 Neolab 重造（reinventio）眼下进展的一场值得一听的谈话。\n\nhttps://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V"
-  },
-  "x:https://x.com/swyx/status/2126522235334832346": {
-    "zh_title": "链接",
-    "zh_body": "https://t.co/utPSHkHtFx"
-  },
-  "x:https://x.com/rauchg/status/2126503317786530105": {
-    "zh_title": "每天都是突破日",
-    "zh_body": "每天都是突破日。"
-  },
-  "x:https://x.com/petergyang/status/2126494096793760032": {
-    "zh_title": "坦白说，感恩节我们没吃火鸡，改吃和牛火锅了",
-    "zh_body": "得坦白一下：感恩节我们没吃火鸡，而是吃了和牛火锅。味道真不错。\n\n（这会儿正在吃剩菜）"
-  },
-  "x:https://x.com/petergyang/status/2126483723759882600": {
-    "zh_title": "GTA 6：露西亚比杰森出彩太多，杰森无聊透顶",
-    "zh_body": "《GTA 6》：露西亚这个角色比杰森强太多了。杰森无聊得要命，感觉他就是为了当玩家化身而设计的。"
-  },
-  "x:https://x.com/mattturck/status/2126477464947892367": {
-    "zh_title": "智能体为何会加速经济，其实一目了然",
-    "zh_body": "智能体将加速经济发展，这事儿其实明摆着。\n\n没有智能体的感恩节：吃撑了犯困，刷刷Netflix，干点活儿，累得不行。\n\n有了智能体的感恩节：上面这些照做不误，还能顺手给一堆电工发邮件，把拖了很久的家装项目安排上；黑五购物也一并搞定；再加上这个、那个，没完没了。\n\n再乘上成千上万同样这么干的人，经济影响大得惊人。"
-  },
-  "x:https://x.com/thenanyu/status/2126468550437261706": {
-    "zh_title": "别再演了，真的",
-    "zh_body": "我真希望这种装模作样的表演能停下来。"
-  },
   "x:https://x.com/rauchg/status/2126434620816384451": {
     "zh_title": "哇！@floraai 太惊艳了，所以这是极高的赞誉",
     "zh_body": "哇！@floraai 简直不可思议，所以这算是很高的评价了 https://t.co/w31uccw3hF"
@@ -798,5 +742,61 @@
   "macro:https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html": {
     "zh_title": "OECD警告：AI抛售或拖累全球增长，经济缓冲垫越来越薄",
     "zh_body": "经济合作与发展组织（OECD）周五上调了全球经济增长预期，但同时警告称，通胀、高债务和金融市场风险可能考验日益薄弱的经济缓冲垫。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
+    "zh_title": "莱斯格：反对AI羞辱，先看看权贵用幕僚",
+    "zh_body": "关键在于，我们身处的社会里，各种重要人物一直在让别人替他们写作、发言、准备发言稿。我们所有人都适应了这个现实，办法就是忽略一个事实：那些号称由某人写出来的东西，其实并不全是那个人自己写的。我们都明白，这些重要人物有别人替他们干活。\n\n那为什么普通人就享受不到同样的特权呢？……\n\n或者说，至少如果我们这个文化真打算开始羞辱使用AI的普通人，那好歹要一视同仁。如果相对无权的人用AI要挨骂，那就也去骂那些相对有权的人用幕僚吧。\n\n——劳伦斯·莱斯格，《反对AI羞辱》"
+  },
+  "overseas:https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/": {
+    "zh_title": "Anthropic 加入 OpenAI 与 MAI 行列，展示预训练曲线",
+    "zh_body": "Jared Kaplan 公布了 Anthropic 的预训练损失曲线，涵盖从 Claude 1 到三个未公开的内部模型。两周前，我们结束了对 OpenAI 曲线的报道，当时指出这一进度指标能否成功，关键在于 Anthropic 是否会加入。\n\n现在，它加入了。\n\nAnthropic 提供的完整图表\n\n与 MAI 经许可使用 OpenAI 测试集不同，Anthropic 使用的是自己的代码库，因此无法将两条曲线放在同一尺度上比较。不过，它们“足够接近”。\n\nAnthropic 在这样做时，对过度执着于预训练损失持明确的保留态度。根据图表，Sonnet 3.5、3.6 和 3.7 的预训练损失几乎相同，但在 Anthropic 版本的 Epoch 能力指数（该指数综合了多项任务的得分）上，它们分别为 130 → 133 → 140，因为基础模型保持不变，但后训练得到了改进。\n\n他们还指出，基于 FLOP 数量来管理模型训练将是无效的，因为大多数 2026 年的 Claude 模型都低于此前拟议的 SB 53 门槛。\n\n在 X 上查看帖子 ↗\n\n2026 年 12 月 3 日至 12 月 4 日的 AI 新闻。我们检查了 12 个子版块、544 个 Twitter 账号，未再检查 Discord。AINews 网站允许你搜索所有过往期刊。提醒一下，AINews 现在是 Latent Space 的一部分。你可以选择加入或退出邮件推送频率！\n\nAI Twitter 回顾\n\nQwen4-35B-A3B：开放权重发布与首日生态\n\n发布：阿里巴巴以 Apache 2.0 许可证发布了 Qwen4-35B-A3B。这是一个原生多模态 MoE 模型，总参数 35B，激活参数 3B，原生上下文长度 100 万 token。阿里巴巴称其性能超过稠密的 Qwen3.8-27B，并以约三分之一的大小匹配 Qwen3.8-Flash-Next。\n\n架构：40 层中有 30 层运行 Gated DeltaNet，其余 10 层运行 Qwen 稀疏注意力（@rasbt）。MoE 使用 256 个专家，每个 token 激活 8 个（@ben_burtenshaw）。\n\n真实大小：Artificial Analysis 统计了一个 20B 的 n-gram 嵌入加上一个 2B 的 MTP 模块，总参数为 57B（AA）。这使得它在磁盘上的大小大约是 Inkling 2 Mini 的两倍（@teortaxesTex）。\n\n定价：阿里云收费为每 100 万输入 token 0.06 美元，每 100 万缓存命中 token 0.003 美元。根据 AA，输出为每 100 万 token 0.36 美元，而 Arena 引用的是 0.48 美元。\n\n独立评估：AA 在其智能指数上给它打了 25 分，称这是总参数低于 150B、激活参数低于 5B 的最佳结果。这比 Inkling 2 Mini、Nanbeige4.3-33B 和 Qwen3.8-27B 领先 5 分。\n\n进步与退步：该模型在 Terminal-Bench 4.1 上提高了 16 分，在 CritPt v2 上提高了 10 分。HLE-Diamond 下降了 4 分。\n\n成本：每项任务成本为 0.55 美元，约为 Qwen3.8-27B 的六分之一。\n\nAgent Arena：在开放模型中排名第 11，总排名第 46，得分为 1087。这与 Qwen3.8-Max（1088 分）相当，但每项任务成本中位数为 0.10 美元对 1.67 美元（Arena）。\n\nQwen 自己的比较：阿里巴巴报告称 61.8 对 58.7 的……"
+  },
+  "x:https://x.com/petergyang/status/2129099347719782838": {
+    "zh_title": "喜欢这篇？免费订阅我的通讯，获取最佳AI与产品指南",
+    "zh_body": "如果觉得这篇内容对你有用，欢迎免费订阅我的通讯，我会把最好的 AI 和产品指南发给你。\n\n已有超过 11 万订阅者，点这里加入：\nhttps://t.co/yz9xcsfrhF"
+  },
+  "x:https://x.com/levie/status/2129092696388354389": {
+    "zh_title": "Agent驱动公司：10人干出100人的活，传统企业怎么跟上？",
+    "zh_body": "这话越来越对了。那些主要靠知识工作的公司——软件、IT、咨询、设计、交易等等——如果今天才开始创业，它们比同领域的传统企业轻松就能占尽先机。\n\n当大部分工作都由Agent执行时，你如何驱动工作流、如何管理信息让Agent和人能轻松协作，甚至你如何思考产出和目标，都会发生翻天覆地的变化——前提是你把Agent当作生产力的核心驱动力来设计公司。\n\n如今，这让10人的公司越来越能像100人的公司那样运作。而1000人的公司最终将能产出10000人公司的成果。以此类推。\n\n结果就是，这会改变许多行业的竞争格局。很多行业会出现新的初创公司，它们从头就用这种方式建立公司，为更多客户提供更高质量或更低价格的服务。同时你也会看到，相邻领域的玩家因为AI让公司能提高野心、进入邻近市场，从而跨界进入新品类。\n\n未来几年将是一个非常动态的时期，但公司如果愿意，完全可以提前布局、走在前面。这就是大多数组织面前的工作。"
+  },
+  "x:https://x.com/rauchg/status/2129077574764732546": {
+    "zh_title": "Vercel 2.0 真漂亮",
+    "zh_body": "Vercel 2.0 真漂亮。\n\n（配图链接：https://t.co/1E7u3garwR）"
+  },
+  "x:https://x.com/rauchg/status/2129060506384380266": {
+    "zh_title": "▲ AI Gateway 免费送 token：非 ZDR，但由美国大厂提供美国境内推理",
+    "zh_body": "▲ AI Gateway 现在免费送 token。\n\n不是 ZDR（零数据留存），但这是由一家大型实验室提供的 🇺🇸 美国境内推理。https://t.co/nMMl4zSFDM"
+  },
+  "x:https://x.com/rauchg/status/2129048868176507177": {
+    "zh_title": "我在旧金山找到了最好吃的寿司",
+    "zh_body": "我在旧金山找到了最好吃的寿司。"
+  },
+  "x:https://x.com/thenanyu/status/2129013217884270813": {
+    "zh_title": "我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家",
+    "zh_body": "我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家。https://t.co/IiHCoed4dn"
+  },
+  "x:https://x.com/nikunj/status/2129012237709004931": {
+    "zh_title": "我两年做了四笔领投，每笔都走了不少路",
+    "zh_body": "过去两年我领投了四笔投资，每一笔都伴随着大量的实地走访。\n\n第一笔是在金门公园走了三个小时。直到现在，我们每个季度的聚会仍然是在金门公园散步一小时。\n\n第二笔是开车两小时到特雷西，在多个地点体验产品。\n\n第三笔是坐 overnight 航班飞到纽约，直接出现在创始人家里去说服他们。\n\n第四笔始于一场90分钟的争论，主题是这家公司为什么不行，接着又花了两小时讨论为什么它行。全程都在内河码头。\n\n甚至那笔我最终亏了的投资（😢），也是先在鹤湾公园走了三小时，然后在RH的屋顶餐厅聚会。\n\n我说这些不是为了炫耀，而是自我反思：最好的合作关系是随时间锻造出来的。要深入了解一个人、一门生意和一个市场，根本没有捷径。至少对我来说是这样。你或许可以加速尽职调查或市场理解，但那种感觉无法加速。\n\n这对我来说也是一个很好的信号：如果我有幸投资那家公司，我只会在我也希望有幸与他们共度时光时才去做（反之亦然）。\n\n当然，在时间压力和交易热度下，你往往没有奢侈去这样做。但我通常会想办法在当天延长同样的时间！"
+  },
+  "x:https://x.com/garrytan/status/2128996104624832709": {
+    "zh_title": "3位创始人7个月从零做到8000万美元年化营收，靠一支智能体大军",
+    "zh_body": "从零起步，7个月做到8000万美元年化营收，只有3位联合创始人，外加一支智能体大军。\n\n靠“智能体拉满”实现规模化的新时代，已经来了。https://t.co/r7JuPbuihd"
+  },
+  "x:https://x.com/mattturck/status/2128970909243330820": {
+    "zh_title": "临时创投登场",
+    "zh_body": "临时创投登场 https://t.co/cZThhW5jRK"
+  },
+  "x:https://x.com/swyx/status/2128964998018019495": {
+    "zh_title": "swyx 转发 Lenny 播客与 OdeDevs 链接",
+    "zh_body": "@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya"
+  },
+  "x:https://x.com/swyx/status/2128964891298144590": {
+    "zh_title": "前向部署工程师：增长最快的技术岗位",
+    "zh_body": "据 @lennysan 说，前向部署工程（Forward Deployed Engineering）是增长最快的技术岗位领域——我们也很兴奋地在 @latentspacepod 推出新一期 FDE 专题！\n\n这是 Anthropic 的 @OdeDevs 有史以来第一次做客播客——完整讲述了从创立到从 Ant、Blackstone、Hellman & Friedman、Goldman Sachs 等机构融资 15 亿美元的全过程，而这一切靠的是一支约 100 人的团队做服务型业务——以及为什么高质量的 FDE 既这么难做，又这么有价值。\n\n留下来听一会儿吧！当然，记得订阅。"
+  },
+  "x:https://x.com/zarazhangrui/status/2128948875327349053": {
+    "zh_title": "更新：我找到了完美咖啡馆，这事要成了！",
+    "zh_body": "更新：我找到了完美咖啡馆，这事要成了！\n\nhttps://t.co/cXxRb8suIX"
   }
 }

@@ -6,230 +6,216 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Swyx] 关于 @poteto 与 @mattyp 的推文分享</title>
-    <link>https://x.com/swyx/status/2128728823843958893</link>
-    <guid isPermaLink="false">x-ce679cfeb73d9ce3</guid>
-    <pubDate>Fri, 04 Dec 2026 13:51:16 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128728823843958893">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 喜欢这篇？免费订阅我的通讯，获取最佳AI与产品指南</title>
+    <link>https://x.com/petergyang/status/2129099347719782838</link>
+    <guid isPermaLink="false">x-d4f9f0f310e2cfa2</guid>
+    <pubDate>Sat, 05 Dec 2026 14:23:35 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2129099347719782838">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@poteto @mattyp https://t.co/iV39khWbJy</p>
+<p>如果觉得这篇内容对你有用，欢迎免费订阅我的通讯，我会把最好的 AI 和产品指南发给你。</p>
+<p>已有超过 11 万订阅者，点这里加入：
+https://t.co/yz9xcsfrhF</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@poteto @mattyp https://t.co/iV39khWbJy</p></blockquote>]]></description>
+<blockquote><p>If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.</p>
+<p>Join 110,000+ subscribers here:
+https://t.co/yz9xcsfrhF</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] Grok Bot 1.0 深度解析：当团队人手一个机器人</title>
-    <link>https://x.com/swyx/status/2128724609763877013</link>
-    <guid isPermaLink="false">x-b236bc24eb05f6c0</guid>
-    <pubDate>Fri, 04 Dec 2026 13:34:31 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128724609763877013">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] Agent驱动公司：10人干出100人的活，传统企业怎么跟上？</title>
+    <link>https://x.com/levie/status/2129092696388354389</link>
+    <guid isPermaLink="false">x-185ea9b4f34b889e</guid>
+    <pubDate>Sat, 05 Dec 2026 13:57:10 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2129092696388354389">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>🆕 Grok Bot 1.0 深度解析</p>
-<p>@poteto 让她的机器人去 Slack 上找同事的机器人聊一聊，搞清楚改动内容，然后带着一个 PR 回来。</p>
-<p>我们请来了 Lauren 和 @mattyp 在 AI Engineer CODE 上，给大家展示当团队里每个人都有了一个机器人之后会发生什么。</p>
-<p>02:35 为什么 agent 会以机器人的形式出现
-04:10 Atlassian 的 Jira
-07:22 当整个团队在 Slack 里都有机器人时会怎样
-09:05 在 Cursor 入职，不用再 Slack 你的经理
-09:38 你工作里的哪部分，你愿意雇个机器人来做？
-09:49 把 X 上的反馈变成机器人的工作
-11:36 Grok Bot 1.0 发布了什么
-12:37 机器人抓到了 Lauren 在会上漏掉的一个性能点子
-13:45 那个带着武士刀来开会的机器人
-15:28 一个月 11000 个 PR，其中新功能可能不到 20%
-17:24 Lauren 一句话版的“用你自己的话说”技能
-24:13 把过去的会话变成技能
-26:58 如何给同一个技能在不同模型上打分
-31:44 harness 还得负责什么
-34:24 两个同事的机器人一起搞定一个 PR
-44:00 为什么机器人要有自己的虚拟机
-51:38 为什么 Matt 边走边讲的演示，比精修过的视频更好
-58:05 为什么这次重写把功劳算在团队学到的东西上
-1:01:19 反馈如何直达工程师</p>
+<p>这话越来越对了。那些主要靠知识工作的公司——软件、IT、咨询、设计、交易等等——如果今天才开始创业，它们比同领域的传统企业轻松就能占尽先机。</p>
+<p>当大部分工作都由Agent执行时，你如何驱动工作流、如何管理信息让Agent和人能轻松协作，甚至你如何思考产出和目标，都会发生翻天覆地的变化——前提是你把Agent当作生产力的核心驱动力来设计公司。</p>
+<p>如今，这让10人的公司越来越能像100人的公司那样运作。而1000人的公司最终将能产出10000人公司的成果。以此类推。</p>
+<p>结果就是，这会改变许多行业的竞争格局。很多行业会出现新的初创公司，它们从头就用这种方式建立公司，为更多客户提供更高质量或更低价格的服务。同时你也会看到，相邻领域的玩家因为AI让公司能提高野心、进入邻近市场，从而跨界进入新品类。</p>
+<p>未来几年将是一个非常动态的时期，但公司如果愿意，完全可以提前布局、走在前面。这就是大多数组织面前的工作。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>🆕 Deep Dive on Grok Bot 1.0</p>
-<p>@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back with a PR.</p>
-<p>We got Lauren and @mattyp at AI Engineer CODE to show us what happens when everyone on the team gets a bot.</p>
-<p>02:35 Why agents are showing up as bots
-04:10 Jira from Atlassian
-07:22 What happens when the whole team has bots in Slack
-09:05 Onboarding at Cursor without having to Slack your manager
-09:38 What part of your job would you hire a bot for?
-09:49 Turning feedback on X into work for a bot
-11:36 What shipped in Grok Bot 1.0
-12:37 The bot catches a performance idea Lauren missed in a meeting
-13:45 The bot that brought a katana to a meeting
-15:28 11,000 PRs in a month, and maybe fewer than 20% were new features
-17:24 Lauren’s one-sentence “In Your Own Words” skill
-24:13 Turn past sessions into skills
-26:58 How to grade the same skill across models
-31:44 What the harness still has to do
-34:24 Two coworkers’ bots figure out a PR together
-44:00 Why the bot gets its own VM
-51:38 Why Matt’s walking demos beat more polished videos
-58:05 Why the rewrite gets credit for what the team learned
-1:01:19 How feedback gets straight to the engineers</p></blockquote>]]></description>
+<blockquote><p>This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.</p>
+<p>The way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity.</p>
+<p>This today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.</p>
+<p>As a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.</p>
+<p>Going to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 干脆加到100万美元，到时候见</title>
-    <link>https://x.com/thsottiaux/status/2128718792188703039</link>
-    <guid isPermaLink="false">x-0ce456bd9cdc917a</guid>
-    <pubDate>Fri, 04 Dec 2026 13:11:24 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2128718792188703039">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Vercel 2.0 真漂亮</title>
+    <link>https://x.com/rauchg/status/2129077574764732546</link>
+    <guid isPermaLink="false">x-3d797fd9b4ee7093</guid>
+    <pubDate>Sat, 05 Dec 2026 12:57:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129077574764732546">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>干脆加到100万美元吧。到时候见。https://t.co/wl6cKHPpD4</p>
+<p>Vercel 2.0 真漂亮。</p>
+<p>（配图链接：https://t.co/1E7u3garwR）</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Actually, make it $1M. See you there. https://t.co/wl6cKHPpD4</p></blockquote>]]></description>
+<blockquote><p>https://t.co/0XcPpIskiC 2.0 is beautiful https://t.co/1E7u3garwR</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] Replit 托管应用默认启用后量子加密</title>
-    <link>https://x.com/amasad/status/2128710373033619560</link>
-    <guid isPermaLink="false">x-b7a16c714d9a5356</guid>
-    <pubDate>Fri, 04 Dec 2026 12:37:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128710373033619560">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] ▲ AI Gateway 免费送 token：非 ZDR，但由美国大厂提供美国境内推理</title>
+    <link>https://x.com/rauchg/status/2129060506384380266</link>
+    <guid isPermaLink="false">x-8205c6ec48d04946</guid>
+    <pubDate>Sat, 05 Dec 2026 11:49:15 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129060506384380266">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Replit 上托管的应用，现在默认就带后量子加密了。https://t.co/8tBp9gdEof</p>
+<p>▲ AI Gateway 现在免费送 token。</p>
+<p>不是 ZDR（零数据留存），但这是由一家大型实验室提供的 🇺🇸 美国境内推理。https://t.co/nMMl4zSFDM</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Replit-hosted apps now come with post-quantum encryption by default. https://t.co/8tBp9gdEof</p></blockquote>]]></description>
+<blockquote><p>Free tokens on ▲ AI Gateway
+Not ZDR, but it&#x27;s 🇺🇸 US inference and by a major lab https://t.co/nMMl4zSFDM</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] Claude又从我这儿学了一手</title>
-    <link>https://x.com/thenanyu/status/2128665631012872646</link>
-    <guid isPermaLink="false">x-77cb07db60338c8c</guid>
-    <pubDate>Fri, 04 Dec 2026 09:40:09 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128665631012872646">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 我在旧金山找到了最好吃的寿司</title>
+    <link>https://x.com/rauchg/status/2129048868176507177</link>
+    <guid isPermaLink="false">x-dbc8155a84a6c1b1</guid>
+    <pubDate>Sat, 05 Dec 2026 11:03:00 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129048868176507177">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Claude又从我这儿学了一手 https://t.co/XTpi9cFHtd</p>
+<p>我在旧金山找到了最好吃的寿司。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Once again Claude learned it from me https://t.co/XTpi9cFHtd</p></blockquote>]]></description>
+<blockquote><p>I’ve found the best sushi in San Francisco</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 第三次创业者：聊聊我的新项目</title>
-    <link>https://x.com/thenanyu/status/2128662615358611567</link>
-    <guid isPermaLink="false">x-767cdbd66a0f8d4c</guid>
-    <pubDate>Fri, 04 Dec 2026 09:28:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128662615358611567">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家</title>
+    <link>https://x.com/thenanyu/status/2129013217884270813</link>
+    <guid isPermaLink="false">x-a8466f26bf2b1cf2</guid>
+    <pubDate>Sat, 05 Dec 2026 08:41:20 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2129013217884270813">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这是我第三次创业了。https://t.co/zy959i2ftp</p>
+<p>我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家。https://t.co/IiHCoed4dn</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>3-timer here https://t.co/zy959i2ftp</p></blockquote>]]></description>
+<blockquote><p>I&#x27;m forever long accomplished WoW and Magic players https://t.co/IiHCoed4dn</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 辟谣！我们正在招人：全职记者、制片和研究员</title>
-    <link>https://x.com/swyx/status/2128659841426325550</link>
-    <guid isPermaLink="false">x-301ee10ecbdac461</guid>
-    <pubDate>Fri, 04 Dec 2026 09:17:09 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128659841426325550">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 我两年做了四笔领投，每笔都走了不少路</title>
+    <link>https://x.com/nikunj/status/2129012237709004931</link>
+    <guid isPermaLink="false">x-dbfd75054741cee4</guid>
+    <pubDate>Sat, 05 Dec 2026 08:37:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2129012237709004931">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>不是真的！我们（主要是 @latentspacepod 的 @ricmac）正在招聘全职记者、制片人和研究员，负责报道三个方向：1）初创公司，2）企业级应用，3）模型与产品评测。</p>
-<p>完整计划即将公布，但我们急需有才华的写作者！优先考虑旧金山湾区，美国境内远程也可以。</p>
+<p>过去两年我领投了四笔投资，每一笔都伴随着大量的实地走访。</p>
+<p>第一笔是在金门公园走了三个小时。直到现在，我们每个季度的聚会仍然是在金门公园散步一小时。</p>
+<p>第二笔是开车两小时到特雷西，在多个地点体验产品。</p>
+<p>第三笔是坐 overnight 航班飞到纽约，直接出现在创始人家里去说服他们。</p>
+<p>第四笔始于一场90分钟的争论，主题是这家公司为什么不行，接着又花了两小时讨论为什么它行。全程都在内河码头。</p>
+<p>甚至那笔我最终亏了的投资（😢），也是先在鹤湾公园走了三小时，然后在RH的屋顶餐厅聚会。</p>
+<p>我说这些不是为了炫耀，而是自我反思：最好的合作关系是随时间锻造出来的。要深入了解一个人、一门生意和一个市场，根本没有捷径。至少对我来说是这样。你或许可以加速尽职调查或市场理解，但那种感觉无法加速。</p>
+<p>这对我来说也是一个很好的信号：如果我有幸投资那家公司，我只会在我也希望有幸与他们共度时光时才去做（反之亦然）。</p>
+<p>当然，在时间压力和交易热度下，你往往没有奢侈去这样做。但我通常会想办法在当天延长同样的时间！</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>not true! we (mainly @ricmac at @latentspacepod) are hiring fulltime reporters, producers and researchers for covering 1) startups, 2) enterprise, and 3) model/product reviews</p>
-<p>https://t.co/PmtIXEaQU2</p>
-<p>full plan coming but we need talented writers! SF preferred, US remote ok https://t.co/VSVyZLCNeb https://t.co/YsRZpOIfaQ</p></blockquote>]]></description>
+<blockquote><p>I have done four (lead) investments in the last two years and all of them have involved some serious miles..</p>
+<p>&gt; first was a 3 hour walk in golden gate park. and our quarterly hangouts are still hour long walks in golden gate park.</p>
+<p>&gt; second was a 2 hour car drive to tracy to experience the product at multiple locations.</p>
+<p>&gt; third was an overnight flight to NY and showing up at the founders house to convince them.</p>
+<p>&gt; fourth started out as a 90 minute argument on why this company doesn’t work followed by two hours of why it does. all on the embarcadero.</p>
+<p>Even the one I did lose (😢) was a 3 hour walk in crane cove park and followed by a hangout at the rooftop of RH.</p>
+<p>I say this not to brag but a self reflection that the best partnerships are forged over time. There is simply no substitute to deeply understanding the person, the business and the market. At least for me. You can accelerate diligence or market understanding maybe but not the feeling.</p>
+<p>It’s also a good signal for me too that if I get the privilege of investing in that company I should ONLY do it if I want the privilege of spending time with them (and vice versa).</p>
+<p>And yes you often don’t have the luxury of doing this when there’s time pressure and deal heat. But I will often find a way to extend the same amount of time that day!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] Box加速推进后量子安全，路还长但已在提速</title>
-    <link>https://x.com/levie/status/2128654817367363949</link>
-    <guid isPermaLink="false">x-69e0f473016f3561</guid>
-    <pubDate>Fri, 04 Dec 2026 08:57:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2128654817367363949">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 3位创始人7个月从零做到8000万美元年化营收，靠一支智能体大军</title>
+    <link>https://x.com/garrytan/status/2128996104624832709</link>
+    <guid isPermaLink="false">x-37cc4f3952669205</guid>
+    <pubDate>Sat, 05 Dec 2026 07:33:20 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2128996104624832709">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>要做的事还有很多，不过我们正在加快Box向后量子安全迁移的步伐。https://t.co/xniZZIDBw2</p>
+<p>从零起步，7个月做到8000万美元年化营收，只有3位联合创始人，外加一支智能体大军。</p>
+<p>靠“智能体拉满”实现规模化的新时代，已经来了。https://t.co/r7JuPbuihd</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Lots of work still left to do, but we’re accelerating our move to post-quantum security at Box. https://t.co/xniZZIDBw2</p></blockquote>]]></description>
+<blockquote><p>Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents</p>
+<p>A new era of scale through agentmaxxing is now here https://t.co/r7JuPbuihd</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] YouTube给孩子推的AI垃圾短视频，换成大人版也一样烂</title>
-    <link>https://x.com/petergyang/status/2128651430152335718</link>
-    <guid isPermaLink="false">x-c2b17b1193e9326f</guid>
-    <pubDate>Fri, 04 Dec 2026 08:43:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128651430152335718">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] 临时创投登场</title>
+    <link>https://x.com/mattturck/status/2128970909243330820</link>
+    <guid isPermaLink="false">x-67a0a2c239356383</guid>
+    <pubDate>Sat, 05 Dec 2026 05:53:13 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2128970909243330820">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这基本上就跟YouTube给我孩子推的那些AI垃圾短视频一个样，只不过受众换成了成年人。</p>
-<p>两者都烂得不行。https://t.co/0u3G84EQpQ</p>
+<p>临时创投登场 https://t.co/cZThhW5jRK</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is basically like the AI slop shorts @YouTube shows my kids except for adults.</p>
-<p>Both are very bad. https://t.co/0u3G84EQpQ</p></blockquote>]]></description>
+<blockquote><p>Introducing Temporary Ventures https://t.co/cZThhW5jRK</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 4%的Ramp企业用户都在用Railway，太惊人了</title>
-    <link>https://x.com/nikunj/status/2128648091540865518</link>
-    <guid isPermaLink="false">x-dd7a4ab78ed9a33d</guid>
-    <pubDate>Fri, 04 Dec 2026 08:30:28 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2128648091540865518">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] swyx 转发 Lenny 播客与 OdeDevs 链接</title>
+    <link>https://x.com/swyx/status/2128964998018019495</link>
+    <guid isPermaLink="false">x-d870fef262339c68</guid>
+    <pubDate>Sat, 05 Dec 2026 05:29:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128964998018019495">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>说真的，用Ramp的企业里居然有4%都在用Railway，这数字让我有点震惊。</p>
-<p>明年，我们要把这个数字往上拉一大截。</p>
-<p>给这支了不起的团队点个赞👏</p>
+<p>@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>It IS wild to me that 4% of all businesses using @tryramp (?) use Railway..</p>
-<p>Next year, we get these numbers way way up.</p>
-<p>Kudos to the incredible team 👏 https://t.co/lbuE7OxzEV https://t.co/drQp4VVZM8</p></blockquote>]]></description>
+<blockquote><p>@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Google Labs] Google Labs喊你来玩Pillowfort：额度已重置，快晒作品</title>
-    <link>https://x.com/GoogleLabs/status/2128643929201586491</link>
-    <guid isPermaLink="false">x-35f5446d2bb0981d</guid>
-    <pubDate>Fri, 04 Dec 2026 08:13:55 +0800</pubDate>
-    <description><![CDATA[<p><code>@GoogleLabs</code> · <a href="https://x.com/GoogleLabs/status/2128643929201586491">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 前向部署工程师：增长最快的技术岗位</title>
+    <link>https://x.com/swyx/status/2128964891298144590</link>
+    <guid isPermaLink="false">x-13b4315cced9c017</guid>
+    <pubDate>Sat, 05 Dec 2026 05:29:18 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128964891298144590">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>嗨！看到你在试玩 Pillowfort，我们特别开心。为了让你更有动力继续折腾，我们已经把你的额度重置了，这样你就能接着做游戏、反复打磨。</p>
-<p>把链接甩过来吧！我们也想玩啊啊啊啊啊！🥺 https://t.co/rdQR5s50mh</p>
+<p>据 @lennysan 说，前向部署工程（Forward Deployed Engineering）是增长最快的技术岗位领域——我们也很兴奋地在 @latentspacepod 推出新一期 FDE 专题！</p>
+<p>这是 Anthropic 的 @OdeDevs 有史以来第一次做客播客——完整讲述了从创立到从 Ant、Blackstone、Hellman &amp; Friedman、Goldman Sachs 等机构融资 15 亿美元的全过程，而这一切靠的是一支约 100 人的团队做服务型业务——以及为什么高质量的 FDE 既这么难做，又这么有价值。</p>
+<p>留下来听一会儿吧！当然，记得订阅。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Hi! We&#x27;re so excited that you&#x27;ve been trying Pillowfort. To inspire you to keep tinkering, we&#x27;ve reset your credits so you can continue building and iterating on your games.</p>
-<p>Drop your links! We want to play tooooooo! 🥺 https://t.co/rdQR5s50mh</p></blockquote>]]></description>
+<blockquote><p>Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we&#x27;re excited to launch our new FDE @latentspacepod!</p>
+<p>This is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman &amp; Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable.</p>
+<p>stay a while and listen! and subscribe ofc</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] Ramp榜单最意外之处：OpenAI增速竟落后Anthropic 12位</title>
-    <link>https://x.com/petergyang/status/2128634684859097546</link>
-    <guid isPermaLink="false">x-c14c02c5e5370874</guid>
-    <pubDate>Fri, 04 Dec 2026 07:37:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2128634684859097546">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] 更新：我找到了完美咖啡馆，这事要成了！</title>
+    <link>https://x.com/zarazhangrui/status/2128948875327349053</link>
+    <guid isPermaLink="false">x-ee67392193faa2fa</guid>
+    <pubDate>Sat, 05 Dec 2026 04:25:40 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128948875327349053">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@tryramp 这份榜单最让我意外的是，OpenAI 在增长上竟然比 Anthropic 落后了 12 个位次。https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy</p>
+<p>更新：我找到了完美咖啡馆，这事要成了！</p>
+<p>https://t.co/cXxRb8suIX</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The most surprising thing about @tryramp&#x27;s list to me is that OpenAI is 12 spaces behind Anthropic on growth https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy</p></blockquote>]]></description>
+<blockquote><p>Update: I found the perfect cafe, it’s happening!</p>
+<p>https://t.co/cXxRb8suIX</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 糟了</title>
-    <link>https://x.com/thenanyu/status/2128621372033339544</link>
-    <guid isPermaLink="false">x-c8fac66921f73f4f</guid>
-    <pubDate>Fri, 04 Dec 2026 06:44:17 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2128621372033339544">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] Come redesign your personal we</title>
+    <link>https://x.com/zarazhangrui/status/2128939420158169112</link>
+    <guid isPermaLink="false">x-c949968f0e5d314f</guid>
+    <pubDate>Sat, 05 Dec 2026 03:48:06 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128939420158169112">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>糟了 https://t.co/XsmbYQT0Tt</p>
+<p>Come redesign your personal website next Sat in SF!</p>
+<p>https://t.co/YVblfit7VP</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>uh-oh https://t.co/XsmbYQT0Tt</p></blockquote>]]></description>
+<blockquote><p>Come redesign your personal website next Sat in SF!</p>
+<p>https://t.co/YVblfit7VP</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel CDN 测试 P-384 证书：抗量子加密再进一步</title>
-    <link>https://x.com/rauchg/status/2128619417483592118</link>
-    <guid isPermaLink="false">x-fa11ef22d9490fd4</guid>
-    <pubDate>Fri, 04 Dec 2026 06:36:31 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2128619417483592118">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] I&#x27;m hosting a pop-up cafe in S</title>
+    <link>https://x.com/zarazhangrui/status/2128939130004570338</link>
+    <guid isPermaLink="false">x-9b5d026554c1bac1</guid>
+    <pubDate>Sat, 05 Dec 2026 03:46:57 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128939130004570338">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我们正在 Vercel CDN 上测试 P-384 证书的部署。</p>
-<p>现在 https://t.co/wUkPIaYw5v 在 https://t.co/n9stFPWFpq 上能拿到 96/100 分，这已经是当下你能做到的最接近“抗量子”的水平了 😉</p>
-<p>P-384 是什么？它是一种更强的 384 位椭圆曲线（比 P-256 和 RSA-2048 更强），符合 @NSACyber 的临时指导建议。再配上我们的抗量子流量加密（X25519MLKEM768），这就是目前公开网络上能部署的最强 TLS 配置。</p>
-<p>剩下的 4 分是留给原生抗量子证书的（比如 Merkle Tree Certificates），浏览器和 CA 机构的目标是 2027 年落地。</p>
-<p>PS：如果你想参与这个实验、帮我们提供反馈，在这条帖子下回复，我会通过 X 私信联系你。</p>
+<p>I&#x27;m hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren&#x27;t pro designers. Come give a makeover using a product I&#x27;ve been working on.</p>
+<p>No design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm</p>
+<p>RSVP: https://t.co/Hmlf9yMDEI</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>We&#x27;re testing the rollout of P-384 certificates on Vercel CDN.</p>
-<p>https://t.co/wUkPIaYw5v now scores 96/100 on https://t.co/n9stFPWFpq, the most post-quantum-ready you can be today 😉</p>
-<p>What is P-384? A stronger 384-bit elliptic curve (up from P-256 and RSA-2048) that aligns with @NSACyber&#x27;s interim guidance. Paired with our post-quantum traffic encryption (𝚇𝟸𝟻𝟻𝟷𝟿𝙼𝙻𝙺𝙴𝙼𝟽𝟼𝟾), it&#x27;s the strongest TLS setup you can ship on the open web today.</p>
-<p>The last 4 points are reserved for native post-quantum certificates (like Merkle Tree Certificates), which browsers and CAs are targeting for 2027.</p>
-<p>PS: if you want to enroll in this experiment and help us with feedback, reply on this post and I&#x27;ll reach out on X dms.</p></blockquote>]]></description>
+<blockquote><p>I&#x27;m hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren&#x27;t pro designers. Come give a makeover using a product I&#x27;ve been working on.</p>
+<p>No design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm</p>
+<p>RSVP: https://t.co/Hmlf9yMDEI</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] Replit用户开始让Agent接手长达数周的项目</title>
-    <link>https://x.com/amasad/status/2128602747851116555</link>
-    <guid isPermaLink="false">x-6ab7cb3c8b8e1c28</guid>
-    <pubDate>Fri, 04 Dec 2026 05:30:17 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2128602747851116555">查看 X 原推文 ↗</a></p>
+    <title>[Google Labs] Project Genie is available for</title>
+    <link>https://x.com/GoogleLabs/status/2128938416318677249</link>
+    <guid isPermaLink="false">x-e6542bbc6fddc310</guid>
+    <pubDate>Sat, 05 Dec 2026 03:44:06 +0800</pubDate>
+    <description><![CDATA[<p><code>@GoogleLabs</code> · <a href="https://x.com/GoogleLabs/status/2128938416318677249">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Replit的用户正开始把Agent用在为期一周甚至更长的项目上，而且效果相当不错。现在，AI真有点像团队里的一员了。https://t.co/C9huaq1ooe</p>
+<p>Project Genie is available for Google AI Ultra subscribers and Google AI Pro members can join the waitlist (we&#x27;re letting more users off as we speak!)</p>
+<p>Try it today: https://t.co/2UNMXtCjWl</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Replit users are starting to put Agent to work on week-long projects and are seeing great success. AI now feels like a true teammate. https://t.co/C9huaq1ooe</p></blockquote>]]></description>
+<blockquote><p>Project Genie is available for Google AI Ultra subscribers and Google AI Pro members can join the waitlist (we&#x27;re letting more users off as we speak!)</p>
+<p>Try it today: https://t.co/2UNMXtCjWl</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

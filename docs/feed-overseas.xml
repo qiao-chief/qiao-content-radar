@@ -6,6 +6,68 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 莱斯格：反对AI羞辱，先看看权贵用幕僚</title>
+    <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+    <guid isPermaLink="false">overseas-a3f9a00ccdccfb7d</guid>
+    <pubDate>Sat, 05 Dec 2026 14:14:18 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>关键在于，我们身处的社会里，各种重要人物一直在让别人替他们写作、发言、准备发言稿。我们所有人都适应了这个现实，办法就是忽略一个事实：那些号称由某人写出来的东西，其实并不全是那个人自己写的。我们都明白，这些重要人物有别人替他们干活。</p>
+<p>那为什么普通人就享受不到同样的特权呢？……</p>
+<p>或者说，至少如果我们这个文化真打算开始羞辱使用AI的普通人，那好歹要一视同仁。如果相对无权的人用AI要挨骂，那就也去骂那些相对有权的人用幕僚吧。</p>
+<p>——劳伦斯·莱斯格，《反对AI羞辱》</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>
+<p>So why don’t ordinary people get the same privilege? [...]</p>
+<p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p>
+<p>&amp;mdash; Lawrence Lessig, Against AI-shaming</p>
+<p>Tags: lawrence-lessig, ai-ethics, ai</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Anthropic 加入 OpenAI 与 MAI 行列，展示预训练曲线</title>
+    <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
+    <guid isPermaLink="false">overseas-9f253171f61bb28c</guid>
+    <pubDate>Sat, 05 Dec 2026 10:53:58 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Jared Kaplan 公布了 Anthropic 的预训练损失曲线，涵盖从 Claude 1 到三个未公开的内部模型。两周前，我们结束了对 OpenAI 曲线的报道，当时指出这一进度指标能否成功，关键在于 Anthropic 是否会加入。</p>
+<p>现在，它加入了。</p>
+<p>Anthropic 提供的完整图表</p>
+<p>与 MAI 经许可使用 OpenAI 测试集不同，Anthropic 使用的是自己的代码库，因此无法将两条曲线放在同一尺度上比较。不过，它们“足够接近”。</p>
+<p>Anthropic 在这样做时，对过度执着于预训练损失持明确的保留态度。根据图表，Sonnet 3.5、3.6 和 3.7 的预训练损失几乎相同，但在 Anthropic 版本的 Epoch 能力指数（该指数综合了多项任务的得分）上，它们分别为 130 → 133 → 140，因为基础模型保持不变，但后训练得到了改进。</p>
+<p>他们还指出，基于 FLOP 数量来管理模型训练将是无效的，因为大多数 2026 年的 Claude 模型都低于此前拟议的 SB 53 门槛。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>2026 年 12 月 3 日至 12 月 4 日的 AI 新闻。我们检查了 12 个子版块、544 个 Twitter 账号，未再检查 Discord。AINews 网站允许你搜索所有过往期刊。提醒一下，AINews 现在是 Latent Space 的一部分。你可以选择加入或退出邮件推送频率！</p>
+<p>AI Twitter 回顾</p>
+<p>Qwen4-35B-A3B：开放权重发布与首日生态</p>
+<p>发布：阿里巴巴以 Apache 2.0 许可证发布了 Qwen4-35B-A3B。这是一个原生多模态 MoE 模型，总参数 35B，激活参数 3B，原生上下文长度 100 万 token。阿里巴巴称其性能超过稠密的 Qwen3.8-27B，并以约三分之一的大小匹配 Qwen3.8-Flash-Next。</p>
+<p>架构：40 层中有 30 层运行 Gated DeltaNet，其余 10 层运行 Qwen 稀疏注意力（@rasbt）。MoE 使用 256 个专家，每个 token 激活 8 个（@ben_burtenshaw）。</p>
+<p>真实大小：Artificial Analysis 统计了一个 20B 的 n-gram 嵌入加上一个 2B 的 MTP 模块，总参数为 57B（AA）。这使得它在磁盘上的大小大约是 Inkling 2 Mini 的两倍（@teortaxesTex）。</p>
+<p>定价：阿里云收费为每 100 万输入 token 0.06 美元，每 100 万缓存命中 token 0.003 美元。根据 AA，输出为每 100 万 token 0.36 美元，而 Arena 引用的是 0.48 美元。</p>
+<p>独立评估：AA 在其智能指数上给它打了 25 分，称这是总参数低于 150B、激活参数低于 5B 的最佳结果。这比 Inkling 2 Mini、Nanbeige4.3-33B 和 Qwen3.8-27B 领先 5 分。</p>
+<p>进步与退步：该模型在 Terminal-Bench 4.1 上提高了 16 分，在 CritPt v2 上提高了 10 分。HLE-Diamond 下降了 4 分。</p>
+<p>成本：每项任务成本为 0.55 美元，约为 Qwen3.8-27B 的六分之一。</p>
+<p>Agent Arena：在开放模型中排名第 11，总排名第 46，得分为 1087。这与 Qwen3.8-Max（1088 分）相当，但每项任务成本中位数为 0.10 美元对 1.67 美元（Arena）。</p>
+<p>Qwen 自己的比较：阿里巴巴报告称 61.8 对 58.7 的……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in.</p>
+<p>Well, now it has.</p>
+<p>Full-size chart from Anthropic</p>
+<p>Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”.</p>
+<p>Anthropic does this while having clear reservations about overly fixating on pretraining loss. Per the chart, Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, but on Anthropic’s version of the Epoch Capabilities Index, which combines scores across tasks, they went 130 → 133 → 140 because the base model stayed put but the post-training improved.</p>
+<p>They also note that governing model training based on FLOP count would have been ineffective, with most 2026 Claude models falling under the SB 53 bar that was being proposed previously.</p>
+<p>View post on X ↗</p>
+<p>AI News for 12/3/2026-12/4/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
+<p>AI Twitter Recap</p>
+<p>Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem</p>
+<p>Release: Alibaba released Qwen4-35B-A3B under Apache 2.0. It is a native multimodal MoE with 35B total and 3B active parameters and a 1M-token native context. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size.</p>
+<p>Architecture: Gated DeltaNet runs in 30 of 40 layers and Qwen Sparse Attention in the other 10 (@rasbt). The MoE uses 256 experts with 8 active per token (@ben_burtenshaw).</p>
+<p>True size: Artificial Analysis counts a 20B n-gram embedding plus a 2B MTP module, for 57B parameters in total (AA). That makes it roughly twice as large on disk as Inkling 2 Mini (@teortaxesTex).</p>
+<p>Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48.</p>
+<p>Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B.</p>
+<p>Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamo</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了</title>
     <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
     <guid isPermaLink="false">overseas-c973dd454d97bfb1</guid>
@@ -71,33 +133,6 @@ Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web
 <p>Fractional</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Simon Willison 十一月赞助者专属通讯</title>
-    <link>https://simonwillison.net/2026/Dec/4/november/</link>
-    <guid isPermaLink="false">overseas-3b30c8abc8c2eb38</guid>
-    <pubDate>Sat, 05 Dec 2026 02:48:52 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/november/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我刚发出了十一月那期只面向赞助者的月度通讯。如果你是赞助者（或者现在开始赞助），可以在这里查看。本月内容：</p>
-<p>AIE Code Summit 上的 LLM 拐点</p>
-<p>LLM 对工程的影响——做客 Lenny&#x27;s Podcast</p>
-<p>我与 Claude Fable 5.2 相处的一个月</p>
-<p>为编程智能体做外部沙箱</p>
-<p>Claude 帮忙解决了黎曼猜想</p>
-<p>十一月的模型发布</p>
-<p>我十月的通讯现在可以在这里看到，当作你能获得内容的预览。每月付 10 美元，就能比免费版提前一个月看到内容！</p>
-<p>标签：newsletter</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:</p>
-<p>LLM inflection points at AIE Code Summit</p>
-<p>Engineering impact of LLMs on Lenny&#x27;s Podcast</p>
-<p>My month of Claude Fable 5.2</p>
-<p>External sandboxing for coding agents</p>
-<p>Claude helped solve the Riemann hypothesis</p>
-<p>Model releases in November</p>
-<p>My October newsletter can now be seen here, as a preview of what you&#x27;ll get. Pay $10/month to stay a month ahead of the free copy!</p>
-<p>Tags: newsletter</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Latent Space] Artificial Analysis v5 揭秘：AI 排行榜如何重建</title>
     <link>https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</link>
     <guid isPermaLink="false">overseas-6635470ecc37986f</guid>
@@ -145,7 +180,7 @@ Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web
 1:54:13 机器人技术
 2:01:18 下一步测量什么</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress.    
+<blockquote><p>When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once the labs are training against the same public tests everyone uses to judge progress.    
 In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.    
 The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.    
 New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.    
@@ -178,7 +213,7 @@ Chapters
 44:11 Reference harnesses
 50:02 Gateways &amp;amp; budgets
 58:33 Briefcase
-1:05:</p></blockquote>]]></description>
+1:05:10 Eva</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.49：智能体之问</title>
@@ -226,56 +261,6 @@ Chapters
 <p>Sharp Tech 现已推出视频版。你可以通过三种方式观看：YouTube、Spotify，以及 Stratechery 网站。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 机器人业务火爆：Cognition估值780亿，Baseten达300亿</title>
-    <link>https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/</link>
-    <guid isPermaLink="false">overseas-122d7921fcafc6a2</guid>
-    <pubDate>Fri, 04 Dec 2026 12:47:10 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我们通常的选题原则是，把十角兽（估值超百亿美元）级别的融资当作本领域最重要公司的里程碑来报道。但现在越来越难这么做，原因有二：1）多家公司在同一天宣布这种巨额融资；2）每一轮融资还伴随着数百亿美元的估值增长。</p>
-<p>今天的这两轮融资里都有 Cognition 的身影：</p>
-<p>Cognition 以 780 亿美元估值融资超过 30 亿美元。</p>
-<p>Baseten 分两批融资 30 亿美元，估值 300 亿美元——公开的客户包括 Canva、Coinbase、Datadog、HubSpot 和 Cognition。</p>
-<p>（披露：自 Cognition 估值 100 亿美元那轮起，我们一直与其保持顾问关系。）</p>
-<p>Cognition 在 9 月的估值是 480 亿美元。公司称，自那以后其年化收入运行率从近 9 亿美元增长到超过 14 亿美元，Devin 每日合并的 PR 数量上升了 95%。它对 Devin Bots 的卖点是：那些团队只需交接一次的持续性工作。</p>
-<p>Walden 和 Scott Wu 过去一年都上过我们的播客。</p>
-<p>Baseten 表示，自上次融资以来其年化运行率增长了两倍，过去一年的净收入留存率超过 400%。</p>
-<p>我们上次报道 AI 基础设施领域的十角兽是在 5 月，当时 Baseten 的估值为 110 亿美元。</p>
-<p>想了解更多关于 Bot 这种产品形态为何能驱动如此多的推理需求和收入，Cognition 的新产品 Devin Bots 曾在 AIE CODE 上做过预览：</p>
-<p>而今天的录制恰好是在 Grok Bot 1.0 上进行的，嘉宾是 Matt Palmer 和 Lauren Tan，这场对话目前是 AIE 有史以来观看量最高的演讲。</p>
-<p>Baseten 的 G 轮融资分两批完成，定价分别为 260 亿美元和 300 亿美元。图表显示的是最后一批的估值。</p>
-<p>由 Deepgram 赞助
-Deepgram 构建了对话式语音 AI 背后的模型和基础设施——为使用语音 AI 的团队提供语音转文字、面向语音的大语言模型、文字转语音和智能体。
-了解更多！</p>
-<p>AI 推特回顾</p>
-<p>后量子迁移警报：行业联合声明、Cloudflare 简报会与有争议的威胁评估</p>
-<p>联合声明：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府的指导意见，敦促各组织“尽快”迁移到 NIST 的后量子密码算法（Anthropic、OpenAI）。</p>
-<p>Cloudflare 的信号：CEO Matthew Prince 表示，Cloudflare 已“听取了某件事的简报”，这件事“事关重大”，但无法分享细节。他随后告诉用户，“假设任何使用 RSA 或椭圆曲线加密的东西都受到影响”（帖子，来源）。</p>
-<p>时间表变化：Cloudflare 将其全面后量子切换从 2029 年提前到 2027 年，理由是 AI 加速了相关研究（摘要）。一位批评者称，随附的博客文章是一份 SASE/零信任产品的推销。该批评者表示，文章没有增加任何密码学细节，只是重复了 CISA 的“目前没有迫在眉睫的广泛威胁”的说法（批评）。</p>
-<p>目前实际已知的情况：观察人士称，这次简报与 Anthropic 早先的格密码论文无关，后者的量子……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Our general title story policy is to cover decacorn rounds as approximate milestones of the most important companies in our space, but it is increasingly hard to do when 1) multiple companies report these monster rounds on the same day, 2) each round also includes multiple tens of billions of increase in valuation.</p>
-<p>Cognition shows up in both of today’s rounds:</p>
-<p>Cognition raised more than $3B at a $78B valuation</p>
-<p>Baseten raised $3B at $30B in two tranches — with Canva, Coinbase, Datadog, HubSpot and Cognition as named customers</p>
-<p>(Disclosure: we have had an advisory relationship with Cognition since the $10B round.)</p>
-<p>Cognition was valued at $48B in September. Since then, the company says its annualized revenue run rate went from nearly $900M to over $1.4B and daily merged Devin PRs rose 95%. Its pitch for Devin Bots is ongoing work that a team can hand off once.</p>
-<p>Walden and Scott Wu have both been on the pod in the past year</p>
-<p>Baseten says its annualized run rate tripled since its last raise and net dollar retention exceeded 400% over the past year.</p>
-<p>we last covered the AI infra decacorns in May, when Baseten was worth $11B</p>
-<p>For more on why the Bot form factor is driving so much inference and revenue, Cognition’s new Devin Bots were previewed at AIE CODE:</p>
-<p>and today’s recording happens to be on Grok Bot 1.0, with Matt Palmer and Lauren Tan, now with the highest viewed AIE talk of all time.</p>
-<p>Baseten’s Series G raised $3B in two tranches priced at $26B and $30B. The chart shows the final tranche valuation.</p>
-<p>Sponsored by Deepgram
-Deepgram builds the models and infrastructure behind conversational voice AI—bringing speech-to-text, voice-focused LLMs, text-to-speech, and agents to teams building with voice AI.
-Learn more!</p>
-<p>AI Twitter Recap</p>
-<p>Post-Quantum Migration Alarm: Joint Industry Statement, Cloudflare Briefing and Contested Threat Assessments</p>
-<p>Joint statement: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly endorsed US government guidance urging organizations to move to NIST PQC algorithms &quot;as soon as possible&quot; (Anthropic, OpenAI).</p>
-<p>Cloudflare signal: CEO Matthew Prince said Cloudflare was &quot;briefed on something&quot; that is &quot;a big deal&quot; but could not share details. He later told users to &quot;assume anything that uses RSA or Elliptic Curve cryptography is affected&quot; (post, via).</p>
-<p>Timeline change: Cloudflare moved its full post-quantum switch from 2029 to 2027, citing AI-accelerated research (summary). One critic ca</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] Sierra借助Codex两天完成三个月工作量</title>

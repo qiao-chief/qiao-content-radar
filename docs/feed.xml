@@ -9,38 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月6日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-06</link>
     <guid isPermaLink="false">qiao-brief-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 16:00:06 +0800</pubDate>
+    <pubDate>Sun, 06 Dec 2026 18:20:10 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Gemini iOS 重写：代码砍掉九成</h3>
+<h3>1. Gemini iOS版重写：代码砍90%体验变快</h3>
 <p><code>Josh Woodward</code> · 2026-12-06 · <a href="https://x.com/joshwoodward/status/2129386299610267982">看推文 ↗</a></p>
-<blockquote><p>Google 高管透露，Gemini iOS 聊天界面从 6.4 万行精简到 6 千行，加载更快、动画更顺。这说明 AI 编程工具能帮团队大幅清理历史遗留代码，管理者可据此评估自家产品的技术债。</p></blockquote>
-<h3>2. Vercel：两万核心测试撑起 AI 协作</h3>
+<blockquote><p>Google Labs负责人透露，Gemini iOS聊天界面原来堆到6.4万行代码，一位工程师重写成6千行，砍掉90%代码，消息加载更快、动画更顺、排版更准。说明AI产品也在靠精简代码提升体验，非技术管理者可借此理解：工具好不好用，常取决于背后敢不敢做减法。</p></blockquote>
+<h3>2. Vercel：2万核心测试让AI改代码更敢放行</h3>
 <p><code>Guillermo Rauch</code> · 2026-12-06 · <a href="https://x.com/rauchg/status/2129406860239520128">看推文 ↗</a></p>
-<blockquote><p>Vercel CEO 说每次发布跑约 3 万项验证，其中 2 万是核心测试。验证越强，AI 代理提交代码越快、质量越高。给非技术管理者的启示：想让 AI 干活靠谱，先把检查标准建起来。</p></blockquote>
-<h3>3. X 的 MCP 让 AI 代理接上实时信息</h3>
+<blockquote><p>Vercel CEO说他们的项目每次发布要跑约3万项验证，其中2万是核心测试。验证越强，AI代理提交代码就越快、越敢自动合并，产品质量也越高。给非技术管理者的启发：想让AI真正接手工作，先把检查标准建扎实，而不是只买工具。</p></blockquote>
+<h3>3. X平台MCP上线：让AI代理接上实时动态</h3>
 <p><code>Guillermo Rauch</code> · 2026-12-05 · <a href="https://x.com/rauchg/status/2129347953827668189">看推文 ↗</a></p>
-<blockquote><p>Vercel CEO 称 X 的 MCP 很好用，任何 AI 代理都能接入 X 上的实时动态做判断。对做内容、做调研的人意味着：可以让 AI 结合当下热点干活，而不是只靠旧知识。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 副业先挣一百块</h3>
-<p><code>姜胡说</code> · 12-05 21:51 · <a href="https://www.iesdouyin.com/share/video/7715817306152605610/">看视频 ↗</a></p>
-<blockquote><p>普通人做自媒体先认真做成一件小事并公开过程，而非追流量蹭热点。</p></blockquote>
-<h3>2. 用豆包工作写年终总结，13分钟出13页PPT</h3>
-<p><code>FredTalk</code> · 12-05 19:29 · <a href="https://www.iesdouyin.com/share/video/7715780661943995682/">看视频 ↗</a></p>
-<blockquote><p>用豆包写作工作台从零散台账到年终总结加PPT，13分钟出成品。</p></blockquote>
-<h3>3. 你睡觉时，AI是怎么替你干活的？</h3>
-<p><code>清华姜学长</code> · 12-05 23:19 · <a href="https://www.iesdouyin.com/share/video/7715839721565441290/">看视频 ↗</a></p>
-<blockquote><p>常驻智能体的两个特征：有状态、会主动，以及统一收件箱的机制。</p></blockquote>
-<h3>4. 抖音CLI被砍了，还剩什么？</h3>
-<p><code>FredTalk</code> · 12-05 21:30 · <a href="https://www.iesdouyin.com/share/video/7715776330553412879/">看视频 ↗</a></p>
-<blockquote><p>抖音CLI命令从47个砍到9个，剩余功能实测多数报错。</p></blockquote>
+<blockquote><p>Vercel CEO称X的MCP非常好用，能让任何AI代理直接读取平台上正在发生的事，作为回答和判断的依据。对做内容、做市场的人来说，这意味着可以让AI结合实时热点干活，而不是只靠旧知识。MCP正成为把AI接进真实工作现场的关键接口。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3618.69</code></td><td>🟢 ▼ -1.24%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4005.79</code></td><td>🟢 ▼ -1.33%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.29</code></td><td>🟢 ▼ -0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.02%</code></td><td>🟢 ▼ -1.06%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.428</code></td><td>🟢 ▼ -0.95%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3783.3</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6650</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
-<h3>1. OECD警告：全球增长缓冲垫变薄，AI抛售或拖累经济</h3>
+<h3>1. OECD警告：AI抛售或拖累全球增长</h3>
 <p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">看原文 ↗</a></p>
-<blockquote><p>OECD上调全球增长预期，但同时警告通胀、高债务和金融市场风险正在侵蚀经济缓冲垫，AI资产若遭抛售可能拖累全球增长。对国内投资者启示：外部环境容错空间变小，美联储降息节奏和美元流向更易被市场情绪扰动，大类资产波动会加大，别把海外AI行情当成只涨不跌的确定性。</p></blockquote>
-<h3>2. 美国就业意外减少6000人，美联储降息路径再添迷雾</h3>
+<blockquote><p>OECD上调全球增长预期，但直言经济缓冲垫越来越薄：通胀、高债务和金融市场风险叠加，AI概念股一旦大幅回调，可能通过财富效应拖累增长。对国内投资者意味着：美股AI板块是全球风险偏好的风向标，它一抖，外资流向和A股科技板块都会跟着晃，别只看美联储。</p></blockquote>
+<h3>2. 就业骤降六千，美联储降息路径生变</h3>
 <p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">看原文 ↗</a></p>
-<blockquote><p>美国11月就业人数意外减少6000，和此前企稳迹象相反，失业率却小幅回落，数据信号混乱。专家认为这让美联储更难判断劳动力市场冷热，降息时点更不确定。对国内启示：美元利率预期反复，会影响美元强弱和资金进出新兴市场，A股和人民币汇率短期波动可能加大，需盯紧后续数据而非单次读数。</p></blockquote>]]></description>
+<blockquote><p>11月非农就业意外减少6000人，和此前就业企稳的信号相反，失业率却小幅回落，数据自相矛盾。专家认为这让美联储决策更难：就业走弱支持降息，但数据混乱让官员不敢轻动。对国内的影响是美元和利率预期反复摇摆，人民币汇率和外资进出会更颠簸，做资产配置要留缓冲。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月5日</title>

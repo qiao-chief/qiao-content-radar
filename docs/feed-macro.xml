@@ -6,13 +6,24 @@
   <description>股债金汇核心盘面 + 全球经济学家深度评论（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>📊 今日股·债·金·汇盘面快照（12月5日）</title>
-    <link>https://radar.qiao-flow.cn/#macro-2026-12-05</link>
-    <guid isPermaLink="false">macro-metrics-2026-12-05</guid>
-    <pubDate>Sat, 05 Dec 2026 18:21:13 +0800</pubDate>
+    <title>📊 今日股·债·金·汇盘面快照（12月6日）</title>
+    <link>https://radar.qiao-flow.cn/#macro-2026-12-06</link>
+    <guid isPermaLink="false">macro-metrics-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 08:30:02 +0800</pubDate>
     <description><![CDATA[<h2>📊 今日股·债·金·汇核心盘面</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3618.69</code></td><td>🟢 ▼ -1.24%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4005.79</code></td><td>🟢 ▼ -1.33%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.29</code></td><td>🟢 ▼ -0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.02%</code></td><td>🟢 ▼ -1.06%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.428</code></td><td>🟢 ▼ -0.95%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3783.3</code></td><td>🔴 ▲ +0.33%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6650</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
 <blockquote><p>关注核心锚点：10Y美债收益率决定全球流动性松紧；人民币汇率反映外资流向压力；沪深300与10年国债ETF反映国内股债跷跷板。</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[CNBC Economy] AI正在改变劳动力市场——即便它没有消灭岗位</title>
+    <link>https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html</link>
+    <guid isPermaLink="false">macro-f599b8dbba357ee3</guid>
+    <pubDate>Sat, 05 Dec 2026 21:00:01 +0800</pubDate>
+    <description><![CDATA[<p><code>CNBC Economy</code> · <a href="https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html">查看网页原文 ↗</a></p>
+<h2>经济学家观点精翻</h2>
+<p>AI并没有造成美国大规模失业，但数据表明，它正在改变招聘方式、求职过程，以及员工花时间的方式。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Project Syndicate] 国际法院新裁决：反种族灭绝斗争添新利器</title>
@@ -91,17 +102,6 @@
 <p>印度10月零售通胀率达到6.09%，多位经济学家预计，这一水平将一直维持到2027年年中。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>India&#x27;s retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[CNBC Economy] 11月非农就业报告周五出炉，市场预期新增8.6万岗位</title>
-    <link>https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html</link>
-    <guid isPermaLink="false">macro-ea5d1b44ac5cc914</guid>
-    <pubDate>Fri, 04 Dec 2026 05:28:10 +0800</pubDate>
-    <description><![CDATA[<p><code>CNBC Economy</code> · <a href="https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html">查看网页原文 ↗</a></p>
-<h2>经济学家观点精翻</h2>
-<p>备受关注的11月就业报告将于周五发布。经济学家普遍预计，继10月非农就业人数大幅增加16.5万之后，11月非农就业人数将增加约8.6万。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

@@ -1,24 +1,4 @@
 {
-  "x:https://x.com/thenanyu/status/2126406463803592972": {
-    "zh_title": "两条链接：Nanyu 分享的推文与配图",
-    "zh_body": "这条推文里没有文字说明，只附了两个链接：一个是推文本身的链接，另一个是配图或附件的链接。\n\n原文就是这两个短链接，没有更多内容可译。"
-  },
-  "macro:https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html": {
-    "zh_title": "沙特调整愿景2030支出，应对经济与安全双重压力",
-    "zh_body": "沙特经济大臣费萨尔·易卜拉欣对CNBC表示，沙特正从“不惜一切代价投入和交付”转向“以合理成本投入和交付”。"
-  },
-  "x:https://x.com/thenanyu/status/2126404412604334391": {
-    "zh_title": "你遇见我时，正是我人生中很中国的时刻",
-    "zh_body": "你遇见我时，正是我人生中很中国的时刻 https://t.co/jIJdhzRmcQ"
-  },
-  "x:https://x.com/danshipper/status/2126397711033438535": {
-    "zh_title": "AI能力指数级增长：实验室里靠谱，预测人类工作却荒谬",
-    "zh_body": "如果你和我一样，看到那些图表里AI能力的指数级增长，心里会涌起敬畏、恐惧和不安。\n\n我写过一篇文章，讲为什么这些曲线在实验室里是衡量AI能力的有效方式，但一旦用来预测人类工作的未来，就纯属胡扯：https://t.co/DTnGiO0SZs"
-  },
-  "x:https://x.com/levie/status/2126389098227376238": {
-    "zh_title": "AI扩散的困局与机会：为什么大多数人会停在第一层",
-    "zh_body": "这就是AI扩散的挑战与机会，一句话就能说清。大多数人很可能会卡在最初让他们惊艳的那几个AI用例上，没什么动力再去尝试下一个能解锁更高生产力水平的东西。\n\n甚至很多组织也会因为对AI带来的收益感到“满意”而停滞不前——远还没到拥有能在后台干任意量级工作的成熟智能体，或者能接手复杂、模糊问题的智能体集群那一步。\n\n这很大程度上归结于落地这套架构的技术复杂度。尽管各方花了很多力气去简化交互界面，但要真正把智能体的价值榨出来，仍然有大量系统工作、数据管道、MCP和安全问题需要打通。而且就算这些都做完了，你还得整体重新设计自己的工作流或流程，才能真正拿到智能体带来的全部好处。\n\n这就是为什么，能早点把这件事搞明白的组织，面前摆着巨大的机会。这也是为什么眼下会有大量服务和FDE（前置部署工程师）的机会——因为大多数公司靠自己根本做不了这件事。"
-  },
   "overseas:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
     "zh_title": "代码驱动的AI插图，比专用图像模型生成的图片更实用",
     "zh_body": "2026年下半年发布的前沿大语言模型有一个有趣的趋势：它们在视觉推理和创意“设计”方面往往比前代强得多。如果你让这些文本输出模型创建一张2D图像（或者像之前讨论过的3D模型），你很可能会得到一个有用的结果，甚至可能 aesthetically 令人印象深刻。最重要的是，因为这些图像是用代码定义的，你（或模型）可以进一步编辑它们，而不会出现用文本输入、图像输出模型迭代时那种奇怪的问题。\n\n用Gemini 4 Neon设计海报\n\nGemini 4 Neon因其2D设计能力而受到一些关注，所以我决定在AI Studio中试用一下，从以下提示开始：\n\n创建一张宣传鸮鹦鹉恢复项目的SVG海报，先研究细节，让海报看起来非常酷，并赋予它1970年代的平面设计风格\n\n这经历了几次迭代，部分原因是AI Studio不渲染SVG，所以那里的模型在没有帮助的情况下无法发现视觉错误。\n\n让鸮鹦鹉更逼真一些，尤其是面部（搜索图片作为参考）\n\n然后：\n\n[图片] 这里的文字不适合药丸形状，修复它\n\n以及：\n\n[图片2]、[图片3] 还有这些\n\n这是完整的对话记录，从AI Studio导出为Markdown，因为我找不到一种不需要Google登录就能查看的分享会话的方式。\n\n最终结果相当不错：\n\nAI Studio运行了Google搜索来找到那些数字——我检查过，它们都是正确的。我喜欢它在树枝上包含了红色的芮木果实，因为这些对繁殖季节至关重要。\n\n无论你是否喜欢这张海报，关键的一点是它的一切都是可编辑的。你可以直接编辑SVG中的文本，或者在Inkscape、Adobe Illustrator或Boxy SVG中打开它进行可视化编辑。\n\n不仅仅是SVG\n\n我有充分记录的对SVG生成的喜爱，但它并不是唯一的选择。\n\n一个连接到编码代理环境的模型可以执行代码来生成图像。这开启了一个全新的可能性领域——生成的图像文件、HTML和CSS、2D HTML Canvas元素、Blender脚本、WebGPU着色器、PDF……任何可以通过磁盘上的文件或脚本输出来表示的图像机制，都可以被带有编码代理的模型所针对。\n\n最近氛围游戏开发爆发的原因之一是，像Claude Opus 5.5、GPT-6 Astra和Gemini 4 Neon这样的模型能够完全通过编写代码来创建质量足够好的游戏资产——3D模型、纹理、精灵等。\n\n用代码构建它们意味着调整、重用和混音它们就是模型编写更多代码的事情。\n\n与图像模型相比\n\n大多数AI图像生成工具使用的模型直接输出b"
@@ -798,5 +778,25 @@
   "x:https://x.com/GoogleLabs/status/2128938416318677249": {
     "zh_title": "Project Genie 向 Google AI Ultra 订阅用户开放",
     "zh_body": "Project Genie 现已向 Google AI Ultra 订阅用户开放，Google AI Pro 会员也可以加入候补名单（我们正在陆续放行更多用户！）\n\n今天就试试吧：https://t.co/2UNMXtCjWl"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/5/datasette-agent/": {
+    "zh_title": "Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）",
+    "zh_body": "Datasette Agent 是一个为 Datasette 打造的 AI 助手，能帮你分析和探索 SQLite 数据库里的数据。这段视频就是它的入门介绍。\n\n演示里还展示了 Datasette Agent 和 Datasette Charts 的集成效果，比如你可以让助手在图表上添加注释，解释可视化数据中出现的缺口。\n\n我录制这段视频用的是 agent.datasette.io 预览实例，你可以用 GitHub 账号登录（登录只是为了防滥用）亲自试试 Datasette Agent。\n\n另外，我也更新了 datasette.io 首页，把降临节日历放上去了。\n\n标签：sqlite、youtube、ai、datasette、生成式 AI、llms、datasette-agent、datasette-charts"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/5/datasette-llm/": {
+    "zh_title": "datasette-llm 0.2a0 发布",
+    "zh_body": "发布：datasette-llm 0.2a0\n\n安装 Datasette Agent 时总会一并拉入 datasette-llm 这个依赖，而 datasette-llm 本身又会拉入 LLM。\n\ndatasette-llm 现在给 Datasette 增加了一个 datasette llm 子命令，把 LLM 的标准命令全都带了过来。这意味着你可以这样配置 API 密钥：\n\ndatasette llm keys set openai\n# 在这里粘贴密钥\n\n以前你得直接用 LLM，但如果你是用 Homebrew 安装的 Datasette，或者先 uv tool install datasette 再装插件，那 LLM 根本不在你的 $PATH 里。\n\n标签：llm、datasette、生成式 AI、datasette-agent、ai、llms"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
+    "zh_title": "OpenAI与Anthropic联合声明：AI发现互联网加密弱点",
+    "zh_body": "近几个月，OpenAI和Anthropic的研究人员各自在测试未发布的模型时，发现了保护互联网的部分加密技术存在弱点。这些弱点出在底层数学原理上，而且一直就存在。这些发现不影响NIST的后量子标准，对公众也不构成迫在眉睫的威胁。[...]\n\n我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与Anthropic近期关于格密码的论文无关。\n\n——OpenAI与Anthropic联合声明，谈密码学近期进展\n\n标签：anthropic、ai-security-research、openai、密码学、ai"
+  },
+  "overseas:https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "zh_title": "OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准",
+    "zh_body": "OpenAI与Anthropic报告称，目前网上使用的一些加密技术存在弱点，并支持加快采用美国国家标准与技术研究院（NIST）的后量子标准——这些标准不受上述弱点影响。"
+  },
+  "macro:https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html": {
+    "zh_title": "AI正在改变劳动力市场——即便它没有消灭岗位",
+    "zh_body": "AI并没有造成美国大规模失业，但数据表明，它正在改变招聘方式、求职过程，以及员工花时间的方式。"
   }
 }

@@ -6,22 +6,79 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Simon Willison] 莱斯格：反对AI羞辱，先看看权贵用幕僚</title>
-    <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
-    <guid isPermaLink="false">overseas-a3f9a00ccdccfb7d</guid>
-    <pubDate>Sat, 05 Dec 2026 14:14:18 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）</title>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+    <guid isPermaLink="false">overseas-457c231f24523e06</guid>
+    <pubDate>Sun, 06 Dec 2026 07:57:34 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>关键在于，我们身处的社会里，各种重要人物一直在让别人替他们写作、发言、准备发言稿。我们所有人都适应了这个现实，办法就是忽略一个事实：那些号称由某人写出来的东西，其实并不全是那个人自己写的。我们都明白，这些重要人物有别人替他们干活。</p>
-<p>那为什么普通人就享受不到同样的特权呢？……</p>
-<p>或者说，至少如果我们这个文化真打算开始羞辱使用AI的普通人，那好歹要一视同仁。如果相对无权的人用AI要挨骂，那就也去骂那些相对有权的人用幕僚吧。</p>
-<p>——劳伦斯·莱斯格，《反对AI羞辱》</p>
+<p>Datasette Agent 是一个为 Datasette 打造的 AI 助手，能帮你分析和探索 SQLite 数据库里的数据。这段视频就是它的入门介绍。</p>
+<p>演示里还展示了 Datasette Agent 和 Datasette Charts 的集成效果，比如你可以让助手在图表上添加注释，解释可视化数据中出现的缺口。</p>
+<p>我录制这段视频用的是 agent.datasette.io 预览实例，你可以用 GitHub 账号登录（登录只是为了防滥用）亲自试试 Datasette Agent。</p>
+<p>另外，我也更新了 datasette.io 首页，把降临节日历放上去了。</p>
+<p>标签：sqlite、youtube、ai、datasette、生成式 AI、llms、datasette-agent、datasette-charts</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>
-<p>So why don’t ordinary people get the same privilege? [...]</p>
-<p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p>
-<p>&amp;mdash; Lawrence Lessig, Against AI-shaming</p>
-<p>Tags: lawrence-lessig, ai-ethics, ai</p></blockquote>]]></description>
+<blockquote><p>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>
+<p>This demo also shows Datasette Agent&#x27;s integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>
+<p>I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>
+<p>I&#x27;ve also updated the datasette.io homepage to show the advent calendar:</p>
+<p>Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] datasette-llm 0.2a0 发布</title>
+    <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+    <guid isPermaLink="false">overseas-28dabc43588392fb</guid>
+    <pubDate>Sun, 06 Dec 2026 07:12:52 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette-llm 0.2a0</p>
+<p>安装 Datasette Agent 时总会一并拉入 datasette-llm 这个依赖，而 datasette-llm 本身又会拉入 LLM。</p>
+<p>datasette-llm 现在给 Datasette 增加了一个 datasette llm 子命令，把 LLM 的标准命令全都带了过来。这意味着你可以这样配置 API 密钥：</p>
+<p>datasette llm keys set openai
+# 在这里粘贴密钥</p>
+<p>以前你得直接用 LLM，但如果你是用 Homebrew 安装的 Datasette，或者先 uv tool install datasette 再装插件，那 LLM 根本不在你的 $PATH 里。</p>
+<p>标签：llm、datasette、生成式 AI、datasette-agent、ai、llms</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-llm 0.2a0
+        
+Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.</p>
+<p>datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>
+<p>datasette llm keys set openai
+# Paste key here</p>
+<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.
+    
+    
+        
+Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] OpenAI与Anthropic联合声明：AI发现互联网加密弱点</title>
+    <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+    <guid isPermaLink="false">overseas-eabf53011189aa8c</guid>
+    <pubDate>Sun, 06 Dec 2026 02:13:53 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>近几个月，OpenAI和Anthropic的研究人员各自在测试未发布的模型时，发现了保护互联网的部分加密技术存在弱点。这些弱点出在底层数学原理上，而且一直就存在。这些发现不影响NIST的后量子标准，对公众也不构成迫在眉睫的威胁。[...]</p>
+<p>我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与Anthropic近期关于格密码的论文无关。</p>
+<p>——OpenAI与Anthropic联合声明，谈密码学近期进展</p>
+<p>标签：anthropic、ai-security-research、openai、密码学、ai</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>
+<p>We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.</p>
+<p>&amp;mdash; Joint statement from OpenAI and Anthropic, on recent advances in cryptography</p>
+<p>Tags: anthropic, ai-security-research, openai, cryptography, ai</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>
+    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
+    <guid isPermaLink="false">overseas-4f74d0be62886077</guid>
+    <pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI与Anthropic报告称，目前网上使用的一些加密技术存在弱点，并支持加快采用美国国家标准与技术研究院（NIST）的后量子标准——这些标准不受上述弱点影响。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Anthropic 加入 OpenAI 与 MAI 行列，展示预训练曲线</title>
@@ -66,41 +123,6 @@
 <p>Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48.</p>
 <p>Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B.</p>
 <p>Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamo</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了</title>
-    <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
-    <guid isPermaLink="false">overseas-c973dd454d97bfb1</guid>
-    <pubDate>Sat, 05 Dec 2026 07:54:46 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/talk-python/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了</p>
-<p>我上了最新一期的 Talk Python 播客，和主持人 Michael Kennedy 聊了聊。这期聊了不少话题——Datasette Lite 和 Datasette Agent，还有我之前写的那篇「为什么 Python 3.15 意味着我可以开始用 Python 3.11 了」的文章，另外还扯了不少有意思的题外话。</p>
-<p>节目最后我还顺带宣传了一下 PSF 的年度募捐活动，以及 PyCon US 2027 的议题征集（截止日期是 12 月 19 日）。</p>
-<p>标签：python、datasette、datasette-lite、psf、播客出镜、datasette-agent</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Talk Python: Hello Python 3.15, now we can use 3.11
-I&#x27;m the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.</p>
-<p>I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.</p>
-<p>Tags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 用 WebAssembly 在浏览器中运行 Datasette：Datasette Lite 简介（Datasette 降临节日历第4天）</title>
-    <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
-    <guid isPermaLink="false">overseas-bd25c335c971292a</guid>
-    <pubDate>Sat, 05 Dec 2026 07:34:10 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/4/datasette-lite/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Lite 是一个在浏览器中运行 Datasette 的工具，地址是 lite.datasette.io。它借助 WebAssembly 和 Pyodide，把原本需要服务器端运行的 Datasette Python Web 应用完全搬到了浏览器里。下面这个视频介绍了它能做什么，以及为什么有用。</p>
-<p>视频里还展示了 2019 年松鼠普查的数据！在 Datasette Lite 里，这些松鼠被标在了地图上。</p>
-<p>关于这个工具支持的各种选项的完整说明，请参阅 Datasette Lite 文档。</p>
-<p>标签：youtube, datasette, webassembly, pyodide, datasette-lite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
-Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here&#x27;s a video intro to what that can do and why it&#x27;s useful.</p>
-<p>Also features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.</p>
-<p>See the Datasette Lite documentation for full coverage of the different options supported by the tool.</p>
-<p>Tags: youtube, datasette, webassembly, pyodide, datasette-lite</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Anthropic豪赌15亿：Ode如何用AI重塑服务生意</title>
@@ -274,17 +296,6 @@ Chapters
 <blockquote><p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] OpenAI如何衡量AI对齐：三种方法及其局限</title>
-    <link>https://openai.com/index/how-we-measure-alignment</link>
-    <guid isPermaLink="false">overseas-945434b71ed25cba</guid>
-    <pubDate>Thu, 03 Dec 2026 20:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/how-we-measure-alignment">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我们通过静态评估、训练与部署期间的监控，以及对抗性审计来衡量对齐。我们会解释每种方法能揭示什么，以及它们在哪些方面存在不足。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Stratechery] AWS CEO Matt Garman 访谈：AWS 的过去与未来</title>
     <link>https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/</link>
     <guid isPermaLink="false">overseas-1f7919489a4b91c5</guid>
@@ -453,30 +464,6 @@ In 2008 autocomplete launched and showed you other people&amp;#8217;s dumb quest
 We weren&amp;#8217;t the stupidest person in the room any more.
 But why do we only feel comfortable if we see others doing it? It&amp;#8217;s like school all over again. A professor let students post anonymous questions the whole class could read, questions jumped 10x in one term.5 We just want permission to not look dumb in front of everyone else.
 Alone with a box, though, we have zero shame. People lie to their doctors, their friends and their partners, then type their deepest, weirdest thou</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[One Useful Thing] 组织中的AI鸿沟：当小团队效率暴增，公司却陷入混乱</title>
-    <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
-    <guid isPermaLink="false">overseas-ee4f4765ef2148cf</guid>
-    <pubDate>Tue, 01 Dec 2026 06:03:20 +0800</pubDate>
-    <description><![CDATA[<p><code>One Useful Thing</code> · <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>每次和那些积极拥抱AI的公司高管聊天，我都会听到同样的故事——无论是在中西部的大型制造商、加州的软件公司、欧洲的咨询机构，还是东海岸的银行。几乎每家公司内部，都有那么几个两三人组成的小团队，悄无声息地用AI把生产力提升到了去年的十倍甚至百倍。他们快速完成那些几十人团队要花几个月才能搞定的项目，而且毫不客气地踩到法务、市场、工程和销售的地盘上。</p>
-<p>但这些小团队并没有引发全公司范围的生产力大爆发，反而造成了巨大的组织压力，触发了残酷的政治内斗，还带来了一系列紧迫问题：当三个人就能干完一个部门的活儿时，你该如何协调工作、培训其他人、经营公司？与此同时，底层的能力曲线还在不断陡峭化：就在我上一篇帖子之后，一位数学家利用Anthropic的最新模型证明了黎曼猜想——数学界的圣杯之一。即便在过去几个月的AI突破之后，博彩市场仍预测这会在2035年发生，一位顶尖数学家估计至少要到2050年。然而，证明在短短几周后就出现了。</p>
-<p>我们现在所处的世界是：AI能力飞速提升，但组织却难以利用这种能力。很大一部分原因是，AI仍然是一项“单人”技术：AI实验室构建了能力惊人的系统，让一个人与一个AI协作，或者指挥多个智能体。但组织不是这样运作的；组织的全部意义在于整体大于部分之和。今天，一家拥有一万名员工、每人都有一个强大AI的公司，只不过拥有一万个私人AI账户而已。没有任何组织优势。</p>
-<p>（获取我的新书《共存》）</p>
-<p>四种“多人”模式</p>
-<p>在AI世界里，替代方案这个词是“多人”，而且就像AI领域的每个术语一样，没有人对定义达成一致。我的妻子兼合作者Lilach Mollick博士和我认为，我们找到了一种帮助人们理解多人模式如何运作的方法，而且就像任何好的战略框架一样，它是一个2x2矩阵。</p>
-<p>这个图表有两个维度。第一个是组织如何看待AI：它是作为参与者加入工作，承担原本属于个人或团队的角色，还是成为人们开展工作的共享基础设施？我把这两种情况分别称为“AI作为实体”和“AI作为工具”。第二个维度是这种方法属于维持型还是颠覆型。维持型方法基本保持你现有的组织结构。颠覆型方法则深刻改变组织的本质。</p>
-<p>（此处原文中断）</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago. They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard.
-But rather than sparking a company-wide productivity boom, these tiny teams are causing tremendous organizational strain, triggering brutal political infighting and urgent questions about how you coordinate work, train everyone else, and run a company when three people can do the work of a department. Meanwhile, the underlying capability curve keeps steepening: just since my last post, a mathematician working with Anthropic&amp;#8217;s newest model proved the Riemann Hypothesis, one of the holy grails of math. Even after the AI breakthroughs of the past couple of months, betting markets still predicted this as happening in 2035 and one top mathematician estimated it wouldn&amp;#8217;t occur until at least 2050. Yet the proof came mere weeks later.</p>
-<p>We now have a world where AI ability is increasing rapidly, but organizations are struggling to take advantage of that capability. A large part of the reason is that AI is still a single-player technology: the AI labs have built insanely capable systems where one person works with one AI, or directs many agents. Organizations do not work that way; their whole point is to be more than the sum of their parts. Today, a company where 10,000 people each have a powerful AI simply has 10,000 private AI accounts. There is no organizational advantage.
-Get my new book, Co-Existence
-Four kinds of multiplayer
-The word for the alternative in the world of AI is &amp;#8220;multiplayer,&amp;#8221; and, like every term in AI, no one agrees on the definition. My wife and collaborator, Dr. Lilach Mollick, and I think we have a way of helping people understand how multiplayer might work, and, like any good strategy framework, it is a 2x2.
-There are two dimensions to this chart. The first is how the organization views the AI: does it join the work as a participant, taking on a role that might otherwise belong to a person or team, or does it become shared infrastructure through which</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

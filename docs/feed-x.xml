@@ -6,216 +6,179 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Peter Yang] 喜欢这篇？免费订阅我的通讯，获取最佳AI与产品指南</title>
-    <link>https://x.com/petergyang/status/2129099347719782838</link>
-    <guid isPermaLink="false">x-d4f9f0f310e2cfa2</guid>
-    <pubDate>Sat, 05 Dec 2026 14:23:35 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2129099347719782838">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Vercel 核心测试突破 2 万项，验证闭环成产品加速器</title>
+    <link>https://x.com/rauchg/status/2129406860239520128</link>
+    <guid isPermaLink="false">x-e137aaa23c8b39a4</guid>
+    <pubDate>Sun, 06 Dec 2026 10:45:32 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129406860239520128">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果觉得这篇内容对你有用，欢迎免费订阅我的通讯，我会把最好的 AI 和产品指南发给你。</p>
-<p>已有超过 11 万订阅者，点这里加入：
-https://t.co/yz9xcsfrhF</p>
+<p>https://t.co/3Z4NESzNKd 已经通过了 2 万项核心测试，而每次发布总共要跑大约 3 万项验证。这是一笔会不断复利增值的投入……验证闭环越强，智能体就能越快地把 PR 合进来，产品质量也就越高…… https://t.co/M2WSZxMaoK</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.</p>
-<p>Join 110,000+ subscribers here:
-https://t.co/yz9xcsfrhF</p></blockquote>]]></description>
+<blockquote><p>https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It&#x27;s a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] Agent驱动公司：10人干出100人的活，传统企业怎么跟上？</title>
-    <link>https://x.com/levie/status/2129092696388354389</link>
-    <guid isPermaLink="false">x-185ea9b4f34b889e</guid>
-    <pubDate>Sat, 05 Dec 2026 13:57:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2129092696388354389">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 这才是真正ASI的预警信号</title>
+    <link>https://x.com/garrytan/status/2129401771231785389</link>
+    <guid isPermaLink="false">x-389ab140f060442c</guid>
+    <pubDate>Sun, 06 Dec 2026 10:25:19 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2129401771231785389">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这话越来越对了。那些主要靠知识工作的公司——软件、IT、咨询、设计、交易等等——如果今天才开始创业，它们比同领域的传统企业轻松就能占尽先机。</p>
-<p>当大部分工作都由Agent执行时，你如何驱动工作流、如何管理信息让Agent和人能轻松协作，甚至你如何思考产出和目标，都会发生翻天覆地的变化——前提是你把Agent当作生产力的核心驱动力来设计公司。</p>
-<p>如今，这让10人的公司越来越能像100人的公司那样运作。而1000人的公司最终将能产出10000人公司的成果。以此类推。</p>
-<p>结果就是，这会改变许多行业的竞争格局。很多行业会出现新的初创公司，它们从头就用这种方式建立公司，为更多客户提供更高质量或更低价格的服务。同时你也会看到，相邻领域的玩家因为AI让公司能提高野心、进入邻近市场，从而跨界进入新品类。</p>
-<p>未来几年将是一个非常动态的时期，但公司如果愿意，完全可以提前布局、走在前面。这就是大多数组织面前的工作。</p>
+<p>我会把这看作真正ASI（超级人工智能）的一个真实预警信号。https://t.co/cvveAdMSwf</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.</p>
-<p>The way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity.</p>
-<p>This today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.</p>
-<p>As a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.</p>
-<p>Going to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.</p></blockquote>]]></description>
+<blockquote><p>I would consider this a real canary for true ASI https://t.co/cvveAdMSwf</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 2.0 真漂亮</title>
-    <link>https://x.com/rauchg/status/2129077574764732546</link>
-    <guid isPermaLink="false">x-3d797fd9b4ee7093</guid>
-    <pubDate>Sat, 05 Dec 2026 12:57:04 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129077574764732546">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 恢复SAT考试：加州大学系统必须重拾学术卓越</title>
+    <link>https://x.com/garrytan/status/2129401196611793354</link>
+    <guid isPermaLink="false">x-3b5b26418327313c</guid>
+    <pubDate>Sun, 06 Dec 2026 10:23:02 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2129401196611793354">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Vercel 2.0 真漂亮。</p>
-<p>（配图链接：https://t.co/1E7u3garwR）</p>
+<p>恢复SAT考试。加州大学系统必须重新致力于学术卓越和择优录取，而不是图省事地搞道德作秀。https://t.co/wqjZ2cH9ZD</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/0XcPpIskiC 2.0 is beautiful https://t.co/1E7u3garwR</p></blockquote>]]></description>
+<blockquote><p>Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] ▲ AI Gateway 免费送 token：非 ZDR，但由美国大厂提供美国境内推理</title>
-    <link>https://x.com/rauchg/status/2129060506384380266</link>
-    <guid isPermaLink="false">x-8205c6ec48d04946</guid>
-    <pubDate>Sat, 05 Dec 2026 11:49:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129060506384380266">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 酷！速度还会越来越快 :)</title>
+    <link>https://x.com/rauchg/status/2129391942257746216</link>
+    <guid isPermaLink="false">x-2455db6de8c8b4fc</guid>
+    <pubDate>Sun, 06 Dec 2026 09:46:15 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129391942257746216">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>▲ AI Gateway 现在免费送 token。</p>
-<p>不是 ZDR（零数据留存），但这是由一家大型实验室提供的 🇺🇸 美国境内推理。https://t.co/nMMl4zSFDM</p>
+<p>酷！速度还会越来越快 :)</p>
+<p>https://t.co/dsayFoW73d</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Free tokens on ▲ AI Gateway
-Not ZDR, but it&#x27;s 🇺🇸 US inference and by a major lab https://t.co/nMMl4zSFDM</p></blockquote>]]></description>
+<blockquote><p>Cool! Will keep getting faster :) https://t.co/dsayFoW73d</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 我在旧金山找到了最好吃的寿司</title>
-    <link>https://x.com/rauchg/status/2129048868176507177</link>
-    <guid isPermaLink="false">x-dbc8155a84a6c1b1</guid>
-    <pubDate>Sat, 05 Dec 2026 11:03:00 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129048868176507177">查看 X 原推文 ↗</a></p>
+    <title>[Josh Woodward] Gemini iOS版重写：代码减90%，体验大提升</title>
+    <link>https://x.com/joshwoodward/status/2129386299610267982</link>
+    <guid isPermaLink="false">x-666d9cea57a358ed</guid>
+    <pubDate>Sun, 06 Dec 2026 09:23:50 +0800</pubDate>
+    <description><![CDATA[<p><code>@joshwoodward</code> · <a href="https://x.com/joshwoodward/status/2129386299610267982">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我在旧金山找到了最好吃的寿司。</p>
+<p>✅ 小毛病修好了：Gemini iOS 应用的消息加载更快了，动画更顺滑，布局精度也更高了。</p>
+<p>日积月累，我们 Gemini iOS 的聊天视图控制器膨胀到了 6.4 万行，全是架构上的历史包袱和各种小毛病。我们的一位工程师把它重写成了 6000 行。代码量少了 90%。各项指标全面上升。给你的工程师配上强大的 Gemini 4 模型吧！</p>
+<p>目前整个应用里还有好几个这样的重写正在进行中。后续还有更多！</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I’ve found the best sushi in San Francisco</p></blockquote>]]></description>
+<blockquote><p>✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.</p>
+<p>Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!</p>
+<p>We have multiple rewrites like this happening across the app right now. More soon!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家</title>
-    <link>https://x.com/thenanyu/status/2129013217884270813</link>
-    <guid isPermaLink="false">x-a8466f26bf2b1cf2</guid>
-    <pubDate>Sat, 05 Dec 2026 08:41:20 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2129013217884270813">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] Nuance Labs新虚拟人几乎跨过恐怖谷，AI精神错乱感升级</title>
+    <link>https://x.com/amasad/status/2129380162903130561</link>
+    <guid isPermaLink="false">x-02a2bf4f80609684</guid>
+    <pubDate>Sun, 06 Dec 2026 08:59:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2129380162903130561">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家。https://t.co/IiHCoed4dn</p>
+<p>Nuance Labs 推出的这些新虚拟形象，似乎刚刚好跨过了恐怖谷，结果反倒解锁了一种更高级的“AI 精神错乱感”。</p>
+<p>（配视频链接：https://t.co/acGfVLlEoa）</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I&#x27;m forever long accomplished WoW and Magic players https://t.co/IiHCoed4dn</p></blockquote>]]></description>
+<blockquote><p>These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 我两年做了四笔领投，每笔都走了不少路</title>
-    <link>https://x.com/nikunj/status/2129012237709004931</link>
-    <guid isPermaLink="false">x-dbfd75054741cee4</guid>
-    <pubDate>Sat, 05 Dec 2026 08:37:27 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2129012237709004931">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 𝕏 MCP 太好用了：让任何智能体都能基于实时动态作答</title>
+    <link>https://x.com/rauchg/status/2129347953827668189</link>
+    <guid isPermaLink="false">x-c1959ed7da295269</guid>
+    <pubDate>Sun, 06 Dec 2026 06:51:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2129347953827668189">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>过去两年我领投了四笔投资，每一笔都伴随着大量的实地走访。</p>
-<p>第一笔是在金门公园走了三个小时。直到现在，我们每个季度的聚会仍然是在金门公园散步一小时。</p>
-<p>第二笔是开车两小时到特雷西，在多个地点体验产品。</p>
-<p>第三笔是坐 overnight 航班飞到纽约，直接出现在创始人家里去说服他们。</p>
-<p>第四笔始于一场90分钟的争论，主题是这家公司为什么不行，接着又花了两小时讨论为什么它行。全程都在内河码头。</p>
-<p>甚至那笔我最终亏了的投资（😢），也是先在鹤湾公园走了三小时，然后在RH的屋顶餐厅聚会。</p>
-<p>我说这些不是为了炫耀，而是自我反思：最好的合作关系是随时间锻造出来的。要深入了解一个人、一门生意和一个市场，根本没有捷径。至少对我来说是这样。你或许可以加速尽职调查或市场理解，但那种感觉无法加速。</p>
-<p>这对我来说也是一个很好的信号：如果我有幸投资那家公司，我只会在我也希望有幸与他们共度时光时才去做（反之亦然）。</p>
-<p>当然，在时间压力和交易热度下，你往往没有奢侈去这样做。但我通常会想办法在当天延长同样的时间！</p>
+<p>𝕏 MCP 实在太好用了。它让任何智能体都能基于当下正在发生的事来作答，不再凭空瞎猜。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I have done four (lead) investments in the last two years and all of them have involved some serious miles..</p>
-<p>&gt; first was a 3 hour walk in golden gate park. and our quarterly hangouts are still hour long walks in golden gate park.</p>
-<p>&gt; second was a 2 hour car drive to tracy to experience the product at multiple locations.</p>
-<p>&gt; third was an overnight flight to NY and showing up at the founders house to convince them.</p>
-<p>&gt; fourth started out as a 90 minute argument on why this company doesn’t work followed by two hours of why it does. all on the embarcadero.</p>
-<p>Even the one I did lose (😢) was a 3 hour walk in crane cove park and followed by a hangout at the rooftop of RH.</p>
-<p>I say this not to brag but a self reflection that the best partnerships are forged over time. There is simply no substitute to deeply understanding the person, the business and the market. At least for me. You can accelerate diligence or market understanding maybe but not the feeling.</p>
-<p>It’s also a good signal for me too that if I get the privilege of investing in that company I should ONLY do it if I want the privilege of spending time with them (and vice versa).</p>
-<p>And yes you often don’t have the luxury of doing this when there’s time pressure and deal heat. But I will often find a way to extend the same amount of time that day!</p></blockquote>]]></description>
+<blockquote><p>The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 3位创始人7个月从零做到8000万美元年化营收，靠一支智能体大军</title>
-    <link>https://x.com/garrytan/status/2128996104624832709</link>
-    <guid isPermaLink="false">x-37cc4f3952669205</guid>
-    <pubDate>Sat, 05 Dec 2026 07:33:20 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2128996104624832709">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 证据 34</title>
+    <link>https://x.com/nikunj/status/2129344905403412983</link>
+    <guid isPermaLink="false">x-c417f03ffe9a6b82</guid>
+    <pubDate>Sun, 06 Dec 2026 06:39:21 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2129344905403412983">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>从零起步，7个月做到8000万美元年化营收，只有3位联合创始人，外加一支智能体大军。</p>
-<p>靠“智能体拉满”实现规模化的新时代，已经来了。https://t.co/r7JuPbuihd</p>
+<p>证据 34</p>
+<p>https://t.co/OKNDj2lrak https://t.co/2EmMthJQuO</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents</p>
-<p>A new era of scale through agentmaxxing is now here https://t.co/r7JuPbuihd</p></blockquote>]]></description>
+<blockquote><p>Exhibit 34</p>
+<p>https://t.co/OKNDj2lrak https://t.co/2EmMthJQuO</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] 临时创投登场</title>
-    <link>https://x.com/mattturck/status/2128970909243330820</link>
-    <guid isPermaLink="false">x-67a0a2c239356383</guid>
-    <pubDate>Sat, 05 Dec 2026 05:53:13 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2128970909243330820">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 苦涩教训再次应验：新一代模型不再需要我的CLI</title>
+    <link>https://x.com/steipete/status/2129344796506657146</link>
+    <guid isPermaLink="false">x-5f65541c69da0e4a</guid>
+    <pubDate>Sun, 06 Dec 2026 06:38:55 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2129344796506657146">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>临时创投登场 https://t.co/cZThhW5jRK</p>
+<p>苦涩教训再次应验。最新一代模型已经不需要我的命令行工具了，它们直接打开SQLite数据库，毫无障碍。https://t.co/loPxgArtJ6</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Introducing Temporary Ventures https://t.co/cZThhW5jRK</p></blockquote>]]></description>
+<blockquote><p>bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] swyx 转发 Lenny 播客与 OdeDevs 链接</title>
-    <link>https://x.com/swyx/status/2128964998018019495</link>
-    <guid isPermaLink="false">x-d870fef262339c68</guid>
-    <pubDate>Sat, 05 Dec 2026 05:29:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128964998018019495">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] 美国AI，中国根？谁在蒸馏谁</title>
+    <link>https://x.com/mattturck/status/2129334177736904812</link>
+    <guid isPermaLink="false">x-8a1f7d4f3f983727</guid>
+    <pubDate>Sun, 06 Dec 2026 05:56:43 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2129334177736904812">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya</p>
+<p>美国AI，中国根？谁在蒸馏谁——@natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya</p></blockquote>]]></description>
+<blockquote><p>American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 前向部署工程师：增长最快的技术岗位</title>
-    <link>https://x.com/swyx/status/2128964891298144590</link>
-    <guid isPermaLink="false">x-13b4315cced9c017</guid>
-    <pubDate>Sat, 05 Dec 2026 05:29:18 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2128964891298144590">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] Claw、Grokbot，还是你最近在用的那个？</title>
+    <link>https://x.com/steipete/status/2129332031926800569</link>
+    <guid isPermaLink="false">x-3b9294addaa4d40a</guid>
+    <pubDate>Sun, 06 Dec 2026 05:48:12 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2129332031926800569">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>据 @lennysan 说，前向部署工程（Forward Deployed Engineering）是增长最快的技术岗位领域——我们也很兴奋地在 @latentspacepod 推出新一期 FDE 专题！</p>
-<p>这是 Anthropic 的 @OdeDevs 有史以来第一次做客播客——完整讲述了从创立到从 Ant、Blackstone、Hellman &amp; Friedman、Goldman Sachs 等机构融资 15 亿美元的全过程，而这一切靠的是一支约 100 人的团队做服务型业务——以及为什么高质量的 FDE 既这么难做，又这么有价值。</p>
-<p>留下来听一会儿吧！当然，记得订阅。</p>
+<p>/r/dot/claw、grokbot，或者你最近在用的随便哪个。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we&#x27;re excited to launch our new FDE @latentspacepod!</p>
-<p>This is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman &amp; Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable.</p>
-<p>stay a while and listen! and subscribe ofc</p></blockquote>]]></description>
+<blockquote><p>/r/dot/claw,grokbot or whatever you use these days.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 更新：我找到了完美咖啡馆，这事要成了！</title>
-    <link>https://x.com/zarazhangrui/status/2128948875327349053</link>
-    <guid isPermaLink="false">x-ee67392193faa2fa</guid>
-    <pubDate>Sat, 05 Dec 2026 04:25:40 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128948875327349053">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 通过iMessage向你的Dot分享位置</title>
+    <link>https://x.com/steipete/status/2129331569391550546</link>
+    <guid isPermaLink="false">x-68afe496c3bd328e</guid>
+    <pubDate>Sun, 06 Dec 2026 05:46:21 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2129331569391550546">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>更新：我找到了完美咖啡馆，这事要成了！</p>
-<p>https://t.co/cXxRb8suIX</p>
+<p>你可以通过 iMessage 把你的位置分享给你的 dot。</p>
+<p>把这个和 https://t.co/fz4chu9IHW 结合起来，现在我一去健身房，我的 dot 就会自动当起 DJ。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Update: I found the perfect cafe, it’s happening!</p>
-<p>https://t.co/cXxRb8suIX</p></blockquote>]]></description>
+<blockquote><p>You can share your location to your dot via iMessage.</p>
+<p>Combine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 下周六来旧金山，重新设计你的个人网站！</title>
-    <link>https://x.com/zarazhangrui/status/2128939420158169112</link>
-    <guid isPermaLink="false">x-c949968f0e5d314f</guid>
-    <pubDate>Sat, 05 Dec 2026 03:48:06 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128939420158169112">查看 X 原推文 ↗</a></p>
+    <title>[Sam Altman] The little dot that could: htt</title>
+    <link>https://x.com/sama/status/2129317661616337322</link>
+    <guid isPermaLink="false">x-e4d6071d9ee19d41</guid>
+    <pubDate>Sun, 06 Dec 2026 04:51:05 +0800</pubDate>
+    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2129317661616337322">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>下周六来旧金山，重新设计你的个人网站！</p>
-<p>https://t.co/YVblfit7VP</p>
+<p>The little dot that could: https://t.co/7HH3cayq3f</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Come redesign your personal website next Sat in SF!</p>
-<p>https://t.co/YVblfit7VP</p></blockquote>]]></description>
+<blockquote><p>The little dot that could: https://t.co/7HH3cayq3f</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 下周六我在旧金山办快闪咖啡馆，专为想让数字作品好看的非专业设计师</title>
-    <link>https://x.com/zarazhangrui/status/2128939130004570338</link>
-    <guid isPermaLink="false">x-9b5d026554c1bac1</guid>
-    <pubDate>Sat, 05 Dec 2026 03:46:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2128939130004570338">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] If you like basketball, slides</title>
+    <link>https://x.com/nikunj/status/2129290781945213287</link>
+    <guid isPermaLink="false">x-6ca71002029be0cb</guid>
+    <pubDate>Sun, 06 Dec 2026 03:04:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2129290781945213287">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>下周六我将在旧金山办一个快闪咖啡馆！这是为那些想让自己的数字作品看起来好看、但不是专业设计师的人准备的。来用我一直在做的一款产品给你的数字内容做个大改造吧。</p>
-<p>不需要任何设计技能！我们会提供糕点、咖啡和氛围🥐 上午10点到下午1点半之间随时来。</p>
-<p>报名：https://t.co/Hmlf9yMDEI</p>
+<p>If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I&#x27;m hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren&#x27;t pro designers. Come give a makeover using a product I&#x27;ve been working on.</p>
-<p>No design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm</p>
-<p>RSVP: https://t.co/Hmlf9yMDEI</p></blockquote>]]></description>
+<blockquote><p>If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Google Labs] Project Genie 向 Google AI Ultra 订阅用户开放</title>
-    <link>https://x.com/GoogleLabs/status/2128938416318677249</link>
-    <guid isPermaLink="false">x-e6542bbc6fddc310</guid>
-    <pubDate>Sat, 05 Dec 2026 03:44:06 +0800</pubDate>
-    <description><![CDATA[<p><code>@GoogleLabs</code> · <a href="https://x.com/GoogleLabs/status/2128938416318677249">查看 X 原推文 ↗</a></p>
+    <title>[Sam Altman] This is an interesting phenome</title>
+    <link>https://x.com/sama/status/2129287327281508447</link>
+    <guid isPermaLink="false">x-5c2b1fb82c7392de</guid>
+    <pubDate>Sun, 06 Dec 2026 02:50:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2129287327281508447">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Project Genie 现已向 Google AI Ultra 订阅用户开放，Google AI Pro 会员也可以加入候补名单（我们正在陆续放行更多用户！）</p>
-<p>今天就试试吧：https://t.co/2UNMXtCjWl</p>
+<p>This is an interesting phenomenon: https://t.co/yKbrVCZbX3</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Project Genie is available for Google AI Ultra subscribers and Google AI Pro members can join the waitlist (we&#x27;re letting more users off as we speak!)</p>
-<p>Try it today: https://t.co/2UNMXtCjWl</p></blockquote>]]></description>
+<blockquote><p>This is an interesting phenomenon: https://t.co/yKbrVCZbX3</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

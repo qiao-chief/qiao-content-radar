@@ -6,6 +6,64 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 2026年必读的100篇AI论文：NeurIPS前瞻与alphaXiv精选</title>
+    <link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</link>
+    <guid isPermaLink="false">overseas-fc121cc0411657c7</guid>
+    <pubDate>Sun, 06 Dec 2026 13:37:01 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2026年有哪些AI论文值得全文细读？我们请五位行家各推荐一篇，最终收获了四篇。Daniel和swyx不约而同都选了递归语言模型（Recursive Language Models）。</p>
+<p>在我们的2026年论文索引中探索全部100篇论文 · 节目上线后可在YouTube观看带注释的版本</p>
+<p>去年NeurIPS上，我们与alphaXiv团队聊了聊如何找到好论文、如何让论文背后的工作更容易上手。今年悉尼NeurIPS开幕前，Vibhu和swyx约上了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读的论文是哪篇。</p>
+<p>团队先从alphaXiv的阅读数据入手，然后又去问研究人员：这些数字漏掉了什么？我们为这期节目做了一个可搜索的配套页面，方便你建立自己的阅读清单。你可以选一个主题，比如智能体记忆或GPU内核，筛选短篇PDF，或者对比被引用最多的论文和在X上讨论最热烈的论文。NeurIPS标签页会显示哪些论文入选了会议日程。你也可以直接浏览alphaXiv的NeurIPS 2026论文索引。</p>
+<p>我们的四篇精选</p>
+<p>Rehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重的是它在学习表征上的思路。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，看中的是多教师蒸馏，以及团队公开分享的一次大规模强化学习运行。</p>
+<p>本期内容</p>
+<p>递归语言模型如何读取超出上下文窗口的提示词</p>
+<p>为什么你采样的示例会改变微调的效果</p>
+<p>DFlash中的扩散草稿与DSpark中的负载感知验证</p>
+<p>循环Transformer以及何时停止推理</p>
+<p>为什么Lino会把DeepSeek-V4.1-Flash叫作“DeepSeek V5”</p>
+<p>可解释性方法的“死鲑鱼测试”</p>
+<p>单遍生成与连续潜在扩散</p>
+<p>Fast-WAM如何从视频中学习，并在叠毛巾时跳过生成帧</p>
+<p>用OpenResearch运行和追踪实验</p>
+<p>节目中的论文亮点</p>
+<p>我们按alphaXiv的分类逐一过了一遍，聊了聊哪些论文让人眼前一亮。下面挑几篇重点说说。</p>
+<p>智能体</p>
+<p>Daniel选的《递归语言模型》让模型把长提示词拆开，把更多算力花在难啃的部分上。递归语言模型</p>
+<p>后训练</p>
+<p>Rehaan选的《Finetuning with Sampling》探讨的是：当专家示例被重塑得更接近模型自己会产出的内容时，监督微调能走多远。Finetuning with Sampling</p>
+<p>推理</p>
+<p>Rehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证的力度。DFlash · DSpark</p>
+<p>架构</p>
+<p>Rehaan特别挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨的是……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models.    
+Explore all 100 papers in our 2026 Paper Index · Watch the annotated episode on YouTube when it goes live    
+At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. Ahead of NeurIPS in Sydney, Vibhu and swyx caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026.    
+The team started with readership on alphaXiv, then asked researchers what the numbers had missed. We built a searchable companion to the episode so you can build your own reading list. Pick a topic like agent memory or GPU kernels, filter for short PDFs, or compare the most cited papers with the ones people discussed most on X. The NeurIPS tab shows which papers made the conference program. You can also browse alphaXiv’s NeurIPS 2026 paper index.    
+Our four picks    
+Rehaan chose Finetuning with Sampling, a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models, which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run.    
+In this episode</p>
+<p>How an RLM reads a prompt too large for its context window</p>
+<p>Why the examples you sample can change how well fine-tuning works</p>
+<p>Diffusion drafting in DFlash and load-aware verification in DSpark</p>
+<p>Looped transformers and when to stop reasoning</p>
+<p>Why Lino would have called DeepSeek-V4.1-Flash “DeepSeek V5”</p>
+<p>The Dead Salmons test for interpretability methods</p>
+<p>One-pass generation and continuous latent diffusion</p>
+<p>How Fast-WAM learns from video and skips generating frames while folding a towel</p>
+<p>OpenResearch for running and tracking experiments
+    
+Paper highlights from the episode    
+We went through alphaXiv’s list category by category and talked about what stood out. A few are highlighted below.    
+Agents    
+Daniel’s Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts. Recursive Language Models    
+Post-training    
+Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on it</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）</title>
     <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
     <guid isPermaLink="false">overseas-457c231f24523e06</guid>
@@ -153,89 +211,6 @@ Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</p></blockquote>]
 <p>Jump to the origin story discussion →</p>
 <p>Over-delivery is the sales team</p>
 <p>Fractional</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Artificial Analysis v5 揭秘：AI 排行榜如何重建</title>
-    <link>https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/</link>
-    <guid isPermaLink="false">overseas-6635470ecc37986f</guid>
-    <pubDate>Sat, 05 Dec 2026 02:24:42 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我们第一次邀请 Artificial Analysis 做客时，聊了一个悉尼的副业项目如何变成工程师们每次新模型发布都要查看的排行榜。这次回访，我们问了联合创始人 Micah Hill-Smith（@micahhsmith）和 George Cameron（@georgecameron）：当实验室都开始针对大家用来评判进展的同一套公开测试进行训练时，会发生什么？</p>
-<p>在 Intelligence Index v5 中，60% 的权重来自使用私有测试集或留出答案的评估。编码、科学、知识工作和通用能力各占相同份额。我们详细讨论了这次重新设计，包括团队可以公开什么，同时保持实际评分任务私密。</p>
-<p>了解测试有多重要的最好方法，是观看一个智能体构建投资委员会演示文稿的过程。在一次 AA-Briefcase 运行中，智能体花了大约两个小时，在数据室中走了数百步，才产出一份可供评分的演示文稿。你可以预先计算 token 成本。但轮次数量、上下文复用程度，以及最终演示文稿的质量，才是让比较有意义的关键。</p>
-<p>录制后的新消息。Artificial Analysis 推出了 Tokedex，一个开源的 token 路由器和网关。你可以利用他们的基准分数设定质量下限，并路由到符合条件的最低成本模型。这是利用我们在本期节目中讨论的权衡取舍的一种具体方式。</p>
-<p>如果方便观看，请到 YouTube 查看带注释的节目，里面有成本明细、投资演示文稿和机械臂演示。</p>
-<p>本期节目内容</p>
-<p>为什么更便宜的 token 可能导致更昂贵的智能体运行</p>
-<p>单个 Intelligence Index 分数掩盖了什么</p>
-<p>如何在保持评分任务私密的同时公开示例</p>
-<p>更多推理何时能换来更好的答案</p>
-<p>比较两个模型时，为什么测试框架很重要</p>
-<p>AA-Briefcase 如何给投资委员会演示文稿评分</p>
-<p>为什么 Artificial Analysis 将训练数据销售排除在基准测试业务之外</p>
-<p>当物理基准允许模型运行代码时，会发生什么变化</p>
-<p>何时需要每秒 20、200 或 2000 个 token</p>
-<p>如何在你自己的工作负载上对模型进行基准测试</p>
-<p>模型要用真实机械臂写出“Hello World”需要什么</p>
-<p>赞助商：Deepgram</p>
-<p>Deepgram。上下文就是一切。</p>
-<p>章节</p>
-<p>0:00 介绍
-1:48 Deepgram
-3:33 冷开场
-4:25 任务成本
-11:14 指数内部
-15:22 模型个性
-25:01 私有测试集
-30:03 针对测试训练
-38:33 推理努力
-44:11 参考测试框架
-50:02 网关与预算
-58:33 Briefcase
-1:05:10 评估者独立性
-1:08:13 构建指数 v5
-1:23:33 随时间进展
-1:30:59 成本前沿
-1:37:43 决策模型
-1:46:03 自定义评估
-1:54:13 机器人技术
-2:01:18 下一步测量什么</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once the labs are training against the same public tests everyone uses to judge progress.    
-In Intelligence Index v5, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.    
-The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.    
-New since recording. Artificial Analysis launched Tokedex, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.    
-If you can watch, see the annotated episode on YouTube for the cost breakdown, the investment deck and the robot-arm demo.    
-In the episode</p>
-<p>Why cheaper tokens can make for a more expensive agent run</p>
-<p>What a single Intelligence Index score hides</p>
-<p>How to publish examples while keeping scoring tasks private</p>
-<p>When more reasoning buys a better answer</p>
-<p>Why the harness matters when comparing two models</p>
-<p>How AA-Briefcase grades an investment-committee deck</p>
-<p>Why Artificial Analysis keeps training data sales out of its benchmarking business</p>
-<p>What changes when a physics benchmark lets models run code</p>
-<p>When you want 20, 200 or 2,000 tokens per second</p>
-<p>How to benchmark models on your own workload</p>
-<p>What it takes for a model to write “Hello World” with a real robot arm
-    
-Sponsored by Deepgram    
-Deepgram. Context is everything.    
-Chapters    
-0:00 Introduction
-1:48 Deepgram
-3:33 Cold open
-4:25 The cost of a task
-11:14 Inside the index
-15:22 Model personality
-25:01 Private test sets
-30:03 Training to the test
-38:33 Reasoning effort
-44:11 Reference harnesses
-50:02 Gateways &amp;amp; budgets
-58:33 Briefcase
-1:05:10 Eva</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.49：智能体之问</title>

@@ -1,56 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/": {
-    "zh_title": "代码驱动的AI插图，比专用图像模型生成的图片更实用",
-    "zh_body": "2026年下半年发布的前沿大语言模型有一个有趣的趋势：它们在视觉推理和创意“设计”方面往往比前代强得多。如果你让这些文本输出模型创建一张2D图像（或者像之前讨论过的3D模型），你很可能会得到一个有用的结果，甚至可能 aesthetically 令人印象深刻。最重要的是，因为这些图像是用代码定义的，你（或模型）可以进一步编辑它们，而不会出现用文本输入、图像输出模型迭代时那种奇怪的问题。\n\n用Gemini 4 Neon设计海报\n\nGemini 4 Neon因其2D设计能力而受到一些关注，所以我决定在AI Studio中试用一下，从以下提示开始：\n\n创建一张宣传鸮鹦鹉恢复项目的SVG海报，先研究细节，让海报看起来非常酷，并赋予它1970年代的平面设计风格\n\n这经历了几次迭代，部分原因是AI Studio不渲染SVG，所以那里的模型在没有帮助的情况下无法发现视觉错误。\n\n让鸮鹦鹉更逼真一些，尤其是面部（搜索图片作为参考）\n\n然后：\n\n[图片] 这里的文字不适合药丸形状，修复它\n\n以及：\n\n[图片2]、[图片3] 还有这些\n\n这是完整的对话记录，从AI Studio导出为Markdown，因为我找不到一种不需要Google登录就能查看的分享会话的方式。\n\n最终结果相当不错：\n\nAI Studio运行了Google搜索来找到那些数字——我检查过，它们都是正确的。我喜欢它在树枝上包含了红色的芮木果实，因为这些对繁殖季节至关重要。\n\n无论你是否喜欢这张海报，关键的一点是它的一切都是可编辑的。你可以直接编辑SVG中的文本，或者在Inkscape、Adobe Illustrator或Boxy SVG中打开它进行可视化编辑。\n\n不仅仅是SVG\n\n我有充分记录的对SVG生成的喜爱，但它并不是唯一的选择。\n\n一个连接到编码代理环境的模型可以执行代码来生成图像。这开启了一个全新的可能性领域——生成的图像文件、HTML和CSS、2D HTML Canvas元素、Blender脚本、WebGPU着色器、PDF……任何可以通过磁盘上的文件或脚本输出来表示的图像机制，都可以被带有编码代理的模型所针对。\n\n最近氛围游戏开发爆发的原因之一是，像Claude Opus 5.5、GPT-6 Astra和Gemini 4 Neon这样的模型能够完全通过编写代码来创建质量足够好的游戏资产——3D模型、纹理、精灵等。\n\n用代码构建它们意味着调整、重用和混音它们就是模型编写更多代码的事情。\n\n与图像模型相比\n\n大多数AI图像生成工具使用的模型直接输出b"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/28/datasette-charts-pie/": {
-    "zh_title": "datasette-charts-pie 0.1a0 发布",
-    "zh_body": "发布：datasette-charts-pie 0.1a0\n\n我本来不喜欢饼图和环形图，所以在 datasette-charts 里就没做这两种。但后来我需要写个插件来测试「添加新图表类型」这个功能……于是就有了它！\n\n这里有几个在线演示（在 Datasette Lite 里）：饼图、环形图、旭日图、玫瑰图。\n\n标签：datasette-charts、datasette、可视化"
-  },
-  "x:https://x.com/swyx/status/2126922536336425038": {
-    "zh_title": "Claude + Cloudflare + Namespace 组合真香",
-    "zh_body": "Claude + Cloudflare + Namespace = 爱了爱了\n\nhttps://t.co/elUNK6smEL\n\n不错 https://t.co/On6vl1HkNv"
-  },
-  "x:https://x.com/garrytan/status/2126917621669101575": {
-    "zh_title": "YC 已经做到这一步了 ✌️",
-    "zh_body": "YC 已经做到这一步了 ✌️ https://t.co/PwsIEeQLBf"
-  },
-  "x:https://x.com/swyx/status/2126892227586863557": {
-    "zh_title": "图像生成模型在设计迭代中更显创意",
-    "zh_body": "我有点不同意见：我发现图像生成模型在给现有 UI 提供设计迭代方案时，反而更“有创意”、更“有审美”——这和 Simon 与 Claude 设计那边强调的从 0 到 1 不太一样。你也想得到，现实里“普通”应用的活儿，大多数都是在已有基础上改。\n\n一个简单的直觉是：用于设计的图像生成模型，在生成新图像素材和做空间推理时，成本是固定的。"
-  },
-  "x:https://x.com/danshipper/status/2126858909289947276": {
-    "zh_title": "同意",
-    "zh_body": "同意\n\nhttps://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr"
-  },
-  "x:https://x.com/amasad/status/2126858681723887988": {
-    "zh_title": "Anthropic 的 Edwin 带来最新进展",
-    "zh_body": "Anthropic 的 Edwin 发来最新消息：https://t.co/cDVuvs6hRf"
-  },
-  "x:https://x.com/thenanyu/status/2126845350178882007": {
-    "zh_title": "再次为 @ControlPanelFT 站台",
-    "zh_body": "再次为 @ControlPanelFT 站台。"
-  },
-  "x:https://x.com/thenanyu/status/2126838891537944830": {
-    "zh_title": "每隔几个月，我都会重新打开这个网站的“为你推荐”标签",
-    "zh_body": "每隔几个月，我都会把这家网站的“为你推荐”标签取消隐藏，然后被气得脑仁疼，再默默切回按时间顺序、只看关注的人。\n\n在 @nikitabier 掌舵那阵子，这个功能还挺好用的，可惜那段日子已经结束了。"
-  },
-  "x:https://x.com/nikunj/status/2126833887896887591": {
-    "zh_title": "希望你今天出门走走了 ✌️",
-    "zh_body": "希望你今天出门走走了 ✌️ https://t.co/0ZBdlcoS7A"
-  },
-  "x:https://x.com/swyx/status/2126821295296036897": {
-    "zh_title": "求反馈：链接在此，附他的演讲",
-    "zh_body": "反馈请点这里：https://t.co/hGxDgbh8B7\n\n他的演讲在这里：https://t.co/wnqtVH1GzU\n\n太喜欢他们能分享出来的那些细节了！"
-  },
-  "x:https://x.com/thenanyu/status/2126814733441589457": {
-    "zh_title": "万亿美元资本投入，就换来这个？",
-    "zh_body": "万亿美元的资本投入，就为了这个 https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD"
-  },
-  "x:https://x.com/levie/status/2126799282208710821": {
-    "zh_title": "AI进步速度正疯狂加速，但别被极端结论带偏",
-    "zh_body": "情境意识公开信里有很多相当极端的结论。但其中的输入变量和近期趋势值得注意，因为AI的进步速度绝对在以疯狂的节奏加快。\n\n一旦模型要么比任何人都更擅长AI研究，要么至少能把任何研究人员的努力放大10倍或100倍，我们显然会经历一种截然不同的能力提升速度。\n\n除了算力获取（会持续上线）之外，AI进步的速度通常受限于训练数据、评估和新研究思路。而所有这些，AI都将以生成新数据或评估、运行远超人类数量的实验、改进训练流程等方式，大幅加速。\n\n这显然会对AI进步产生巨大影响。仅在过去一年里，编程就从勉强能用，变成了在多个类别中明显媲美专家工程师。现在想象一下，这在生物、网络、科学、法律、金融以及许多其他领域会怎样。\n\n即便这也不太可能导致公开信里所有假设的结果，但很明显，我们正在进入一个与过去几年截然不同的AI进步时期。"
-  },
   "x:https://x.com/petergyang/status/2126769862618050569": {
     "zh_title": "8岁女儿爱画画，我们一起开了家T恤小店",
     "zh_body": "我8岁的女儿特别喜欢画画，于是我们俩一起开了家T恤小店，卖的都是她设计的角色。\n\n我们用 @Fourthwall 把这些图案印在柔软的纯棉儿童T恤上，有5种颜色和尺码可选。\n\n她最早的三款设计是 Stay Cool、Purrfect Hug 和 Nap Time 😅\n\n每件只要15美元（另加运费）。\n\n欢迎去她的小店逛逛，给孩子挑件T恤当节日礼物：https://t.co/3B38liJ1au"
@@ -798,5 +746,57 @@
   "macro:https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html": {
     "zh_title": "AI正在改变劳动力市场——即便它没有消灭岗位",
     "zh_body": "AI并没有造成美国大规模失业，但数据表明，它正在改变招聘方式、求职过程，以及员工花时间的方式。"
+  },
+  "overseas:https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/": {
+    "zh_title": "2026年必读的100篇AI论文：NeurIPS前瞻与alphaXiv精选",
+    "zh_body": "2026年有哪些AI论文值得全文细读？我们请五位行家各推荐一篇，最终收获了四篇。Daniel和swyx不约而同都选了递归语言模型（Recursive Language Models）。\n\n在我们的2026年论文索引中探索全部100篇论文 · 节目上线后可在YouTube观看带注释的版本\n\n去年NeurIPS上，我们与alphaXiv团队聊了聊如何找到好论文、如何让论文背后的工作更容易上手。今年悉尼NeurIPS开幕前，Vibhu和swyx约上了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读的论文是哪篇。\n\n团队先从alphaXiv的阅读数据入手，然后又去问研究人员：这些数字漏掉了什么？我们为这期节目做了一个可搜索的配套页面，方便你建立自己的阅读清单。你可以选一个主题，比如智能体记忆或GPU内核，筛选短篇PDF，或者对比被引用最多的论文和在X上讨论最热烈的论文。NeurIPS标签页会显示哪些论文入选了会议日程。你也可以直接浏览alphaXiv的NeurIPS 2026论文索引。\n\n我们的四篇精选\n\nRehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重的是它在学习表征上的思路。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，看中的是多教师蒸馏，以及团队公开分享的一次大规模强化学习运行。\n\n本期内容\n\n递归语言模型如何读取超出上下文窗口的提示词\n\n为什么你采样的示例会改变微调的效果\n\nDFlash中的扩散草稿与DSpark中的负载感知验证\n\n循环Transformer以及何时停止推理\n\n为什么Lino会把DeepSeek-V4.1-Flash叫作“DeepSeek V5”\n\n可解释性方法的“死鲑鱼测试”\n\n单遍生成与连续潜在扩散\n\nFast-WAM如何从视频中学习，并在叠毛巾时跳过生成帧\n\n用OpenResearch运行和追踪实验\n\n节目中的论文亮点\n\n我们按alphaXiv的分类逐一过了一遍，聊了聊哪些论文让人眼前一亮。下面挑几篇重点说说。\n\n智能体\n\nDaniel选的《递归语言模型》让模型把长提示词拆开，把更多算力花在难啃的部分上。递归语言模型\n\n后训练\n\nRehaan选的《Finetuning with Sampling》探讨的是：当专家示例被重塑得更接近模型自己会产出的内容时，监督微调能走多远。Finetuning with Sampling\n\n推理\n\nRehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证的力度。DFlash · DSpark\n\n架构\n\nRehaan特别挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨的是……"
+  },
+  "x:https://x.com/rauchg/status/2129406860239520128": {
+    "zh_title": "Vercel 核心测试突破 2 万项，验证闭环成产品加速器",
+    "zh_body": "https://t.co/3Z4NESzNKd 已经通过了 2 万项核心测试，而每次发布总共要跑大约 3 万项验证。这是一笔会不断复利增值的投入……验证闭环越强，智能体就能越快地把 PR 合进来，产品质量也就越高…… https://t.co/M2WSZxMaoK"
+  },
+  "x:https://x.com/garrytan/status/2129401771231785389": {
+    "zh_title": "这才是真正ASI的预警信号",
+    "zh_body": "我会把这看作真正ASI（超级人工智能）的一个真实预警信号。https://t.co/cvveAdMSwf"
+  },
+  "x:https://x.com/garrytan/status/2129401196611793354": {
+    "zh_title": "恢复SAT考试：加州大学系统必须重拾学术卓越",
+    "zh_body": "恢复SAT考试。加州大学系统必须重新致力于学术卓越和择优录取，而不是图省事地搞道德作秀。https://t.co/wqjZ2cH9ZD"
+  },
+  "x:https://x.com/rauchg/status/2129391942257746216": {
+    "zh_title": "酷！速度还会越来越快 :)",
+    "zh_body": "酷！速度还会越来越快 :)\n\nhttps://t.co/dsayFoW73d"
+  },
+  "x:https://x.com/joshwoodward/status/2129386299610267982": {
+    "zh_title": "Gemini iOS版重写：代码减90%，体验大提升",
+    "zh_body": "✅ 小毛病修好了：Gemini iOS 应用的消息加载更快了，动画更顺滑，布局精度也更高了。\n\n日积月累，我们 Gemini iOS 的聊天视图控制器膨胀到了 6.4 万行，全是架构上的历史包袱和各种小毛病。我们的一位工程师把它重写成了 6000 行。代码量少了 90%。各项指标全面上升。给你的工程师配上强大的 Gemini 4 模型吧！\n\n目前整个应用里还有好几个这样的重写正在进行中。后续还有更多！"
+  },
+  "x:https://x.com/amasad/status/2129380162903130561": {
+    "zh_title": "Nuance Labs新虚拟人几乎跨过恐怖谷，AI精神错乱感升级",
+    "zh_body": "Nuance Labs 推出的这些新虚拟形象，似乎刚刚好跨过了恐怖谷，结果反倒解锁了一种更高级的“AI 精神错乱感”。\n\n（配视频链接：https://t.co/acGfVLlEoa）"
+  },
+  "x:https://x.com/rauchg/status/2129347953827668189": {
+    "zh_title": "𝕏 MCP 太好用了：让任何智能体都能基于实时动态作答",
+    "zh_body": "𝕏 MCP 实在太好用了。它让任何智能体都能基于当下正在发生的事来作答，不再凭空瞎猜。"
+  },
+  "x:https://x.com/nikunj/status/2129344905403412983": {
+    "zh_title": "证据 34",
+    "zh_body": "证据 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO"
+  },
+  "x:https://x.com/steipete/status/2129344796506657146": {
+    "zh_title": "苦涩教训再次应验：新一代模型不再需要我的CLI",
+    "zh_body": "苦涩教训再次应验。最新一代模型已经不需要我的命令行工具了，它们直接打开SQLite数据库，毫无障碍。https://t.co/loPxgArtJ6"
+  },
+  "x:https://x.com/mattturck/status/2129334177736904812": {
+    "zh_title": "美国AI，中国根？谁在蒸馏谁",
+    "zh_body": "美国AI，中国根？谁在蒸馏谁——@natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB"
+  },
+  "x:https://x.com/steipete/status/2129332031926800569": {
+    "zh_title": "Claw、Grokbot，还是你最近在用的那个？",
+    "zh_body": "/r/dot/claw、grokbot，或者你最近在用的随便哪个。"
+  },
+  "x:https://x.com/steipete/status/2129331569391550546": {
+    "zh_title": "通过iMessage向你的Dot分享位置",
+    "zh_body": "你可以通过 iMessage 把你的位置分享给你的 dot。\n\n把这个和 https://t.co/fz4chu9IHW 结合起来，现在我一去健身房，我的 dot 就会自动当起 DJ。"
   }
 }

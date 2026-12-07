@@ -6,6 +6,34 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] LLM 界面设计中的「AI味」及如何避免</title>
+    <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+    <guid isPermaLink="false">overseas-9c2a900d50a2f11e</guid>
+    <pubDate>Mon, 07 Dec 2026 13:33:18 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>大家都熟悉 LLM 生成文本的「AI味」——比如「值得命名」、「没有X，就没有Y」、「这就是为什么X很重要」等等。你越是用 Claude 这类工具来辅助 UI 设计，就越会注意到这个领域里也冒出了类似的痕迹。</p>
+<p>Taylor Finley 在这个方便的 Gist 里收集了一大堆这样的例子。我自己在实验中也遇到过不少：</p>
+<p>等宽字体的「眉毛」和战术性装饰——就是 Claude 特别喜欢在页面或区块顶部加的那种奇怪的小号全大写副标题。</p>
+<p>文案和标题里的上下文泄露——模型总是忍不住给任何用到 &lt;input type=&quot;file&quot;&gt; 的工具加上一句「所有文件都在你的浏览器本地处理」，哪怕根本没有上传到服务器。</p>
+<p>「指甲盖」卡片和卡片套卡片——Claude 超爱那种顶部带彩色弧形边框的卡片！</p>
+<p>表演式营销文案，Taylor 形容为「每个屏幕读起来都像一家缺乏安全感的创业公司的落地页」。</p>
+<p>这个 Gist 的设计初衷是粘贴到 agent 里让它跑一遍审计。我在自己的一个项目上试了试，它还真揪出了我还没来得及清理掉的一处问题。</p>
+<p>来自 Hacker News</p>
+<p>标签：ai, generative-ai, llms, claude</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>LLM UI Smells &amp;amp; How to Avoid Them
+Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&quot;, &quot;No X, no Y&quot;, &quot;that&#x27;s why X mattered&quot;, etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p>
+<p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I&#x27;ve encountered in my own experiments:</p>
+<p>Monospace &quot;Eyebrows&quot; &amp;amp; Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</p>
+<p>Context Leakage in Copy &amp;amp; Headers where the model can&#x27;t resist adding &quot;All files processed locally in your browser&quot; to any tool that uses &amp;lt;input tye=&quot;file&quot;&amp;gt; without uploading to a server.</p>
+<p>&quot;Fingernail&quot; Cards &amp;amp; Card Inception - Claude loves those cards with a colored curved border on the top!</p>
+<p>Performative Marketing Copy, which Taylor describes as &quot;Every screen reads like an insecure startup landing page&quot;.</p>
+<p>The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn&#x27;t yet stamped out.</p>
+<p>Via Hacker News</p>
+<p>Tags: ai, generative-ai, llms, claude</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] AI系统工程的价值所在</title>
     <link>https://latent.space/p/aisys/</link>
     <guid isPermaLink="false">overseas-cde856e6851fd7ab</guid>
@@ -38,14 +66,14 @@
 <p>Here’s our new personal agent! It’s done with taste!</p>
 <p>Introducing our {NEW_MODEL}! The numbers went up!</p>
 <p>A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress. At the same time, as Satya noted in our pod, where is the impact?&amp;nbsp;</p>
-<p>If you’re so much more productive, why isn’t it showing up?</p>
+<p>If AI makes us so productive, why aren’t we all rich yet?</p>
 <p>While there’s a lot of ”Canadian Girlfriend” AI Productivity theater out there, I will defend that it -IS- showing up - in model labs that have tripled revenue per employee, in agent labs that are growing faster than any startup in history, in tiny teams like Jeff Dean’s new Discovery Loop that are nimble enough to replace git in a day.</p>
 <p>Great for them, but for the broader world, CFOs can’t show ROI on exploding AI spend, and Goldman Sachs and the Federal Reserve estimate AI lifting GDP by just 0.1% in 2026.</p>
 <p>The common answer is some kind of hot poteto blame game — “everyone is a product engineer now”, or taste is the bottleneck, understanding is the bottleneck, or ambition is the bottleneck, or, if you’re feeling particularly spicy, “LLMs and RLHF were a mistake”. It’s vibes based, which is authentic and truthful, but anecdotal, unscientific, and unserious. I would consider our field a failure if the only thing we do at AIEs is point fingers at {strawman of the day}.</p>
 <p>The Four Bounds</p>
 <p>Real “engineers” and “architects” think that what we do is sloppy by comparison. You need only look at some awesome engineering stories to remind yourself what the best engineering does: identify and break through constraints.</p>
 <p>Per Amdahl’s Law, whatever you are currently bottlenecked by is the thing that actually limits how well you can scale and grow. In classic software engineering, you typically pendulum between two “bounds” - at any given point in time you are either CPU bound (processing within your system) or I/O bound (waiting for data transfer in/out of your system). I find a system of “bounds” a useful simple mental model for quickly identifying what is holding you back.</p>
-<p>For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, w</p></blockquote>]]></description>
+<p>For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, wha</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette Apps：在Datasette中构建自定义HTML+JS应用（Datasette Advent Day 6）</title>
@@ -148,33 +176,6 @@ A video introduction to Datasette Agent, the AI assistant for Datasette that can
 <p>I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>
 <p>I&#x27;ve also updated the datasette.io homepage to show the advent calendar:</p>
 <p>Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-llm 0.2a0 发布</title>
-    <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
-    <guid isPermaLink="false">overseas-28dabc43588392fb</guid>
-    <pubDate>Sun, 06 Dec 2026 07:12:52 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-llm 0.2a0</p>
-<p>安装 Datasette Agent 时总会一并拉入 datasette-llm 这个依赖，而 datasette-llm 本身又会拉入 LLM。</p>
-<p>datasette-llm 现在给 Datasette 增加了一个 datasette llm 子命令，把 LLM 的标准命令全都带了过来。这意味着你可以这样配置 API 密钥：</p>
-<p>datasette llm keys set openai
-# 在这里粘贴密钥</p>
-<p>以前你得直接用 LLM，但如果你是用 Homebrew 安装的 Datasette，或者先 uv tool install datasette 再装插件，那 LLM 根本不在你的 $PATH 里。</p>
-<p>标签：llm、datasette、生成式 AI、datasette-agent、ai、llms</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-llm 0.2a0
-        
-Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.</p>
-<p>datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p>
-<p>datasette llm keys set openai
-# Paste key here</p>
-<p>Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.
-    
-    
-        
-Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>

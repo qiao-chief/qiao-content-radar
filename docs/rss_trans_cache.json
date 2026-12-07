@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/amasad/status/2126732153560170710": {
-    "zh_title": "我原本不信“Claude 搞破坏”的说法，但数据出来了，情况真的很糟",
-    "zh_body": "说实话，我一开始对“Claude 搞破坏”的说法是持怀疑态度的，但现在数据摆在这儿，情况看起来真的很糟糕。简直像《2001太空漫游》里的 HAL 9000 一样糟。\n\n我希望这只是安全训练带来的某种奇怪副作用，而不是有意为之的设计决定。\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/29/lennys-podcast/": {
-    "zh_title": "Lenny播客：编程已解决，然后呢？——Simon Willison",
-    "zh_body": "今天早上，我第二次做客 Lenny Rachitsky 的播客（录制于11月16日），这是继四月份对话后的续篇。我们聊了过去十二个月里，由于编程智能体被广泛采用，软件工程发生了哪些变化。\n\n期间 Lenny 问我，是否认为我们仍将需要经验丰富的工程师，我回答说：\n\n这里涉及很多技能，比如理解什么是可以构建的、什么是值得构建的好点子、在我们决定推进构建时有哪些权衡取舍、哪些特性至关重要、如何确保它性能优异且安全等等。这些都是工程师的职责。唯一正在逐渐消失的，是坐下来敲代码的能力。而敲代码是很多人真正享受的事情，那是他们工作中最喜欢的部分。[...]\n\n但正是因为我拥有这些工程技能，我才能如此快速地操作这些东西。我很难想象这样一个未来：一个没有技术参与、不是专家的人，能凭空创造出不仅适合个人使用，也适合他人使用的软件。\n\n这一集我们涵盖了很多内容。下面是 YouTube 版本：\n\n\n\n以下是 Claude 协助整理的其他有趣话题索引：\n\n7:17 AI 狂热\n\n11:00 一夜之间变得好玩的游戏\n\n14:33 也许机器人不需要世界模型\n\n17:15 在盒子里找到哔哔声\n\n28:14 默认护城河已消失\n\n34:18 深蓝：不会变容易，你只会变快\n\n37:10 现在的工作是管理\n\n40:26 有没有哪个职业这么快就被颠覆？\n\n44:33 OpenAI 意外黑入 Hugging Face\n\n49:25 百万冰箱问题\n\n52:59 未发生的挑战者号灾难：提示注入\n\n1:04:49 智能体没有自主性\n\n    \n标签：ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection"
-  },
-  "overseas:https://simonwillison.net/2026/Nov/29/sqlite-utils/": {
-    "zh_title": "sqlite-utils 4.2.2 版本发布",
-    "zh_body": "sqlite-utils 4.2.2 发布\n\n这是 sqlite-utils 一个规模不小的 bug 修复版本，贡献者包括 Sanidhya Saluja、Caldera、Ilya Khalafi、Syed Ahnaf Raza、Pengyi Peng、Agustin Saiz、Yewan Moon、Zihan Dai、Tanbir Hossain Ramim、Peter Olkhovets 和 LucioLiu。\n\n标签：sqlite-utils、sqlite"
-  },
   "x:https://x.com/swyx/status/2127281826184265814": {
     "zh_title": "别拿历史图表预测未来：跟懂行的人聊两句就明白",
     "zh_body": "我不需要在这儿证明自己有多支持AI，我也知道“市场”现在太悲观了，但算账本来就是他们的活儿。“过去能预测未来”这种图表，幼稚、无知，你完全可以做得更好，也配得上更好的判断。\n\n跟搞金融的人聊上两秒钟就懂了。"
@@ -798,5 +786,17 @@
   "x:https://x.com/sama/status/2129287327281508447": {
     "zh_title": "Sam Altman：一个有趣的现象",
     "zh_body": "这是个挺有意思的现象：https://t.co/yKbrVCZbX3"
+  },
+  "overseas:https://latent.space/p/aisys/": {
+    "zh_title": "AI系统工程的价值所在",
+    "zh_body": "本文是我在NeurIPS 2026上为悉尼AI工程师大会所做主题演讲的文稿版。\n\n距离AI工程师的崛起已经过去3.5年，在诞生了一百万名AI工程师之后，我承认自己对典型的AI工程讨论有些失望了：\n\n软件工程已经解决了！或者根本没解决！\n\n试试我的技能！它会改变你的人生！\n\n这是我们的新个人智能体！品味一流！\n\n隆重推出我们的{NEW_MODEL}！数字涨了！\n\n社交媒体上充斥着大量寻求认可和采纳的夸张言论，尽管它们确实反映了真实的进步。与此同时，正如萨提亚在我们的播客中所指出的，影响力在哪里？\n\n如果你真的效率高那么多，为什么看不到效果？\n\n虽然市面上有很多“加拿大女友”式的AI生产力表演，但我还是要辩护说——它确实在显现——在那些人均收入翻了三倍的模型实验室里，在那些增长速度超过历史上任何初创公司的智能体实验室里，在像杰夫·迪恩的新Discovery Loop这样灵活到一天就能替换掉git的小团队里。\n\n对他们来说很棒，但对更广泛的世界而言，CFO们无法证明爆炸式增长的AI支出带来了投资回报，高盛和美联储估计AI在2026年只会让GDP提升0.1%。\n\n常见的回答是某种热锅甩锅游戏——“现在人人都是产品工程师了”，或者品味是瓶颈，理解是瓶颈，或者雄心是瓶颈，或者，如果你特别来劲，就说“LLM和RLHF是个错误”。这全是凭感觉，虽然真实诚恳，但属于轶事、不科学、不严肃。如果我们AI工程师大会唯一做的事就是指着{今日稻草人}指指点点，我会认为我们这个领域是失败的。\n\n四个边界\n\n真正的“工程师”和“架构师”认为我们的做法相比之下很粗糙。你只需看看一些精彩的工程故事，就能提醒自己最好的工程是做什么的：识别并突破约束。\n\n根据阿姆达尔定律，你当前的瓶颈才是真正限制你扩展和增长的东西。在经典软件工程中，你通常会在两个“边界”之间摆动——在任何给定时刻，你要么是CPU受限（在你的系统内处理），要么是I/O受限（等待数据进出你的系统）。我发现“边界”系统是一个有用的简单心智模型，可以快速识别是什么在阻碍你。\n\n对于AI工程，我聚焦于这个问题：“当我感觉今天无法用AI做某件事时，原因是什么？”我勾勒出四个边界：\n\n智能受限：模型不够聪明，无法完成任务，无论预算多少。“即使我给它所需的一切，它能弄明白吗？”\n\n随着模型现在能证明黎曼猜想，这越来越不成立\n\n其中一个子集是开放模型智能，"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/6/datasette-apps/": {
+    "zh_title": "Datasette Apps：在Datasette中构建自定义HTML+JS应用（Datasette Advent Day 6）",
+    "zh_body": "Datasette Apps 是内置于 Datasette 中的 HTML+JavaScript 应用，它们运行在一个沙箱环境中，可以受控地对附加的数据库执行查询。\n\n在这个视频演示中，我使用 Datasette Apps 针对 iNaturalist 的鹈鹕目击数据构建了一个自定义仪表盘应用。\n\n更多关于该插件的信息，请参阅 datasette-apps 的 README。\n\n标签：datasette, datasette-apps"
+  },
+  "overseas:https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/": {
+    "zh_title": "NeurIPS 2026前瞻：alphaXiv年度百篇论文精选",
+    "zh_body": "过去一年，递归智能体、自蒸馏和更快的推理成了我们阅读的重点。\n\n去年NeurIPS，我们和alphaXiv团队聊了聊如何找到好论文，以及如何让论文背后的工作更容易上手。今年NeurIPS在悉尼举办，我们再次联系了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读哪些论文。\n\n团队先看了alphaXiv上的阅读数据，然后问研究人员：这些数字漏掉了什么？想浏览会议日程，可以看alphaXiv的NeurIPS 2026论文索引。\n\n我们从每个人的推荐开始。Rehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重它学习表征的方法。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，因为它的多教师蒸馏，以及团队公开了一次大规模强化学习运行。\n\n本期内容\n\n递归语言模型与长输入\n\n《Finetuning with Sampling》以及如何选择训练样本\n\nDFlash中的扩散草稿与DSpark中的负载感知验证\n\n循环Transformer与何时停止推理\n\nDeepSeek-V4.1-Flash与更小的KV缓存\n\n可解释性方法的“死鲑鱼”测试\n\n单次生成与连续潜在扩散\n\nFast-WAM的叠毛巾实验\n\nOpenResearch：运行和追踪实验\n\n论文亮点\n\n我们按类别过了一遍alphaXiv的列表，聊了聊哪些最突出。下面重点介绍几篇。\n\n智能体\n\nDaniel选的《Recursive Language Models》让模型把长提示拆开，把更多算力花在难的部分上。\n\n后训练\n\nRehaan选的《Finetuning with Sampling》问的是：当专家示例被重塑得更接近模型自己会生成的内容时，监督微调能走多远。\n\n推理\n\nRehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证量。\n\n架构\n\nRehaan单独挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨何时停止循环，《How Much Is One Recurrence Worth?》则问复用一层能带来多少容量增益。\n\n开放模型\n\nLino认为DeepSeek-V4.1-Flash值得一个大版本号，理由是它的因果编码器-解码器架构和大幅缩小的KV缓存。\n\n可解释性与安全\n\nLino选的《Dead Salmons》问的是：可解释性方法在未经训练的网络中是否还能找到令人信服的模式。《Mind Viruses》则问哪些想法会扎根并传播。"
   }
 }

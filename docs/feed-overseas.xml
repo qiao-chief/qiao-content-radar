@@ -6,54 +6,114 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Latent Space] 2026年必读的100篇AI论文：NeurIPS前瞻与alphaXiv精选</title>
-    <link>https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/</link>
-    <guid isPermaLink="false">overseas-fc121cc0411657c7</guid>
-    <pubDate>Sun, 06 Dec 2026 13:37:01 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/">查看网页原文 ↗</a></p>
+    <title>[Latent Space] AI系统工程的价值所在</title>
+    <link>https://latent.space/p/aisys/</link>
+    <guid isPermaLink="false">overseas-cde856e6851fd7ab</guid>
+    <pubDate>Mon, 07 Dec 2026 05:52:58 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/aisys/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>2026年有哪些AI论文值得全文细读？我们请五位行家各推荐一篇，最终收获了四篇。Daniel和swyx不约而同都选了递归语言模型（Recursive Language Models）。</p>
-<p>在我们的2026年论文索引中探索全部100篇论文 · 节目上线后可在YouTube观看带注释的版本</p>
-<p>去年NeurIPS上，我们与alphaXiv团队聊了聊如何找到好论文、如何让论文背后的工作更容易上手。今年悉尼NeurIPS开幕前，Vibhu和swyx约上了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读的论文是哪篇。</p>
-<p>团队先从alphaXiv的阅读数据入手，然后又去问研究人员：这些数字漏掉了什么？我们为这期节目做了一个可搜索的配套页面，方便你建立自己的阅读清单。你可以选一个主题，比如智能体记忆或GPU内核，筛选短篇PDF，或者对比被引用最多的论文和在X上讨论最热烈的论文。NeurIPS标签页会显示哪些论文入选了会议日程。你也可以直接浏览alphaXiv的NeurIPS 2026论文索引。</p>
-<p>我们的四篇精选</p>
-<p>Rehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重的是它在学习表征上的思路。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，看中的是多教师蒸馏，以及团队公开分享的一次大规模强化学习运行。</p>
-<p>本期内容</p>
-<p>递归语言模型如何读取超出上下文窗口的提示词</p>
-<p>为什么你采样的示例会改变微调的效果</p>
-<p>DFlash中的扩散草稿与DSpark中的负载感知验证</p>
-<p>循环Transformer以及何时停止推理</p>
-<p>为什么Lino会把DeepSeek-V4.1-Flash叫作“DeepSeek V5”</p>
-<p>可解释性方法的“死鲑鱼测试”</p>
-<p>单遍生成与连续潜在扩散</p>
-<p>Fast-WAM如何从视频中学习，并在叠毛巾时跳过生成帧</p>
-<p>用OpenResearch运行和追踪实验</p>
-<p>节目中的论文亮点</p>
-<p>我们按alphaXiv的分类逐一过了一遍，聊了聊哪些论文让人眼前一亮。下面挑几篇重点说说。</p>
-<p>智能体</p>
-<p>Daniel选的《递归语言模型》让模型把长提示词拆开，把更多算力花在难啃的部分上。递归语言模型</p>
-<p>后训练</p>
-<p>Rehaan选的《Finetuning with Sampling》探讨的是：当专家示例被重塑得更接近模型自己会产出的内容时，监督微调能走多远。Finetuning with Sampling</p>
-<p>推理</p>
-<p>Rehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证的力度。DFlash · DSpark</p>
-<p>架构</p>
-<p>Rehaan特别挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨的是……</p>
+<p>本文是我在NeurIPS 2026上为悉尼AI工程师大会所做主题演讲的文稿版。</p>
+<p>距离AI工程师的崛起已经过去3.5年，在诞生了一百万名AI工程师之后，我承认自己对典型的AI工程讨论有些失望了：</p>
+<p>软件工程已经解决了！或者根本没解决！</p>
+<p>试试我的技能！它会改变你的人生！</p>
+<p>这是我们的新个人智能体！品味一流！</p>
+<p>隆重推出我们的{NEW_MODEL}！数字涨了！</p>
+<p>社交媒体上充斥着大量寻求认可和采纳的夸张言论，尽管它们确实反映了真实的进步。与此同时，正如萨提亚在我们的播客中所指出的，影响力在哪里？</p>
+<p>如果你真的效率高那么多，为什么看不到效果？</p>
+<p>虽然市面上有很多“加拿大女友”式的AI生产力表演，但我还是要辩护说——它确实在显现——在那些人均收入翻了三倍的模型实验室里，在那些增长速度超过历史上任何初创公司的智能体实验室里，在像杰夫·迪恩的新Discovery Loop这样灵活到一天就能替换掉git的小团队里。</p>
+<p>对他们来说很棒，但对更广泛的世界而言，CFO们无法证明爆炸式增长的AI支出带来了投资回报，高盛和美联储估计AI在2026年只会让GDP提升0.1%。</p>
+<p>常见的回答是某种热锅甩锅游戏——“现在人人都是产品工程师了”，或者品味是瓶颈，理解是瓶颈，或者雄心是瓶颈，或者，如果你特别来劲，就说“LLM和RLHF是个错误”。这全是凭感觉，虽然真实诚恳，但属于轶事、不科学、不严肃。如果我们AI工程师大会唯一做的事就是指着{今日稻草人}指指点点，我会认为我们这个领域是失败的。</p>
+<p>四个边界</p>
+<p>真正的“工程师”和“架构师”认为我们的做法相比之下很粗糙。你只需看看一些精彩的工程故事，就能提醒自己最好的工程是做什么的：识别并突破约束。</p>
+<p>根据阿姆达尔定律，你当前的瓶颈才是真正限制你扩展和增长的东西。在经典软件工程中，你通常会在两个“边界”之间摆动——在任何给定时刻，你要么是CPU受限（在你的系统内处理），要么是I/O受限（等待数据进出你的系统）。我发现“边界”系统是一个有用的简单心智模型，可以快速识别是什么在阻碍你。</p>
+<p>对于AI工程，我聚焦于这个问题：“当我感觉今天无法用AI做某件事时，原因是什么？”我勾勒出四个边界：</p>
+<p>智能受限：模型不够聪明，无法完成任务，无论预算多少。“即使我给它所需的一切，它能弄明白吗？”</p>
+<p>随着模型现在能证明黎曼猜想，这越来越不成立</p>
+<p>其中一个子集是开放模型智能，</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models.    
-Explore all 100 papers in our 2026 Paper Index · Watch the annotated episode on YouTube when it goes live    
-At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. Ahead of NeurIPS in Sydney, Vibhu and swyx caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026.    
-The team started with readership on alphaXiv, then asked researchers what the numbers had missed. We built a searchable companion to the episode so you can build your own reading list. Pick a topic like agent memory or GPU kernels, filter for short PDFs, or compare the most cited papers with the ones people discussed most on X. The NeurIPS tab shows which papers made the conference program. You can also browse alphaXiv’s NeurIPS 2026 paper index.    
-Our four picks    
-Rehaan chose Finetuning with Sampling, a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models, which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run.    
+<blockquote><p>Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026.</p>
+<p>It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering discourse:</p>
+<p>Software engineering is solved! Or it’s not!</p>
+<p>Try my skill! It’ll change your life!</p>
+<p>Here’s our new personal agent! It’s done with taste!</p>
+<p>Introducing our {NEW_MODEL}! The numbers went up!</p>
+<p>A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress. At the same time, as Satya noted in our pod, where is the impact?&amp;nbsp;</p>
+<p>If you’re so much more productive, why isn’t it showing up?</p>
+<p>While there’s a lot of ”Canadian Girlfriend” AI Productivity theater out there, I will defend that it -IS- showing up - in model labs that have tripled revenue per employee, in agent labs that are growing faster than any startup in history, in tiny teams like Jeff Dean’s new Discovery Loop that are nimble enough to replace git in a day.</p>
+<p>Great for them, but for the broader world, CFOs can’t show ROI on exploding AI spend, and Goldman Sachs and the Federal Reserve estimate AI lifting GDP by just 0.1% in 2026.</p>
+<p>The common answer is some kind of hot poteto blame game — “everyone is a product engineer now”, or taste is the bottleneck, understanding is the bottleneck, or ambition is the bottleneck, or, if you’re feeling particularly spicy, “LLMs and RLHF were a mistake”. It’s vibes based, which is authentic and truthful, but anecdotal, unscientific, and unserious. I would consider our field a failure if the only thing we do at AIEs is point fingers at {strawman of the day}.</p>
+<p>The Four Bounds</p>
+<p>Real “engineers” and “architects” think that what we do is sloppy by comparison. You need only look at some awesome engineering stories to remind yourself what the best engineering does: identify and break through constraints.</p>
+<p>Per Amdahl’s Law, whatever you are currently bottlenecked by is the thing that actually limits how well you can scale and grow. In classic software engineering, you typically pendulum between two “bounds” - at any given point in time you are either CPU bound (processing within your system) or I/O bound (waiting for data transfer in/out of your system). I find a system of “bounds” a useful simple mental model for quickly identifying what is holding you back.</p>
+<p>For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, w</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette Apps：在Datasette中构建自定义HTML+JS应用（Datasette Advent Day 6）</title>
+    <link>https://simonwillison.net/2026/Dec/6/datasette-apps/</link>
+    <guid isPermaLink="false">overseas-3159b97282b2cc36</guid>
+    <pubDate>Mon, 07 Dec 2026 05:40:29 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Apps 是内置于 Datasette 中的 HTML+JavaScript 应用，它们运行在一个沙箱环境中，可以受控地对附加的数据库执行查询。</p>
+<p>在这个视频演示中，我使用 Datasette Apps 针对 iNaturalist 的鹈鹕目击数据构建了一个自定义仪表盘应用。</p>
+<p>更多关于该插件的信息，请参阅 datasette-apps 的 README。</p>
+<p>标签：datasette, datasette-apps</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
+Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>
+<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>
+<p>Read more about the plugin in the datasette-apps README.</p>
+<p>Tags: datasette, datasette-apps</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] NeurIPS 2026前瞻：alphaXiv年度百篇论文精选</title>
+    <link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
+    <guid isPermaLink="false">overseas-9e8011fe699f187b</guid>
+    <pubDate>Sun, 06 Dec 2026 13:37:01 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>过去一年，递归智能体、自蒸馏和更快的推理成了我们阅读的重点。</p>
+<p>去年NeurIPS，我们和alphaXiv团队聊了聊如何找到好论文，以及如何让论文背后的工作更容易上手。今年NeurIPS在悉尼举办，我们再次联系了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读哪些论文。</p>
+<p>团队先看了alphaXiv上的阅读数据，然后问研究人员：这些数字漏掉了什么？想浏览会议日程，可以看alphaXiv的NeurIPS 2026论文索引。</p>
+<p>我们从每个人的推荐开始。Rehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重它学习表征的方法。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，因为它的多教师蒸馏，以及团队公开了一次大规模强化学习运行。</p>
+<p>本期内容</p>
+<p>递归语言模型与长输入</p>
+<p>《Finetuning with Sampling》以及如何选择训练样本</p>
+<p>DFlash中的扩散草稿与DSpark中的负载感知验证</p>
+<p>循环Transformer与何时停止推理</p>
+<p>DeepSeek-V4.1-Flash与更小的KV缓存</p>
+<p>可解释性方法的“死鲑鱼”测试</p>
+<p>单次生成与连续潜在扩散</p>
+<p>Fast-WAM的叠毛巾实验</p>
+<p>OpenResearch：运行和追踪实验</p>
+<p>论文亮点</p>
+<p>我们按类别过了一遍alphaXiv的列表，聊了聊哪些最突出。下面重点介绍几篇。</p>
+<p>智能体</p>
+<p>Daniel选的《Recursive Language Models》让模型把长提示拆开，把更多算力花在难的部分上。</p>
+<p>后训练</p>
+<p>Rehaan选的《Finetuning with Sampling》问的是：当专家示例被重塑得更接近模型自己会生成的内容时，监督微调能走多远。</p>
+<p>推理</p>
+<p>Rehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证量。</p>
+<p>架构</p>
+<p>Rehaan单独挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨何时停止循环，《How Much Is One Recurrence Worth?》则问复用一层能带来多少容量增益。</p>
+<p>开放模型</p>
+<p>Lino认为DeepSeek-V4.1-Flash值得一个大版本号，理由是它的因果编码器-解码器架构和大幅缩小的KV缓存。</p>
+<p>可解释性与安全</p>
+<p>Lino选的《Dead Salmons》问的是：可解释性方法在未经训练的网络中是否还能找到令人信服的模式。《Mind Viruses》则问哪些想法会扎根并传播。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>What we’re reading from a year of recursive agents, self-distillation, and faster inference.    
+At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026.    
+The team started with readership on alphaXiv, then asked researchers what the numbers had missed. For the conference program, browse alphaXiv’s NeurIPS 2026 paper index.    
+We started with everyone’s picks. Rehaan chose Finetuning with Sampling, a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models, which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run.    
 In this episode</p>
-<p>How an RLM reads a prompt too large for its context window</p>
-<p>Why the examples you sample can change how well fine-tuning works</p>
+<p>Recursive Language Models and long inputs</p>
+<p>Finetuning with Sampling and how to choose training examples</p>
 <p>Diffusion drafting in DFlash and load-aware verification in DSpark</p>
 <p>Looped transformers and when to stop reasoning</p>
-<p>Why Lino would have called DeepSeek-V4.1-Flash “DeepSeek V5”</p>
+<p>DeepSeek-V4.1-Flash and smaller KV caches</p>
 <p>The Dead Salmons test for interpretability methods</p>
 <p>One-pass generation and continuous latent diffusion</p>
-<p>How Fast-WAM learns from video and skips generating frames while folding a towel</p>
+<p>Fast-WAM’s towel-folding experiment</p>
 <p>OpenResearch for running and tracking experiments
     
 Paper highlights from the episode    
@@ -61,7 +121,13 @@ We went through alphaXiv’s list category by category and talked about what sto
 Agents    
 Daniel’s Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts. Recursive Language Models    
 Post-training    
-Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on it</p></blockquote>]]></description>
+Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on its own. Finetuning with Sampling    
+Inference    
+Rehaan pairs DFlash, which uses diffusion to draft tokens, with DSpark, which adjusts how much to verify as the server gets busy. DFlash · DSpark    
+Architectures    
+Rehaan singles out two looped-transformer papers. Fixed-Point Reasoners explores when to stop looping, and How Much Is One Recurrence Worth? asks how much capacity you gain by reusing a layer. Fixed-Point Reasoners · How Much Is One Recurrence Worth?    
+Open models    
+Lino thought DeepSeek-V4.1-Flash deserved a major version bu</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）</title>
@@ -76,7 +142,7 @@ Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can
 <p>另外，我也更新了 datasette.io 首页，把降临节日历放上去了。</p>
 <p>标签：sqlite、youtube、ai、datasette、生成式 AI、llms、datasette-agent、datasette-charts</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
+<blockquote><p>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
 A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>
 <p>This demo also shows Datasette Agent&#x27;s integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>
 <p>I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>
@@ -109,23 +175,6 @@ Installing Datasette Agent always pulls in the datasette-llm dependency, which i
     
         
 Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] OpenAI与Anthropic联合声明：AI发现互联网加密弱点</title>
-    <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
-    <guid isPermaLink="false">overseas-eabf53011189aa8c</guid>
-    <pubDate>Sun, 06 Dec 2026 02:13:53 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>近几个月，OpenAI和Anthropic的研究人员各自在测试未发布的模型时，发现了保护互联网的部分加密技术存在弱点。这些弱点出在底层数学原理上，而且一直就存在。这些发现不影响NIST的后量子标准，对公众也不构成迫在眉睫的威胁。[...]</p>
-<p>我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与Anthropic近期关于格密码的论文无关。</p>
-<p>——OpenAI与Anthropic联合声明，谈密码学近期进展</p>
-<p>标签：anthropic、ai-security-research、openai、密码学、ai</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>
-<p>We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.</p>
-<p>&amp;mdash; Joint statement from OpenAI and Anthropic, on recent advances in cryptography</p>
-<p>Tags: anthropic, ai-security-research, openai, cryptography, ai</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>
@@ -181,36 +230,6 @@ Tags: llm, datasette, generative-ai, datasette-agent, ai, llms</p></blockquote>]
 <p>Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48.</p>
 <p>Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B.</p>
 <p>Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamo</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Anthropic豪赌15亿：Ode如何用AI重塑服务生意</title>
-    <link>https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/</link>
-    <guid isPermaLink="false">overseas-b3cc91b365aa6a3c</guid>
-    <pubDate>Sat, 05 Dec 2026 03:48:56 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Ode与Anthropic相信，你现在就能打造一家万亿美元的服务公司。Anthropic、黑石和赫尔曼·弗里德曼等投资者为此押注15亿美元。在本期节目中，我们与Ode的CTO兼联合创始人Eddie Siegel以及资深软件工程师Hugh Wimberly聊了聊，当代码和智能变得廉价，服务行业会发生什么。</p>
-<p>Eddie和CEO Chris Taylor花了两年半时间默默打造Fractional AI。后来消息在私募圈传开，今年5月，Anthropic选择Fractional作为团队来构建其新的服务业务。Ode于7月成立，从Anthropic、黑石、赫尔曼·弗里德曼等投资者那里获得了总计15亿美元的资金。</p>
-<p>有几件事出乎我的意料。Ode接手了一个服务公司的项目，那家公司有30多人在做这个项目。到了交接源代码的时候，那家公司发来了一份Word文档。Eddie从未见过AI代码现代化项目成功过，但Ode即将接手一个，因为客户说这个项目对他们每年价值超过30亿美元。而且Ode没有构建平台的计划。在他们看来，模型就是平台。</p>
-<p>我们还讨论了为什么基于结果的定价在实践中会变得棘手，为什么按小时收费的公司会遇到麻烦，Ode是否会开始收购公司，以及什么样的工程师能在前置部署工作中茁壮成长。</p>
-<p>最大的AI机会卡在现有巨头内部</p>
-<p>Eddie和Chris最初并没打算成立服务公司。他们一直在产品创意之间跳来跳去。每当他们考虑构建跨行业适用的东西时，他们认为实验室最终会自己构建它。如果他们选择一个行业，他们将面对那些花了几十年学习行业运作方式、拥有数千名员工并且已经认识所有客户的公司。</p>
-<p>他们的第三位联合创始人Travis May（创立了Datavant）帮助他们看到了另一条路。他认为医疗保健领域最大的AI机会在大型支付方和医院系统内部。这些公司无法独自建立世界级的应用AI团队，所以Fractional成为了那个团队。Eddie说，一想到要经营服务业务他就呻吟。改变他想法的是，他意识到即使有很好的模型可用，企业内部的工程师仍要承担大量工作。</p>
-<p>跳转到起源故事讨论 →</p>
-<p>超预期交付就是销售团队</p>
-<p>Fractional在私募圈没有人脉。后来它接手了一个对其首个私募支持客户CEO至关重要的项目。工作进展顺利，客户在董事会会议上提到了它。很快投资者纷纷打电话来问Fractional能否为其他公司做同样的事情</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Open video on YouTube ↗</p>
-<p>Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman &amp;amp; Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence.</p>
-<p>Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional AI. Then word got around in private equity, and in May, Anthropic chose Fractional as the team to build its new services venture around. Ode launched in July with $1.5 billion in total funding from Anthropic, Blackstone, Hellman &amp;amp; Friedman and other investors.</p>
-<p>A few things I didn’t expect. Ode took over a project from a services firm that had more than 30 people working on it. When it came time to hand over the source code, the firm sent a Word document. Eddie’s never seen an AI code modernization project work, but Ode’s about to take one on because the client says it’s worth over $3 billion a year to them. And Ode has no plans to build a platform. As they see it, the model is the platform.</p>
-<p>We also got into why outcome-based pricing gets messy in practice, why firms that bill by the hour are in trouble, whether Ode will start buying companies, and what kind of engineer thrives in forward deployed work.</p>
-<p>The biggest AI opportunity is stuck inside the incumbents</p>
-<p>Eddie and Chris didn’t set out to build a services company. They kept bouncing between product ideas. Whenever they looked at building something that worked across industries, they figured the labs would eventually build it themselves. If they picked one industry, they’d be up against companies that had spent decades learning how it worked, had thousands of employees and already knew all the customers.</p>
-<p>Their third cofounder, Travis May, who founded Datavant, helped them see another way in. He thought the biggest AI opportunity in healthcare was inside the giant payers and hospital systems. Those companies couldn’t build world-class applied AI teams on their own, so Fractional became that team. Eddie says he groaned at the idea of running a services business. What changed his mind was realizing how much of the work falls to the engineers inside a business, even when they have a great model to work with.</p>
-<p>Jump to the origin story discussion →</p>
-<p>Over-delivery is the sales team</p>
-<p>Fractional</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.49：智能体之问</title>
@@ -386,59 +405,6 @@ Listen on Apple Podcasts, Spotify, and wherever you get your podcasts. For other
 Transcript
 00:00:00 Nathan Lambert: Welcome back, Florian, here on the line. What do you think of Amazon&amp;#8217;s Ergo model? Are US open models back?
 00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team. So everyone tho</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Ben&#x27;s Bites] 如何知道该问AI什么？</title>
-    <link>https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai</link>
-    <guid isPermaLink="false">overseas-a17949306a9a84be</guid>
-    <pubDate>Tue, 01 Dec 2026 22:03:50 +0800</pubDate>
-    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>巧了，今天的合作伙伴是Parallel，我每天都用它来做所有的AI搜索和研究。</p>
-<p>上周在酒吧，我的朋友戴夫说他很喜欢Claude。他是个普通人，房地产投资者，一点也不懂技术。他用它来处理数字、报告，甚至给自己做了个新闻简报，但他很困惑，为什么公司里只有一半的人在用。</p>
-<p>附注：这篇文章的完整互动版在这里。</p>
-<p>我也很困惑，但我经常听到这种情况。我觉得我应该对此有个好的答案。但我没有。如果人们问我该用它做什么，我会大脑一片空白，因为他们不关心我用它做什么。</p>
-<p>那么，为什么不是更多人在用呢？</p>
-<p>显而易见的猜测是“它太技术了”。但这感觉不太对。当然，它可以做技术性的事情，但我不需要懂技术就能用它。我只是闲聊而已。</p>
-<p>开发人员也这样闲聊，但他们有更多的计算机经验，他们知道自己要什么。我则是跌跌撞撞。所以也许关键在于知道该问什么。</p>
-<p>我们以前也经历过这个。</p>
-<p>让我们回到1998年一下。在谷歌之前，我们浏览像雅虎这样的目录。</p>
-<p>但现在我得做功课并想出问题？！</p>
-<p>我们一开始做得相当糟糕。我们大多数人只搜索一次，用大约两个词。但到2005年，我们大多数人都认为自己很擅长了。</p>
-<p>上网三年的人搜索量几乎是新手的近三倍。</p>
-<p>花了十年时间，这个习惯才固定下来。从那以后基本持平。</p>
-<p>那么，我们是如何变得擅长谷歌搜索的呢？没有人教我们，我们没看教程或课程。</p>
-<p>我们只是问了很多愚蠢的问题。</p>
-<p>2008年，自动补全功能推出，向你展示其他人的愚蠢问题，所以这也有帮助。</p>
-<p>它的开发者凯文·吉布斯称其为“一个探索他人搜索内容并了解你未曾梦想过的事物的游乐场”。</p>
-<p>我们不再是房间里最愚蠢的人了。</p>
-<p>但为什么我们只有看到别人这样做时才感到自在？这就像又回到了学校。一位教授让学生匿名发布全班都能看到的问题，一个学期内问题数量增加了10倍。我们只是想要许可，不在所有人面前显得愚蠢。</p>
-<p>然而，独自面对一个盒子时，我们毫无羞耻感。人们对医生、朋友和伴侣撒谎，然后把最深、最奇怪的想法直接输入谷歌。</p>
-<p>如果你大声说你在用它呢？那你就得戴上耻辱帽。</p>
-<p>维基百科也一样。“维基百科不是来源。”2006-07年，它被称为“比快克更危险”。结果学者们自己也在悄悄使用它。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Coincidentally today&amp;#8217;s partner is Parallel, which I use daily for all AI-search and research.
-Last week in the pub, my mate Dave said he loves Claude. He&amp;#8217;s a normal guy, property investor, not technical in the slightest.
-He uses it for numbers, reports, and even made himself a newsletter, but is baffled only half the company use it.</p>
-<p>P.s. The full interactive version of this post is here.</p>
-<p>I am too, but I hear this situation a lot.
-I feel like I&amp;#8217;m supposed to have a good answer to this. But I don&amp;#8217;t. If people ask what should I use it for, I go blank because they don&amp;#8217;t care what I do with it.
-So why aren&amp;#8217;t more people using it?
-The obvious guess would be &amp;#8216;it&amp;#8217;s too technical&amp;#8217;. But that doesn&amp;#8217;t feel quite right. Sure, it can do technical things, but I don&amp;#8217;t have to be technical to use it. I just waffle.
-Developers yap the same way but they&amp;#8217;ve had more experience with computers, they know what they&amp;#8217;re asking for. I stumble about. So perhaps it&amp;#8217;s about knowing what to ask.
-And we&amp;#8217;ve been through this before.
-Let&amp;#8217;s go back to 1998 for a sec. Before Google, we browsed directories like Yahoo.</p>
-<p>But now I&amp;#8217;ve got to do the work and come up with questions?!
-We started off being pretty bad at it. Most of us searched once and used about two words.1 But by 2005, most of us thought we were pretty good at it.2
-People who&amp;#8217;d been online for three years searched nearly three times as much as newbies.2</p>
-<p>It took ten years for the habit to stick. And it&amp;#8217;s been mostly flat since then.3
-So how did we get good at Googling? Nobody taught us, we didn&amp;#8217;t watch tutorials or courses.
-We just asked a lot of dumb questions.
-In 2008 autocomplete launched and showed you other people&amp;#8217;s dumb questions, so that helped too.</p>
-<p>The guy who built it, Kevin Gibbs, called it &amp;#8220;a playground to explore what others are searching about, and learn about things you haven&amp;#8217;t dreamt of.&amp;#8221;4
-We weren&amp;#8217;t the stupidest person in the room any more.
-But why do we only feel comfortable if we see others doing it? It&amp;#8217;s like school all over again. A professor let students post anonymous questions the whole class could read, questions jumped 10x in one term.5 We just want permission to not look dumb in front of everyone else.
-Alone with a box, though, we have zero shame. People lie to their doctors, their friends and their partners, then type their deepest, weirdest thou</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

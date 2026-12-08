@@ -1,20 +1,4 @@
 {
-  "x:https://x.com/nikunj/status/2127562833680544097": {
-    "zh_title": "Zoom 新背景上线，开会也能玩点花样",
-    "zh_body": "Zoom 又出新背景了，上班开会直接用上就行。（顺便 @lolawajs 和 @mhdempsey）"
-  },
-  "x:https://x.com/petergyang/status/2127543291755610555": {
-    "zh_title": "人类懒得读长文，AI却乐意啃完100页",
-    "zh_body": "免得说我发得含糊，这里举个具体例子：\n\n人本质上就是懒的，不想读太多东西。他们要的是太长不看版，除非读这东西是为了从中获得某种情绪。\n\n智能体恰恰相反——它们乐意读完100多页，把一切都解析清楚，而且据我所知，它们压根不在乎什么情绪或感受。"
-  },
-  "macro:https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html": {
-    "zh_title": "欧元区通胀自三年高点回落，但加息压力仍未解除",
-    "zh_body": "欧洲遭受了与伊朗战争及持续的俄乌战争相关的能源价格冲击，打击沉重。"
-  },
-  "macro:https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html": {
-    "zh_title": "韩国11月出口同比翻倍，芯片出货量暴涨265%",
-    "zh_body": "韩国11月出口同比翻了一倍多，主要靠半导体出货量猛增265%拉动。"
-  },
   "macro:https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html": {
     "zh_title": "中国收紧对外投资监管，企业出海更趋谨慎",
     "zh_body": "中国已开始执行更严格的对外投资规定，让北京对流出中国的资本、技术和人才拥有更广泛的监管权。"
@@ -798,5 +782,21 @@
   "macro:https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html": {
     "zh_title": "彼得森：凯文·沃什想让美联储闭门辩论更开放",
     "zh_body": "这位新任主席想重塑美联储的辩论与沟通方式。但他面前是一堵阻力之墙。"
+  },
+  "overseas:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": {
+    "zh_title": "英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd",
+    "zh_body": "英伟达和Mellanox的这段故事，讲的是取舍。而取舍这件事的真实分量，恰恰是那些批评英伟达的人不愿承认的。\n\n接着聊纽约时报——它做了一笔聪明的收购。"
+  },
+  "x:https://x.com/joshwoodward/status/2130022205451026576": {
+    "zh_title": "小企业不缺素材，缺的是剪辑：Pomelli 一键生成品牌风短视频",
+    "zh_body": "大多数小企业手里其实早就有照片和手机拍的片段，真正的卡点在于剪辑。现在，@GoogleLabs 里的 Pomelli 能把这些素材直接变成竖版宣传视频、精彩集锦和循环短片，而且自动套用你品牌的配色和字体。用起来吧！https://t.co/1C91QUuvBJ"
+  },
+  "x:https://x.com/amasad/status/2130021644710396273": {
+    "zh_title": "《用Replit做企业氛围编程》登顶日本大型书店商业畅销榜",
+    "zh_body": "《用Replit做企业氛围编程》在日本一家大型书店的商业类畅销书榜上排名第一。https://t.co/oadL8NUJku"
+  },
+  "x:https://x.com/rauchg/status/2130009338416951585": {
+    "zh_title": "我本想发个「创业召集令」，找能建自主公司的智能体",
+    "zh_body": "我本来打算发一篇「创业召集令」，专门找那些能打造自主运营公司的智能体。\n\n结果发现，它们已经出现了。未来来得太快了 😊 https://t.co/qyhxCJI7zt"
   }
 }

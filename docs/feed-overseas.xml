@@ -6,6 +6,18 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Stratechery] 英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd</title>
+    <link>https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/</link>
+    <guid isPermaLink="false">overseas-12eefa27063a6761</guid>
+    <pubDate>Tue, 08 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>英伟达和Mellanox的这段故事，讲的是取舍。而取舍这件事的真实分量，恰恰是那些批评英伟达的人不愿承认的。</p>
+<p>接着聊纽约时报——它做了一笔聪明的收购。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建</title>
     <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</link>
     <guid isPermaLink="false">overseas-a95184331071f145</guid>
@@ -303,17 +315,6 @@ The integration of autonomous AI agents to enable RSI-style improvements may pro
 <p>符合条件的加州州级和地方机构可以免费使用ChatGPT企业版，无需支付每用户每月的平台费用，使用费还可享受五折优惠。了解如何申请报价。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] Sharp Tech视频版：购物未来、亚马逊障碍与加密隐忧</title>
-    <link>https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/</link>
-    <guid isPermaLink="false">overseas-6087c49c1b3ade6b</guid>
-    <pubDate>Fri, 04 Dec 2026 19:34:51 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Sharp Tech 现已推出视频版。你可以通过三种方式观看：YouTube、Spotify，以及 Stratechery 网站。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] Sierra借助Codex两天完成三个月工作量</title>

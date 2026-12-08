@@ -6,6 +6,127 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 批量为一的个性化细胞疗法，机器人如何破局？</title>
+    <link>https://latent.space/p/multiply/</link>
+    <guid isPermaLink="false">overseas-481a9813a9f382c7</guid>
+    <pubDate>Tue, 08 Dec 2026 06:44:03 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/multiply/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>“法拉利应该稀有，细胞疗法不应该稀有。”——弗雷德·帕里埃蒂</p>
+<p>一个批次可以生产出五百万片相同的药片。但对于个性化细胞疗法来说，整个批次只为一个患者服务。当批量始终为一，如何实现大规模生产的经济性？</p>
+<p>我们拜访了Multiply Labs的联合创始人兼CEO弗雷德·帕里埃蒂，看看他正在建造的机器人如何回答这个问题。弗雷德在麻省理工学院获得了机器人学博士学位，最初与药物科学家爱丽丝·梅洛基一起为个性化胶囊制造机器人。麻省理工学院在这里讲述了他们的创业故事。</p>
+<p>如果可能的话，请在YouTube上观看工厂参观视频。一旦你看到机器人需要触及的设备，弗雷德坚持使用两条手臂、轮子和零条腿的设计就非常合理了。</p>
+<p>一家机器人公司到底需要多少AI？</p>
+<p>弗雷德说，团队可以手工编写大部分工作。最后5-10%的不寻常任务才是从演示中学习的价值所在。但给专家一个操纵杆，你就会改变你想要机器人学习的行为本身。摄像头捕捉的信息更少，让专家照常工作。弗雷德为这种取舍提出了理由。</p>
+<p>谁获得节省的成本？</p>
+<p>Multiply按使用量收费，因此它与客户能服务多少患者利益相关。弗雷德希望一种与房子价格相当的疗法能降到与汽车价格相当。他提出的5万美元是一个目标。我们询问了降低制造成本需要什么才能惠及患者。</p>
+<p>本期内容</p>
+<p>00:00 一个机器人需要多少次演示？</p>
+<p>01:29 走进Multiply Labs的机器人工厂</p>
+<p>09:00 为什么在制造业按使用量收费？</p>
+<p>12:30 “我们的座右铭是永远不要干扰生物学”</p>
+<p>16:20 为什么把人形机器人放在轮子上？</p>
+<p>19:45 最后5-10%的任务证明物理AI的价值</p>
+<p>39:55 批量为一的经济学</p>
+<p>44:22 远程操作如何改变专家的行为</p>
+<p>47:10 弗雷德认为5-10次演示何时足够</p>
+<p>58:30 一级方程式工程师给机器人技术带来什么</p>
+<p>1:00:02 美国制造业能否在没有工作岗位的情况下回归？</p>
+<p>1:10:02 制造成本降低后谁获得节省？</p>
+<p>1:12:20 Model Y、Roadster与药品定价</p>
+<p>1:19:44 法拉利、细胞疗法与工厂产能</p>
+<p>1:27:30 激励机制如何减缓自动化</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti    
+One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one?    
+We visited Fred Parietti, cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here.    
+Watch the factory tour on YouTube if you can. Once you see the equipment the robots have to reach, Fred’s insistence on two arms, wheels and zero legs makes a lot of sense.    
+How much AI does a robotics company actually need?    
+Fred says the team can hand-code most of the work. The last 5–10% of unusual tasks are where learning from demonstrations pays off. But give an expert a joystick and you change the very behavior you want the robot to learn. A camera captures less information and lets the expert work as usual. Fred makes the case for taking that trade.    
+Who gets the savings?    
+Multiply charges for usage, so it has a stake in how many patients its customers can serve. Fred wants a treatment that costs as much as a house to cost as much as a car. His $50,000 figure is a goal. We ask what it would take for lower manufacturing costs to reach patients.    
+In this episode</p>
+<p>00:00 How many demonstrations does a robot need?</p>
+<p>01:29 Inside Multiply Labs’ robotic factory</p>
+<p>09:00 Why charge for usage in manufacturing?</p>
+<p>12:30 “Our motto is never mess with biology”</p>
+<p>16:20 Why put a humanoid on wheels?</p>
+<p>19:45 The last 5–10% of tasks that justify physical AI</p>
+<p>39:55 The economics of a batch of one</p>
+<p>44:22 How teleoperation changes an expert’s behavior</p>
+<p>47:10 When 5–10 demonstrations can be enough, according to Fred</p>
+<p>58:30 What Formula One engineers bring to robotics</p>
+<p>1:00:02 Can US manufacturing come back without the jobs?</p>
+<p>1:10:02 Who gets the savings when manufacturing gets cheaper?</p>
+<p>1:12:20 The Model Y, the Roadster and drug pricing</p>
+<p>1:19:44 Ferraris, cell therapy and factory capacity</p>
+<p>1:27:30 How incentives slow down automation</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Interconnects] AI模型背后的人事难题：组织比明星研究员更重要</title>
+    <link>https://www.interconnects.ai/p/rsis-human-factors</link>
+    <guid isPermaLink="false">overseas-d19a1cf9f7a4482b</guid>
+    <pubDate>Tue, 08 Dec 2026 06:01:39 +0800</pubDate>
+    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/rsis-human-factors">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这个假期，送一份Interconnects订阅（可以在圣诞节当天送达！）、我的后训练书（付费订阅者通过我们的优惠页面可享40%折扣），或者我们新推出的周边商品——我花了不少时间打磨，只做高质量、耐用的东西。感谢大家，忙碌的秋天过后，我回来写更多内容了。</p>
+<p>AI行业有一个盲点：人类对于构建领先模型至关重要。还有一个更大的盲点：把一大群人组织成能高效运转、构建模型的组织有多难。多年来我一直对此很感兴趣，试图从有限的信息中理清前沿模型公司的组织架构是怎样的。</p>
+<p>为了重获在前沿竞争的机会， drastic的组织变革是必要的。Meta烧掉原有的Llama组织是正确的，那个组织以政治内斗闻名，然后重启，走上今天与Muse一起更有成果的道路。成功需要微妙的平衡，并不总能如愿。xAI是个反例：一批又一批人才流失却没有计划，会让组织窒息。更好的组织结构以充分利用人才和算力，一直是我的一个假设，用来解释为什么中国顶尖实验室能在资源少得多的情况下跟上步伐。</p>
+<p>分享</p>
+<p>构建模型的人力因素中一个关键方面是：组织可能比最优秀的个体更重要。曾经有一种共识——我也曾附和过——认为谷歌在Jeff Dean、Noam Shazeer和其他关键员工离职后就完了。在这些离职发生时，大家都知道谷歌有足够的资源和人才来构建有竞争力的前沿模型，但无法在行业预测中内化这一点。</p>
+<p>如今，太多AI预测者关注明星研究员的角色以及内部模型本身执行RSI来预测前沿实验室的未来命运。但循环中的人类仍然是关键瓶颈。各部分如何组合甚至更有影响力。如果Anthropic继续获胜，我会更看重他们在Dario对扩展编码模型的信念和激烈竞争精神下游的卓越、稳定的组织结构，而不是早期访问Claude Opus 6。</p>
+<p>整合自主AI代理以实现RSI式改进，在规模化时可能比设计一个高效的人类模型构建组织更难。这看起来像是token支出快速增长，而模型质量却呈线性或递减回报。我认为我们不会遇到这种情况的唯一原因是，模型将变得极其便宜。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I&amp;#8217;m back to writing more after a busy fall.
+The AI industry has a blindspot for how crucial humans are to building the leading models. There&amp;#8217;s a much bigger blindspot for how hard it is to arrange large groups of humans into functional organizations building models. This has been a personal interest of mine for years, making sense of the little information there is on how frontier models org charts are structured.
+Drastic organizational changes have been needed to recover the chance of competing at the frontier. Meta was right to torch the pre-existing Llama org, which was known for political infighting, to reboot and go down today&amp;#8217;s more fruitful path with Muse. There&amp;#8217;s a fine balance to success here, which will not always pan out. xAI is a counterexample, where one too many batches of talent turnover without a plan can leave an organization stifled. Better organizational structure to exploit talent and compute has been one of my hypotheses as to why the top Chinese labs can keep up in face of drastically fewer resources.
+Share
+A crucial aspect of the human factors of building models is that the organization can be more important than the best individuals. There was a consensus &amp;#8211; one that I flirted with too &amp;#8211; that Google was doomed after the departure of Jeff Dean, Noam Shazeer, and other key employees. At the time of these departures, everyone knew that Google had enough resources and talent to build a competitive frontier model, but couldn&amp;#8217;t internalize it in their forecasts of the industry.
+Today, too many AI forecasters focus on the role of star researchers and the internal models themselves performing RSI to predict the future fate of the frontier labs. The humans in the loop are still a crucial bottleneck. How the pieces fit together is even more influential. If Anthropic continues to win, I&amp;#8217;d put more weight on their brilliant, stable organizational structure downstream of Dario&amp;#8217;s conviction on scaling coding models and fierce competitiveness, than I would on early access to Claude Opus 6.
+The integration of autonomous AI agents to enable RSI-style improvements may prove to be a harder</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Cohere Transcribe 2 实时转写 Web 应用实战</title>
+    <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+    <guid isPermaLink="false">overseas-8968235e411dff2d</guid>
+    <pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Cohere 今天上午发布了全新的 Transcribe 2 系列语音转文字模型——一共两个模型，一个完整版，一个“nano”轻量版，都采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮忙搭了一个 Web 应用来测试这两个模型，并且给它们加上了实时转写功能。</p>
+<p>新模型在 Hugging Face 的 OpenASR 排行榜上成绩不错。完整版模型大小为 4.32GB，而 Nano 版只有 933MB。Cohere 在这里提供了一个在线演示。</p>
+<p>今天早上我在手机上看到了新模型的消息，因为我配置了 Claude Code 远程控制，所以我直接在 MacBook Pro 上启动了一个远程会话，让 Claude 安装模型并搞清楚怎么运行它。</p>
+<p>经过几轮迭代——几乎全程都在手机上操作，通过 Tailscale 预览应用——我搞出了一个运行效果非常好的东西。</p>
+<p>代码放在 simonw/cohere-transcribe-ui。这个应用可以让你上传音频，或者直接用麦克风录音，然后选择两个模型中的任意一个（或者同时用两个）进行转写。</p>
+<p>最棒的功能是实时转写模式，你一边说话，它一边直接显示结果。</p>
+<p>模型本身并不直接支持实时转写，但 Claude Opus 5.5 想出了一个办法：我们可以检测音频中的短暂停顿，然后处理从起点到该停顿之间的所有内容，接着随着片段变长不断重新处理，最长不超过 20 秒。</p>
+<p>下面是一个演示视频，展示了实际效果。当扩展后的音频片段表明最初的猜测不正确时，界面偶尔需要替换某个词——比如“ocean”变成了“oceonography”。</p>
+<p>标签：projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p>
+<p>The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.</p>
+<p>I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.</p>
+<p>After some iteration - almost all of it through my phone, previewing the app via  Tailscale - I had something that worked really well.</p>
+<p>The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).</p>
+<p>The best feature is the live transcription mode, which displays results directly as you talk.</p>
+<p>Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
+<p>Here&#x27;s a video demo showing that in action. The UI occasionally has to replace a word - &quot;ocean&quot; becoming &quot;oceonography&quot; for example - when the extended audio clip reveals that the original guess was incorrect.</p>
+<p>Tags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 加密与AI：椭圆曲线密码学及NSA角色之变</title>
+    <link>https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/</link>
+    <guid isPermaLink="false">overseas-a2e2edb1ed0f2b15</guid>
+    <pubDate>Mon, 07 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>一份密码学入门指南，涵盖我们对近期突破的已知与未知，以及美国国家安全局的特权地位正在发生的根本性变化。</p>
+<p>密码学入门：从基础概念讲起，包括对称加密与非对称加密的区别、公钥基础设施的运作方式，以及为什么椭圆曲线密码学（ECC）在当今安全体系中如此重要。</p>
+<p>近期突破：我们梳理了公开领域关于量子计算对加密威胁的最新进展，区分哪些是已被验证的事实、哪些仍是推测，以及这对普通用户和企业意味着什么。</p>
+<p>NSA的特权地位：美国国家安全局长期以来在加密标准制定和漏洞利用方面拥有独特优势，但随着商业加密技术的普及和AI驱动的攻击手段演变，这种优势正在被根本性地重塑。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA&#x27;s privileged position is fundamentally changing.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] LLM 界面设计中的「AI味」及如何避免</title>
     <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
     <guid isPermaLink="false">overseas-9c2a900d50a2f11e</guid>
@@ -158,26 +279,6 @@ Open models
 Lino thought DeepSeek-V4.1-Flash deserved a major version bu</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）</title>
-    <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
-    <guid isPermaLink="false">overseas-457c231f24523e06</guid>
-    <pubDate>Sun, 06 Dec 2026 07:57:34 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Agent 是一个为 Datasette 打造的 AI 助手，能帮你分析和探索 SQLite 数据库里的数据。这段视频就是它的入门介绍。</p>
-<p>演示里还展示了 Datasette Agent 和 Datasette Charts 的集成效果，比如你可以让助手在图表上添加注释，解释可视化数据中出现的缺口。</p>
-<p>我录制这段视频用的是 agent.datasette.io 预览实例，你可以用 GitHub 账号登录（登录只是为了防滥用）亲自试试 Datasette Agent。</p>
-<p>另外，我也更新了 datasette.io 首页，把降临节日历放上去了。</p>
-<p>标签：sqlite、youtube、ai、datasette、生成式 AI、llms、datasette-agent、datasette-charts</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)
-A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p>
-<p>This demo also shows Datasette Agent&#x27;s integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.</p>
-<p>I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.</p>
-<p>I&#x27;ve also updated the datasette.io homepage to show the advent calendar:</p>
-<p>Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>
     <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
     <guid isPermaLink="false">overseas-4f74d0be62886077</guid>
@@ -187,50 +288,6 @@ A video introduction to Datasette Agent, the AI assistant for Datasette that can
 <p>OpenAI与Anthropic报告称，目前网上使用的一些加密技术存在弱点，并支持加快采用美国国家标准与技术研究院（NIST）的后量子标准——这些标准不受上述弱点影响。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Anthropic 加入 OpenAI 与 MAI 行列，展示预训练曲线</title>
-    <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
-    <guid isPermaLink="false">overseas-9f253171f61bb28c</guid>
-    <pubDate>Sat, 05 Dec 2026 10:53:58 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Jared Kaplan 公布了 Anthropic 的预训练损失曲线，涵盖从 Claude 1 到三个未公开的内部模型。两周前，我们结束了对 OpenAI 曲线的报道，当时指出这一进度指标能否成功，关键在于 Anthropic 是否会加入。</p>
-<p>现在，它加入了。</p>
-<p>Anthropic 提供的完整图表</p>
-<p>与 MAI 经许可使用 OpenAI 测试集不同，Anthropic 使用的是自己的代码库，因此无法将两条曲线放在同一尺度上比较。不过，它们“足够接近”。</p>
-<p>Anthropic 在这样做时，对过度执着于预训练损失持明确的保留态度。根据图表，Sonnet 3.5、3.6 和 3.7 的预训练损失几乎相同，但在 Anthropic 版本的 Epoch 能力指数（该指数综合了多项任务的得分）上，它们分别为 130 → 133 → 140，因为基础模型保持不变，但后训练得到了改进。</p>
-<p>他们还指出，基于 FLOP 数量来管理模型训练将是无效的，因为大多数 2026 年的 Claude 模型都低于此前拟议的 SB 53 门槛。</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>2026 年 12 月 3 日至 12 月 4 日的 AI 新闻。我们检查了 12 个子版块、544 个 Twitter 账号，未再检查 Discord。AINews 网站允许你搜索所有过往期刊。提醒一下，AINews 现在是 Latent Space 的一部分。你可以选择加入或退出邮件推送频率！</p>
-<p>AI Twitter 回顾</p>
-<p>Qwen4-35B-A3B：开放权重发布与首日生态</p>
-<p>发布：阿里巴巴以 Apache 2.0 许可证发布了 Qwen4-35B-A3B。这是一个原生多模态 MoE 模型，总参数 35B，激活参数 3B，原生上下文长度 100 万 token。阿里巴巴称其性能超过稠密的 Qwen3.8-27B，并以约三分之一的大小匹配 Qwen3.8-Flash-Next。</p>
-<p>架构：40 层中有 30 层运行 Gated DeltaNet，其余 10 层运行 Qwen 稀疏注意力（@rasbt）。MoE 使用 256 个专家，每个 token 激活 8 个（@ben_burtenshaw）。</p>
-<p>真实大小：Artificial Analysis 统计了一个 20B 的 n-gram 嵌入加上一个 2B 的 MTP 模块，总参数为 57B（AA）。这使得它在磁盘上的大小大约是 Inkling 2 Mini 的两倍（@teortaxesTex）。</p>
-<p>定价：阿里云收费为每 100 万输入 token 0.06 美元，每 100 万缓存命中 token 0.003 美元。根据 AA，输出为每 100 万 token 0.36 美元，而 Arena 引用的是 0.48 美元。</p>
-<p>独立评估：AA 在其智能指数上给它打了 25 分，称这是总参数低于 150B、激活参数低于 5B 的最佳结果。这比 Inkling 2 Mini、Nanbeige4.3-33B 和 Qwen3.8-27B 领先 5 分。</p>
-<p>进步与退步：该模型在 Terminal-Bench 4.1 上提高了 16 分，在 CritPt v2 上提高了 10 分。HLE-Diamond 下降了 4 分。</p>
-<p>成本：每项任务成本为 0.55 美元，约为 Qwen3.8-27B 的六分之一。</p>
-<p>Agent Arena：在开放模型中排名第 11，总排名第 46，得分为 1087。这与 Qwen3.8-Max（1088 分）相当，但每项任务成本中位数为 0.10 美元对 1.67 美元（Arena）。</p>
-<p>Qwen 自己的比较：阿里巴巴报告称 61.8 对 58.7 的……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in.</p>
-<p>Well, now it has.</p>
-<p>Full-size chart from Anthropic</p>
-<p>Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”.</p>
-<p>Anthropic does this while having clear reservations about overly fixating on pretraining loss. Per the chart, Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, but on Anthropic’s version of the Epoch Capabilities Index, which combines scores across tasks, they went 130 → 133 → 140 because the base model stayed put but the post-training improved.</p>
-<p>They also note that governing model training based on FLOP count would have been ineffective, with most 2026 Claude models falling under the SB 53 bar that was being proposed previously.</p>
-<p>View post on X ↗</p>
-<p>AI News for 12/3/2026-12/4/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
-<p>AI Twitter Recap</p>
-<p>Qwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem</p>
-<p>Release: Alibaba released Qwen4-35B-A3B under Apache 2.0. It is a native multimodal MoE with 35B total and 3B active parameters and a 1M-token native context. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size.</p>
-<p>Architecture: Gated DeltaNet runs in 30 of 40 layers and Qwen Sparse Attention in the other 10 (@rasbt). The MoE uses 256 experts with 8 active per token (@ben_burtenshaw).</p>
-<p>True size: Artificial Analysis counts a 20B n-gram embedding plus a 2B MTP module, for 57B parameters in total (AA). That makes it roughly twice as large on disk as Inkling 2 Mini (@teortaxesTex).</p>
-<p>Pricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48.</p>
-<p>Independent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B.</p>
-<p>Gains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamo</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.49：智能体之问</title>
@@ -289,123 +346,6 @@ A video introduction to Datasette Agent, the AI assistant for Datasette that can
 <p>Sierra利用Codex搭建并扩展了一个内部AI平台，帮助员工查找答案、准备会议、交付代码等。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] AWS CEO Matt Garman 访谈：AWS 的过去与未来</title>
-    <link>https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/</link>
-    <guid isPermaLink="false">overseas-1f7919489a4b91c5</guid>
-    <pubDate>Thu, 03 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>早上好，</p>
-<p>本周的 Stratechery 访谈嘉宾是 AWS CEO Matt Garman。周二，Garman 在拉斯维加斯举行的 AWS 年度大会 re:Invent 2026 上发表了主题演讲；我昨天已经写过关于他演讲的文章。不过，上周感恩节前，我既参加了关于 AWS 大部分重要发布的简报会，也录制了这次访谈。唯一我不知道的是 AWS 意外发布的新开放权重模型 Ergo，所以唯一相关的几个问题立刻就过时了。</p>
-<p>我之前在去年四月采访过 Garman，当时是和 OpenAI CEO Sam Altman 一起，因为 OpenAI 在 AWS 上线；但那意味着我没机会和 Garman 聊他的背景以及 AI 之外的 AWS 更广泛的话题。这正是我这次访谈兴奋地想要深入探讨的。</p>
-<p>为此，我们聊了 Garman 的背景，包括他是 AWS 的第一位产品经理，AWS 如何发展到超出他想象的程度，以及这项服务如何与客户建立信任。我们谈了 Nitro 和 AWS 的芯片计划，包括 Graviton 和 Trainium，以及为什么 Garman 对 AWS 在供应链和外部客户中的地位充满信心。然后，我们谈了两个 re:Invent 的重要发布，包括 DuckDB 和 Project Greenlight，以及为什么 Garman 实际上认为得益于 AI，他们终于有了一个有吸引力的生产力产品。</p>
-<p>提醒一下，所有 Stratechery 内容，包括访谈，都可以作为播客收听；点击这封邮件顶部的链接，将 Stratechery 添加到你的播客播放器。</p>
-<p>进入访谈：</p>
-<p>AWS CEO Matt Garman 访谈：AWS 的过去与未来</p>
-<p>本次访谈经过轻微编辑以保证清晰。</p>
-<p>话题：
-AWS 的起源 | AWS 与长期 | Nitro 和 Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | 模型与办公应用</p>
-<p>AWS 的起源</p>
-<p>Matt Garman，欢迎回到 Stratechery。</p>
-<p>MG：谢谢。感谢你邀请我。</p>
-<p>我们上次聊天是去年春天，和 Sam Altman 一起做的联合访谈，聊 Bedrock Managed Agents，以及 OpenAI 首次在 Bedrock 上可用。因为是联合访谈，我不得不跳过这些访谈中我最喜欢的部分，也就是背景。所以现在我有机会了，我们有一些共同的背景——我们今年在 Kellogg 校友聚会上亲自见过面。</p>
-<p>MG：是的，很高兴见到你。</p>
-<p>确实！你在哪里长大，怎么进入科技行业的？</p>
-<p>MG：在亚利桑那州斯科茨代尔长大，一直住到上大学。我上了斯坦福大学，在那里学工程。</p>
-<p>是工业工程，对吧？</p>
-<p>MG：是的。就像我朋友喜欢说的，是“想象工程”</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Listen to this post:</p>
-<p>Good morning,</p>
-<p>This week&amp;#8217;s Stratechery Interview is with AWS CEO Matt Garman. On Tuesday, Garman gave the keynote at AWS re:Invent 2026, AWS&amp;#8217;s annual conference in Las Vegas; I wrote about Garman&amp;#8217;s keynote yesterday. However, last week, before Thanksgiving, I both had a briefing about most of AWS&amp;#8217;s major announcements and recorded this interview. The one thing I did not know about was the unexpected announcement of Ergo, AWS&amp;#8217;s new open weights model, so the only relevant questions were immediately out of date.</p>
-<p>I did interview Garman previously, in April of this year, alongside OpenAI CEO Sam Altman on the occasion of OpenAI launching on AWS; that, however, meant that I didn&amp;#8217;t have the opportunity to talk to Garman about his background and broader AWS topics beyond AI. That&amp;#8217;s exactly what I was excited to get into in this interview.</p>
-<p>To that end, we talk about Garman&amp;#8217;s background, including being the first product manager for AWS, how AWS has grown beyond anything he imagines, and how the service has built trust with its customers. We talk about Nitro and AWS&amp;#8217;s chip program, including Graviton and Trainium, and why Garman is confident about AWS&amp;#8217;s position in the supply chain and external customers. Then, we talk about two big re:Invent announcements, including DuckDB and Project Greenlight, and why Garman actually thinks they finally have a compelling productivity offering, thanks to AI.</p>
-<p>As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.</p>
-<p>On to the Interview:</p>
-<p>An Interview With AWS CEO Matt Garman About AWS&amp;#8217;s Past and Future</p>
-<p>This interview is lightly edited for clarity.</p>
-<p>Topics:
-The Genesis of AWS | AWS and the Long Term | Nitro and Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | Models and Office Apps</p>
-<p>The Genesis of AWS</p>
-<p>Matt Garman, welcome back to Stratechery.</p>
-<p>MG: Thank you. Appreciate you having me here.</p>
-<p>So we first talked last spring, in a joint interview with Sam Altman about Bedrock Managed Agents, and OpenAI being available on Bedrock for the first time. Given it was a joint interview, I had to skip my favorite part of these interviews, which is background. So now I get my chance, we have some shared background — we actually met in person at the Kellogg reunion this year.</p>
-<p>MG: Yeah, it was great meeting you.</p>
-<p>It was</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] 播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测</title>
-    <link>https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model</link>
-    <guid isPermaLink="false">overseas-ba05069178dc3944</guid>
-    <pubDate>Thu, 03 Dec 2026 03:56:47 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Florian Brand和Nathan Lambert现在每月为Interconnects播客一次。我们对AI世界最重要议题的辩论做快速反应。这包括最近的模型，比如亚马逊Ergo和Thinky的Inking 2 Small。随着我们进入这些流程，请告诉我们你喜欢什么、不喜欢什么、我们应该多做些什么等等。（供参考：Nathan正在推动我们俩改进音频/视频设备。等他的新办公室布置好，Nathan的音频和视频也会更好。）</p>
-<p>章节/主题：</p>
-<p>00:00 亚马逊Ergo与美国开放权重模型</p>
-<p>05:42 收入分成 vs. 开放许可证</p>
-<p>09:56 黄仁勋的小插曲与远程访问漏洞</p>
-<p>13:02 预测美国开放-封闭模型差距</p>
-<p>19:00 美国数据公司应该卖给中国吗？</p>
-<p>27:24 前沿评估、PostTrainBench与RSI限制</p>
-<p>38:57 Gemini 4 Neon评测（试试看！！！）</p>
-<p>44:09 与Muse一起升级</p>
-<p>49:16 假期总结（与Phoebe）
-分享
-在Apple Podcasts、Spotify以及你获取播客的任何地方收听。其他Interconnects播客，请到这里。</p>
-<p>我们讨论的链接</p>
-<p>亚马逊Ergo（2026年12月1日）：公告、Hugging Face、Artificial Analysis</p>
-<p>亚马逊AGI实验室关闭与裁员（2026年7月24日）</p>
-<p>Interconnects开放模型仪表板</p>
-<p>Thinking Machines，Inkling 2 Small公告（2026年11月5日）</p>
-<p>NVIDIA Nemotron 4 Super公告（2026年12月1日）</p>
-<p>OpenMDW开放模型许可证（2026年8月31日）</p>
-<p>Reflection AI，介绍Beam（2026年10月5日）</p>
-<p>ChinaTalk关于远程访问漏洞：远程访问规则将减缓中国AI（2026年11月24日），BIS终于表明立场（2026年11月17日）</p>
-<p>The Information关于NVIDIA审查neocloud客户名单（2026年11月29日）</p>
-<p>Pacing the Frontier：公开信（2026年7月28日），Dario Amodei，“我们必须控制前沿”（第二部分）（2026年11月30日）</p>
-<p>Anthropic，“蒸馏防御”（2026年10月12日）</p>
-<p>OpenAI，“对抗性蒸馏”（2026年11月20日）</p>
-<p>PostTrainBench</p>
-<p>Gemini 4 Neon（2026年11月18日）：Google DeepMind模型卡、Google Antigravity博客
-文字记录
-00:00:00 Nathan Lambert：欢迎回来，Florian，在线。你觉得亚马逊的Ergo模型怎么样？美国开放模型回来了吗？
-00:00:10 Florian Brand：嗯，我的意思是，这几周对开放模型来说是一段相当旅程。中国面临很大压力，现在美国每个人似乎都在发布自己的模型。没有人预料到亚马逊会推出一个模型，尤其是在他们砍掉整个亚马逊AGI团队之后。所以大家都以为Nova死了。然后不知从哪儿冒出来，他们创建了那个模型，在现在越来越常见的收入分成许可证下发布，当然上面还有AUP。但看起来相当有趣。
-00:01:01 Nathan Lambert：AUP是可接受使用政策。我们需要从这些实验室获取情报，关于</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects. We&#x27;re doing quick reactions on debates on the most important issues unfolding in the AI world. This is the recent models, such as Amazon Ergo and Thinky&amp;#8217;s Inking 2 Small. As we get into the flow of these, let us know what you love, what you don&#x27;t, what we should do more of, etc. (FYI Nathan is pushing for better audio/video setups for both of us. Nathan&#x27;s audio &amp;amp; video will also be better as his new office gets furnished).
-Chapters / Topics:</p>
-<p>00:00 Amazon Ergo and American open-weights</p>
-<p>05:42 Revenue-share vs. open licenses</p>
-<p>09:56 Jensen&amp;#8217;s blip and the remote access loophole</p>
-<p>13:02 Forecasting the US open-closed model gap</p>
-<p>19:00 Should US data companies sell to China?</p>
-<p>27:24 Frontier evals, PostTrainBench, and RSI limits</p>
-<p>38:57 Gemini 4 Neon review (TRY IT!!!)</p>
-<p>44:09 Leveling up with Muse</p>
-<p>49:16 Holiday wrap-up (with Phoebe)
-Share
-Listen on Apple Podcasts, Spotify, and wherever you get your podcasts. For other Interconnects podcasts, go here.</p>
-<p>Links we discuss</p>
-<p>Amazon Ergo (Dec 1, 2026): announcement, Hugging Face, Artificial Analysis</p>
-<p>Amazon AGI lab shutdown and layoffs (Jul 24, 2026)</p>
-<p>Interconnects Open Models Dashboard</p>
-<p>Thinking Machines, Inkling 2 Small announcement (Nov 5, 2026)</p>
-<p>NVIDIA Nemotron 4 Super announcement (Dec 1, 2026)</p>
-<p>OpenMDW open model license (Aug 31, 2026)</p>
-<p>Reflection AI, introducing Beam (Oct 5, 2026)</p>
-<p>ChinaTalk on the remote access loophole: The Remote Access Rule Will Slow China&amp;#8217;s AI (Nov 24, 2026), BIS Finally Takes a Stand (Nov 17, 2026)</p>
-<p>The Information on NVIDIA vetting neocloud customer lists (Nov 29, 2026)</p>
-<p>Pacing the Frontier: open letter (Jul 28, 2026), Dario Amodei, &amp;#8220;We Must Pace the Frontier&amp;#8221; (Part 2) (Nov 30, 2026)</p>
-<p>Anthropic, &amp;#8220;Distillation defenses&amp;#8221; (Oct 12, 2026)</p>
-<p>OpenAI, &amp;#8220;Combatting adversarial distillation&amp;#8221; (Nov 20, 2026)</p>
-<p>PostTrainBench</p>
-<p>Gemini 4 Neon (Nov 18, 2026): Google DeepMind model card, Google Antigravity blog
-Transcript
-00:00:00 Nathan Lambert: Welcome back, Florian, here on the line. What do you think of Amazon&amp;#8217;s Ergo model? Are US open models back?
-00:00:10 Florian Brand: Well, I mean, these few weeks have been quite the journey for open models. A lot of pressure on China, and now everyone in the US seems to be releasing their own models. And no one expected Amazon to come up with a model, especially after they axed their whole Amazon AGI team. So everyone tho</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

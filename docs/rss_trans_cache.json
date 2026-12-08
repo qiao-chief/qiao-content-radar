@@ -1,68 +1,4 @@
 {
-  "overseas:https://openai.com/business/customer-stories/smart-biz-it-dots": {
-    "zh_title": "Smart Biz iT 用 dots 打造小微企业网络安全教练",
-    "zh_body": "创始人肖恩·桑顿（Shawn Thornton）的 dot 能统筹任务、跟进事项并发现问题，帮助他的小团队在服务客户的同时开发 SecuriNav。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/trump-putin-cannot-be-friends-because-of-propensity-to-destroy-by-timothy-snyder-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "特朗普的“假想朋友”",
-    "zh_body": "美国总统唐纳德·特朗普坚称自己称呼俄罗斯总统弗拉基米尔·普京为“我的朋友”的决定没有错，暗示他这么做是为了改善乌克兰和平的前景。但这两位独裁者恐怕根本不知道友谊意味着什么，因为他们都惯于榨取和毁灭。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/europe-should-fund-ukraine-with-russian-assets-by-andrew-kosenko-and-joseph-e-stiglitz-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "是时候用俄罗斯资产保卫乌克兰了",
-    "zh_body": "在欧洲，人们常常批评欧洲在美国总统唐纳德·特朗普那些伪特使上演的滑稽穿梭外交中缺席了谈判桌。但说到底，欧洲手里握着一件强有力的工具：没收俄罗斯被冻结的央行资产及其他资产。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/european-innovation-agenda-lessons-from-brainport-eindhoven-by-jeroen-dijsselbloem-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "欧洲创新中心的解剖样本：埃因霍温",
-    "zh_body": "眼下欧洲各地都在急着找办法提升生产率、保住技术竞争力，荷兰的埃因霍温脑港（Brainport Eindhoven）就成了一个值得参考的样板。过去三十年里，这个荷兰地区从废墟中重新站起来，一路发展成全球领先的创新中心。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/economic-policy-must-preempt-oligarchy-not-chase-oligarchs-by-mariana-mazzucato-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "只对寡头征税远远不够",
-    "zh_body": "专利制度、合同规则、公司治理机制和税法——这些让寡头得以扎根的框架，都是政府设计的，而且往往出自受益者之手。这套框架同样可以被重新设计，用来防止寡头现象，但前提是采取先发制人的思路。"
-  },
-  "macro:https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html": {
-    "zh_title": "印度经济增速达7.9%，为央行加息留出空间",
-    "zh_body": "印度经济交出亮眼成绩单，增速达到7.9%，这给印度央行留出了更多收紧货币政策的空间，以抑制不断上升的通胀压力。"
-  },
-  "x:https://x.com/thsottiaux/status/2127647342405054646": {
-    "zh_title": "太平洋时间明天下午4点左右全球重置，我们回来了",
-    "zh_body": "太平洋时间明天下午4点左右，全球重置。我们回来了。"
-  },
-  "x:https://x.com/garrytan/status/2127642910153900324": {
-    "zh_title": "GBrain 开源了，你可以自己部署",
-    "zh_body": "GBrain 已经开源，你可以自己托管部署。\n\n想最快用起来，可以直接用托管版 GBrain：https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ"
-  },
-  "x:https://x.com/thsottiaux/status/2127632122823549130": {
-    "zh_title": "我们该把 Codex 改名叫 Cursor 吗？",
-    "zh_body": "我们该把 Codex 改名叫 Cursor 吗？"
-  },
-  "x:https://x.com/thsottiaux/status/2127630384460668973": {
-    "zh_title": "2027年将是Codex云之年：花5分钟配置，团队效率明显更高",
-    "zh_body": "2027年会是Codex云之年。那些愿意花上5分钟把它配置好的团队，生产效率似乎比在本地开发的团队高出不少。https://t.co/KF8x3YcLoc"
-  },
-  "x:https://x.com/swyx/status/2127626224759714115": {
-    "zh_title": "ChatGPT 四年：我清楚记得当时身在何处、穿着什么",
-    "zh_body": "ChatGPT 四年了。我清清楚楚记得当时自己身在何处、身上穿着什么。\n\n说什么“低调的研究预览”，骗鬼呢 https://t.co/VxGw0wV8gc"
-  },
-  "x:https://x.com/steipete/status/2127619116639162653": {
-    "zh_title": "最惊艳的是全程只用GPT Instant完成",
-    "zh_body": "这个故事最让人惊叹的地方在于，整个过程都是用GPT Instant完成的。https://t.co/N7EjC3pa7M"
-  },
-  "x:https://x.com/petergyang/status/2127608222068695370": {
-    "zh_title": "为什么 The Information 还在投这条蠢广告？",
-    "zh_body": "为什么 @theinformation 还在投这条蠢广告？https://t.co/yM1GdIME6u"
-  },
-  "x:https://x.com/steipete/status/2127601591977164996": {
-    "zh_title": "我做了18个月才明白：大家都在造同一个东西",
-    "zh_body": "这事我干了整整18个月。\n\n后来才想明白：几乎所有人都在造同一个东西，而现在那些又难又慢的活儿，等到下一轮（n+1）就会变得又简单又快。\n\n不过说实话，过程还挺有意思的。https://t.co/wHWWmXuw57"
-  },
-  "x:https://x.com/danshipper/status/2127586565237150117": {
-    "zh_title": "安妮·迪拉德在这里的缺席，令人不安",
-    "zh_body": "安妮·迪拉德在这里的缺席，令人不安 https://t.co/vd7pp86YpI"
-  },
-  "x:https://x.com/danshipper/status/2127563872374796323": {
-    "zh_title": "我把整本书变成3D游戏：Claude与GPT的基准测试对比",
-    "zh_body": "我设计了一个基准测试任务：让模型把一整本书变成一个3D世界加故事。\n\n有点像把书做成“SparkNotes”摘要，但形式是3D游戏。\n\n下面这张图直观对比了Claude和GPT模型各自把时间花在了哪里。\n\n太说明问题了：https://t.co/TPxVGNMm7B"
-  },
   "x:https://x.com/nikunj/status/2127562833680544097": {
     "zh_title": "Zoom 新背景上线，开会也能玩点花样",
     "zh_body": "Zoom 又出新背景了，上班开会直接用上就行。（顺便 @lolawajs 和 @mhdempsey）"
@@ -798,5 +734,69 @@
   "macro:https://www.project-syndicate.org/commentary/how-europe-can-unleash-creative-disruption-and-maintain-social-welfare-by-philippe-aghion-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "欧洲的创造性破坏，关键在劳动力市场",
     "zh_body": "欧洲面临的根本挑战，是把资本和劳动力重新配置到生产率更高的行业和活动中去，因为这是应对日益逼近的人口、地缘政治和环境压力的唯一出路。丹麦的“灵活保障”模式，为如何在不让经济安全感打折扣的前提下做到这一点，提供了重要借鉴。"
+  },
+  "overseas:https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/": {
+    "zh_title": "2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建",
+    "zh_body": "全球最大的人工智能会议正在悉尼如火如荼地进行，主赛道投稿量达到30,709篇，比去年增长了42%。\n\n在我们与alphaXiv合作的最佳论文播客中，我们问每个人：今年读到的最想推荐给朋友的一篇论文是什么？五个人，给出了四个选择。\n\nRehaan Ahmad选了《Finetuning with Sampling》。作者们将专家示例调整得更像模型自己会产出的内容，然后用这些示例进行监督微调。\n\nLino Le Van选了《LeJEPA》。它通过在嵌入空间中从一个视图预测输入的另一个视图来学习表示，并给这些嵌入一个简单的高斯目标分布。\n\nDaniel Kim和我都选了《Recursive Language Models》。给模型一个REPL，它就能编写代码来检查长输入，并在更小的片段上调用自身。\n\nVibhu Sapra选了小米的《MiMo-V2.6》，因为有机会看到大规模强化学习运行的训练曲线。\n\n播客笔记按主题整理了这些论文。如果你在悉尼，alphaXiv的会议索引对找海报很方便。\n\n至于NeurIPS的其他论文，Han Xiao从ICC的Vista Point拍的照片能让你感受海报环节的规模。\n\n在X上查看帖子 ↗\n\n我们从AIE和NeurIPS悉尼现场的解读是：研究讨论的风向已摆回模型如何构建和训练。扩散架构、预训练与中期训练、可解释性不断被提及。持续学习、循环Transformer、递归智能体以及柏拉图表示假说也是如此。\n\n在X上查看帖子 ↗\n\n虽然有很多预训练/中期训练的讨论，但也有大量量化交易、后训练和强化学习环境供应商。\n\n&nbsp;Nemotron-Cascade因逐域分阶段强化学习而获得最佳论文奖。Sejnowski–Hinton奖颁给了2017年的弹性权重巩固论文，这是一种在学习新任务的同时保留网络先前所学的方法。\n\n2026年12月6日至12月7日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站可搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个栏目。你可以选择订阅或退订邮件频率！\n\nAI Twitter回顾\n\nAI密码分析与Web PKI碰撞，节奏提案与监管\n\n实验室确认的密码学弱点：根据Turing Post的摘要，Anthropic和OpenAI确认，未发布的模型独立发现了现有密码系统数学基础中的弱点，而不仅仅是实现漏洞。\n\n范围：两家实验室均未点名算法。双方都表示NIST的后量子标准不受影响，且没有立即的公共威胁。\n\n浏览器回应：Chrome和Edge计划于2027年3月15日停止信任ECDSA P-256 CA链，Windows计划……"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/7/llm/": {
+    "zh_title": "LLM CLI 工具：推理、OpenAI 端点与 Datasette 集成（Datasette Advent 第 7 天）",
+    "zh_body": "我把自己的 Advent 日历系列范围扩大了，纳入了更广泛的 Datasette 生态中的其他项目，所以今天的视频是关于 LLM 的。\n\n我演示了 LLM 今年落地的两个最大功能，都来自 8 月的 LLM 0.32。\n\n第一个是推理支持：LLM 现在可以把模型的推理 token 以灰色文字显示在标准错误上，这些内容也会被记录下来，并通过 Python API 提供。\n\n第二个是 llm openai endpoint 命令，可以用一条命令针对任何 OpenAI 兼容的 API 端点运行提示词。多亏了 uvx，你甚至不需要先安装 LLM。下面是我在视频里用的命令，让通过 llama-server 在本地运行的 Qwen 4 35B-A3B 描述我拍的一张鹈鹕照片：\n\nuvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses\n\n视频还演示了我今天给 datasette-llm 加的一个功能：一个用于管理 LLM 中哪些模型可用于哪些用途的界面。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/7/datasette-llm-2/": {
+    "zh_title": "datasette-llm 0.3a0 版本发布",
+    "zh_body": "发布：datasette-llm 0.3a0\n\n拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面上为每个用途选择默认模型，并设置允许或禁止使用哪些模型。datasette.yaml 中的设置优先级更高。更改会存储在 Datasette 的内部数据库中，页面会显示谁更改了什么的历史记录。#14\n\n今天的降临节日历视频在 4 分 26 秒处演示了这个功能。它看起来是这样的：\n\n标签：llm, datasette"
+  },
+  "x:https://x.com/levie/status/2130181274728046692": {
+    "zh_title": "上下文决定一切：企业AI成败的关键",
+    "zh_body": "对于AI代理来说，上下文就是一切，它将完全决定企业能否真正从AI中获得实实在在的杠杆效应。如果人们需要获取正确的数据才能高效工作，那么AI代理对此的需求要强100倍。\n\n基本上在整个IT发展史上，知识管理一直是最费力不讨好的企业工作类别之一。而现在，它可能突然成为最重要的领域之一。\n\n在大多数企业中，这些项目和计划之所以失败，是因为信息会变得过时和失效。好处相当有限，因为最好的情况也不过是员工在查找所需信息时每天节省一个小时。大量的维护工作，有限的收益。\n\n现在，AI代理登场了。AI代理是我们第一次拥有可以以机器速度读取和处理的信息。而且规模几乎是无限的。这意味着获取正确信息所带来的杠杆效应急剧增加，而使用错误信息所带来的灾难也相应地严重。\n\n这些上下文存在于我们的企业信息中，公司如何组织、治理并在人与AI代理之间连接这些信息，几乎将决定它们能用AI走多快。\n\n各种规模的企业都需要解决这个巨大的问题。对于今天能够为企业构建这一能力的任何人来说，都有大量的机会。这一切都不会自然发生——它需要真正的纪律和努力，但产出收益将变得巨大。"
+  },
+  "x:https://x.com/swyx/status/2130162035245937082": {
+    "zh_title": "ScottWu46 招募「复仇者」的底层逻辑",
+    "zh_body": "说白了，这就是 @ScottWu46 招募「复仇者」的方式。https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct"
+  },
+  "x:https://x.com/amasad/status/2130156093502579165": {
+    "zh_title": "用重复性劳损（RSI）换高薪，工程师这钱挣得值吗？",
+    "zh_body": "给工程师开出高薪，代价却是让他们患上重复性劳损（RSI），这事儿听着还挺“不错”的。https://t.co/pN8msfOX1K"
+  },
+  "x:https://x.com/swyx/status/2130149628951793938": {
+    "zh_title": "Codex悄悄停更增长数据，没人察觉；Antigravity用户破500万",
+    "zh_body": "我觉得挺有意思的：Codex突然有一天就不再公布每日增长数字了，结果既没人抱怨，也没人惦记。\n\n上面这张图是@petergostev 最后更新的版本。\n\n另一边，@_mohansolo 现在公布 Antigravity 有 500 万用户，这个量级正好是 Codex 五月份时的水平。"
+  },
+  "x:https://x.com/joshwoodward/status/2130138895178506438": {
+    "zh_title": "多数创作工具逼你从零开始，Pillowfort 让你从零或一键 Remix",
+    "zh_body": "大多数创作工具都逼着你从零开始。而用 Google Labs 的 Pillowfort，你既可以从零创作，也可以随手抓一个有趣的示例，点一下 Remix，就能把它变成全新的东西。如今 Remix 在表情包、视频和游戏里很流行，但我们觉得，随着时间推移，它会扩散到更多领域！"
+  },
+  "x:https://x.com/nikunj/status/2130134221817802837": {
+    "zh_title": "AI 内部，住着两只狼",
+    "zh_body": "AI 内部，住着两只狼。\n\n有些人一辈子深耕一门手艺，突然感到无力。想想那些写了五到十年代码的人，一觉醒来发现，自己可能再也不用写代码了。手写代码已经不重要了，更重要的是它上面的抽象层。我很多写代码的朋友都有那种失落感：“我甚至都不想再写代码了。”\n\n那些在一个数学问题上钻研了五到十年的人也一样。一个又一个实验，像纳维-斯托克斯方程或黎曼猜想这样的难题，被 AI 攻克了。我确实在数学家里看到很多恐惧、不确定和怀疑。作为一个不在那两个领域的人，我对此有很深的共情。我绝不是说说完了。但你能感觉到他们身上的一点冷漠，就像，天哪，我一辈子磨这门手艺到底在干嘛？这完全合理。\n\n然后是另一边，人们突然如此自由。想想普通消费者，或者像我这样的产品人。我最后聊到的人更多在光明面，那些有行动力的人，突然被解开了枷锁。一个有强大分销或销售能力的人，终于能打造自己梦想中的产品了。\n\n那个曾被软件束缚的外科医生，现在自己做了软件，端到端地跑通一切。一个朋友的奶奶，只是通过和 Muse 聊天发现了这个，现在就能开店、做教学工具。这些人简直乐上天了。他们不必再受限于自己做事的知识。只要他们和 AI，加上大量坚持和行动力，问出深入、好奇的问题，就能实现我这辈子想都想不到的事。他们最大的障碍只是时间和行动力。\n\n疯狂的是，这就是我们生活的分裂世界：人们要么在经历存在危机，要么在狂喜，中间隔着巨大的山谷。我不认为有谁真正赢了。随着这些模型的递归自我改进增强，抽象层次会不断升高，我们需要开放心态，未来在于继续更有野心，是我们 AND AI。"
+  },
+  "x:https://x.com/petergyang/status/2130132842059534504": {
+    "zh_title": "12岁少年跳起踩踏倒地者头颈，至今难以置信",
+    "zh_body": "还是不敢相信，一个12岁的孩子竟然跳起来，踩在已经倒地的Jacky的头部和脖子上。说实话，我现在想起来还是很生气。"
+  },
+  "x:https://x.com/garrytan/status/2130125584378528197": {
+    "zh_title": "AI时代：会说话，就能造东西",
+    "zh_body": "AI意味着：只要你能开口说话，你就能动手做东西。\n\nhttps://t.co/me2vJrhTih https://t.co/jzFf5nuE4R"
+  },
+  "x:https://x.com/adityaag/status/2130122426575204644": {
+    "zh_title": "赶紧给这孩子颁个菲尔兹奖吧",
+    "zh_body": "赶紧给这孩子颁个菲尔兹奖吧。https://t.co/M46eA2mO7x"
+  },
+  "x:https://x.com/petergyang/status/2130105107627102466": {
+    "zh_title": "“我们永远不会招一千个人”",
+    "zh_body": "“我们永远不会招一千个人。”\n\n来自 @spawn 的 @jsnnsa 说：\n\n“这主要是因为智能体现在能完成大约一千人份的工作量。\n\n2024 年我刚创办 Spawn 时，发过一条推文，大意是：我觉得一家公司只靠不到 20 个人，也有可能做到上市。\n\n这个看法到现在没变。真要说的话，我觉得人数还会更少。”\n\n📌 观看我们的完整节目：https://t.co/DQer8P4J21"
+  },
+  "x:https://x.com/petergyang/status/2130101382900510794": {
+    "zh_title": "人们最想知道的5个问题是什么？",
+    "zh_body": "@ahuja_karan @grok 人们最想知道的5个问题是什么？"
+  },
+  "x:https://x.com/swyx/status/2130027441737568402": {
+    "zh_title": "@pangram 我的主题演讲在直播开始约20分钟后登场",
+    "zh_body": "@pangram 我的主题演讲在直播开始约20分钟后登场 https://t.co/Y0rIGYoml7"
+  },
+  "macro:https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html": {
+    "zh_title": "彼得森：凯文·沃什想让美联储闭门辩论更开放",
+    "zh_body": "这位新任主席想重塑美联储的辩论与沟通方式。但他面前是一堵阻力之墙。"
   }
 }

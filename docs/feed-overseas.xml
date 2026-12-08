@@ -6,6 +6,78 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建</title>
+    <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</link>
+    <guid isPermaLink="false">overseas-a95184331071f145</guid>
+    <pubDate>Tue, 08 Dec 2026 12:26:52 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>全球最大的人工智能会议正在悉尼如火如荼地进行，主赛道投稿量达到30,709篇，比去年增长了42%。</p>
+<p>在我们与alphaXiv合作的最佳论文播客中，我们问每个人：今年读到的最想推荐给朋友的一篇论文是什么？五个人，给出了四个选择。</p>
+<p>Rehaan Ahmad选了《Finetuning with Sampling》。作者们将专家示例调整得更像模型自己会产出的内容，然后用这些示例进行监督微调。</p>
+<p>Lino Le Van选了《LeJEPA》。它通过在嵌入空间中从一个视图预测输入的另一个视图来学习表示，并给这些嵌入一个简单的高斯目标分布。</p>
+<p>Daniel Kim和我都选了《Recursive Language Models》。给模型一个REPL，它就能编写代码来检查长输入，并在更小的片段上调用自身。</p>
+<p>Vibhu Sapra选了小米的《MiMo-V2.6》，因为有机会看到大规模强化学习运行的训练曲线。</p>
+<p>播客笔记按主题整理了这些论文。如果你在悉尼，alphaXiv的会议索引对找海报很方便。</p>
+<p>至于NeurIPS的其他论文，Han Xiao从ICC的Vista Point拍的照片能让你感受海报环节的规模。</p>
+<p>在X上查看帖子 ↗</p>
+<p>我们从AIE和NeurIPS悉尼现场的解读是：研究讨论的风向已摆回模型如何构建和训练。扩散架构、预训练与中期训练、可解释性不断被提及。持续学习、循环Transformer、递归智能体以及柏拉图表示假说也是如此。</p>
+<p>在X上查看帖子 ↗</p>
+<p>虽然有很多预训练/中期训练的讨论，但也有大量量化交易、后训练和强化学习环境供应商。</p>
+<p>&amp;nbsp;Nemotron-Cascade因逐域分阶段强化学习而获得最佳论文奖。Sejnowski–Hinton奖颁给了2017年的弹性权重巩固论文，这是一种在学习新任务的同时保留网络先前所学的方法。</p>
+<p>2026年12月6日至12月7日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站可搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个栏目。你可以选择订阅或退订邮件频率！</p>
+<p>AI Twitter回顾</p>
+<p>AI密码分析与Web PKI碰撞，节奏提案与监管</p>
+<p>实验室确认的密码学弱点：根据Turing Post的摘要，Anthropic和OpenAI确认，未发布的模型独立发现了现有密码系统数学基础中的弱点，而不仅仅是实现漏洞。</p>
+<p>范围：两家实验室均未点名算法。双方都表示NIST的后量子标准不受影响，且没有立即的公共威胁。</p>
+<p>浏览器回应：Chrome和Edge计划于2027年3月15日停止信任ECDSA P-256 CA链，Windows计划……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.</p>
+<p>On our best-papers episode with alphaXiv, we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks.</p>
+<p>Rehaan Ahmad picked Finetuning with Sampling. The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning.</p>
+<p>Lino Le Van picked LeJEPA. It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution.</p>
+<p>Daniel Kim and I both picked Recursive Language Models. Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces.</p>
+<p>Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run.</p>
+<p>The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters.</p>
+<p>As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions.</p>
+<p>View post on X ↗</p>
+<p>Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and the Platonic Representation Hypothesis.</p>
+<p>View post on X ↗</p>
+<p>While there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors.</p>
+<p>&amp;nbsp;Nemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before.</p>
+<p>AI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
+<p>AI Twitter Recap</p>
+<p>AI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation</p>
+<p>Lab-confirmed cryptographic weaknesses: According to a Turing Post summary, Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing crypto</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] LLM CLI 工具：推理、OpenAI 端点与 Datasette 集成（Datasette Advent 第 7 天）</title>
+    <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+    <guid isPermaLink="false">overseas-3c8e42a7c31f40c7</guid>
+    <pubDate>Tue, 08 Dec 2026 07:57:32 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/llm/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我把自己的 Advent 日历系列范围扩大了，纳入了更广泛的 Datasette 生态中的其他项目，所以今天的视频是关于 LLM 的。</p>
+<p>我演示了 LLM 今年落地的两个最大功能，都来自 8 月的 LLM 0.32。</p>
+<p>第一个是推理支持：LLM 现在可以把模型的推理 token 以灰色文字显示在标准错误上，这些内容也会被记录下来，并通过 Python API 提供。</p>
+<p>第二个是 llm openai endpoint 命令，可以用一条命令针对任何 OpenAI 兼容的 API 端点运行提示词。多亏了 uvx，你甚至不需要先安装 LLM。下面是我在视频里用的命令，让通过 llama-server 在本地运行的 Qwen 4 35B-A3B 描述我拍的一张鹈鹕照片：</p>
+<p>uvx llm openai endpoint http://localhost:8080/v1 \
+  --model Qwen4-35B-A3B \
+  &#x27;describe this photo&#x27; -a pelicans.jpg --responses</p>
+<p>视频还演示了我今天给 datasette-llm 加的一个功能：一个用于管理 LLM 中哪些模型可用于哪些用途的界面。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
+I&#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&#x27;s video is about LLM.</p>
+<p>I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.</p>
+<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>
+<p>The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don&#x27;t even need to install LLM first. Here&#x27;s the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:</p>
+<p>uvx llm openai endpoint http://localhost:8080/v1 \
+  --model Qwen4-35B-A3B \
+  &#x27;describe this photo&#x27; -a pelicans.jpg --responses</p>
+<p>The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.</p>
+<p>Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 批量为一的个性化细胞疗法，机器人如何破局？</title>
     <link>https://latent.space/p/multiply/</link>
     <guid isPermaLink="false">overseas-481a9813a9f382c7</guid>
@@ -127,32 +199,21 @@ The integration of autonomous AI agents to enable RSI-style improvements may pro
 <blockquote><p>A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA&#x27;s privileged position is fundamentally changing.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] LLM 界面设计中的「AI味」及如何避免</title>
-    <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
-    <guid isPermaLink="false">overseas-9c2a900d50a2f11e</guid>
-    <pubDate>Mon, 07 Dec 2026 13:33:18 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] datasette-llm 0.3a0 版本发布</title>
+    <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+    <guid isPermaLink="false">overseas-c1172191f043c57f</guid>
+    <pubDate>Mon, 07 Dec 2026 15:03:41 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>大家都熟悉 LLM 生成文本的「AI味」——比如「值得命名」、「没有X，就没有Y」、「这就是为什么X很重要」等等。你越是用 Claude 这类工具来辅助 UI 设计，就越会注意到这个领域里也冒出了类似的痕迹。</p>
-<p>Taylor Finley 在这个方便的 Gist 里收集了一大堆这样的例子。我自己在实验中也遇到过不少：</p>
-<p>等宽字体的「眉毛」和战术性装饰——就是 Claude 特别喜欢在页面或区块顶部加的那种奇怪的小号全大写副标题。</p>
-<p>文案和标题里的上下文泄露——模型总是忍不住给任何用到 &lt;input type=&quot;file&quot;&gt; 的工具加上一句「所有文件都在你的浏览器本地处理」，哪怕根本没有上传到服务器。</p>
-<p>「指甲盖」卡片和卡片套卡片——Claude 超爱那种顶部带彩色弧形边框的卡片！</p>
-<p>表演式营销文案，Taylor 形容为「每个屏幕读起来都像一家缺乏安全感的创业公司的落地页」。</p>
-<p>这个 Gist 的设计初衷是粘贴到 agent 里让它跑一遍审计。我在自己的一个项目上试了试，它还真揪出了我还没来得及清理掉的一处问题。</p>
-<p>来自 Hacker News</p>
-<p>标签：ai, generative-ai, llms, claude</p>
+<p>发布：datasette-llm 0.3a0</p>
+<p>拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面上为每个用途选择默认模型，并设置允许或禁止使用哪些模型。datasette.yaml 中的设置优先级更高。更改会存储在 Datasette 的内部数据库中，页面会显示谁更改了什么的历史记录。#14</p>
+<p>今天的降临节日历视频在 4 分 26 秒处演示了这个功能。它看起来是这样的：</p>
+<p>标签：llm, datasette</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>LLM UI Smells &amp;amp; How to Avoid Them
-Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&quot;, &quot;No X, no Y&quot;, &quot;that&#x27;s why X mattered&quot;, etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p>
-<p>Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I&#x27;ve encountered in my own experiments:</p>
-<p>Monospace &quot;Eyebrows&quot; &amp;amp; Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.</p>
-<p>Context Leakage in Copy &amp;amp; Headers where the model can&#x27;t resist adding &quot;All files processed locally in your browser&quot; to any tool that uses &amp;lt;input tye=&quot;file&quot;&amp;gt; without uploading to a server.</p>
-<p>&quot;Fingernail&quot; Cards &amp;amp; Card Inception - Claude loves those cards with a colored curved border on the top!</p>
-<p>Performative Marketing Copy, which Taylor describes as &quot;Every screen reads like an insecure startup landing page&quot;.</p>
-<p>The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn&#x27;t yet stamped out.</p>
-<p>Via Hacker News</p>
-<p>Tags: ai, generative-ai, llms, claude</p></blockquote>]]></description>
+<blockquote><p>Release: datasette-llm 0.3a0</p>
+<p>Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette&#x27;s internal database, and the page shows a history of who changed what. #14</p>
+<p>Today&#x27;s advent calendar video includes a demo of this feature at 4m26s. It looks like this:</p>
+<p>Tags: llm, datasette</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] AI系统工程的价值所在</title>
@@ -195,88 +256,6 @@ Everyone is familiar with the tells of LLM-generated text - &quot;worth naming&q
 <p>Real “engineers” and “architects” think that what we do is sloppy by comparison. You need only look at some awesome engineering stories to remind yourself what the best engineering does: identify and break through constraints.</p>
 <p>Per Amdahl’s Law, whatever you are currently bottlenecked by is the thing that actually limits how well you can scale and grow. In classic software engineering, you typically pendulum between two “bounds” - at any given point in time you are either CPU bound (processing within your system) or I/O bound (waiting for data transfer in/out of your system). I find a system of “bounds” a useful simple mental model for quickly identifying what is holding you back.</p>
 <p>For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, wha</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette Apps：在Datasette中构建自定义HTML+JS应用（Datasette Advent Day 6）</title>
-    <link>https://simonwillison.net/2026/Dec/6/datasette-apps/</link>
-    <guid isPermaLink="false">overseas-3159b97282b2cc36</guid>
-    <pubDate>Mon, 07 Dec 2026 05:40:29 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/6/datasette-apps/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Apps 是内置于 Datasette 中的 HTML+JavaScript 应用，它们运行在一个沙箱环境中，可以受控地对附加的数据库执行查询。</p>
-<p>在这个视频演示中，我使用 Datasette Apps 针对 iNaturalist 的鹈鹕目击数据构建了一个自定义仪表盘应用。</p>
-<p>更多关于该插件的信息，请参阅 datasette-apps 的 README。</p>
-<p>标签：datasette, datasette-apps</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)
-Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p>
-<p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p>
-<p>Read more about the plugin in the datasette-apps README.</p>
-<p>Tags: datasette, datasette-apps</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] NeurIPS 2026前瞻：alphaXiv年度百篇论文精选</title>
-    <link>https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/</link>
-    <guid isPermaLink="false">overseas-9e8011fe699f187b</guid>
-    <pubDate>Sun, 06 Dec 2026 13:37:01 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>过去一年，递归智能体、自蒸馏和更快的推理成了我们阅读的重点。</p>
-<p>去年NeurIPS，我们和alphaXiv团队聊了聊如何找到好论文，以及如何让论文背后的工作更容易上手。今年NeurIPS在悉尼举办，我们再次联系了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读哪些论文。</p>
-<p>团队先看了alphaXiv上的阅读数据，然后问研究人员：这些数字漏掉了什么？想浏览会议日程，可以看alphaXiv的NeurIPS 2026论文索引。</p>
-<p>我们从每个人的推荐开始。Rehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重它学习表征的方法。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，因为它的多教师蒸馏，以及团队公开了一次大规模强化学习运行。</p>
-<p>本期内容</p>
-<p>递归语言模型与长输入</p>
-<p>《Finetuning with Sampling》以及如何选择训练样本</p>
-<p>DFlash中的扩散草稿与DSpark中的负载感知验证</p>
-<p>循环Transformer与何时停止推理</p>
-<p>DeepSeek-V4.1-Flash与更小的KV缓存</p>
-<p>可解释性方法的“死鲑鱼”测试</p>
-<p>单次生成与连续潜在扩散</p>
-<p>Fast-WAM的叠毛巾实验</p>
-<p>OpenResearch：运行和追踪实验</p>
-<p>论文亮点</p>
-<p>我们按类别过了一遍alphaXiv的列表，聊了聊哪些最突出。下面重点介绍几篇。</p>
-<p>智能体</p>
-<p>Daniel选的《Recursive Language Models》让模型把长提示拆开，把更多算力花在难的部分上。</p>
-<p>后训练</p>
-<p>Rehaan选的《Finetuning with Sampling》问的是：当专家示例被重塑得更接近模型自己会生成的内容时，监督微调能走多远。</p>
-<p>推理</p>
-<p>Rehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证量。</p>
-<p>架构</p>
-<p>Rehaan单独挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨何时停止循环，《How Much Is One Recurrence Worth?》则问复用一层能带来多少容量增益。</p>
-<p>开放模型</p>
-<p>Lino认为DeepSeek-V4.1-Flash值得一个大版本号，理由是它的因果编码器-解码器架构和大幅缩小的KV缓存。</p>
-<p>可解释性与安全</p>
-<p>Lino选的《Dead Salmons》问的是：可解释性方法在未经训练的网络中是否还能找到令人信服的模式。《Mind Viruses》则问哪些想法会扎根并传播。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>What we’re reading from a year of recursive agents, self-distillation, and faster inference.    
-At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026.    
-The team started with readership on alphaXiv, then asked researchers what the numbers had missed. For the conference program, browse alphaXiv’s NeurIPS 2026 paper index.    
-We started with everyone’s picks. Rehaan chose Finetuning with Sampling, a fresh look at how far supervised fine-tuning can go. Lino picked LeJEPA for its approach to learning representations. Daniel picked Recursive Language Models, which lets a model inspect long inputs with code. swyx had the same pick. Vibhu chose MiMo-V2.6 for its multi-teacher distillation and the team’s public look at a large RL run.    
-In this episode</p>
-<p>Recursive Language Models and long inputs</p>
-<p>Finetuning with Sampling and how to choose training examples</p>
-<p>Diffusion drafting in DFlash and load-aware verification in DSpark</p>
-<p>Looped transformers and when to stop reasoning</p>
-<p>DeepSeek-V4.1-Flash and smaller KV caches</p>
-<p>The Dead Salmons test for interpretability methods</p>
-<p>One-pass generation and continuous latent diffusion</p>
-<p>Fast-WAM’s towel-folding experiment</p>
-<p>OpenResearch for running and tracking experiments
-    
-Paper highlights from the episode    
-We went through alphaXiv’s list category by category and talked about what stood out. A few are highlighted below.    
-Agents    
-Daniel’s Recursive Language Models pick lets a model break up a long prompt and spend more compute on the hard parts. Recursive Language Models    
-Post-training    
-Rehaan’s Finetuning with Sampling pick asks how far supervised fine-tuning can go when expert examples are reshaped to be closer to what the model would produce on its own. Finetuning with Sampling    
-Inference    
-Rehaan pairs DFlash, which uses diffusion to draft tokens, with DSpark, which adjusts how much to verify as the server gets busy. DFlash · DSpark    
-Architectures    
-Rehaan singles out two looped-transformer papers. Fixed-Point Reasoners explores when to stop looping, and How Much Is One Recurrence Worth? asks how much capacity you gain by reusing a layer. Fixed-Point Reasoners · How Much Is One Recurrence Worth?    
-Open models    
-Lino thought DeepSeek-V4.1-Flash deserved a major version bu</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>

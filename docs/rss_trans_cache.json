@@ -1,24 +1,4 @@
 {
-  "x:https://x.com/amasad/status/2127942418897191188": {
-    "zh_title": "亚马逊是最有中国味的美国科技公司",
-    "zh_body": "亚马逊是最有中国味的美国科技公司。什么都讲究快速铺开、全面扩散，成本优化做到极致，靠基础设施来赚钱。\n\n所以它下场做开放权重模型，完全说得通。https://t.co/Qyg3pmSOsK"
-  },
-  "x:https://x.com/ryolu_/status/2127930953708585082": {
-    "zh_title": "台北生活真不错 😌",
-    "zh_body": "在台北的生活一直很棒 😌 https://t.co/vyrrRkH33s"
-  },
-  "macro:https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html": {
-    "zh_title": "朝鲜誓言将中朝关系列为外交首要优先事项",
-    "zh_body": "朝鲜和中国领导人呼吁加强协作、拉紧双边关系。北京方面正试图把这个封闭的核武国家拉近自己的轨道。"
-  },
-  "macro:https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html": {
-    "zh_title": "澳大利亚第三季度GDP增长1.9%创一年多新低，不及预期",
-    "zh_body": "澳大利亚第三季度经济增速放缓至1.9%，创下一年多以来的最低水平，且低于市场预期。\n\n这一弱于预期的增长数据，让央行在继续收紧货币政策以遏制通胀的问题上更加进退两难。"
-  },
-  "overseas:https://openai.com/index/the-demand-for-frontier-intelligence": {
-    "zh_title": "前沿智能的需求：企业如何用上推理模型",
-    "zh_body": "OpenAI 经济研究团队考察了企业对前沿推理模型的使用是如何增长的，以及不同岗位和不同能力水平下，使用情况又有哪些差异。"
-  },
   "overseas:https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
     "zh_title": "播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测",
     "zh_body": "Florian Brand和Nathan Lambert现在每月为Interconnects播客一次。我们对AI世界最重要议题的辩论做快速反应。这包括最近的模型，比如亚马逊Ergo和Thinky的Inking 2 Small。随着我们进入这些流程，请告诉我们你喜欢什么、不喜欢什么、我们应该多做些什么等等。（供参考：Nathan正在推动我们俩改进音频/视频设备。等他的新办公室布置好，Nathan的音频和视频也会更好。）\n\n章节/主题：\n\n00:00 亚马逊Ergo与美国开放权重模型\n\n05:42 收入分成 vs. 开放许可证\n\n09:56 黄仁勋的小插曲与远程访问漏洞\n\n13:02 预测美国开放-封闭模型差距\n\n19:00 美国数据公司应该卖给中国吗？\n\n27:24 前沿评估、PostTrainBench与RSI限制\n\n38:57 Gemini 4 Neon评测（试试看！！！）\n\n44:09 与Muse一起升级\n\n49:16 假期总结（与Phoebe）\n分享\n在Apple Podcasts、Spotify以及你获取播客的任何地方收听。其他Interconnects播客，请到这里。\n\n我们讨论的链接\n\n亚马逊Ergo（2026年12月1日）：公告、Hugging Face、Artificial Analysis\n\n亚马逊AGI实验室关闭与裁员（2026年7月24日）\n\nInterconnects开放模型仪表板\n\nThinking Machines，Inkling 2 Small公告（2026年11月5日）\n\nNVIDIA Nemotron 4 Super公告（2026年12月1日）\n\nOpenMDW开放模型许可证（2026年8月31日）\n\nReflection AI，介绍Beam（2026年10月5日）\n\nChinaTalk关于远程访问漏洞：远程访问规则将减缓中国AI（2026年11月24日），BIS终于表明立场（2026年11月17日）\n\nThe Information关于NVIDIA审查neocloud客户名单（2026年11月29日）\n\nPacing the Frontier：公开信（2026年7月28日），Dario Amodei，“我们必须控制前沿”（第二部分）（2026年11月30日）\n\nAnthropic，“蒸馏防御”（2026年10月12日）\n\nOpenAI，“对抗性蒸馏”（2026年11月20日）\n\nPostTrainBench\n\nGemini 4 Neon（2026年11月18日）：Google DeepMind模型卡、Google Antigravity博客\n文字记录\n00:00:00 Nathan Lambert：欢迎回来，Florian，在线。你觉得亚马逊的Ergo模型怎么样？美国开放模型回来了吗？\n00:00:10 Florian Brand：嗯，我的意思是，这几周对开放模型来说是一段相当旅程。中国面临很大压力，现在美国每个人似乎都在发布自己的模型。没有人预料到亚马逊会推出一个模型，尤其是在他们砍掉整个亚马逊AGI团队之后。所以大家都以为Nova死了。然后不知从哪儿冒出来，他们创建了那个模型，在现在越来越常见的收入分成许可证下发布，当然上面还有AUP。但看起来相当有趣。\n00:01:01 Nathan Lambert：AUP是可接受使用政策。我们需要从这些实验室获取情报，关于"
@@ -798,5 +778,25 @@
   "macro:https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html": {
     "zh_title": "特朗普施压美联储：要求利率全球最低，政策决议前放话",
     "zh_body": "美联储预计将加息25个基点，把利率区间上调至4%-4.25%，以遏制高于目标的通胀水平。\n\n就在美联储即将公布政策决议之际，特朗普提出要求，称美国应当享有“所有国家中最低的”利率。"
+  },
+  "overseas:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/": {
+    "zh_title": "iOS 与 AI：应用倒置与 AI 抽象化",
+    "zh_body": "Mark Gurman 认为 iOS 需要为 AI 重新设计；我认为他说得对，而且我认为苹果在软件上的处境比任何人——包括苹果自己——所理解的都更加严峻。"
+  },
+  "x:https://x.com/joshwoodward/status/2130413862252097937": {
+    "zh_title": "能和大家一起合作真是太棒了！",
+    "zh_body": "能和大家一起合作真是太棒了！https://t.co/tq9iMTsdrl"
+  },
+  "x:https://x.com/joshwoodward/status/2130413153288876277": {
+    "zh_title": "Nano Banana 3 联手 Flow：创作者的硬核生产力",
+    "zh_body": "Nano Banana 3 × Flow = 创作者的硬核生产力\n\n这是我们迄今最强的模型：\n+ 透明背景（呼声最高的需求）\n+ 对象分割（我的最爱）\n+ 字体颜色、样式与控制\n+ 拖拽移动\n+ 标注即编辑\n+ 视觉理解 https://t.co/DDodXK1F4b"
+  },
+  "x:https://x.com/rauchg/status/2130386270778225064": {
+    "zh_title": "Jolly 版本发布",
+    "zh_body": "Jolly 版本发布 https://t.co/WCJnLpVZF8"
+  },
+  "macro:https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "小国经验：G20大国可以学到什么",
+    "zh_body": "小国在应对二十国集团（G20）经济体面临的诸多政策难题上有着亲身经验，但它们却很少有机会参与该集团的讨论。通过与这些国家更紧密地合作，G20可以借鉴它们的成功经验，并发现其成员国可能忽视的解决方案。"
   }
 }

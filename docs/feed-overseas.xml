@@ -6,6 +6,17 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Stratechery] iOS 与 AI：应用倒置与 AI 抽象化</title>
+    <link>https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/</link>
+    <guid isPermaLink="false">overseas-2319d7aefdc1846e</guid>
+    <pubDate>Wed, 09 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Mark Gurman 认为 iOS 需要为 AI 重新设计；我认为他说得对，而且我认为苹果在软件上的处境比任何人——包括苹果自己——所理解的都更加严峻。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Mark Gurman argues that iOS needs to be rethought for AI; I think he&#x27;s right, and I think that Apple&#x27;s software position is more dire than anyone — including Apple — understands.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新</title>
     <link>https://simonwillison.net/2026/Dec/9/datasette/</link>
     <guid isPermaLink="false">overseas-8a7d1a62092ecfa4</guid>
@@ -382,31 +393,6 @@ The integration of autonomous AI agents to enable RSI-style improvements may pro
 <p>NSA的特权地位：美国国家安全局长期以来在加密标准制定和漏洞利用方面拥有独特优势，但随着商业加密技术的普及和AI驱动的攻击手段演变，这种优势正在被根本性地重塑。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA&#x27;s privileged position is fundamentally changing.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 2026.49：智能体之问</title>
-    <link>https://stratechery.com/2026/agent-questions/</link>
-    <guid isPermaLink="false">overseas-f6047a27b8cb8d6e</guid>
-    <pubDate>Sat, 05 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/agent-questions/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>（图片来源：Noah Berger/Getty Images for Amazon Web Services）</p>
-<p>欢迎回到本周的 Stratechery 精选！</p>
-<p>提醒一下，每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。此外，您完全可以控制我们发送给您的邮件。如果您不想收到 This Week in Stratechery 的邮件（没有播客），请在投递设置中取消勾选。</p>
-<p>言归正传，以下是本周我们最喜欢的几篇内容。</p>
-<p>商业与定义。我最喜欢的 Stratechery 文章之一是 2022 年的《数据与定义》，当时 Ben 通过剖析苹果广告政策中的精确措辞，探讨了 ATT 变化的广泛影响。与 2022 年的那次练习不同，本周的 Stratechery 文章接受了另一个挑战：在一个所有语言都不完美的“智能体商务”类别中，我们应如何理解消费者行为？Ben 认为，当前的定义过于狭窄，依赖当代指标是短视的。我们在本周 Sharp Tech 的第一小时里讨论了所有这些——包括各种机构、分析师和听众，他们怀疑“智能体商务”是否或将会是一件大事。—— Andrew Sharp</p>
-<p>亚马逊的全栈策略。本周对 AWS CEO Matt Garman 的 Stratechery 采访提前一周录制，这意味着它涵盖了亚马逊智能体基础设施方法的每一个组成部分，只差一个：本周出人意料地发布了 Ergo，一个看似非常强大的新开放权重模型。周三的更新补上了这个缺口，不仅报道了 Ergo 的到来，还涵盖了 AWS 战略逻辑的整体连贯性。如果提供计算最终成为商品化业务，这与 AWS 过去 20 年主导的业务并无不同，而该公司已经在为未来几十年部署类似的策略。—— AS</p>
-<p>清洗与政治。本周的 Sharp China 是一期繁忙的节目，我们将其放在付费墙外，Bill 和我首先带您一窥中共各级持续进行的清洗。与经济长期低迷的报道并行的是，中国官僚体系可能陷入瘫痪，反馈回路可能断裂，干部反腐运动无疑让人想起 50 年前的毛泽东时代。然后：美国的动荡，本周黄仁勋的回忆（或缺乏回忆）成为焦点，两党对芯片的愤怒可能引发地缘政治不稳定，因为漏洞被突然关闭，中国 AI 进展受挫，而中国可能别无选择，只能部署自己的政策升级。—— AS</p>
-<p>呈现：</p>
-<p>T</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>(Photo by Noah Berger/Getty Images for Amazon Web Services)</p>
-<p>Welcome back to This Week in Stratechery!</p>
-<p>As a reminder, each week, every Friday, we&amp;#8217;re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over what we send to you. If you don&amp;#8217;t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings.</p>
-<p>On that note, here were a few of our favorites this week.</p>
-<p>Commerce and Definitions. One of my favorite Stratechery posts ever was 2022’s Data and Definitions, where Ben explored the broad implications of Apple’s ATT changes by parsing the precise language in the company&amp;#8217;s advertising policy. In contrast to that exercise in 2022, this week’s Stratechery Article embraces a different challenge: how should we understand consumer behavior in an &amp;#8220;agentic commerce&amp;#8221; category where all the language is imperfect? Ben’s argues that current definitions are too narrow, and reliance on contemporary metrics is myopic. We discussed all of it for the first hour of this week’s Sharp Tech—including a variety of institutions, analysts, and listeners who are skeptical that &amp;#8220;agentic commerce&amp;#8221; is, or will be, a big deal.&amp;nbsp;— Andrew Sharp</p>
-<p>Amazon’s Full Stack Approach. This week’s Stratechery Interview with AWS CEO Matt Garman was recorded one week early, which meant it hit on every component of Amazon’s approach to agentic infrastructure except one: this week’s surprise release of Ergo, a new open weights model that appears to be very capable. Wednesday’s Update closed that loop with coverage of not only Ergo’s arrival, but also the coherence of the AWS strategic logic generally. If serving compute ultimately becomes a commodity business, that’s not altogether different from the business that AWS has dominated for the past 20 years, and the company is already working to deploy a similar playbook for the decades to come. — AS</p>
-<p>Purges and Politics. We were outside the paywall for a busy episode of Sharp China this week, where Bill and I began with a window into the continued purges throughout all levels of the CCP. In parallel to stories of prolonged economic malaise, the Chinese bureaucracy may be paralyzed, feedback loops may be broken, and cadre corruption crackdowns definitely call back to Mao’s reign 50 years ago. Then: upheaval in the United States, where Jensen Huang&amp;#8217;s recoll</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

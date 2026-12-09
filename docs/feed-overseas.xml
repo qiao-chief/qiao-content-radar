@@ -6,6 +6,226 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Earshot：设备端语音转文字，隐私不出门</title>
+    <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+    <guid isPermaLink="false">overseas-de77ce4ef05a038f</guid>
+    <pubDate>Wed, 09 Dec 2026 06:38:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/8/earshot/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>昨天我写了关于 Cohere Transcript 2 Nano 的文章，讲了我怎么让它在 Mac 上实现实时转录。不过那个模型仍有 933MB，放在浏览器里跑 WebAssembly 还是太大了，不太方便……</p>
+<p>……至少我原本是这么想的。Robert Wittams 用 Opus 5.5 帮忙把模型移植到了 ONNX，并量化到 4 位，大小一下子降到了约 290 MB。然后他让模型在浏览器里跑了起来——这是 Hugging Face Spaces 上的演示，我在 iPhone 的 Mobile Safari 上加载后，成功用这个模型跑通了实时转录！</p>
+<p>来自 @rjwittams</p>
+<p>标签：ai、webassembly、生成式 AI、大语言模型、claude、cohere、编程智能体、语音转文字</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Earshot: speech to text that stays on your device
+I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>
+<p>... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here&#x27;s the Hugging Face Spaces demo, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!</p>
+<p>Via @rjwittams</p>
+<p>Tags: ai, webassembly, generative-ai, llms, claude, cohere, coding-agents, speech-to-text</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Anthropic 更新使用政策：禁止用 Claude 破解密码学</title>
+    <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+    <guid isPermaLink="false">overseas-64ff7288212de32d</guid>
+    <pubDate>Wed, 09 Dec 2026 03:17:25 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/8/anthropic/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>从今天起，我们的使用政策将禁止利用 Claude 开发新颖或改良的方法来破解广泛使用的密码学，也禁止用它求解这些密码学安全所依赖的数学难题。</p>
+<p>—— Anthropic，《使用政策更新及密码分析网络防护措施》</p>
+<p>标签：anthropic、claude、ai、llms、ai-ethics、generative-ai、ai-security-research、cryptography</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p>
+<p>&amp;mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p>
+<p>Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI如何用Codex协调漏洞响应、评估风险并提前测试防御</title>
+    <link>https://openai.com/index/vulnerability-response-with-ai</link>
+    <guid isPermaLink="false">overseas-ed1489c8631c87b3</guid>
+    <pubDate>Wed, 09 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/vulnerability-response-with-ai">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>了解OpenAI如何借助Codex来协调漏洞响应、评估各软件产品面临的风险，并在补丁发布之前就测试防御措施。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 智能体商业进行时：Apify CEO Jan Čurn 谈智能体如何买单</title>
+    <link>https://latent.space/p/apify/</link>
+    <guid isPermaLink="false">overseas-003348b4252f07e9</guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/apify/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>假如你的智能体买的第一样东西是一次 API 调用呢？</p>
+<p>比方说，你想要 Luma 上的活动列表。你的智能体找到一个爬虫工具，按结果收费。可你运行这个爬虫，本来就是为了搞清楚到底有多少场活动——那这时候你该给它多少钱？</p>
+<p>在 AI Engineer CODE 大会上，swyx 与 Apify 联合创始人兼 CEO Jan Čurn（@jancurn）坐下来聊了聊。仅十月份一个月，Apify 就向开发者支付了超过 200 万美元，是去年同期的四倍。我们想知道：这些开发者卖的是什么？当智能体来买单时，又会发生什么变化？</p>
+<p>如果条件允许，建议去 YouTube 看带注释的这期节目。在 11 分 21 秒处，你能看到智能体为 Luma 爬虫付费的过程。</p>
+<p>本期 Lightning Pod 内容</p>
+<p>Jan 如何用 MCP 切入 AI Engineer 的 MCP 赛道</p>
+<p>为什么一个只有 20 个客户的爬虫也值得维护</p>
+<p>智能体明明有 API 密钥，为什么还需要一个钱包</p>
+<p>x402 和机器支付协议如何处理支付</p>
+<p>那个三位数的发票编号，如何把 Apify 卡在每天 1000 张发票的上限</p>
+<p>Apify 是不是工具界的 OpenRouter？</p>
+<p>感谢 Atlassian 旗下 Jira 对本集的赞助。</p>
+<p>节目笔记</p>
+<p>Apify Store——浏览开发者作为 Actor 出售的工具</p>
+<p>Jan 在 Apify 的 Run 主题演讲——创作者付款与智能体演示</p>
+<p>Jan 在 AI Engineer 关于为智能体构建工具的演讲</p>
+<p>章节</p>
+<p>00:00 每月向创作者支付 200 万美元
+00:21 智能体真的在买东西吗？
+01:28 Atlassian 旗下 Jira
+01:44 Jan Čurn 与 MCP 应用
+02:28 什么是 Apify Actor？
+04:12 如何启动一个双边市场
+04:32 Apify 如何向创作者付费
+05:30 为什么网页抓取卖得动
+06:49 线索生成与自动化工作流
+08:37 智能体如何为工具付费
+09:21 x402 与机器支付协议
+10:06 在 Claude 里用一个 API 密钥
+11:21 看智能体为 Luma 爬虫付费
+12:20 为成本未知的任务定价
+13:10 构建计费系统
+14:44 发票编号用完了
+15:25 OpenRouter 的类比
+17:46 重新思考安全
+20:22 用 MCP 和纯文本为智能体设计
+21:59 为什么小型工程活动值得办</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>What if the first thing your agent buys is an API call?    
+Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many events there are?    
+At AI Engineer CODE, swyx sat down with Jan Čurn (@jancurn), cofounder and CEO of Apify. In October alone, Apify paid developers over $2 million, four times what it paid a year earlier. We wanted to know what those developers sell and what changes when an agent picks up the tab.    
+If you can, watch the annotated episode on YouTube. At 11:21 you can see the agent pay for the Luma scraper.    
+In this Lightning Pod</p>
+<p>How Jan got into the AI Engineer MCP track using MCP</p>
+<p>Why a scraper with just 20 customers can be worth maintaining</p>
+<p>When an agent needs a wallet even though it has an API key</p>
+<p>How x402 and the Machine Payments Protocol handle payment</p>
+<p>The three-digit invoice number that capped Apify at 1,000 invoices a day</p>
+<p>Is Apify the OpenRouter for tools?
+    
+Thanks to Jira by Atlassian for sponsoring this episode.    
+Show notes</p>
+<p>Apify Store — browse the tools developers sell as Actors</p>
+<p>Jan’s Run by Apify keynote — creator payouts and the agent demo</p>
+<p>Jan’s AI Engineer talk on building tools for agents
+    
+Chapters    
+00:00 $2 million a month to creators
+00:21 Are agents actually buying anything?
+01:28 Jira by Atlassian
+01:44 Jan Čurn and the MCP application
+02:28 What’s an Apify Actor?
+04:12 Getting a two-sided marketplace started
+04:32 What Apify pays creators
+05:30 Why web scraping sells
+06:49 Lead generation and automated workflows
+08:37 How agents pay for tools
+09:21 x402 and the Machine Payments Protocol
+10:06 One API key in Claude
+11:21 Watch an agent pay for a Luma scraper
+12:20 Pricing a job with an unknown cost
+13:10 Building a billing system
+14:44 Running out of invoice numbers
+15:25 The OpenRouter analogy
+17:46 Rethinking security
+20:22 Designing for agents with MCP and plain text
+21:59 The case for smaller engineering events</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 网络时光机如何助力后训练模型进行预测</title>
+    <link>https://latent.space/p/time-travel/</link>
+    <guid isPermaLink="false">overseas-a35bac6685abbc36</guid>
+    <pubDate>Tue, 08 Dec 2026 23:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/time-travel/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Wayback Machine 一直是网络生态系统中宝贵的一部分，因为它能让你查看网站的旧版本并与当前版本进行比较。如今，回顾网络历史正开始被用于模型后训练——尤其是在预测方面。</p>
+<p>在本文中，我们考察了四家公司——Parallel、Perplexity、Exa 和 Epochal——提供的网络时光旅行服务，以及它们的工具如何用于后训练。我们还采访了 Parallel 的 Ipshita Agarwal，她是新宣布的 Parallel for Model Labs 计划的产品负责人。</p>
+<p>这四家公司都已实现的基本思路是：让智能体通过搜索某个日期截止前的存档网页来回答受时间限制的问题。对于预测任务，可以另设一个评分器，根据实际发生的情况对答案进行评分。目标是在后训练期间利用这些评分来提高模型预测未来事件的能力。</p>
+<p>Parallel 与新型实验室</p>
+<p>本月，专注于为 AI 构建搜索索引的 200 亿美元公司 Parallel 宣布了“Parallel for Model Labs”——其核心索引加上一个名为 Lookback 的新 API 产品，这是一种“时间点网络搜索”，可返回过去某个日期和时间的搜索与提取结果。该公司表示，这将网络“转变为一个可验证的强化学习环境”。</p>
+<p>Agarwal 告诉我们，研究人员通常希望他们的智能体在后训练中使用与生产环境中相同的工具——包括网络搜索。对于实时搜索，主要担忧是“奖励黑客”，即智能体偷偷上网找到任务的解决方案。但能够在特定时间切断网络有助于控制这一点。</p>
+<p>Parallel Lookback 的使用；来自 Parallel</p>
+<p>新型实验室是 Lookback 的目标客户之一，该公司认为这将推动预测作为市场的需求。Agarwal 引用了消费者行为研究作为一个潜在的大规模用例。她补充说，就像 Cursor 和 Cognition 等公司涌现出来专注于 AI 编程一样，将会出现一个来自新型实验室研究的“预测领域的 Cursor”。</p>
+<p>Perplexity、Exa 和一个全新入局者</p>
+<p>Parallel 并非这个市场上唯一的玩家。价值超过 200 亿美元的 Perplexity 最近在其搜索和上下文 API 上推出了 Time Machine，“让开发者和智能体能够展示所选日期的网络原貌”。创始人兼 CEO Aravind Srinivas 发推文称，Time Machine“允许你对能够预测未来的智能体进行后训练”。</p>
+<p>在从训练中留出的 Polymarket 问题上，使用 Time Machine 训练的模型得分高于使用实时搜索训练的模型；来自 Perplexity 发布帖</p>
+<p>Exa 是一家由 a16z 支持的、价值 22 亿美元的公司，是本文所涵盖的四家公司中第一个推出其历史搜索功能的。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The Wayback Machine has always been a valued part of the web ecosystem, because it lets you look back at a previous version of a website and compare it to the current version. Now, looking back at the web’s history is starting to be used in model post-training — especially for forecasting.</p>
+<p>In this article, we look at the web time travel offerings of four different companies — Parallel, Perplexity, Exa, and Epochal — and how their tools can be used in post-training. We also speak to Parallel’s Ipshita Agarwal, product lead for the newly announced Parallel for Model Labs initiative.</p>
+<p>The basic idea, which all four companies have implemented, is to enable agents to answer a time-bound question by searching archived web pages under a date cutoff. For forecasting, a separate grader can score the answer against what actually happened. The goal is to use those scores during post-training to improve a model’s ability to forecast future events.</p>
+<p>Parallel and the neo labs</p>
+<p>This month Parallel, a $2 billion company focused on building a search index for AI, announced “Parallel for Model Labs” — its core index plus a new API product called Lookback, a “point-in-time web search” that returns Search and Extract results from a past date and time. This, says the company, turns the web “into a verifiable RL environment.”</p>
+<p>Agarwal told us that researchers typically want their agents to use the same tools in post-training that they’d use in production — including web search. With live search, the primary concern is “reward hacking,” where agents sneakily go and find the solution to a task online. But being able to cut the web off at a certain time helps control that.</p>
+<p>Parallel Lookback in use; via Parallel</p>
+<p>Neo labs are among the target customers for Lookback, which the company believes will drive demand for forecasting as a market. Agarwal cited consumer behavior research as a potential large-scale use case. She added that just as companies like Cursor and Cognition emerged to specialize in AI coding, there will be a “Cursor for forecasting” that comes from neo labs research.</p>
+<p>Perplexity, Exa and a brand new entrant</p>
+<p>Parallel isn’t the only player in this market. Perplexity, a company worth north of $20 billion, recently launched Time Machine on its Search and Context APIs, “to let developers and agents show the web as it was on a chosen date.” Founder and CEO Aravind Srinivas tweeted that Time Machine “allows you to post-train agents that can be good at predicti</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Ben&#x27;s Bites] 我为什么总做些“没用”的小玩意儿</title>
+    <link>https://www.bensbites.com/p/i-dunno-why-i-make-some-things</link>
+    <guid isPermaLink="false">overseas-0b2e21702675003a</guid>
+    <pubDate>Tue, 08 Dec 2026 22:02:42 +0800</pubDate>
+    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/i-dunno-why-i-make-some-things">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我爱圣诞节。我参与的一个游戏叫“Whamageddon”。不熟悉的人听好了，规则很简单：你必须在大日子（圣诞节）之前避免听到威猛乐队的《Last Christmas》。</p>
+<p>这挺难的。</p>
+<p>附注：这篇文章的完整互动版在这里。</p>
+<p>我为什么跟你说这个？</p>
+<p>最近我关注了Jess，她是个“互联网小丑”——专门做各种好玩的东西。她刚做了一个GTA主题的地图，你可以在上面给你另一半加“任务”。</p>
+<p>然后我就想，要不我做个GTA风格的地图，显示人们在哪儿被“Wham”了（或者被Wham&#x27;d了）？我找到一个网站，能显示谁在听、在哪儿听、什么时候被Wham的。</p>
+<p>我就喜欢这种随机、古怪的东西。我经常做这类玩意儿。</p>
+<p>为了找更多古怪的东西，我最近做了个自己的StumbleUpon——你要是忘了，它就是个随机给你看网站的玩意儿。我做的这个会拿我喜欢的话题或网站，随机给你看气质相似的。我超爱它——以后会发布出来给大家用（或者你直接让AI给你做一个）。</p>
+<p>瞎逛的时候我发现了eelslap。</p>
+<p>把鼠标拖过图片，你一动，鳗鱼就扇那家伙一巴掌。好玩到我自己也做了一个……我要了个水滴鱼和AI创始人。</p>
+<p>做的时候，AI给角色生成了3种不同的材质——黏土、乳胶和毛毡。</p>
+<p>于是就有了“创始人材质”。选一个角色，再选他们是用什么材质做的。</p>
+<p>我不知道黄油是怎么来的……</p>
+<p>然后上周我老婆决定今年我们要玩“架子上的小精灵”，意思就是小精灵的恶作剧归我管。这比看起来难想多了，所以我给自己做了个小应用来帮忙。</p>
+<p>这些多多少少都是“玩具”。除了傻乎乎之外，它们没啥用处。但做这些事的时候，我跟着自己的好奇心走，思考新点子。</p>
+<p>我喜欢管这叫“拖延症创意练习”。</p>
+<p>快讯</p>
+<p>Cohere的Transcribe 2.0——开源语音识别模型</p>
+<p>Meta发布了Muse Charm——一个Apple Watch大小的设备，用于你的个人智能体。</p>
+<p>智能的两大前沿。</p>
+<p>一个技能，帮你从任何视觉事物中提取“品味”并应用。</p>
+<p>“垃圾机器”是个很棒的编辑——用AI发现写作中的问题。</p>
+<p>互操作上下文——一封承诺在智能体之间扩展共享文档、指令和技能等标准的公开信。</p>
+<p>Juice——一个训练得像设计师一样工作的模型（来自我非常尊敬的人）</p>
+<p>2026年增长最快的公司</p>
+<p>samdunn.org/yard</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I love Christmas. One game I take part in is &amp;#8216;Whamageddon&amp;#8217;. Those not familiar, it&amp;#8217;s simple, you have to avoid hearing Last Christmas by Wham before the big day.
+Which is tricky.</p>
+<p>P.s. The full interactive version of this post is here.</p>
+<p>Why am I telling you this?
+Well I recently followed Jess who&amp;#8217;s an &amp;#8216;internet jester&amp;#8217; - she builds all sorts of fun things. She just built a GTA themed map where you can add &amp;#8216;missions&amp;#8217; for your other half.</p>
+<p>I then thought, what if I built a GTA-style map of where people are getting &amp;#8216;Whammed&amp;#8217; (or Wham&amp;#8217;d)? I found a site that shows who&amp;#8217;s playing and where/when they got Whammed.</p>
+<p>I like random, weird stuff like this. I build things like this all the time.
+To find more weird stuff, I recently built my own StumbleUpon - which, if you forgot, shows you random websites. Mine takes topics or sites I like and randomly shows ones with a similar vibe. I love it - I&amp;#8217;ll release it for others at some point (or just ask AI to make your own one).
+While stumbling around I came across eelslap.</p>
+<p>Drag your mouse over the image and an eel slaps the guy as you move. Fun enough for me to make my own...I asked for a blobfish and AI founders.</p>
+<p>Whilst doing that, AI made 3 different textures for the characters - clay, latex, and felt.</p>
+<p>So that led to founder material. Pick a character and material they&amp;#8217;re made from.</p>
+<p>I don&amp;#8217;t know where butter came from...
+Then last week my wife decided we&amp;#8217;re going to do elf on the shelf this year, which means I&amp;#8217;m in charge of their antics. It&amp;#8217;s harder to think of than it looks, so I made myself a little app to help.</p>
+<p>These are all &amp;#8216;toys&amp;#8217;, sort of. They serve no purpose except they&amp;#8217;re silly. But by doing things like this I follow my curiosity and think about new ideas.
+I like to call this procrastination creative exercise.</p>
+<p>Quick Bites</p>
+<p>Transcribe 2.0 by Cohere - open speech recognition model</p>
+<p>Meta released Muse Charm - an Apple watch sized device for your personal agent.</p>
+<p>The two frontiers of intelligence.</p>
+<p>A skill to help extract &amp;#8216;taste&amp;#8217; from anything visual and apply it.</p>
+<p>The slop machine is a great editor - using AI to spot problems in writing.</p>
+<p>Interoperable Context - a letter committing to extending standards like shared docs, instructions and skills across agents.</p>
+<p>Juice - a model trained to work like a designer (from someone I highly respect)</p>
+<p>The fastest growing companies o</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Stratechery] 英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd</title>
     <link>https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/</link>
     <guid isPermaLink="false">overseas-12eefa27063a6761</guid>
@@ -16,6 +236,28 @@
 <p>接着聊纽约时报——它做了一笔聪明的收购。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] Perplexity 用 Codex 与 Daybreak 打造并守护 AI 搜索</title>
+    <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
+    <guid isPermaLink="false">overseas-6e720a665ec56d08</guid>
+    <pubDate>Tue, 08 Dec 2026 16:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>看看 Perplexity 的用户如何借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时它的工程师们则用 Codex 和 Daybreak 来开发软件。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 千禧年扩大与OpenAI合作，让更多团队用上ChatGPT和Codex</title>
+    <link>https://openai.com/index/millennium-expands-openai-access</link>
+    <guid isPermaLink="false">overseas-9d9823e93f22dcd6</guid>
+    <pubDate>Tue, 08 Dec 2026 13:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/millennium-expands-openai-access">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>千禧年（Millennium）正在扩大对ChatGPT和Codex的使用权限，这项合作基于一份为期多年的协议。OpenAI的工程师也将继续与这家投资公司的团队一起工作。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建</title>
@@ -90,63 +332,6 @@ I&#x27;ve expanded the scope of my advent calendar series to include other proje
 <p>Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Latent Space] 批量为一的个性化细胞疗法，机器人如何破局？</title>
-    <link>https://latent.space/p/multiply/</link>
-    <guid isPermaLink="false">overseas-481a9813a9f382c7</guid>
-    <pubDate>Tue, 08 Dec 2026 06:44:03 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/multiply/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>“法拉利应该稀有，细胞疗法不应该稀有。”——弗雷德·帕里埃蒂</p>
-<p>一个批次可以生产出五百万片相同的药片。但对于个性化细胞疗法来说，整个批次只为一个患者服务。当批量始终为一，如何实现大规模生产的经济性？</p>
-<p>我们拜访了Multiply Labs的联合创始人兼CEO弗雷德·帕里埃蒂，看看他正在建造的机器人如何回答这个问题。弗雷德在麻省理工学院获得了机器人学博士学位，最初与药物科学家爱丽丝·梅洛基一起为个性化胶囊制造机器人。麻省理工学院在这里讲述了他们的创业故事。</p>
-<p>如果可能的话，请在YouTube上观看工厂参观视频。一旦你看到机器人需要触及的设备，弗雷德坚持使用两条手臂、轮子和零条腿的设计就非常合理了。</p>
-<p>一家机器人公司到底需要多少AI？</p>
-<p>弗雷德说，团队可以手工编写大部分工作。最后5-10%的不寻常任务才是从演示中学习的价值所在。但给专家一个操纵杆，你就会改变你想要机器人学习的行为本身。摄像头捕捉的信息更少，让专家照常工作。弗雷德为这种取舍提出了理由。</p>
-<p>谁获得节省的成本？</p>
-<p>Multiply按使用量收费，因此它与客户能服务多少患者利益相关。弗雷德希望一种与房子价格相当的疗法能降到与汽车价格相当。他提出的5万美元是一个目标。我们询问了降低制造成本需要什么才能惠及患者。</p>
-<p>本期内容</p>
-<p>00:00 一个机器人需要多少次演示？</p>
-<p>01:29 走进Multiply Labs的机器人工厂</p>
-<p>09:00 为什么在制造业按使用量收费？</p>
-<p>12:30 “我们的座右铭是永远不要干扰生物学”</p>
-<p>16:20 为什么把人形机器人放在轮子上？</p>
-<p>19:45 最后5-10%的任务证明物理AI的价值</p>
-<p>39:55 批量为一的经济学</p>
-<p>44:22 远程操作如何改变专家的行为</p>
-<p>47:10 弗雷德认为5-10次演示何时足够</p>
-<p>58:30 一级方程式工程师给机器人技术带来什么</p>
-<p>1:00:02 美国制造业能否在没有工作岗位的情况下回归？</p>
-<p>1:10:02 制造成本降低后谁获得节省？</p>
-<p>1:12:20 Model Y、Roadster与药品定价</p>
-<p>1:19:44 法拉利、细胞疗法与工厂产能</p>
-<p>1:27:30 激励机制如何减缓自动化</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti    
-One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when the batch size stays at one?    
-We visited Fred Parietti, cofounder and CEO of Multiply Labs, to see the robots he’s building to answer that question. Fred earned his robotics PhD at MIT and started out building robots for personalized capsules with pharmaceutical scientist Alice Melocchi. MIT tells their origin story here.    
-Watch the factory tour on YouTube if you can. Once you see the equipment the robots have to reach, Fred’s insistence on two arms, wheels and zero legs makes a lot of sense.    
-How much AI does a robotics company actually need?    
-Fred says the team can hand-code most of the work. The last 5–10% of unusual tasks are where learning from demonstrations pays off. But give an expert a joystick and you change the very behavior you want the robot to learn. A camera captures less information and lets the expert work as usual. Fred makes the case for taking that trade.    
-Who gets the savings?    
-Multiply charges for usage, so it has a stake in how many patients its customers can serve. Fred wants a treatment that costs as much as a house to cost as much as a car. His $50,000 figure is a goal. We ask what it would take for lower manufacturing costs to reach patients.    
-In this episode</p>
-<p>00:00 How many demonstrations does a robot need?</p>
-<p>01:29 Inside Multiply Labs’ robotic factory</p>
-<p>09:00 Why charge for usage in manufacturing?</p>
-<p>12:30 “Our motto is never mess with biology”</p>
-<p>16:20 Why put a humanoid on wheels?</p>
-<p>19:45 The last 5–10% of tasks that justify physical AI</p>
-<p>39:55 The economics of a batch of one</p>
-<p>44:22 How teleoperation changes an expert’s behavior</p>
-<p>47:10 When 5–10 demonstrations can be enough, according to Fred</p>
-<p>58:30 What Formula One engineers bring to robotics</p>
-<p>1:00:02 Can US manufacturing come back without the jobs?</p>
-<p>1:10:02 Who gets the savings when manufacturing gets cheaper?</p>
-<p>1:12:20 The Model Y, the Roadster and drug pricing</p>
-<p>1:19:44 Ferraris, cell therapy and factory capacity</p>
-<p>1:27:30 How incentives slow down automation</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Interconnects] AI模型背后的人事难题：组织比明星研究员更重要</title>
     <link>https://www.interconnects.ai/p/rsis-human-factors</link>
     <guid isPermaLink="false">overseas-d19a1cf9f7a4482b</guid>
@@ -170,33 +355,6 @@ Today, too many AI forecasters focus on the role of star researchers and the int
 The integration of autonomous AI agents to enable RSI-style improvements may prove to be a harder</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Cohere Transcribe 2 实时转写 Web 应用实战</title>
-    <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
-    <guid isPermaLink="false">overseas-8968235e411dff2d</guid>
-    <pubDate>Tue, 08 Dec 2026 05:46:56 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/transcribe-2/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Cohere 今天上午发布了全新的 Transcribe 2 系列语音转文字模型——一共两个模型，一个完整版，一个“nano”轻量版，都采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮忙搭了一个 Web 应用来测试这两个模型，并且给它们加上了实时转写功能。</p>
-<p>新模型在 Hugging Face 的 OpenASR 排行榜上成绩不错。完整版模型大小为 4.32GB，而 Nano 版只有 933MB。Cohere 在这里提供了一个在线演示。</p>
-<p>今天早上我在手机上看到了新模型的消息，因为我配置了 Claude Code 远程控制，所以我直接在 MacBook Pro 上启动了一个远程会话，让 Claude 安装模型并搞清楚怎么运行它。</p>
-<p>经过几轮迭代——几乎全程都在手机上操作，通过 Tailscale 预览应用——我搞出了一个运行效果非常好的东西。</p>
-<p>代码放在 simonw/cohere-transcribe-ui。这个应用可以让你上传音频，或者直接用麦克风录音，然后选择两个模型中的任意一个（或者同时用两个）进行转写。</p>
-<p>最棒的功能是实时转写模式，你一边说话，它一边直接显示结果。</p>
-<p>模型本身并不直接支持实时转写，但 Claude Opus 5.5 想出了一个办法：我们可以检测音频中的短暂停顿，然后处理从起点到该停顿之间的所有内容，接着随着片段变长不断重新处理，最长不超过 20 秒。</p>
-<p>下面是一个演示视频，展示了实际效果。当扩展后的音频片段表明最初的猜测不正确时，界面偶尔需要替换某个词——比如“ocean”变成了“oceonography”。</p>
-<p>标签：projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one &quot;nano&quot; variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p>
-<p>The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.</p>
-<p>I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.</p>
-<p>After some iteration - almost all of it through my phone, previewing the app via  Tailscale - I had something that worked really well.</p>
-<p>The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).</p>
-<p>The best feature is the live transcription mode, which displays results directly as you talk.</p>
-<p>Live transcription isn&#x27;t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.</p>
-<p>Here&#x27;s a video demo showing that in action. The UI occasionally has to replace a word - &quot;ocean&quot; becoming &quot;oceonography&quot; for example - when the extended audio clip reveals that the original guess was incorrect.</p>
-<p>Tags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Stratechery] 加密与AI：椭圆曲线密码学及NSA角色之变</title>
     <link>https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/</link>
     <guid isPermaLink="false">overseas-a2e2edb1ed0f2b15</guid>
@@ -209,76 +367,6 @@ The integration of autonomous AI agents to enable RSI-style improvements may pro
 <p>NSA的特权地位：美国国家安全局长期以来在加密标准制定和漏洞利用方面拥有独特优势，但随着商业加密技术的普及和AI驱动的攻击手段演变，这种优势正在被根本性地重塑。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA&#x27;s privileged position is fundamentally changing.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-llm 0.3a0 版本发布</title>
-    <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
-    <guid isPermaLink="false">overseas-c1172191f043c57f</guid>
-    <pubDate>Mon, 07 Dec 2026 15:03:41 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/datasette-llm-2/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-llm 0.3a0</p>
-<p>拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面上为每个用途选择默认模型，并设置允许或禁止使用哪些模型。datasette.yaml 中的设置优先级更高。更改会存储在 Datasette 的内部数据库中，页面会显示谁更改了什么的历史记录。#14</p>
-<p>今天的降临节日历视频在 4 分 26 秒处演示了这个功能。它看起来是这样的：</p>
-<p>标签：llm, datasette</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-llm 0.3a0</p>
-<p>Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette&#x27;s internal database, and the page shows a history of who changed what. #14</p>
-<p>Today&#x27;s advent calendar video includes a demo of this feature at 4m26s. It looks like this:</p>
-<p>Tags: llm, datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] AI系统工程的价值所在</title>
-    <link>https://latent.space/p/aisys/</link>
-    <guid isPermaLink="false">overseas-cde856e6851fd7ab</guid>
-    <pubDate>Mon, 07 Dec 2026 05:52:58 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/aisys/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>本文是我在NeurIPS 2026上为悉尼AI工程师大会所做主题演讲的文稿版。</p>
-<p>距离AI工程师的崛起已经过去3.5年，在诞生了一百万名AI工程师之后，我承认自己对典型的AI工程讨论有些失望了：</p>
-<p>软件工程已经解决了！或者根本没解决！</p>
-<p>试试我的技能！它会改变你的人生！</p>
-<p>这是我们的新个人智能体！品味一流！</p>
-<p>隆重推出我们的{NEW_MODEL}！数字涨了！</p>
-<p>社交媒体上充斥着大量寻求认可和采纳的夸张言论，尽管它们确实反映了真实的进步。与此同时，正如萨提亚在我们的播客中所指出的，影响力在哪里？</p>
-<p>如果你真的效率高那么多，为什么看不到效果？</p>
-<p>虽然市面上有很多“加拿大女友”式的AI生产力表演，但我还是要辩护说——它确实在显现——在那些人均收入翻了三倍的模型实验室里，在那些增长速度超过历史上任何初创公司的智能体实验室里，在像杰夫·迪恩的新Discovery Loop这样灵活到一天就能替换掉git的小团队里。</p>
-<p>对他们来说很棒，但对更广泛的世界而言，CFO们无法证明爆炸式增长的AI支出带来了投资回报，高盛和美联储估计AI在2026年只会让GDP提升0.1%。</p>
-<p>常见的回答是某种热锅甩锅游戏——“现在人人都是产品工程师了”，或者品味是瓶颈，理解是瓶颈，或者雄心是瓶颈，或者，如果你特别来劲，就说“LLM和RLHF是个错误”。这全是凭感觉，虽然真实诚恳，但属于轶事、不科学、不严肃。如果我们AI工程师大会唯一做的事就是指着{今日稻草人}指指点点，我会认为我们这个领域是失败的。</p>
-<p>四个边界</p>
-<p>真正的“工程师”和“架构师”认为我们的做法相比之下很粗糙。你只需看看一些精彩的工程故事，就能提醒自己最好的工程是做什么的：识别并突破约束。</p>
-<p>根据阿姆达尔定律，你当前的瓶颈才是真正限制你扩展和增长的东西。在经典软件工程中，你通常会在两个“边界”之间摆动——在任何给定时刻，你要么是CPU受限（在你的系统内处理），要么是I/O受限（等待数据进出你的系统）。我发现“边界”系统是一个有用的简单心智模型，可以快速识别是什么在阻碍你。</p>
-<p>对于AI工程，我聚焦于这个问题：“当我感觉今天无法用AI做某件事时，原因是什么？”我勾勒出四个边界：</p>
-<p>智能受限：模型不够聪明，无法完成任务，无论预算多少。“即使我给它所需的一切，它能弄明白吗？”</p>
-<p>随着模型现在能证明黎曼猜想，这越来越不成立</p>
-<p>其中一个子集是开放模型智能，</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026.</p>
-<p>It’s been 3.5 years since the Rise of the AI Engineer, and, one million AI Engineers later, I confess that I’ve become a bit disillusioned with typical AI Engineering discourse:</p>
-<p>Software engineering is solved! Or it’s not!</p>
-<p>Try my skill! It’ll change your life!</p>
-<p>Here’s our new personal agent! It’s done with taste!</p>
-<p>Introducing our {NEW_MODEL}! The numbers went up!</p>
-<p>A lot of social-media-driven hyperbole seeking adoption and validation, that nevertheless tracks real progress. At the same time, as Satya noted in our pod, where is the impact?&amp;nbsp;</p>
-<p>If AI makes us so productive, why aren’t we all rich yet?</p>
-<p>While there’s a lot of ”Canadian Girlfriend” AI Productivity theater out there, I will defend that it -IS- showing up - in model labs that have tripled revenue per employee, in agent labs that are growing faster than any startup in history, in tiny teams like Jeff Dean’s new Discovery Loop that are nimble enough to replace git in a day.</p>
-<p>Great for them, but for the broader world, CFOs can’t show ROI on exploding AI spend, and Goldman Sachs and the Federal Reserve estimate AI lifting GDP by just 0.1% in 2026.</p>
-<p>The common answer is some kind of hot poteto blame game — “everyone is a product engineer now”, or taste is the bottleneck, understanding is the bottleneck, or ambition is the bottleneck, or, if you’re feeling particularly spicy, “LLMs and RLHF were a mistake”. It’s vibes based, which is authentic and truthful, but anecdotal, unscientific, and unserious. I would consider our field a failure if the only thing we do at AIEs is point fingers at {strawman of the day}.</p>
-<p>The Four Bounds</p>
-<p>Real “engineers” and “architects” think that what we do is sloppy by comparison. You need only look at some awesome engineering stories to remind yourself what the best engineering does: identify and break through constraints.</p>
-<p>Per Amdahl’s Law, whatever you are currently bottlenecked by is the thing that actually limits how well you can scale and grow. In classic software engineering, you typically pendulum between two “bounds” - at any given point in time you are either CPU bound (processing within your system) or I/O bound (waiting for data transfer in/out of your system). I find a system of “bounds” a useful simple mental model for quickly identifying what is holding you back.</p>
-<p>For AI Engineering, I focused on the question “when I feel that I can’t use AI to do something today, wha</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准</title>
-    <link>https://openai.com/index/joint-statement-recent-advances-cryptography</link>
-    <guid isPermaLink="false">overseas-4f74d0be62886077</guid>
-    <pubDate>Sat, 05 Dec 2026 17:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/joint-statement-recent-advances-cryptography">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI与Anthropic报告称，目前网上使用的一些加密技术存在弱点，并支持加快采用美国国家标准与技术研究院（NIST）的后量子标准——这些标准不受上述弱点影响。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.49：智能体之问</title>
@@ -304,28 +392,6 @@ The integration of autonomous AI agents to enable RSI-style improvements may pro
 <p>Commerce and Definitions. One of my favorite Stratechery posts ever was 2022’s Data and Definitions, where Ben explored the broad implications of Apple’s ATT changes by parsing the precise language in the company&amp;#8217;s advertising policy. In contrast to that exercise in 2022, this week’s Stratechery Article embraces a different challenge: how should we understand consumer behavior in an &amp;#8220;agentic commerce&amp;#8221; category where all the language is imperfect? Ben’s argues that current definitions are too narrow, and reliance on contemporary metrics is myopic. We discussed all of it for the first hour of this week’s Sharp Tech—including a variety of institutions, analysts, and listeners who are skeptical that &amp;#8220;agentic commerce&amp;#8221; is, or will be, a big deal.&amp;nbsp;— Andrew Sharp</p>
 <p>Amazon’s Full Stack Approach. This week’s Stratechery Interview with AWS CEO Matt Garman was recorded one week early, which meant it hit on every component of Amazon’s approach to agentic infrastructure except one: this week’s surprise release of Ergo, a new open weights model that appears to be very capable. Wednesday’s Update closed that loop with coverage of not only Ergo’s arrival, but also the coherence of the AWS strategic logic generally. If serving compute ultimately becomes a commodity business, that’s not altogether different from the business that AWS has dominated for the past 20 years, and the company is already working to deploy a similar playbook for the decades to come. — AS</p>
 <p>Purges and Politics. We were outside the paywall for a busy episode of Sharp China this week, where Bill and I began with a window into the continued purges throughout all levels of the CCP. In parallel to stories of prolonged economic malaise, the Chinese bureaucracy may be paralyzed, feedback loops may be broken, and cadre corruption crackdowns definitely call back to Mao’s reign 50 years ago. Then: upheaval in the United States, where Jensen Huang&amp;#8217;s recoll</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI扩大加州公务员AI使用权限</title>
-    <link>https://openai.com/index/expanding-ai-access-california-government</link>
-    <guid isPermaLink="false">overseas-7dd96501f27b5a89</guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/expanding-ai-access-california-government">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>符合条件的加州州级和地方机构可以免费使用ChatGPT企业版，无需支付每用户每月的平台费用，使用费还可享受五折优惠。了解如何申请报价。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Sierra借助Codex两天完成三个月工作量</title>
-    <link>https://openai.com/business/customer-stories/sierra-internal-ai-codex</link>
-    <guid isPermaLink="false">overseas-d5586bff1aad9fb6</guid>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Sierra利用Codex搭建并扩展了一个内部AI平台，帮助员工查找答案、准备会议、交付代码等。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

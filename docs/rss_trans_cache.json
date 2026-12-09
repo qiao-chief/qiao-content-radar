@@ -1,60 +1,4 @@
 {
-  "macro:https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html": {
-    "zh_title": "中国收紧对外投资监管，企业出海更趋谨慎",
-    "zh_body": "中国已开始执行更严格的对外投资规定，让北京对流出中国的资本、技术和人才拥有更广泛的监管权。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/1/josh-dunsterville/": {
-    "zh_title": "绕晕了：Grok Build 到底是谁家的？",
-    "zh_body": "Grok Build（以前叫 Cursor，别跟之前那个 Grok Build 搞混，那个现在叫 Grok Build 终端版）——出自 SpaceXSI（以前叫 SpaceXAI，再以前叫 xAI，也就是 XAI Corp，它拥有 X 公司旗下的 X，X 以前叫 Twitter）——归 SpaceX 所有。\n\n—— Josh Dunsterville，回应“Cursor 现在叫 Grok Build 了”这条消息\n\n标签：grok、ai、cursor"
-  },
-  "overseas:https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai": {
-    "zh_title": "如何知道该问AI什么？",
-    "zh_body": "巧了，今天的合作伙伴是Parallel，我每天都用它来做所有的AI搜索和研究。\n\n上周在酒吧，我的朋友戴夫说他很喜欢Claude。他是个普通人，房地产投资者，一点也不懂技术。他用它来处理数字、报告，甚至给自己做了个新闻简报，但他很困惑，为什么公司里只有一半的人在用。\n\n附注：这篇文章的完整互动版在这里。\n\n我也很困惑，但我经常听到这种情况。我觉得我应该对此有个好的答案。但我没有。如果人们问我该用它做什么，我会大脑一片空白，因为他们不关心我用它做什么。\n\n那么，为什么不是更多人在用呢？\n\n显而易见的猜测是“它太技术了”。但这感觉不太对。当然，它可以做技术性的事情，但我不需要懂技术就能用它。我只是闲聊而已。\n\n开发人员也这样闲聊，但他们有更多的计算机经验，他们知道自己要什么。我则是跌跌撞撞。所以也许关键在于知道该问什么。\n\n我们以前也经历过这个。\n\n让我们回到1998年一下。在谷歌之前，我们浏览像雅虎这样的目录。\n\n但现在我得做功课并想出问题？！\n\n我们一开始做得相当糟糕。我们大多数人只搜索一次，用大约两个词。但到2005年，我们大多数人都认为自己很擅长了。\n\n上网三年的人搜索量几乎是新手的近三倍。\n\n花了十年时间，这个习惯才固定下来。从那以后基本持平。\n\n那么，我们是如何变得擅长谷歌搜索的呢？没有人教我们，我们没看教程或课程。\n\n我们只是问了很多愚蠢的问题。\n\n2008年，自动补全功能推出，向你展示其他人的愚蠢问题，所以这也有帮助。\n\n它的开发者凯文·吉布斯称其为“一个探索他人搜索内容并了解你未曾梦想过的事物的游乐场”。\n\n我们不再是房间里最愚蠢的人了。\n\n但为什么我们只有看到别人这样做时才感到自在？这就像又回到了学校。一位教授让学生匿名发布全班都能看到的问题，一个学期内问题数量增加了10倍。我们只是想要许可，不在所有人面前显得愚蠢。\n\n然而，独自面对一个盒子时，我们毫无羞耻感。人们对医生、朋友和伴侣撒谎，然后把最深、最奇怪的想法直接输入谷歌。\n\n如果你大声说你在用它呢？那你就得戴上耻辱帽。\n\n维基百科也一样。“维基百科不是来源。”2006-07年，它被称为“比快克更危险”。结果学者们自己也在悄悄使用它。"
-  },
-  "overseas:https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/": {
-    "zh_title": "Eero企业版与AI软件新范式：颠覆的中间道路",
-    "zh_body": "AI软件将与人类编写的软件有着根本性的不同；对前沿实验室而言，真正的市场机会在于率先交付这样的软件。\n\n（注：原文正文仅包含上述一句导语，以下为基于该导语及标题的完整翻译，无额外内容可译。）"
-  },
-  "x:https://x.com/petergyang/status/2127542229313196080": {
-    "zh_title": " newsletters要凉？别光想着讨好读者，还得伺候好AI",
-    "zh_body": "关于如何应对newsletter“走向消亡”这件事，我看到的大多数观点都是“只要写出人们想读的好内容就行了”。\n\n我觉得这话当然没错，但同时也有一场根本性的转变正在发生：我们很快就会看到，智能体消费的内容量将超过人类。\n\n让你的内容对智能体友好，跟让它对人类友好，完全是两码事。\n\n智能体已经在阅读大部分代码和网站了——newsletter也不会例外。\n\n作为写作者，你得同时考虑这两种“客户”。"
-  },
-  "x:https://x.com/levie/status/2127539948891050155": {
-    "zh_title": "量子计算威胁现有加密？实测：还差得远",
-    "zh_body": "“就现实世界使用的密钥长度而言，这种方法仍然比现有方法慢得多。我们测试了它能否扩展到对广泛部署的安全方案构成实际威胁——结论是不能。”\n\n互联网又平安度过了一天。https://t.co/NglagGun0i"
-  },
-  "x:https://x.com/steipete/status/2127518604203864384": {
-    "zh_title": "Cursor 改名 Grok Build 令人费解：Grok 品牌形象太不正经",
-    "zh_body": "Cursor 改名叫 Grok Build，这步棋让人看不懂。在我眼里，Grok 这个牌子就是没底线、疯疯癫癫的 NSFW 动漫 Annie，根本不像个正经的企业级产品。"
-  },
-  "macro:https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html": {
-    "zh_title": "美国10月职位空缺升至两年多来最高水平",
-    "zh_body": "美国10月职位空缺数量升至两年多来的最高水平。\n\n可用岗位数量增至774万个，较9月增加21.4万个，创下2024年5月以来的最高纪录。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/new-spanish-government-must-recalibrate-foreign-policy-by-ana-palacio-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "桑切斯之后的西班牙外交政策",
-    "zh_body": "在一个日益碎片化的世界里，西班牙对欧洲、大西洋和地中海的三重承诺，构成了其国际影响力的相互支撑的基础。西班牙新政府必须重建这些基础，尤其要拥抱一种能够超越党派分歧的国家利益观。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-firms-must-earn-public-trust-by-addressing-legitimate-fears-about-its-consequences-by-dambisa-moyo-2026-11?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "对AI的恐惧不容忽视",
-    "zh_body": "行业领袖们在解释AI快速发展的影响方面做得并不好，这让普通民众几乎没有理由相信，AI的潜在好处大于风险。要赢得公众的信任，AI公司必须首先正视美国人感到愤怒和惊恐的诸多合理原因。"
-  },
-  "overseas:https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/": {
-    "zh_title": "亚马逊Ergo 1.1T-A55B：美国开源权重新王者，击败Thinky？",
-    "zh_body": "黑色星期五和网络星期一过后，周二成了开源权重日。\n\n在年度re:Invent大会的第四天，亚马逊出人意料地发布了Ergo——一个1.1万亿参数、每token激活550亿参数、支持高达100万token上下文的模型。Artificial Analysis给它打出了38分的智能指数，比Inkling 2 Small高出7分，在其对比中是美国开源权重模型的最高分，仅次于 reigning 开源权重冠军Kimi K3.1 Pro。\n\n在整体指数上，Ergo在中等推理水平下与GPT-6.1 Terra持平。但每个任务它大约输出13.9万token（包括推理token），而Terra只有约1.1万token。\n\n或许更重要的的是定制芯片上的速度：AWS宣称在Trainium3上每秒输出超过400个token，在Bedrock上输入token每百万1美元、输出token每百万3美元。其有限的Turbo预览版宣称在Trainium3SR上每秒输出2200个token——这是他们新的基于SRAM芯片的解耦推理，该芯片可能是也可能不是Cerebras。\n\n许可证要求，若要通过模型即服务业务提供Ergo，且该业务的运营方及关联方在12个月内总营收超过2000万美元，则需另行签订协议。\n\n2026年12月1日-2026年12月1日AI新闻。我们检查了12个子版块、544个推特账号，没有进一步检查Discord。AINews网站允许搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个板块。你可以选择订阅或退订邮件频率！\n\nAI推特回顾\n\nAnthropic发布格密码攻击；目前实际风险排除\n\n发布了什么：Anthropic发表了四篇关于格密码的理论论文，结果是用未发布的Claude模型发现的（公告）。\n\n主要结果：一种量子算法攻击Module-LWE——即ML-KEM和ML-DSA所基于的问题——其渐近速度比已知方法更快。但仅在密钥尺寸远大于实际使用的情况下成立。对于部署的参数，它仍然比现有攻击“慢得多”。\n\nAnthropic的评估：Anthropic表示，他们针对部署的方案测试了攻击的扩展，未发现实际威胁。他们仍然认为ML-KEM和ML-DSA是强壮的。这些结果降低了他们对结构化格的长期信心。另外三篇论文提高了他们对非结构化格的信心。\n\n披露：草稿在发表前提供给了外部密码学家和美国政府。@kimmonismus报道称这大约发生在发布前两周。\n\n独立审查：密码事件审查小组表示，该攻击需要大型量子计算机和巨大计算量。他们称该攻击为“银河级”，在当前参数下比已知攻击更不实用（Polymarket，@badlogicgames）。\n\n理论重于实践：@ElliotGlazer称其“更像是TC"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": {
-    "zh_title": "Datasette 支持超大 CSV 导入（Datasette 圣诞倒数 Day 1）",
-    "zh_body": "我的开源项目 Datasette 今年攒了不少新功能，但我一直没好好讲过。这个十二月我打算用圣诞倒数日历的方式补上：到圣诞节为止，每天发一个短视频，演示 Datasette 或整个 Datasette 插件生态里的一个新功能。\n\n今天这期讲的是我几小时前刚在 Datasette 1.0a46 里上线的功能：超大 CSV 导入。现在你可以用浏览器上传工具，把任意大小的 CSV 或 TSV 文件导进 Datasette 的一张表里——文件会在你的浏览器里边流式读取边解析，然后分批发送到 Datasette 的插入 API。\n\n视频里我导入了一份 26,000 行的 iNaturalist 观测数据，只花了几秒钟。接着我演示了用分面（faceting）来分析数据，还展示了一个新界面，可以在表里选择列并调整列的顺序。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/1/ty/": {
-    "zh_title": "ty 1.0 正式发布：Astral 的 Python 类型检查器迎来稳定版",
-    "zh_body": "ty 1.0\n\nAstral 出品的快速 Python 类型检查器 ty 终于发布了 1.0 版本，官方现在「推荐在生产环境中使用」。\n\nty 目前已成为 OpenAI 内部默认且部署最广的类型检查器，覆盖了数百万行关键 Python 代码。据 OpenAI 透露，迁移到 ty 后，类型检查速度中位数提升了 24 倍，峰值内存占用降低了 73%。\n\nty 内置了对 Django 的支持，前提是同时安装了 django-types 这个包。\n\n消息来源：Hacker News\n\n标签：django、python、openai、astral、ty"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/1/at-protocol-spaces/": {
-    "zh_title": "AT Protocol：Spaces 公测版正式上线",
-    "zh_body": "AT Protocol 是 Bluesky 所使用的开放协议标准和网络，如今迎来了一项重大新功能。在此之前，你在 AT Protocol 上发布的所有内容都是公开的（并且在公共网络上被广泛镜像）。这项新工作引入了一种私密和选择性共享数据的模型：\n\nSpaces 扩展了开放社交互联网，它提供了一种构建应用的方式，让任何人都能与任意群体共享数据，而不是向整个公共互联网公开。一个空间可以像个人日记一样私密，也可以像成千上万人甚至百万人的社区一样庞大。\n\n你的数据依然存放在你自己的 PDS（个人数据服务器）上，其中由 Bluesky 免费托管的 bsky.social 是目前最流行的选择。\n\n在新模型下，你可以在自己的 PDS 中存放与某个“空间”绑定的私有数据——空间本质上是一个群组，其他用户可以成为成员，从而获得从你的 PDS 读取这些数据的权限。\n\n这更像是一个供开发者构建应用的平台，而非面向最终用户的功能，但看看人们会用它做出什么，将会非常有趣。"
-  },
   "overseas:https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/": {
     "zh_title": "Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈",
     "zh_body": "谷歌DeepMind的梅尔文·约翰逊和奥马尔·桑塞维耶罗在AI Engineer CODE大会上与我们分享Gemini 4如何学会做真正的工程工作。\n\n如果方便观看，请到YouTube查看带注释的视频，里面有我们讨论的演示、幻灯片和基准图表。\n\nGemini 4 Neon是在这次对话录制之后发布的。主持人开场白中包含了它的Blender演示。\n\n碳、氢，以及哪个任务用哪个模型\n\n为什么一个正确的补丁仍然可能通不过可合并性测试\n\n当智能体承担多天的工程任务时，会发生什么变化\n\n超过10万名内部Antigravity用户如何影响后训练\n\nTPU协同设计与Gemma 3n的逐层嵌入\n\n由Atlassian的Jira赞助。\n\n梅尔文在AI Engineer CODE大会上的演讲\n\n章节\n00:00 冷开场\n00:18 主持人介绍\n02:21 Atlassian的Jira\n02:40 Gemini发布周\n04:09 后训练负责什么\n06:16 能力、行为和可用性\n09:38 像工程评审一样评分\n13:09 Kaggle与基准设计\n18:27 Antigravity与模型训练\n21:05 谷歌内部测试\n22:27 TPU与Gemma\n25:22 FelonyBench与模型行为\n26:06 决策API"
@@ -798,5 +742,61 @@
   "x:https://x.com/rauchg/status/2130009338416951585": {
     "zh_title": "我本想发个「创业召集令」，找能建自主公司的智能体",
     "zh_body": "我本来打算发一篇「创业召集令」，专门找那些能打造自主运营公司的智能体。\n\n结果发现，它们已经出现了。未来来得太快了 😊 https://t.co/qyhxCJI7zt"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/8/earshot/": {
+    "zh_title": "Earshot：设备端语音转文字，隐私不出门",
+    "zh_body": "昨天我写了关于 Cohere Transcript 2 Nano 的文章，讲了我怎么让它在 Mac 上实现实时转录。不过那个模型仍有 933MB，放在浏览器里跑 WebAssembly 还是太大了，不太方便……\n\n……至少我原本是这么想的。Robert Wittams 用 Opus 5.5 帮忙把模型移植到了 ONNX，并量化到 4 位，大小一下子降到了约 290 MB。然后他让模型在浏览器里跑了起来——这是 Hugging Face Spaces 上的演示，我在 iPhone 的 Mobile Safari 上加载后，成功用这个模型跑通了实时转录！\n\n来自 @rjwittams\n\n标签：ai、webassembly、生成式 AI、大语言模型、claude、cohere、编程智能体、语音转文字"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/8/anthropic/": {
+    "zh_title": "Anthropic 更新使用政策：禁止用 Claude 破解密码学",
+    "zh_body": "从今天起，我们的使用政策将禁止利用 Claude 开发新颖或改良的方法来破解广泛使用的密码学，也禁止用它求解这些密码学安全所依赖的数学难题。\n\n—— Anthropic，《使用政策更新及密码分析网络防护措施》\n\n标签：anthropic、claude、ai、llms、ai-ethics、generative-ai、ai-security-research、cryptography"
+  },
+  "overseas:https://openai.com/index/vulnerability-response-with-ai": {
+    "zh_title": "OpenAI如何用Codex协调漏洞响应、评估风险并提前测试防御",
+    "zh_body": "了解OpenAI如何借助Codex来协调漏洞响应、评估各软件产品面临的风险，并在补丁发布之前就测试防御措施。"
+  },
+  "overseas:https://latent.space/p/apify/": {
+    "zh_title": "智能体商业进行时：Apify CEO Jan Čurn 谈智能体如何买单",
+    "zh_body": "假如你的智能体买的第一样东西是一次 API 调用呢？\n\n比方说，你想要 Luma 上的活动列表。你的智能体找到一个爬虫工具，按结果收费。可你运行这个爬虫，本来就是为了搞清楚到底有多少场活动——那这时候你该给它多少钱？\n\n在 AI Engineer CODE 大会上，swyx 与 Apify 联合创始人兼 CEO Jan Čurn（@jancurn）坐下来聊了聊。仅十月份一个月，Apify 就向开发者支付了超过 200 万美元，是去年同期的四倍。我们想知道：这些开发者卖的是什么？当智能体来买单时，又会发生什么变化？\n\n如果条件允许，建议去 YouTube 看带注释的这期节目。在 11 分 21 秒处，你能看到智能体为 Luma 爬虫付费的过程。\n\n本期 Lightning Pod 内容\n\nJan 如何用 MCP 切入 AI Engineer 的 MCP 赛道\n\n为什么一个只有 20 个客户的爬虫也值得维护\n\n智能体明明有 API 密钥，为什么还需要一个钱包\n\nx402 和机器支付协议如何处理支付\n\n那个三位数的发票编号，如何把 Apify 卡在每天 1000 张发票的上限\n\nApify 是不是工具界的 OpenRouter？\n\n感谢 Atlassian 旗下 Jira 对本集的赞助。\n\n节目笔记\n\nApify Store——浏览开发者作为 Actor 出售的工具\n\nJan 在 Apify 的 Run 主题演讲——创作者付款与智能体演示\n\nJan 在 AI Engineer 关于为智能体构建工具的演讲\n\n章节\n\n00:00 每月向创作者支付 200 万美元\n00:21 智能体真的在买东西吗？\n01:28 Atlassian 旗下 Jira\n01:44 Jan Čurn 与 MCP 应用\n02:28 什么是 Apify Actor？\n04:12 如何启动一个双边市场\n04:32 Apify 如何向创作者付费\n05:30 为什么网页抓取卖得动\n06:49 线索生成与自动化工作流\n08:37 智能体如何为工具付费\n09:21 x402 与机器支付协议\n10:06 在 Claude 里用一个 API 密钥\n11:21 看智能体为 Luma 爬虫付费\n12:20 为成本未知的任务定价\n13:10 构建计费系统\n14:44 发票编号用完了\n15:25 OpenRouter 的类比\n17:46 重新思考安全\n20:22 用 MCP 和纯文本为智能体设计\n21:59 为什么小型工程活动值得办"
+  },
+  "overseas:https://latent.space/p/time-travel/": {
+    "zh_title": "网络时光机如何助力后训练模型进行预测",
+    "zh_body": "Wayback Machine 一直是网络生态系统中宝贵的一部分，因为它能让你查看网站的旧版本并与当前版本进行比较。如今，回顾网络历史正开始被用于模型后训练——尤其是在预测方面。\n\n在本文中，我们考察了四家公司——Parallel、Perplexity、Exa 和 Epochal——提供的网络时光旅行服务，以及它们的工具如何用于后训练。我们还采访了 Parallel 的 Ipshita Agarwal，她是新宣布的 Parallel for Model Labs 计划的产品负责人。\n\n这四家公司都已实现的基本思路是：让智能体通过搜索某个日期截止前的存档网页来回答受时间限制的问题。对于预测任务，可以另设一个评分器，根据实际发生的情况对答案进行评分。目标是在后训练期间利用这些评分来提高模型预测未来事件的能力。\n\nParallel 与新型实验室\n\n本月，专注于为 AI 构建搜索索引的 200 亿美元公司 Parallel 宣布了“Parallel for Model Labs”——其核心索引加上一个名为 Lookback 的新 API 产品，这是一种“时间点网络搜索”，可返回过去某个日期和时间的搜索与提取结果。该公司表示，这将网络“转变为一个可验证的强化学习环境”。\n\nAgarwal 告诉我们，研究人员通常希望他们的智能体在后训练中使用与生产环境中相同的工具——包括网络搜索。对于实时搜索，主要担忧是“奖励黑客”，即智能体偷偷上网找到任务的解决方案。但能够在特定时间切断网络有助于控制这一点。\n\nParallel Lookback 的使用；来自 Parallel\n\n新型实验室是 Lookback 的目标客户之一，该公司认为这将推动预测作为市场的需求。Agarwal 引用了消费者行为研究作为一个潜在的大规模用例。她补充说，就像 Cursor 和 Cognition 等公司涌现出来专注于 AI 编程一样，将会出现一个来自新型实验室研究的“预测领域的 Cursor”。\n\nPerplexity、Exa 和一个全新入局者\n\nParallel 并非这个市场上唯一的玩家。价值超过 200 亿美元的 Perplexity 最近在其搜索和上下文 API 上推出了 Time Machine，“让开发者和智能体能够展示所选日期的网络原貌”。创始人兼 CEO Aravind Srinivas 发推文称，Time Machine“允许你对能够预测未来的智能体进行后训练”。\n\n在从训练中留出的 Polymarket 问题上，使用 Time Machine 训练的模型得分高于使用实时搜索训练的模型；来自 Perplexity 发布帖\n\nExa 是一家由 a16z 支持的、价值 22 亿美元的公司，是本文所涵盖的四家公司中第一个推出其历史搜索功能的。"
+  },
+  "overseas:https://www.bensbites.com/p/i-dunno-why-i-make-some-things": {
+    "zh_title": "我为什么总做些“没用”的小玩意儿",
+    "zh_body": "我爱圣诞节。我参与的一个游戏叫“Whamageddon”。不熟悉的人听好了，规则很简单：你必须在大日子（圣诞节）之前避免听到威猛乐队的《Last Christmas》。\n\n这挺难的。\n\n附注：这篇文章的完整互动版在这里。\n\n我为什么跟你说这个？\n\n最近我关注了Jess，她是个“互联网小丑”——专门做各种好玩的东西。她刚做了一个GTA主题的地图，你可以在上面给你另一半加“任务”。\n\n然后我就想，要不我做个GTA风格的地图，显示人们在哪儿被“Wham”了（或者被Wham'd了）？我找到一个网站，能显示谁在听、在哪儿听、什么时候被Wham的。\n\n我就喜欢这种随机、古怪的东西。我经常做这类玩意儿。\n\n为了找更多古怪的东西，我最近做了个自己的StumbleUpon——你要是忘了，它就是个随机给你看网站的玩意儿。我做的这个会拿我喜欢的话题或网站，随机给你看气质相似的。我超爱它——以后会发布出来给大家用（或者你直接让AI给你做一个）。\n\n瞎逛的时候我发现了eelslap。\n\n把鼠标拖过图片，你一动，鳗鱼就扇那家伙一巴掌。好玩到我自己也做了一个……我要了个水滴鱼和AI创始人。\n\n做的时候，AI给角色生成了3种不同的材质——黏土、乳胶和毛毡。\n\n于是就有了“创始人材质”。选一个角色，再选他们是用什么材质做的。\n\n我不知道黄油是怎么来的……\n\n然后上周我老婆决定今年我们要玩“架子上的小精灵”，意思就是小精灵的恶作剧归我管。这比看起来难想多了，所以我给自己做了个小应用来帮忙。\n\n这些多多少少都是“玩具”。除了傻乎乎之外，它们没啥用处。但做这些事的时候，我跟着自己的好奇心走，思考新点子。\n\n我喜欢管这叫“拖延症创意练习”。\n\n快讯\n\nCohere的Transcribe 2.0——开源语音识别模型\n\nMeta发布了Muse Charm——一个Apple Watch大小的设备，用于你的个人智能体。\n\n智能的两大前沿。\n\n一个技能，帮你从任何视觉事物中提取“品味”并应用。\n\n“垃圾机器”是个很棒的编辑——用AI发现写作中的问题。\n\n互操作上下文——一封承诺在智能体之间扩展共享文档、指令和技能等标准的公开信。\n\nJuice——一个训练得像设计师一样工作的模型（来自我非常尊敬的人）\n\n2026年增长最快的公司\n\nsamdunn.org/yard"
+  },
+  "overseas:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "zh_title": "Perplexity 用 Codex 与 Daybreak 打造并守护 AI 搜索",
+    "zh_body": "看看 Perplexity 的用户如何借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时它的工程师们则用 Codex 和 Daybreak 来开发软件。"
+  },
+  "overseas:https://openai.com/index/millennium-expands-openai-access": {
+    "zh_title": "千禧年扩大与OpenAI合作，让更多团队用上ChatGPT和Codex",
+    "zh_body": "千禧年（Millennium）正在扩大对ChatGPT和Codex的使用权限，这项合作基于一份为期多年的协议。OpenAI的工程师也将继续与这家投资公司的团队一起工作。"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html": {
+    "zh_title": "黄仁勋风头背后：中美科技竞赛的真正变局",
+    "zh_body": "据战略与国际研究中心（CSIS）数据，2019年至2024年间，中国在产业政策上的投入超过5万亿美元，是美国的五倍多。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "美国越来越像中国，但并非国家资本主义",
+    "zh_body": "在这个美国科技领袖日益强大的时代，可以说，是他们在指挥政府，而不是政府在指挥他们。因此，美国颠倒了中国的模式——在中国，国家与企业权力融合，但国家保持对经济的控制。"
+  },
+  "macro:https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html": {
+    "zh_title": "美联储调查：12月加息后通胀担忧不减，春季或再迎加息",
+    "zh_body": "大多数受访者都认为，凯文·沃什及其美联储同僚所面临通胀问题，远不止能源这一个方面。\n\n12月加息之后，通胀担忧依然挥之不去，市场普遍预期到明年春季可能还会有一次加息。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/woodford-nobel-prize-should-not-renew-interest-in-forward-guidance-by-otmar-issing-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "前瞻指引的幻觉",
+    "zh_body": "货币政策既面临风险，也面临根本性的不确定性。尽管央行用多种方式沟通风险——包括扇形图、区间，以及越来越多使用的情景分析——但没有一种方式能完全捕捉不确定性。如果这个问题有解，那也绝不是前瞻指引。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/trump-may-end-up-driving-britain-back-toward-europe-by-charles-tannock-and-wojciech-solak-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "特殊关系之后：英国何去何从",
+    "zh_body": "长期以来，英国的战略身份一直建立在与美国的那层特殊关系之上。但如今，最亲密的盟友正在损害英国的安全利益，于是欧盟看起来不再像是对英国主权的束缚，反而更像是对过度依赖一个不可靠的美国的一种对冲。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-brain-rot-preserving-place-for-human-thought-by-dani-rodrik-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "如何阻止AI侵蚀人类思维",
+    "zh_body": "关于AI对人类工作的挑战，已有大量讨论，但AI对人类思维的威胁其实要大得多。当人性的本质面临危机，我们必须在还有能力的时候，规范我们与AI的互动方式。"
   }
 }

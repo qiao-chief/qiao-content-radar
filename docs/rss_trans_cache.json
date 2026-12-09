@@ -1,68 +1,4 @@
 {
-  "overseas:https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/": {
-    "zh_title": "Gemini 4如何让谷歌DeepMind重回前沿——梅尔文·约翰逊与奥马尔·桑塞维耶罗访谈",
-    "zh_body": "谷歌DeepMind的梅尔文·约翰逊和奥马尔·桑塞维耶罗在AI Engineer CODE大会上与我们分享Gemini 4如何学会做真正的工程工作。\n\n如果方便观看，请到YouTube查看带注释的视频，里面有我们讨论的演示、幻灯片和基准图表。\n\nGemini 4 Neon是在这次对话录制之后发布的。主持人开场白中包含了它的Blender演示。\n\n碳、氢，以及哪个任务用哪个模型\n\n为什么一个正确的补丁仍然可能通不过可合并性测试\n\n当智能体承担多天的工程任务时，会发生什么变化\n\n超过10万名内部Antigravity用户如何影响后训练\n\nTPU协同设计与Gemma 3n的逐层嵌入\n\n由Atlassian的Jira赞助。\n\n梅尔文在AI Engineer CODE大会上的演讲\n\n章节\n00:00 冷开场\n00:18 主持人介绍\n02:21 Atlassian的Jira\n02:40 Gemini发布周\n04:09 后训练负责什么\n06:16 能力、行为和可用性\n09:38 像工程评审一样评分\n13:09 Kaggle与基准设计\n18:27 Antigravity与模型训练\n21:05 谷歌内部测试\n22:27 TPU与Gemma\n25:22 FelonyBench与模型行为\n26:06 决策API"
-  },
-  "overseas:https://openai.com/index/openai-aws-reinvent-2026": {
-    "zh_title": "OpenAI与AWS在re:Invent大会扩大合作",
-    "zh_body": "OpenAI和AWS正在扩大双方的合作，帮企业加强网络安全防御，并把AI真正用到生产环境里。"
-  },
-  "macro:https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html": {
-    "zh_title": "报告：特朗普移民收紧政策拖累经济并致人口缩水",
-    "zh_body": "据该团队称，由于来美国的移民减少、离开的人增多，今年美国GDP增长将减少约0.2个百分点。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/republicans-need-a-pro-worker-agenda-after-trump-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "共和党需要一份真正亲劳工的议程",
-    "zh_body": "MAGA的“亲劳工”愿景，动力来自对一种想象中过去的怀旧，与之配套的政策议程则试图让时钟倒转、向内收缩。一个更具建设性的愿景应当强调对经济生活的参与，其出发点则是承认美国梦依然鲜活而有效。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/governments-breaking-encryption-poses-rights-democratic-risks-by-silkie-carlo-and-luiza-dutra-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "民主需要数字加密",
-    "zh_body": "各国政府和情报机构越来越频繁地主张，只要让他们能通过“后门”访问数十亿人的数字通信内容，就能保障我们当下和未来的安全。然而，赋予他们如此宽泛的权力，引发了人们对权力可能被不断扩张滥用的严重担忧，也给民主治理带来了风险。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/1/datasette-2/": {
-    "zh_title": "Datasette 1.0a46 发布：支持大型 CSV 导入",
-    "zh_body": "发布：datasette 1.0a46\n\n这个 alpha 版本最大的新功能是支持大型 CSV 导入。我在一个全新的降临节日历系列视频的第一集中演示了这个功能，这个系列我计划一直做到圣诞节。\n\n此版本还包括：行页面现在会列出指向该行的多对一外键记录，格式与新的多对多功能类似。例如，在 Alexandria Ocasio-Cortez 的立法者数据库页面底部可以看到这样的列表：\n\n标签：datasette"
-  },
-  "x:https://x.com/zarazhangrui/status/2128000475371102678": {
-    "zh_title": "求推荐：旧金山周末可包场的咖啡馆（约30人快闪活动）",
-    "zh_body": "有没有人推荐旧金山的咖啡馆？我想周末包场办个快闪活动，大概30人左右，求推荐！！🙏🏻"
-  },
-  "x:https://x.com/petergyang/status/2127991805526634948": {
-    "zh_title": "OpenAI 模型在浏览器操作上仍是最好用的",
-    "zh_body": "我觉得 OpenAI 的模型在浏览器和电脑操作这块依然是最强的。你想想，我们平时跟那些老旧的网站打交道，要填一堆乱七八糟的在线表单、做各种琐碎的杂活、应付各种破事，对 99% 的人来说，这绝对是个特别重要的使用场景。\n\n我最近在给一趟日本旅行订酒店和餐厅，Codex 简直帮了大忙，救了我一命。\n\n我特别好奇他们到底是怎么把浏览器操作做得这么好的，或者说，要怎么训练一个模型才能让它在这方面这么擅长。"
-  },
-  "x:https://x.com/thsottiaux/status/2127987172976529572": {
-    "zh_title": "推送稍慢但已全部完成，明天将再次重置",
-    "zh_body": "推送花了比预期更长的时间，不过现在都搞定了。明天我们会再重置一次。这里就只说会在当天结束前完成，不给出具体时间，好留出一点灵活空间。https://t.co/YlY499vyGJ"
-  },
-  "x:https://x.com/steipete/status/2127986497282580686": {
-    "zh_title": "三大AI实验室若联手呼吁监管，力量将大得多",
-    "zh_body": "“想象一下，如果这些监管呼吁是由 Anthropic、OpenAI 和谷歌联合发出的，那力量会大多少。这正是我希望这些实验室努力的方向。我们耗不起接下来几个月，一边靠公开文章打舆论太极，一边看着各家实验室之间的关系继续恶化。” https://t.co/YdPb5T61iH"
-  },
-  "x:https://x.com/steipete/status/2127983650272919662": {
-    "zh_title": "如果每家软件商都能一票否决兼容软件，计算世界会变成什么样？",
-    "zh_body": "“想象一下，如果每一家软件厂商都对独立的兼容性软件拥有一票否决权，那计算世界会是什么样子。” https://t.co/z0coumfZHl"
-  },
-  "x:https://x.com/steipete/status/2127976238937784585": {
-    "zh_title": "笑死，Codex 还在说「手写代码」😅",
-    "zh_body": "我太喜欢 Codex 到现在还一本正经地说「手写代码」了 😅"
-  },
-  "x:https://x.com/levie/status/2127974157589860732": {
-    "zh_title": "Box第三季度营收3.33亿美元，AI代理将重塑企业工作",
-    "zh_body": "我们刚刚公布了Box第三季度的财报：季度营收达到3.33亿美元，剩余履约义务（RPO）达到17亿美元，全年营收指引为13亿美元。衷心感谢所有客户、合作伙伴和Box员工，是你们成就了这些成绩！\n\n显而易见的是，AI将在未来改变各行各业的大部分工作，包括法律、金融、制造、生命科学等等。\n\n过去一年里模型能力的进步，让今天的AI代理在推理、使用计算机、即时生成代码解决问题等方面都强了很多，而且它们接受了更广泛的垂直领域专业训练。改进的速度还在加快——最近AI实验室里出现的递归自我改进案例，几乎保证了这种进步会持续下去。\n\n这意味着我们越来越能把AI代理部署到企业里越来越难的问题上。我们正在从一个只是和AI助手来回聊天获取快速答案的时代，进入一个可以把代理部署到组织中任何问题上的时代。\n\n我们将拥有针对复杂目标的代理集群，代理会被部署到企业几乎每一个业务流程的后台，审查每一条数据、对话、文档和代码，帮助做出更好的决策、推进研究、驱动洞察、降低风险或自动化流程。\n\n要让代理发挥作用，它们需要安全地访问企业内的信息。公司的独特产品路线图、规划过程中做出的财务决策、与客户签订的合同条款、组织内某处正在发生的研究突破，以及所有其他存在于企业数据中的要素。关键在于，这些信息很大一部分存在于非结构化数据中，而这类数据占企业数据的90%。\n\n在Box，我们正在构建一个平台，帮助企业管理和保护所有内容，并让这些内容与所有代理连接。我们一直在积极打造下一代能力：从内容中提取洞察、用代理自动化以内容为中心的工作流、将内容连接到任何外部AI代理，并在信息被远多于人类的代理访问的世界里保护数据。\n\n在Box的早期，我们就相信企业内容会是组织中最有价值的数据之一，我们需要全新的方式来使用它。这是我们构建产品、达成交易、制作电影、发起营销活动、引导客户上手、驱动供应链等的核心方式。但我们从这些数据中获取价值的能力，一直受限于一个"
-  },
-  "x:https://x.com/rauchg/status/2127953419788865985": {
-    "zh_title": "友情提醒：赶紧在代码库里跑一下这个，结果多半会让你震惊",
-    "zh_body": "友情提醒：你应该在自己的代码库里跑一下这个。结果多半会让你大吃一惊，然后你会立刻把安全列为公司的头等大事。https://t.co/z1RoSVqoNk"
-  },
-  "x:https://x.com/ryolu_/status/2127942659813900297": {
-    "zh_title": "Ryolu 推文链接分享",
-    "zh_body": "原文仅包含一个链接：https://t.co/90A80t2Kcy，未提供可翻译的正文内容。建议补充完整推文文字后再进行翻译。"
-  },
-  "x:https://x.com/ryolu_/status/2127942629627404612": {
-    "zh_title": "软件即媒介：每个功能终将过时，但思想永存",
-    "zh_body": "我们发布的每一个功能都会过时。版本几天内就被替换，重写几周内就会发生，甚至图标上的名字最终也会改变。\n\n但思想会留下来。\n\n一种组织信息的方式。一个成为第二本能的手势。人与计算机之间的一种新关系。这些东西比引入它们的软件活得更久。它们成为我们思考方式、期望以及我们接下来能想象创造什么的一部分。\n\n软件是一种思想病毒。一捆概念缝合在一起，编译成代码，分发到全世界。代码把它装进你的电脑。使用它则把它装进你的头脑。\n\n我以前讨厌别人抄袭我的作品。感觉像是有人偷走了我头脑里的东西。现在看到某个想法出现在别处，感觉很好，尤其是当有人把它带到了我永远不会去的地方。原始产品可以消失，但它的一部分仍然活着。\n\n软件正是通过这种继承方式进化的。借用、变异、重组。一个想法找到新的语境，遇到另一个想法，变成两个创作者都未曾预料到的东西。\n\n推动软件的边界不仅仅需要复制已有的东西。它需要探索。但这并不意味着旧想法是错的。通常它们需要新鲜血液、新的皮肤、与我们如今生活的世界的一种不同关系。一些曾经不可能、不可及或仅仅被忽视的东西，可能突然有了立足之地。\n\n这项工作就是知道该传承什么，并拥有想象力去发现它可能变成什么。\n\n这就是为什么我认为软件既属于工程学，也属于人文学科。科学帮助我们理解什么是可能的。工程学帮助我们让它运转。但两者单独都无法告诉我们什么值得创造，或者它邀请我们过什么样的生活。\n\ni想要像写剧本或谱写一首永远演奏下去的乐谱那样对待软件。某种人们可以栖居、诠释并传承的东西。某种为其作者永远看不到的表演留下空间的东西。\n\n我们发布的版本是暂时的。媒介才是思想如何在他人手中不断找到新生命的方式。"
-  },
   "x:https://x.com/amasad/status/2127942418897191188": {
     "zh_title": "亚马逊是最有中国味的美国科技公司",
     "zh_body": "亚马逊是最有中国味的美国科技公司。什么都讲究快速铺开、全面扩散，成本优化做到极致，靠基础设施来赚钱。\n\n所以它下场做开放权重模型，完全说得通。https://t.co/Qyg3pmSOsK"
@@ -798,5 +734,69 @@
   "macro:https://www.project-syndicate.org/commentary/ai-brain-rot-preserving-place-for-human-thought-by-dani-rodrik-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "如何阻止AI侵蚀人类思维",
     "zh_body": "关于AI对人类工作的挑战，已有大量讨论，但AI对人类思维的威胁其实要大得多。当人性的本质面临危机，我们必须在还有能力的时候，规范我们与AI的互动方式。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/9/datasette/": {
+    "zh_title": "Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新",
+    "zh_body": "Datasette 1.0a48 发布\n\nDatasette alpha 系列又迎来一个功能丰富的版本：\n\n全新的表格筛选表单，现在支持针对外键和常见值的自动补全搜索。PR 中有视频演示。\n\n创建受限 API 令牌的界面大幅改进。我在昨天的 advent calendar 视频中演示了这一点。\n\n拥有 trust-query 权限的用户现在可以通过 Web UI 创建可信存储查询。以前这些查询只能在静态配置文件中创建。可信查询是指任何人都可以执行的查询，即使他们没有权限操作底层表。\n\n用户现在可以将一个或多个 CSV/TSV/JSON 文件直接拖放到数据库页面上来启动数据导入，或者将单个文件拖放到表上以插入更多数据。PR 中有视频。\n\n你现在可以配置 Datasette，允许来自特定域名列表的 CORS 请求。\n\n标签：cors, datasette, annotated-release-notes"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/9/dbshare-town/": {
+    "zh_title": "dbshare.town：用AT协议和Bluesky分享SQLite数据库",
+    "zh_body": "Alex Garcia开发的dbshare.town是一个很妙的新平台，它基于Bluesky的AT协议分布式社交网络来分享SQLite数据库。AT协议主要用于社交媒体帖子、图片和视频，但其底层的PDS（个人数据服务器）机制也能托管其他类型的文件，而且协议积极支持不同格式的实验。dbshare.town利用这一点，将公开的SQLite数据库文件直接存储在你的PDS上，并且得益于12月1日进入公开测试的新Spaces机制，还支持私有数据库。\n\n这是我登录后看到的样子：\n\n我分享了一份纽约市松鼠普查数据，已编译成SQLite数据库。你可以在这里看到dbshare.town的页面，但请注意实际数据存储在我的PDS中。如果你点击“在Datasette Lite中打开”链接，你会得到一个这样的URL：\n\nhttps://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db\n\n解码后是：\n\n...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;name=/3n46v7zz7ud2d.db\n\n从我的PDS检索SQLite数据库文件的这个URL是稳定的——?did=是我的身份标识，&amp;cid=是内容哈希。我不确定&amp;name=是做什么的，getBlob文档中没有列出——也许只是为了确保URL以.db结尾？\n\nBluesky的PDS提供开放的CORS头（由我的CORS获取测试工具确认），这意味着像Datasette Lite这样的客户端Web应用可以直接访问托管在那里的文件。\n\n将文件托管外包给他人\n\n为他人托管文件是一项有风险的业务，尤其是作为免费的志愿者运营服务。一份关于运行Mastodon实例可能面临的责任陷阱的指南，很好地描述了其中涉及的一些挑战。\n\n在PDS中托管文件的一个巧妙之处在于，处理内容审核和DMCA下架通知的复杂性和责任被外包给了用户自己选择的提供商。\n\n像dbshare.town这样的应用作为工具和聚合器运作，但并不负责托管内容本身。这使得更多人能够构建有趣的文件存储和分享应用，而无需在推出服务前咨询律师！\n\n更多关于工作原理\n\n你使用AT协议句柄（我的是simonwillison.net）登录dbshare.town——它会将你重定向到你的主机（很可能是Bluesky本身），并显示以下授权对话框"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/8/the-datasette-json-api/": {
+    "zh_title": "Datasette 的 JSON API（Datasette 降临节第 8 天）",
+    "zh_body": "Datasette 的 JSON API（Datasette 降临节第 8 天）\n\n这是一段视频介绍，讲的是 Datasette 1.0 alpha 版的 JSON API，既能用来读取数据，也能用来修改数据。修改数据需要 API 密钥，所以我演示了新的界面：你可以创建一个 API 密钥，让它代表你行事，权限范围可以是账号的全部权限，也可以只是其中一部分。"
+  },
+  "x:https://x.com/amasad/status/2130539216480391326": {
+    "zh_title": "来自奇点的档案",
+    "zh_body": "来自奇点的档案：https://t.co/9hW0Sx0VPS"
+  },
+  "x:https://x.com/zarazhangrui/status/2130522797474779252": {
+    "zh_title": "灵感存了一堆，用的时候一个都找不到？",
+    "zh_body": "还有谁是这样：你在 Pinterest、推特书签、截图文件夹、相册、随手存进各种苹果备忘录的链接里，攒了一大堆灵感……\n\n可真到要动手做点什么的时候，却一个都翻不出来，也对不上该用在哪件事上！"
+  },
+  "x:https://x.com/swyx/status/2130510737986703470": {
+    "zh_title": "链接分享：两条推文",
+    "zh_body": "https://t.co/BOSTXXAXTP https://t.co/a4UFNAvYbC"
+  },
+  "x:https://x.com/swyx/status/2130506787489186256": {
+    "zh_title": "欢迎来到模拟第五阶段：从虚拟现实到后现实",
+    "zh_body": "欢迎来到模拟的第五阶段：从虚拟化的现实，走向后现实。\n\nhttps://t.co/RApDKK7LoK https://t.co/98iPCwDr8B"
+  },
+  "x:https://x.com/petergyang/status/2130494815628644565": {
+    "zh_title": "只想转发说一句：Jim 太棒了，在 Roblox 和他共事很愉快",
+    "zh_body": "就想转发一下，说一句 Jim 真的很棒，我在 Roblox 和他一起工作的时候特别开心。https://t.co/g4YGcn38B2"
+  },
+  "x:https://x.com/petergyang/status/2130488033212596679": {
+    "zh_title": "纽约议员悼念华裔厨师梁家财：美国梦碎于无谓暴力",
+    "zh_body": "“今天我站在这里，缅怀梁家财（Jacky Liang）的一生。Jacky来到这个国家，是为了追寻美国梦。\n\n作为一名厨师，他每周工作六天，每天超过11个小时，只为养活妻子、儿子，还有至今仍不知道他已离世消息的母亲。\n\n但Jacky也有自己的梦想。他正准备开一辆餐车，学英语希望有朝一日成为美国公民，还盼着今年12月回中国探亲。\n\n这些梦想被一场无谓的暴力击碎了。感受到这份痛的不只是他的亲人、纽约的亚裔群体，还有全国各个多元社区里那些在Jacky身上看到自己影子的人们。”\n\n令人心碎。愿Jacky安息 💔\nhttps://t.co/07KTK8xg0G"
+  },
+  "x:https://x.com/thenanyu/status/2130479161462673828": {
+    "zh_title": "AI代理越聪明，软件就该越「笨」",
+    "zh_body": "AI代理越来越聪明，软件反而应该越做越「笨」。对现有玩家来说，最大的考验在于：他们是否愿意砍掉那些老用户钟爱、但已经不合时宜的功能。"
+  },
+  "x:https://x.com/danshipper/status/2130465841376604569": {
+    "zh_title": "冲了！",
+    "zh_body": "冲了！https://t.co/GWVqobJ5SX"
+  },
+  "x:https://x.com/zarazhangrui/status/2130449822192992365": {
+    "zh_title": "寻找重度Pinterest用户聊AI创作",
+    "zh_body": "想找一些朋友聊聊：\n\n- 是Pinterest的重度用户，喜欢在Pinterest或Twitter书签里收集视觉灵感；\n- 不是专业设计师；\n- 想让自己用AI做出来的东西更好看。\n\n有兴趣的请私信我，谢谢！（我可以分享一些把Pinterest和AI创作流程结合起来的小技巧）"
+  },
+  "x:https://x.com/joshwoodward/status/2130430619574542407": {
+    "zh_title": "由做图像的人打造的图像体验",
+    "zh_body": "由做图像的人打造的图像体验 https://t.co/IafxnBqkKV"
+  },
+  "x:https://x.com/petergyang/status/2130426069107019928": {
+    "zh_title": "AI前后对比：会议文档泛滥，交付却跟不上",
+    "zh_body": "用AI之前：会议太多，文档太多，真正交付的东西太少。\n\n用AI之后：智能体和团队不停地在交付，而很多管理者根本不知道到底有什么东西被推出去了。"
+  },
+  "x:https://x.com/rauchg/status/2130417230668325326": {
+    "zh_title": "最好的还在后头：这次为何不同",
+    "zh_body": "最好的还在后头。这话你以前就听过，因为过去一百多年里，我们共同取得了了不起的进步。但这次不一样的地方在于：最好的东西来得会快得多。"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html": {
+    "zh_title": "特朗普施压美联储：要求利率全球最低，政策决议前放话",
+    "zh_body": "美联储预计将加息25个基点，把利率区间上调至4%-4.25%，以遏制高于目标的通胀水平。\n\n就在美联储即将公布政策决议之际，特朗普提出要求，称美国应当享有“所有国家中最低的”利率。"
   }
 }

@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月9日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-09</link>
     <guid isPermaLink="false">qiao-brief-2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 08:29:18 +0800</pubDate>
+    <pubDate>Wed, 09 Dec 2026 18:20:10 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Google Labs 新工具：手机照片变品牌宣传片</h3>
-<p><code>Josh Woodward</code> · 2026-12-07 · <a href="https://x.com/joshwoodward/status/2130022205451026576">看推文 ↗</a></p>
-<blockquote><p>Pomelli 是 Google Labs 的新工具，把你手机里已有的产品照片和随手拍的片段，自动剪成竖版宣传视频、精彩集锦和循环短片，还能套用你品牌的配色和字体。小商家不用学剪辑，素材现成就能出片。</p></blockquote>
-<h3>2. Pillowfort：不从头做，一键 Remix 改别人的</h3>
-<p><code>Josh Woodward</code> · 2026-12-08 · <a href="https://x.com/joshwoodward/status/2130138895178506438">看推文 ↗</a></p>
-<blockquote><p>Google Labs 的 Pillowfort 主打 Remix：不用从零开始，挑一个现成示例点一下，就能改成自己的梗图、视频或小游戏。对不会做内容的人来说，等于把「起步最难的第一步」直接跳过，先改再创作。</p></blockquote>
-<h3>3. Box CEO：AI 能不能用起来，全看上下文</h3>
-<p><code>Aaron Levie</code> · 2026-12-08 · <a href="https://x.com/levie/status/2130181274728046692">看推文 ↗</a></p>
-<blockquote><p>Aaron Levie 说，企业能不能真正从 AI 拿到价值，取决于智能体能不能拿到对的上下文数据。人要有数据才能干活，智能体需要一百倍。过去没人愿意做的知识管理，现在可能变成企业里最重要的一块。</p></blockquote>
+<h3>1. Nano Banana 3 接入 Flow：拖拽改图</h3>
+<p><code>Josh Woodward</code> · 2026-12-08 · <a href="https://x.com/joshwoodward/status/2130413153288876277">看推文 ↗</a></p>
+<blockquote><p>Google 图像模型 Nano Banana 3 上线 Flow，新增透明背景、物体分割、字体颜色样式控制、拖拽移动、标注即改、看图理解。做海报、PPT 配图、社媒素材的人不用学设计软件，指哪改哪，出图更接近成品。</p></blockquote>
+<h3>2. 对 AI 说「skillify」让它记住做法</h3>
+<p><code>Garry Tan</code> · 2026-12-08 · <a href="https://x.com/garrytan/status/2130360804856004849">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 分享常用口令 skillify：让 AI 把某件事的做法写进技能文件，以后自动照做，不用每次重复交代。适合把周报、会议纪要、客户回复等固定流程固化下来，非技术用户也能让 AI 越用越顺手。</p></blockquote>
+<h3>3. Claude 接入 QuickBooks 管账对账</h3>
+<p><code>Claude</code> · 2026-12-08 · <a href="https://x.com/claudeai/status/2130290328305565878">看推文 ↗</a></p>
+<blockquote><p>Claude 里可直接连 QuickBooks，同步银行、信用卡和 Shopify、PayPal、Stripe、Square 的销售数据，自动分类交易、核对账户、管理账单，改动需你确认后才保存。美国所有 Claude 套餐可用，小老板和财务新手能省下手工对账时间。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 我发现，很多时候是我们自己低估了AI的能力。与其一点点给它派活，不如直接提高目标</h3>
+<p><code>清华姜学长</code> · 12-08 20:35 · <a href="https://www.iesdouyin.com/share/video/7716910695899581730/">看视频 ↗</a></p>
+<blockquote><p>用AI别一件件派小活，直接提高目标、放开过程、严格验收结果，附四个实用方法。</p></blockquote>
+<h3>2. 内容要给 AI 看 我先说个判断：机会不是事后看出来的，要在技术刚变成工具时，看</h3>
+<p><code>姜胡说</code> · 12-08 23:27 · <a href="https://www.iesdouyin.com/share/video/7716955118654527850/">看视频 ↗</a></p>
+<blockquote><p>用互联网四层服务模型判断新技术到来时入口往哪迁移，预判机会方向。</p></blockquote>
+<h3>3. 我终于搞懂AIGC积分渠道商的低价积分是咋来的了</h3>
+<p><code>柱子哥TzFilm</code> · 12-08 08:35 · <a href="https://www.iesdouyin.com/share/video/7714961202316676395/">看视频 ↗</a></p>
+<blockquote><p>拆解AIGC低价积分渠道商的来源逻辑与转卖生意，偏行业供应链细节。</p></blockquote>
+<h3>4. 为什么更喜欢用</h3>
+<p><code>Koji杨远骋</code> · 12-08 08:00 · <a href="https://www.iesdouyin.com/share/video/7715538651115048192/">看视频 ↗</a></p>
+<blockquote><p>拔智齿后不知冰敷哪，用GPT画示意图解决生活里的具体困惑。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3639.59</code></td><td>🔴 ▲ +1.08%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4013.84</code></td><td>🔴 ▲ +0.49%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.54</code></td><td>🔴 ▲ +0.06%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.00%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.720</code></td><td>🔴 ▲ +0.74%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3788.2</code></td><td>🔴 ▲ +0.09%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6746</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
-<h3>1. 美联储调查：通胀压力或逼春季再加息</h3>
-<p><code>CNBC Economy</code> · 2026-12-08 · <a href="https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html">看原文 ↗</a></p>
-<blockquote><p>美联储最新调查显示，多数受访者认为通胀问题比能源涨价更广，12月加息后可能春季还得再加一次。对国内投资者来说，这意味着美元利率短期难降、美元可能继续偏强，外资流向中国等新兴市场的节奏会被压住，A股和人民币汇率短期承压，别急着押注宽松。</p></blockquote>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3635.07</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.85</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.54</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.00%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.655</code></td><td>🟢 ▼ -0.84%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3805.6</code></td><td>🔴 ▲ +0.22%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6763</code></td><td>🔴 ▲ +0.04%</td></tr></tbody></table>
+<h3>1. 特朗普施压美联储，降息博弈牵动全球资金</h3>
+<p><code>CNBC Economy</code> · 2026-12-09 · <a href="https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html">看原文 ↗</a></p>
+<blockquote><p>特朗普公开要求美联储把利率降到全球最低，但市场普遍预期这次仍会加息25个基点来压通胀。专家提醒：政治压力和市场预期正在打架，美联储的独立性受到考验。对国内投资者来说，美元利率路径一旦被政治搅乱，美元和美股波动会加大，外资进出中国市场的节奏也更难猜，别把单一预期当定论。</p></blockquote>
 <h3>2. 美联储换主席，最后一次无聊会议？</h3>
 <p><code>CNBC Economy</code> · 2026-12-08 · <a href="https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html">看原文 ↗</a></p>
-<blockquote><p>专家指出，美联储新主席想改掉内部讨论和对外沟通的老规矩，但会遇到很大阻力。这关系到未来利率信号还准不准：如果沟通方式变了，市场对加息的预判会更乱，美元和全球资金波动加大。对中国而言，外部利率环境更不确定，做外贸和投资都要留好汇率波动的余地。</p></blockquote>]]></description>
+<blockquote><p>专家指出，新任美联储主席想改变内部讨论和对外沟通的方式，但会遇到很大阻力。这意味着未来美联储的政策信号可能更模糊、更反复，市场容易误读。对非专业投资者来说，美元利率和资金流向的不确定性上升，做资产配置时要留出安全垫，别重仓押注某一次会议的结果。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月8日</title>

@@ -6,37 +6,79 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Simon Willison] Earshot：设备端语音转文字，隐私不出门</title>
-    <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
-    <guid isPermaLink="false">overseas-de77ce4ef05a038f</guid>
-    <pubDate>Wed, 09 Dec 2026 06:38:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/8/earshot/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新</title>
+    <link>https://simonwillison.net/2026/Dec/9/datasette/</link>
+    <guid isPermaLink="false">overseas-8a7d1a62092ecfa4</guid>
+    <pubDate>Wed, 09 Dec 2026 13:52:48 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/9/datasette/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>昨天我写了关于 Cohere Transcript 2 Nano 的文章，讲了我怎么让它在 Mac 上实现实时转录。不过那个模型仍有 933MB，放在浏览器里跑 WebAssembly 还是太大了，不太方便……</p>
-<p>……至少我原本是这么想的。Robert Wittams 用 Opus 5.5 帮忙把模型移植到了 ONNX，并量化到 4 位，大小一下子降到了约 290 MB。然后他让模型在浏览器里跑了起来——这是 Hugging Face Spaces 上的演示，我在 iPhone 的 Mobile Safari 上加载后，成功用这个模型跑通了实时转录！</p>
-<p>来自 @rjwittams</p>
-<p>标签：ai、webassembly、生成式 AI、大语言模型、claude、cohere、编程智能体、语音转文字</p>
+<p>Datasette 1.0a48 发布</p>
+<p>Datasette alpha 系列又迎来一个功能丰富的版本：</p>
+<p>全新的表格筛选表单，现在支持针对外键和常见值的自动补全搜索。PR 中有视频演示。</p>
+<p>创建受限 API 令牌的界面大幅改进。我在昨天的 advent calendar 视频中演示了这一点。</p>
+<p>拥有 trust-query 权限的用户现在可以通过 Web UI 创建可信存储查询。以前这些查询只能在静态配置文件中创建。可信查询是指任何人都可以执行的查询，即使他们没有权限操作底层表。</p>
+<p>用户现在可以将一个或多个 CSV/TSV/JSON 文件直接拖放到数据库页面上来启动数据导入，或者将单个文件拖放到表上以插入更多数据。PR 中有视频。</p>
+<p>你现在可以配置 Datasette，允许来自特定域名列表的 CORS 请求。</p>
+<p>标签：cors, datasette, annotated-release-notes</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Earshot: speech to text that stays on your device
-I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p>
-<p>... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here&#x27;s the Hugging Face Spaces demo, which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone!</p>
-<p>Via @rjwittams</p>
-<p>Tags: ai, webassembly, generative-ai, llms, claude, cohere, coding-agents, speech-to-text</p></blockquote>]]></description>
+<blockquote><p>Release: datasette 1.0a48
+        
+Another substantial feature release for the Datasette alpha series:</p>
+<p>A new table filter form, which now includes autocomplete search against foreign keys and common values. There&#x27;s a video demo in the PR.</p>
+<p>A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday&#x27;s advent calendar video.</p>
+<p>Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don&#x27;t have permission to interact with the underlying tables.</p>
+<p>Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR.</p>
+<p>You can now configure Datasette to allow CORS requests from a specific list of domains.</p>
+<p>Tags: cors, datasette, annotated-release-notes</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Anthropic 更新使用政策：禁止用 Claude 破解密码学</title>
-    <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
-    <guid isPermaLink="false">overseas-64ff7288212de32d</guid>
-    <pubDate>Wed, 09 Dec 2026 03:17:25 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/8/anthropic/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] dbshare.town：用AT协议和Bluesky分享SQLite数据库</title>
+    <link>https://simonwillison.net/2026/Dec/9/dbshare-town/</link>
+    <guid isPermaLink="false">overseas-0fc82d38e312d9f8</guid>
+    <pubDate>Wed, 09 Dec 2026 12:01:29 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/9/dbshare-town/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>从今天起，我们的使用政策将禁止利用 Claude 开发新颖或改良的方法来破解广泛使用的密码学，也禁止用它求解这些密码学安全所依赖的数学难题。</p>
-<p>—— Anthropic，《使用政策更新及密码分析网络防护措施》</p>
-<p>标签：anthropic、claude、ai、llms、ai-ethics、generative-ai、ai-security-research、cryptography</p>
+<p>Alex Garcia开发的dbshare.town是一个很妙的新平台，它基于Bluesky的AT协议分布式社交网络来分享SQLite数据库。AT协议主要用于社交媒体帖子、图片和视频，但其底层的PDS（个人数据服务器）机制也能托管其他类型的文件，而且协议积极支持不同格式的实验。dbshare.town利用这一点，将公开的SQLite数据库文件直接存储在你的PDS上，并且得益于12月1日进入公开测试的新Spaces机制，还支持私有数据库。</p>
+<p>这是我登录后看到的样子：</p>
+<p>我分享了一份纽约市松鼠普查数据，已编译成SQLite数据库。你可以在这里看到dbshare.town的页面，但请注意实际数据存储在我的PDS中。如果你点击“在Datasette Lite中打开”链接，你会得到一个这样的URL：</p>
+<p>https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db</p>
+<p>解码后是：</p>
+<p>...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;amp;name=/3n46v7zz7ud2d.db</p>
+<p>从我的PDS检索SQLite数据库文件的这个URL是稳定的——?did=是我的身份标识，&amp;amp;cid=是内容哈希。我不确定&amp;amp;name=是做什么的，getBlob文档中没有列出——也许只是为了确保URL以.db结尾？</p>
+<p>Bluesky的PDS提供开放的CORS头（由我的CORS获取测试工具确认），这意味着像Datasette Lite这样的客户端Web应用可以直接访问托管在那里的文件。</p>
+<p>将文件托管外包给他人</p>
+<p>为他人托管文件是一项有风险的业务，尤其是作为免费的志愿者运营服务。一份关于运行Mastodon实例可能面临的责任陷阱的指南，很好地描述了其中涉及的一些挑战。</p>
+<p>在PDS中托管文件的一个巧妙之处在于，处理内容审核和DMCA下架通知的复杂性和责任被外包给了用户自己选择的提供商。</p>
+<p>像dbshare.town这样的应用作为工具和聚合器运作，但并不负责托管内容本身。这使得更多人能够构建有趣的文件存储和分享应用，而无需在推出服务前咨询律师！</p>
+<p>更多关于工作原理</p>
+<p>你使用AT协议句柄（我的是simonwillison.net）登录dbshare.town——它会将你重定向到你的主机（很可能是Bluesky本身），并显示以下授权对话框</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p>
-<p>&amp;mdash; Anthropic, Updates to our Usage Policy and cyber safeguards for cryptanalysis</p>
-<p>Tags: anthropic, claude, ai, llms, ai-ethics, generative-ai, ai-security-research, cryptography</p></blockquote>]]></description>
+<blockquote><p>dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky&#x27;s AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism, which entered public beta on December 1st.</p>
+<p>Here&#x27;s what I see when I&#x27;m signed in:</p>
+<p>I&#x27;ve shared a copy of the NYC squirrel census, compiled into a SQLite database. You can see the dbshare.town page for that here, but note that the actual data is stored in my PDS. If you click the &quot;Open in Datasette Lite&quot; link you&#x27;ll get a URL like this one:</p>
+<p>https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db</p>
+<p>Which decodes to:</p>
+<p>...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;amp;name=/3n46v7zz7ud2d.db</p>
+<p>That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &amp;amp;cid= is a content hash. I&#x27;m not sure what &amp;amp;name= is for, it&#x27;s not listed in the getBlob documentation - maybe it&#x27;s there just to ensure the URL ends in .db?</p>
+<p>Bluesky&#x27;s PDS serves open CORS headers (confirmed by my CORS fetch tester tool), which means client-side web apps like Datasette Lite can directly access files that are hosted there.</p>
+<p>Outsourcing file hosting to someone else</p>
+<p>Hosting files for other people is a risky business, especially as a free, volunteer-run service. A guide to potential liability pitfalls for people running a Mastodon instance is a handy description of some of the challenges involved.</p>
+<p>A neat thing about hosting files in a PDS is that the complexity and liability of handling content moderation and DMCA takedown notices is outsourced to the user&#x27;s own provider of choice.</p>
+<p>Apps like dbshare.town work as tools and aggregators, but are not responsible for hosting the content themselves. This makes it feasible for way more people to build interesting file storage and sharing a</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette 的 JSON API（Datasette 降临节第 8 天）</title>
+    <link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</link>
+    <guid isPermaLink="false">overseas-dfd262922e582882</guid>
+    <pubDate>Wed, 09 Dec 2026 07:58:28 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/8/the-datasette-json-api/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette 的 JSON API（Datasette 降临节第 8 天）</p>
+<p>这是一段视频介绍，讲的是 Datasette 1.0 alpha 版的 JSON API，既能用来读取数据，也能用来修改数据。修改数据需要 API 密钥，所以我演示了新的界面：你可以创建一个 API 密钥，让它代表你行事，权限范围可以是账号的全部权限，也可以只是其中一部分。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The Datasette JSON API (Datasette Advent Day 8)
+A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account&#x27;s permissions.</p>
+<p>Tags: json, youtube, datasette</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI如何用Codex协调漏洞响应、评估风险并提前测试防御</title>
@@ -303,33 +345,6 @@ I like to call this procrastination creative exercise.</p>
 <p>AI Twitter Recap</p>
 <p>AI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation</p>
 <p>Lab-confirmed cryptographic weaknesses: According to a Turing Post summary, Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing crypto</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] LLM CLI 工具：推理、OpenAI 端点与 Datasette 集成（Datasette Advent 第 7 天）</title>
-    <link>https://simonwillison.net/2026/Dec/7/llm/</link>
-    <guid isPermaLink="false">overseas-3c8e42a7c31f40c7</guid>
-    <pubDate>Tue, 08 Dec 2026 07:57:32 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/7/llm/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我把自己的 Advent 日历系列范围扩大了，纳入了更广泛的 Datasette 生态中的其他项目，所以今天的视频是关于 LLM 的。</p>
-<p>我演示了 LLM 今年落地的两个最大功能，都来自 8 月的 LLM 0.32。</p>
-<p>第一个是推理支持：LLM 现在可以把模型的推理 token 以灰色文字显示在标准错误上，这些内容也会被记录下来，并通过 Python API 提供。</p>
-<p>第二个是 llm openai endpoint 命令，可以用一条命令针对任何 OpenAI 兼容的 API 端点运行提示词。多亏了 uvx，你甚至不需要先安装 LLM。下面是我在视频里用的命令，让通过 llama-server 在本地运行的 Qwen 4 35B-A3B 描述我拍的一张鹈鹕照片：</p>
-<p>uvx llm openai endpoint http://localhost:8080/v1 \
-  --model Qwen4-35B-A3B \
-  &#x27;describe this photo&#x27; -a pelicans.jpg --responses</p>
-<p>视频还演示了我今天给 datasette-llm 加的一个功能：一个用于管理 LLM 中哪些模型可用于哪些用途的界面。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)
-I&#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&#x27;s video is about LLM.</p>
-<p>I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.</p>
-<p>The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.</p>
-<p>The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don&#x27;t even need to install LLM first. Here&#x27;s the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:</p>
-<p>uvx llm openai endpoint http://localhost:8080/v1 \
-  --model Qwen4-35B-A3B \
-  &#x27;describe this photo&#x27; -a pelicans.jpg --responses</p>
-<p>The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.</p>
-<p>Tags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] AI模型背后的人事难题：组织比明星研究员更重要</title>

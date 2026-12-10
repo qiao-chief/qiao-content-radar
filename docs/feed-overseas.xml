@@ -6,6 +6,68 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[OpenAI News] OpenAI 与 Moonshot 合作，提前介入防范暴力相关伤害</title>
+    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
+    <guid isPermaLink="false">overseas-9aaa3714ce73d712</guid>
+    <pubDate>Thu, 10 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/violence-interventions-in-chatgpt">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时暂停账户来加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 马自达与OpenAI用Astra重新构想汽车设计</title>
+    <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
+    <guid isPermaLink="false">overseas-8e6b1c07d0ac437b</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/mazda-openai-automotive-design-astra">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>马自达和OpenAI正在探索把AI智能体用到汽车设计里。他们通过模拟来测试碰撞部件、改进空气动力学表现，并为未来的研究提供参考。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] Nano Banana 3：可编辑性才是王道</title>
+    <link>https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</link>
+    <guid isPermaLink="false">overseas-00ce26ebb2c366b5</guid>
+    <pubDate>Wed, 09 Dec 2026 20:07:44 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>现在对 Adobe 来说是个艰难时期。先是数百万人为一个粗糙的 Photoshop 克隆版欢呼，如今图像生成模型纷纷推出可编辑图层，所需技能和界面操作不过就是简单聊天：Google DeepMind 今天发布的 Nano Banana 3，上线不到一天，就已经成为其有史以来第二受欢迎的发布，仅次于 Argon：</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>当然，在模型领域，每个好的竞争对手也是好的合作者——Adobe 也是 Google 的发布合作伙伴之一，还有 Figma Weave。我们最近采访 Canva 的 AI 研究负责人 Stef Corazza 时，她上周也描述了模型层和应用层之间类似的分工：Canva 有 Craft 来生成图片，有 Brush 来编辑图片周围的文字和布局。</p>
+<p>我们去年首次用 Qwen-Image 报道了图像/图层编辑，但看到这一功能更新并整合到 Nano-Banana Pro 级别的模型中，感觉完全不同：</p>
+<p>在 Arena 上，Nano Banana 在多图编辑方面从第 10 名跃升至第 2 名，仅次于 GPT Image 2.5 Sunburst，在文生图整体排名第 7，但在可编辑 SVG 方面排名第一。</p>
+<p>AI 推特回顾</p>
+<p>焦点故事：Nano Banana 3</p>
+<p>Google DeepMind 发布了 Nano Banana 3（NB3），定位为编辑和精度模型，而非原始生成升级，并在同一天在 Google 的消费者、开发者和企业产品中全面推出。</p>
+<p>发布：DeepMind 称其为“我们迄今为止最精确的图像模型”，专为逐步编辑而构建：隔离对象、将场景拆分为图层以及创建透明背景（@GoogleDeepMind）。列出的功能包括一致的角色、可靠的多轮编辑、HEX 颜色控制、真实世界知识以及高达 8K 的导出（@GoogleDeepMind）。该发布在几小时前已有预告（@GeminiApp, @kimmonismus）。</p>
+<p>高管信息：@sundarpichai 将问题描述为“改变一个小东西而不失去你喜欢的东西”。@demishassabis 表示团队与艺术家和开发者合作，致力于一致性和精确性。@OfficialLoganK 补充了“自适应场景效果”。@joshwoodward 强调模型和新界面是“一起构建的”。</p>
+<p>开发者界面：NB3 已在 Gemini API（付费层）和 AI Studio 中提供，价格与 Nano Banana 2.1 相同，每 1K 图像起价 0.034 美元。它增加了一个 SVG API 参数（@GoogleAIStudio, @GoogleAIStudio）。</p>
+<p>Gemini 应用重新设计：NB3 对全球所有用户免费（@GeminiApp）。重新设计的应用增加了：</p>
+<p>模板和风格画廊；</p>
+<p>每次生成最多 4 张图像（Pro/Ultra 上为 10 张）；</p>
+<p>基于参考图像、颜色和字体构建的自定义可共享风格；</p>
+<p>对象级编辑器，可选择、重新设计风格、调整大小或擦除（@Google, @GeminiApp, @GeminiApp）。</p>
+<p>应用中的分辨率对 Pro/Ultra 订阅者限制为 2K，且访问年龄限制为 18 岁以上（@GeminiApp, @GeminiApp）。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>It’s a tough time to be Adobe right now. First, millions cheer for a slop-fork clone of Photoshop. Now, imagegen models are shipping editable layers that require no more skill or UI than simple chat: Google DeepMind’s launch of Nano Banana 3 today is, less than a day old, already its second most popular launch EVER, after Argon:</p>
+<p>View post on X ↗</p>
+<p>Of course when it comes to models, every good competitor is also a good collaborator — Adobe is also one of Google’s launch partners, along with Figma Weave. Our recent interview with Canva’s head of AI research Stef Corazza described much the same division of labor last week between model and application layer: Canva has Craft to generate pictures and Brush to edit the text and layout around them.</p>
+<p>We first covered image/layers editing with Qwen-Image last year, and but to see this updated and incorporated into a Nano-Banana Pro scale model is something else:</p>
+<p>On Arena, Nano Banana goes from #10 to #2 for multi-image edits, after GPT Image 2.5 Sunburst, and #7 overall on text-to-image, but it is the top at editable SVG.</p>
+<p>AI Twitter Recap</p>
+<p>Focus Story: Nano Banana 3</p>
+<p>Google DeepMind shipped Nano Banana 3 (NB3), positioned as an editing and precision model rather than a raw generation upgrade, and rolled it out across Google&#x27;s consumer, developer and enterprise products on the same day.</p>
+<p>Launch: DeepMind called it &quot;our most precise image model yet,&quot; built for step-by-step editing: isolating objects, splitting scenes into layers and creating transparent backgrounds (@GoogleDeepMind). Listed features include consistent characters, reliable multi-turn edits, HEX color control, real-world knowledge and up to 8K exports (@GoogleDeepMind). The release was teased hours earlier (@GeminiApp, @kimmonismus).</p>
+<p>Executive messaging:&amp;nbsp;@sundarpichai framed the problem as &quot;changing one small thing without losing the things you liked.&quot; @demishassabis said the team worked with artists and developers on consistency and precision. @OfficialLoganK added &quot;adaptive scene effects.&quot; @joshwoodward stressed that the model and the new interface were &quot;built together.&quot;</p>
+<p>Developer surface: NB3 is in the Gemini API (paid tier) and AI Studio at the same price as Nano Banana 2.1, starting at $0.034 per 1K image. It adds an SVG API parameter (@GoogleAIStudio, @GoogleAIStudio).</p>
+<p>Gemini app redesign: NB3 is free for all users globally (@GeminiApp). The redesigned app adds:</p>
+<p>a template and style gallery;</p>
+<p>up to 4 images per generation</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Stratechery] iOS 与 AI：应用倒置与 AI 抽象化</title>
     <link>https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/</link>
     <guid isPermaLink="false">overseas-2319d7aefdc1846e</guid>
@@ -15,6 +77,20 @@
 <p>Mark Gurman 认为 iOS 需要为 AI 重新设计；我认为他说得对，而且我认为苹果在软件上的处境比任何人——包括苹果自己——所理解的都更加严峻。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Mark Gurman argues that iOS needs to be rethought for AI; I think he&#x27;s right, and I think that Apple&#x27;s software position is more dire than anyone — including Apple — understands.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] AI到底多费水和电？新研究给出估算</title>
+    <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
+    <guid isPermaLink="false">overseas-d07834eb3d561c92</guid>
+    <pubDate>Wed, 09 Dec 2026 17:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>新研究估算出回答ChatGPT和Codex查询所消耗的能源、水和排放量。本文带你了解研究结论、测算方法及其局限。</p>
+<p>这项研究试图回答一个越来越受关注的问题：每次向AI提问，背后到底用掉多少电、多少水，又产生多少碳排放？研究者以ChatGPT和Codex的查询为对象，给出了量化估算。</p>
+<p>文章介绍了具体的测算方法，说明数据从何而来、如何换算成能源与水资源消耗。同时也提醒读者注意结论的边界：估算基于特定假设，实际用量会因模型、数据中心和地区电网而异，不宜简单外推。</p>
+<p>对非技术读者来说，这项研究的意义不在于记住某个精确数字，而在于理解AI使用与资源消耗之间的关系，以及为什么不同估算之间会存在差异。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新</title>
@@ -90,17 +166,6 @@ Another substantial feature release for the Datasette alpha series:</p>
 <blockquote><p>The Datasette JSON API (Datasette Advent Day 8)
 A video introduction to the Datasette 1.0 alpha JSON API, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account&#x27;s permissions.</p>
 <p>Tags: json, youtube, datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI如何用Codex协调漏洞响应、评估风险并提前测试防御</title>
-    <link>https://openai.com/index/vulnerability-response-with-ai</link>
-    <guid isPermaLink="false">overseas-ed1489c8631c87b3</guid>
-    <pubDate>Wed, 09 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/vulnerability-response-with-ai">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>了解OpenAI如何借助Codex来协调漏洞响应、评估各软件产品面临的风险，并在补丁发布之前就测试防御措施。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 智能体商业进行时：Apify CEO Jan Čurn 谈智能体如何买单</title>
@@ -289,73 +354,6 @@ I like to call this procrastination creative exercise.</p>
 <p>接着聊纽约时报——它做了一笔聪明的收购。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] Perplexity 用 Codex 与 Daybreak 打造并守护 AI 搜索</title>
-    <link>https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex</link>
-    <guid isPermaLink="false">overseas-6e720a665ec56d08</guid>
-    <pubDate>Tue, 08 Dec 2026 16:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>看看 Perplexity 的用户如何借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时它的工程师们则用 Codex 和 Daybreak 来开发软件。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 千禧年扩大与OpenAI合作，让更多团队用上ChatGPT和Codex</title>
-    <link>https://openai.com/index/millennium-expands-openai-access</link>
-    <guid isPermaLink="false">overseas-9d9823e93f22dcd6</guid>
-    <pubDate>Tue, 08 Dec 2026 13:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/millennium-expands-openai-access">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>千禧年（Millennium）正在扩大对ChatGPT和Codex的使用权限，这项合作基于一份为期多年的协议。OpenAI的工程师也将继续与这家投资公司的团队一起工作。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建</title>
-    <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</link>
-    <guid isPermaLink="false">overseas-a95184331071f145</guid>
-    <pubDate>Tue, 08 Dec 2026 12:26:52 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>全球最大的人工智能会议正在悉尼如火如荼地进行，主赛道投稿量达到30,709篇，比去年增长了42%。</p>
-<p>在我们与alphaXiv合作的最佳论文播客中，我们问每个人：今年读到的最想推荐给朋友的一篇论文是什么？五个人，给出了四个选择。</p>
-<p>Rehaan Ahmad选了《Finetuning with Sampling》。作者们将专家示例调整得更像模型自己会产出的内容，然后用这些示例进行监督微调。</p>
-<p>Lino Le Van选了《LeJEPA》。它通过在嵌入空间中从一个视图预测输入的另一个视图来学习表示，并给这些嵌入一个简单的高斯目标分布。</p>
-<p>Daniel Kim和我都选了《Recursive Language Models》。给模型一个REPL，它就能编写代码来检查长输入，并在更小的片段上调用自身。</p>
-<p>Vibhu Sapra选了小米的《MiMo-V2.6》，因为有机会看到大规模强化学习运行的训练曲线。</p>
-<p>播客笔记按主题整理了这些论文。如果你在悉尼，alphaXiv的会议索引对找海报很方便。</p>
-<p>至于NeurIPS的其他论文，Han Xiao从ICC的Vista Point拍的照片能让你感受海报环节的规模。</p>
-<p>在X上查看帖子 ↗</p>
-<p>我们从AIE和NeurIPS悉尼现场的解读是：研究讨论的风向已摆回模型如何构建和训练。扩散架构、预训练与中期训练、可解释性不断被提及。持续学习、循环Transformer、递归智能体以及柏拉图表示假说也是如此。</p>
-<p>在X上查看帖子 ↗</p>
-<p>虽然有很多预训练/中期训练的讨论，但也有大量量化交易、后训练和强化学习环境供应商。</p>
-<p>&amp;nbsp;Nemotron-Cascade因逐域分阶段强化学习而获得最佳论文奖。Sejnowski–Hinton奖颁给了2017年的弹性权重巩固论文，这是一种在学习新任务的同时保留网络先前所学的方法。</p>
-<p>2026年12月6日至12月7日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站可搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个栏目。你可以选择订阅或退订邮件频率！</p>
-<p>AI Twitter回顾</p>
-<p>AI密码分析与Web PKI碰撞，节奏提案与监管</p>
-<p>实验室确认的密码学弱点：根据Turing Post的摘要，Anthropic和OpenAI确认，未发布的模型独立发现了现有密码系统数学基础中的弱点，而不仅仅是实现漏洞。</p>
-<p>范围：两家实验室均未点名算法。双方都表示NIST的后量子标准不受影响，且没有立即的公共威胁。</p>
-<p>浏览器回应：Chrome和Edge计划于2027年3月15日停止信任ECDSA P-256 CA链，Windows计划……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.</p>
-<p>On our best-papers episode with alphaXiv, we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks.</p>
-<p>Rehaan Ahmad picked Finetuning with Sampling. The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning.</p>
-<p>Lino Le Van picked LeJEPA. It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution.</p>
-<p>Daniel Kim and I both picked Recursive Language Models. Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces.</p>
-<p>Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run.</p>
-<p>The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters.</p>
-<p>As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions.</p>
-<p>View post on X ↗</p>
-<p>Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and the Platonic Representation Hypothesis.</p>
-<p>View post on X ↗</p>
-<p>While there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors.</p>
-<p>&amp;nbsp;Nemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before.</p>
-<p>AI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews&#x27; website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!</p>
-<p>AI Twitter Recap</p>
-<p>AI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation</p>
-<p>Lab-confirmed cryptographic weaknesses: According to a Turing Post summary, Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing crypto</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] AI模型背后的人事难题：组织比明星研究员更重要</title>

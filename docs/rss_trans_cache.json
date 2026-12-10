@@ -1,52 +1,4 @@
 {
-  "overseas:https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
-    "zh_title": "播客#21：亚马逊Ergo开放模型、中美差距检查、地缘政治升级与2027年RSI预测",
-    "zh_body": "Florian Brand和Nathan Lambert现在每月为Interconnects播客一次。我们对AI世界最重要议题的辩论做快速反应。这包括最近的模型，比如亚马逊Ergo和Thinky的Inking 2 Small。随着我们进入这些流程，请告诉我们你喜欢什么、不喜欢什么、我们应该多做些什么等等。（供参考：Nathan正在推动我们俩改进音频/视频设备。等他的新办公室布置好，Nathan的音频和视频也会更好。）\n\n章节/主题：\n\n00:00 亚马逊Ergo与美国开放权重模型\n\n05:42 收入分成 vs. 开放许可证\n\n09:56 黄仁勋的小插曲与远程访问漏洞\n\n13:02 预测美国开放-封闭模型差距\n\n19:00 美国数据公司应该卖给中国吗？\n\n27:24 前沿评估、PostTrainBench与RSI限制\n\n38:57 Gemini 4 Neon评测（试试看！！！）\n\n44:09 与Muse一起升级\n\n49:16 假期总结（与Phoebe）\n分享\n在Apple Podcasts、Spotify以及你获取播客的任何地方收听。其他Interconnects播客，请到这里。\n\n我们讨论的链接\n\n亚马逊Ergo（2026年12月1日）：公告、Hugging Face、Artificial Analysis\n\n亚马逊AGI实验室关闭与裁员（2026年7月24日）\n\nInterconnects开放模型仪表板\n\nThinking Machines，Inkling 2 Small公告（2026年11月5日）\n\nNVIDIA Nemotron 4 Super公告（2026年12月1日）\n\nOpenMDW开放模型许可证（2026年8月31日）\n\nReflection AI，介绍Beam（2026年10月5日）\n\nChinaTalk关于远程访问漏洞：远程访问规则将减缓中国AI（2026年11月24日），BIS终于表明立场（2026年11月17日）\n\nThe Information关于NVIDIA审查neocloud客户名单（2026年11月29日）\n\nPacing the Frontier：公开信（2026年7月28日），Dario Amodei，“我们必须控制前沿”（第二部分）（2026年11月30日）\n\nAnthropic，“蒸馏防御”（2026年10月12日）\n\nOpenAI，“对抗性蒸馏”（2026年11月20日）\n\nPostTrainBench\n\nGemini 4 Neon（2026年11月18日）：Google DeepMind模型卡、Google Antigravity博客\n文字记录\n00:00:00 Nathan Lambert：欢迎回来，Florian，在线。你觉得亚马逊的Ergo模型怎么样？美国开放模型回来了吗？\n00:00:10 Florian Brand：嗯，我的意思是，这几周对开放模型来说是一段相当旅程。中国面临很大压力，现在美国每个人似乎都在发布自己的模型。没有人预料到亚马逊会推出一个模型，尤其是在他们砍掉整个亚马逊AGI团队之后。所以大家都以为Nova死了。然后不知从哪儿冒出来，他们创建了那个模型，在现在越来越常见的收入分成许可证下发布，当然上面还有AUP。但看起来相当有趣。\n00:01:01 Nathan Lambert：AUP是可接受使用政策。我们需要从这些实验室获取情报，关于"
-  },
-  "overseas:https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/": {
-    "zh_title": "AWS re:Invent：结构性安全与智能体管控",
-    "zh_body": "AWS今年这场年度发布，难得地讲清楚了一件事：怎样才能真正把智能体计算落地。更妙的是，它还顺手带来了一个新的开放权重模型。"
-  },
-  "overseas:https://openai.com/index/expanding-our-salesforce-partnership": {
-    "zh_title": "OpenAI 与 Salesforce 扩大合作，将 Salesforce 工作流接入 ChatGPT 和 dots",
-    "zh_body": "OpenAI 和 Salesforce 正在扩大双方的合作，通过更新后的插件，把销售、营销和营收运营方面的工作流接入 ChatGPT 和 dots。"
-  },
-  "overseas:https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": {
-    "zh_title": "ChatGPT 向全球 Plus 用户开放 Dots 功能",
-    "zh_body": "现在，ChatGPT Plus 用户在全球范围内都能用上 Dots 了。它就像一个主动帮你干活的助手：日常琐事它能处理，你常用的各种应用它能打通，无论在家还是在工作场合，都能搭把手。"
-  },
-  "x:https://x.com/mattturck/status/2127927515377455187": {
-    "zh_title": "Quiet Capital 为何不是这笔投资的领投方？",
-    "zh_body": "Quiet Capital 怎么就不是这笔投资的领投方呢？https://t.co/bzCJXSI85R"
-  },
-  "x:https://x.com/garrytan/status/2127922763222622336": {
-    "zh_title": "我在2022年创造了「小科技」一词，如今它比以往更重要",
-    "zh_body": "我在2022年创造了「小科技」（Little Tech）这个词。如今，让创新和新创公司「有可能」发生，比以往任何时候都更重要。\n\n怎么做？靠公平地获取这些资源：\n前沿模型\n应用商店\n广告网络\n搜索引擎\n智能体推荐"
-  },
-  "x:https://x.com/garrytan/status/2127914981224312908": {
-    "zh_title": "大家都在聊 @AsideAI",
-    "zh_body": "大家都在聊 @AsideAI https://t.co/BTGQ3mJ3MH"
-  },
-  "macro:https://www.project-syndicate.org/commentary/us-democrats-need-a-strategy-based-on-wage-led-growth-by-teresa-ghilarducci-and-rick-mcgahey-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "美国需要工资驱动的增长",
-    "zh_body": "经济学家早就指出，工资驱动的增长比利润驱动的增长效果更好——收入普遍上涨会带动消费、投资和生产力。过去四十年，美国的公共政策造就了利润驱动的增长；今天，同样的政策手段也能培育出工资驱动的增长。"
-  },
-  "macro:https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html": {
-    "zh_title": "美国11月私营部门新增就业7.6万，接近预期",
-    "zh_body": "美国自动数据处理公司（ADP）发布的报告显示，11月美国私营部门就业人数增加7.6万，与市场预期基本持平。\n\n这份ADP报告被视为非农就业数据的前瞻指标。美国劳工统计局将于周五发布官方的非农就业人数统计。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-not-a-bubble-given-macro-data-and-historical-comparisons-by-nouriel-roubini-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI热潮不是泡沫",
-    "zh_body": "尽管人们对“循环融资”、利率上升以及大型科技公司频频爆出的丑闻的担忧不无道理，但认为AI是不可持续的泡沫，这种风险被大大夸大了。把过去真正的泡沫与今天的宏观数据做个对比，这一点就清楚多了。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/democrats-first-100-days-strategy-for-2027-by-laura-tyson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "民主党人的头100天",
-    "zh_body": "通过迅速通过一系列反映中期选举选民最关心问题的新法案，并尽快将它们送到美国总统唐纳德·特朗普的办公桌上，新一届国会可以表明它是认真的。但它首先应该做什么？"
-  },
-  "macro:https://www.project-syndicate.org/commentary/economic-drivers-of-spain-right-turn-by-xavier-vives-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "西班牙右转的经济根源",
-    "zh_body": "西班牙首相佩德罗·桑切斯之所以提前举行大选，是因为他以为选民会拒绝刚刚阻挠他降低住房成本企图的右翼政治力量。但到那时，桑切斯已经执政八年，而住房危机——和西班牙的其他经济问题一样——只是进一步恶化了。"
-  },
   "overseas:https://simonwillison.net/2026/Dec/2/datasette-charts/": {
     "zh_title": "Datasette Charts：Datasette 降临节日历第 2 天",
     "zh_body": "Datasette Charts 是 Datasette 的一个全新插件，它能根据你的数据形态自动推荐图表。\n\n我录制了一个新的视频演示，在视频中，我获取了 iNaturalist 上关于褐鹈鹕的观测记录，并用地图、折线图、柱状图、日历热力图和箱线图对它们进行了探索。\n\n标签：可视化、datasette、datasette-charts"
@@ -798,5 +750,53 @@
   "macro:https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "小国经验：G20大国可以学到什么",
     "zh_body": "小国在应对二十国集团（G20）经济体面临的诸多政策难题上有着亲身经验，但它们却很少有机会参与该集团的讨论。通过与这些国家更紧密地合作，G20可以借鉴它们的成功经验，并发现其成员国可能忽视的解决方案。"
+  },
+  "overseas:https://openai.com/index/violence-interventions-in-chatgpt": {
+    "zh_title": "OpenAI 与 Moonshot 合作，提前介入防范暴力相关伤害",
+    "zh_body": "了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时暂停账户来加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。"
+  },
+  "overseas:https://openai.com/index/mazda-openai-automotive-design-astra": {
+    "zh_title": "马自达与OpenAI用Astra重新构想汽车设计",
+    "zh_body": "马自达和OpenAI正在探索把AI智能体用到汽车设计里。他们通过模拟来测试碰撞部件、改进空气动力学表现，并为未来的研究提供参考。"
+  },
+  "overseas:https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/": {
+    "zh_title": "Nano Banana 3：可编辑性才是王道",
+    "zh_body": "现在对 Adobe 来说是个艰难时期。先是数百万人为一个粗糙的 Photoshop 克隆版欢呼，如今图像生成模型纷纷推出可编辑图层，所需技能和界面操作不过就是简单聊天：Google DeepMind 今天发布的 Nano Banana 3，上线不到一天，就已经成为其有史以来第二受欢迎的发布，仅次于 Argon：\n\n在 X 上查看帖子 ↗\n\n当然，在模型领域，每个好的竞争对手也是好的合作者——Adobe 也是 Google 的发布合作伙伴之一，还有 Figma Weave。我们最近采访 Canva 的 AI 研究负责人 Stef Corazza 时，她上周也描述了模型层和应用层之间类似的分工：Canva 有 Craft 来生成图片，有 Brush 来编辑图片周围的文字和布局。\n\n我们去年首次用 Qwen-Image 报道了图像/图层编辑，但看到这一功能更新并整合到 Nano-Banana Pro 级别的模型中，感觉完全不同：\n\n在 Arena 上，Nano Banana 在多图编辑方面从第 10 名跃升至第 2 名，仅次于 GPT Image 2.5 Sunburst，在文生图整体排名第 7，但在可编辑 SVG 方面排名第一。\n\nAI 推特回顾\n\n焦点故事：Nano Banana 3\n\nGoogle DeepMind 发布了 Nano Banana 3（NB3），定位为编辑和精度模型，而非原始生成升级，并在同一天在 Google 的消费者、开发者和企业产品中全面推出。\n\n发布：DeepMind 称其为“我们迄今为止最精确的图像模型”，专为逐步编辑而构建：隔离对象、将场景拆分为图层以及创建透明背景（@GoogleDeepMind）。列出的功能包括一致的角色、可靠的多轮编辑、HEX 颜色控制、真实世界知识以及高达 8K 的导出（@GoogleDeepMind）。该发布在几小时前已有预告（@GeminiApp, @kimmonismus）。\n\n高管信息：@sundarpichai 将问题描述为“改变一个小东西而不失去你喜欢的东西”。@demishassabis 表示团队与艺术家和开发者合作，致力于一致性和精确性。@OfficialLoganK 补充了“自适应场景效果”。@joshwoodward 强调模型和新界面是“一起构建的”。\n\n开发者界面：NB3 已在 Gemini API（付费层）和 AI Studio 中提供，价格与 Nano Banana 2.1 相同，每 1K 图像起价 0.034 美元。它增加了一个 SVG API 参数（@GoogleAIStudio, @GoogleAIStudio）。\n\nGemini 应用重新设计：NB3 对全球所有用户免费（@GeminiApp）。重新设计的应用增加了：\n\n 模板和风格画廊；\n\n 每次生成最多 4 张图像（Pro/Ultra 上为 10 张）；\n\n 基于参考图像、颜色和字体构建的自定义可共享风格；\n\n 对象级编辑器，可选择、重新设计风格、调整大小或擦除（@Google, @GeminiApp, @GeminiApp）。\n\n应用中的分辨率对 Pro/Ultra 订阅者限制为 2K，且访问年龄限制为 18 岁以上（@GeminiApp, @GeminiApp）。"
+  },
+  "overseas:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+    "zh_title": "AI到底多费水和电？新研究给出估算",
+    "zh_body": "新研究估算出回答ChatGPT和Codex查询所消耗的能源、水和排放量。本文带你了解研究结论、测算方法及其局限。\n\n这项研究试图回答一个越来越受关注的问题：每次向AI提问，背后到底用掉多少电、多少水，又产生多少碳排放？研究者以ChatGPT和Codex的查询为对象，给出了量化估算。\n\n文章介绍了具体的测算方法，说明数据从何而来、如何换算成能源与水资源消耗。同时也提醒读者注意结论的边界：估算基于特定假设，实际用量会因模型、数据中心和地区电网而异，不宜简单外推。\n\n对非技术读者来说，这项研究的意义不在于记住某个精确数字，而在于理解AI使用与资源消耗之间的关系，以及为什么不同估算之间会存在差异。"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html": {
+    "zh_title": "彼得森：沃什不会救华尔街，也不会帮特朗普的忙",
+    "zh_body": "美联储主席为再次加息辩护，尽管股市动荡不安，且总统唐纳德·特朗普要求降低利率。"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html": {
+    "zh_title": "备受关注的CPI通胀报告周四出炉，市场预期如何？",
+    "zh_body": "备受关注的消费者价格指数（CPI）月度报告将于周四发布。市场普遍预计，整体CPI将环比下降0.1%。"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/fed-decision-redline.html": {
+    "zh_title": "美联储新声明有何变化？一文看懂",
+    "zh_body": "本文对比了周三联邦公开市场委员会（FOMC）的声明与美联储上一次在10月政策会议后发布的声明。\n\n（注：原文仅提供对比说明的导语，未附声明具体内容，故此处按原文信息完整译出。）"
+  },
+  "macro:https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html": {
+    "zh_title": "莱斯曼：压力重来，沃什又要跟特朗普在利率上对着干",
+    "zh_body": "最新一期CNBC美联储调查的受访者给美联储主席凯文·沃什的整体货币政策打了个C+。但越来越难质疑他的独立性了。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/german-afd-can-traditional-parties-anticipate-stop-its-rise-by-mark-leonard-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "德国选择党下一步走向何方？",
+    "zh_body": "德国主流政党不该以为能照搬布莱希特那句反讽的指令——解散人民、另选一批——就能解决问题。他们真正需要弄明白的是：为什么这么多选民宁愿跳过建制派设下的“防火墙”，也要把票投给极右翼的德国选择党（AfD）。一味否认问题，只会让问题变得更糟。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "2027年，欧元能否走向全球？",
+    "zh_body": "自近两年前重返白宫以来，美国总统唐纳德·特朗普在货币及其他经济政策上频频失误，或许已经为美元之外的替代选项打开了大门。但欧洲尚未迈出那一步。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/why-we-cannot-recycle-our-way-out-of-the-climate-crisis-by-johanna-sydow-and-alejandro-gonzalez-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "迈向公平的循环经济",
+    "zh_body": "随着世界对矿产的需求不断增长，采矿带来的环境和社会代价也在加大，从水污染到森林砍伐，问题层出不穷。回收利用有助于控制这些代价，但前提是我们必须重新思考生产和消费商品的方式，并让企业对它们产生的废弃物负责。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/standard-of-living-play-about-keynes-gets-his-economics-wrong-by-andres-velasco-and-luis-garicano-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "与凯恩斯共度一夜：一出戏如何误读经济学",
+    "zh_body": "英国剧作家詹姆斯·格雷厄姆的《生活水准》眼下正在伦敦上演，但它把约翰·梅纳德·凯恩斯的经济学讲得大错特错。不过，格雷厄姆绝非孤例：他对凯恩斯的解读，已经让包括英国在内的许多政府严重跑偏。"
   }
 }

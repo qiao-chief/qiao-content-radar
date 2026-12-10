@@ -6,206 +6,258 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Amjad Masad] 来自奇点的档案</title>
-    <link>https://x.com/amasad/status/2130539216480391326</link>
-    <guid isPermaLink="false">x-d00c676c6c4c9888</guid>
-    <pubDate>Wed, 09 Dec 2026 13:45:07 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2130539216480391326">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 苹果跟进 Chrome：ECDSA P-256 证书密钥将停用</title>
+    <link>https://x.com/rauchg/status/2130844732251324793</link>
+    <guid isPermaLink="false">x-f95ad23306e72ff9</guid>
+    <pubDate>Thu, 10 Dec 2026 09:59:08 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130844732251324793">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>来自奇点的档案：https://t.co/9hW0Sx0VPS</p>
+<p>苹果也加入了谷歌 Chrome 的行列，开始弃用证书颁发机构（CA）使用的 ECDSA P-256 密钥，而且时间表非常紧：2027 年 3 月 15 日。</p>
+<p>过了这个日期，苹果设备访问受影响的网站（或从 iOS/macOS 应用发起连接）时会触发安全错误并拒绝连接，和 Chrome 一样。</p>
+<p>Vercel 已经在自动推送 P-384 证书，确保你在这个日期之前就做好准备。</p>
+<p>https://t.co/rdssnXKWtk 上的指引已经更新。感谢 @MartinShkreli 提供线索。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Archives from the singularity: https://t.co/9hW0Sx0VPS</p></blockquote>]]></description>
+<blockquote><p> Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.</p>
+<p>After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.</p>
+<p>Vercel is already rolling out P-384 certs automatically to have you covered well before this date.</p>
+<p>Guidance on https://t.co/rdssnXKWtk has been updated. h/t @MartinShkreli</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 灵感存了一堆，用的时候一个都找不到？</title>
-    <link>https://x.com/zarazhangrui/status/2130522797474779252</link>
-    <guid isPermaLink="false">x-7747059c43d5d6f2</guid>
-    <pubDate>Wed, 09 Dec 2026 12:39:52 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2130522797474779252">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 让输赢见真章：用结果、成本和延迟量化评估</title>
+    <link>https://x.com/garrytan/status/2130828544985149816</link>
+    <guid isPermaLink="false">x-af7818c7dc0278ef</guid>
+    <pubDate>Thu, 10 Dec 2026 08:54:48 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130828544985149816">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>还有谁是这样：你在 Pinterest、推特书签、截图文件夹、相册、随手存进各种苹果备忘录的链接里，攒了一大堆灵感……</p>
-<p>可真到要动手做点什么的时候，却一个都翻不出来，也对不上该用在哪件事上！</p>
+<p>让输赢见真章：围绕结果、成本和延迟，搭建一套量化的评估基准。</p>
+<p>输的一方，要交出人头和 token 预算。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Who else is like this: you saved tons of inspirations scattered across Pinterest, Twitter bookmarks, screenshot folder, camera roll, links saved to random Apple Notes…
-And when it comes time to actually make something, you can’t find any of it/can’t match them to the right task! https://t.co/lrMiOYv1Nx</p></blockquote>]]></description>
+<blockquote><p>Make the stakes real: Quantified eval bench on outcomes, cost and latency</p>
+<p>Losing team loses headcount and token budget</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 链接分享：两条推文</title>
-    <link>https://x.com/swyx/status/2130510737986703470</link>
-    <guid isPermaLink="false">x-b07437ac173d4ff4</guid>
-    <pubDate>Wed, 09 Dec 2026 11:51:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2130510737986703470">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 每家创业公司或需组建秘密AI团队，每18个月颠覆自家代码库</title>
+    <link>https://x.com/garrytan/status/2130828309609255196</link>
+    <guid isPermaLink="false">x-0d856471000aa6f2</guid>
+    <pubDate>Thu, 10 Dec 2026 08:53:52 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130828309609255196">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>https://t.co/BOSTXXAXTP https://t.co/a4UFNAvYbC</p>
+<p>每家创业公司可能都需要组建一支新的“臭鼬工厂”式AI团队，每18个月对自己的代码库进行一次颠覆性重构。https://t.co/81ZyAJJfaf</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/BOSTXXAXTP https://t.co/a4UFNAvYbC</p></blockquote>]]></description>
+<blockquote><p>Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months https://t.co/81ZyAJJfaf</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 欢迎来到模拟第五阶段：从虚拟现实到后现实</title>
-    <link>https://x.com/swyx/status/2130506787489186256</link>
-    <guid isPermaLink="false">x-8c3d88b091e77ef9</guid>
-    <pubDate>Wed, 09 Dec 2026 11:36:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2130506787489186256">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 产品开发的瓶颈已不是代码，而是人的注意力</title>
+    <link>https://x.com/petergyang/status/2130828048664871185</link>
+    <guid isPermaLink="false">x-485c14cf9dd8c979</guid>
+    <pubDate>Thu, 10 Dec 2026 08:52:50 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130828048664871185">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>欢迎来到模拟的第五阶段：从虚拟化的现实，走向后现实。</p>
-<p>https://t.co/RApDKK7LoK https://t.co/98iPCwDr8B</p>
+<p>现在产品开发的瓶颈已经不是代码了，而是人的注意力。</p>
+<p>我觉得大家太关注提交上千个 PR（拉取请求）这件事了，还有所谓的“软件工厂”。我特别喜欢 @karrisaarinen 在 Orbit 主题演讲里关注的那些真正难的问题——这些问题一点都没变得更容易回答：</p>
+<p>→ 为什么要做这个？
+→ 它解决了谁的什么问题？
+→ 它让产品变得更好了吗？
+→ 我们怎么知道？</p>
+<p>很期待 @linear 的新方向，把注意力放在真正重要的事情上：</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>welcome to stage 5 of the simulation: from virtualized reality to post reality https://t.co/RApDKK7LoK https://t.co/98iPCwDr8B</p></blockquote>]]></description>
+<blockquote><p>The bottleneck for product development now isn&#x27;t code, it&#x27;s human attention.</p>
+<p>I think there&#x27;s been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen&#x27;s Orbit keynote focuses instead on the hard questions that haven&#x27;t gotten any easier to answer:</p>
+<p>→ Why was this made?
+→ Does it solve anyone&#x27;s problem?
+→ Does it make the product better?
+→ How do we know?</p>
+<p>Excited for @linear&#x27;s new direction to focus on what actually matters:</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 只想转发说一句：Jim 太棒了，在 Roblox 和他共事很愉快</title>
-    <link>https://x.com/petergyang/status/2130494815628644565</link>
-    <guid isPermaLink="false">x-ef876b028e12f9b6</guid>
-    <pubDate>Wed, 09 Dec 2026 10:48:41 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130494815628644565">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 亚裔美国人遭犯罪侵害，媒体圈却不愿报道</title>
+    <link>https://x.com/garrytan/status/2130826530112864439</link>
+    <guid isPermaLink="false">x-6fe614aebfb52328</guid>
+    <pubDate>Thu, 10 Dec 2026 08:46:48 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130826530112864439">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>就想转发一下，说一句 Jim 真的很棒，我在 Roblox 和他一起工作的时候特别开心。https://t.co/g4YGcn38B2</p>
+<p>在媒体圈里，报道针对亚裔美国人的犯罪并不时髦。旧金山湾区的传统媒体在这方面尤其出名，尽管我们占了人口的很大一部分。</p>
+<p>我们的安全和我们的生命，不是赶不赶时髦的问题。</p>
+<p>我们不会坐视不管。https://t.co/FE3l8rT1YN</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Just want to retweet and say Jim is awesome and I loved working with him at Roblox https://t.co/g4YGcn38B2</p></blockquote>]]></description>
+<blockquote><p>It&#x27;s not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population.</p>
+<p>Our safety and our lives are not a matter of fashion.</p>
+<p>We won&#x27;t stand for it. https://t.co/FE3l8rT1YN</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 纽约议员悼念华裔厨师梁家财：美国梦碎于无谓暴力</title>
-    <link>https://x.com/petergyang/status/2130488033212596679</link>
-    <guid isPermaLink="false">x-045266ddaa9b9af9</guid>
-    <pubDate>Wed, 09 Dec 2026 10:21:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130488033212596679">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] 别搞混了：Nscale、Anyscale、Scale、Scaleway 到底谁收购了谁</title>
+    <link>https://x.com/mattturck/status/2130824300663800100</link>
+    <guid isPermaLink="false">x-e7f5dbb4fecc993f</guid>
+    <pubDate>Thu, 10 Dec 2026 08:37:56 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2130824300663800100">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>“今天我站在这里，缅怀梁家财（Jacky Liang）的一生。Jacky来到这个国家，是为了追寻美国梦。</p>
-<p>作为一名厨师，他每周工作六天，每天超过11个小时，只为养活妻子、儿子，还有至今仍不知道他已离世消息的母亲。</p>
-<p>但Jacky也有自己的梦想。他正准备开一辆餐车，学英语希望有朝一日成为美国公民，还盼着今年12月回中国探亲。</p>
-<p>这些梦想被一场无谓的暴力击碎了。感受到这份痛的不只是他的亲人、纽约的亚裔群体，还有全国各个多元社区里那些在Jacky身上看到自己影子的人们。”</p>
-<p>令人心碎。愿Jacky安息 💔
-https://t.co/07KTK8xg0G</p>
+<p>给所有看晕了的朋友捋一捋：做 AI 基础设施的 Nscale，并没有收购同样做 AI 基础设施的 Anyscale。真正被收购的是 Scale（也是 AI 基础设施）。另外，Scaleway 和 Nscale 一样，都是欧洲公司。希望这下说清楚了！</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>&quot;I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.</p>
-<p>As a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death.</p>
-<p>But Jacky had dreams of his own too. He was preparing to open a food truck, studying English in hopes of one day becoming a US citizen, and looking forward to visiting family in China this December.</p>
-<p>Those dreams were shattered by a senseless act of violence which was felt not only by his loved ones and Asian New Yorkers but in diverse communities across the nation who saw themselves in Jacky.&quot;</p>
-<p>Heartbreaking. Rest in peace Jacky 💔
-https://t.co/07KTK8xg0G</p></blockquote>]]></description>
+<blockquote><p>For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.   Hope this clears things up!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] AI代理越聪明，软件就该越「笨」</title>
-    <link>https://x.com/thenanyu/status/2130479161462673828</link>
-    <guid isPermaLink="false">x-021ac30043953470</guid>
-    <pubDate>Wed, 09 Dec 2026 09:46:29 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2130479161462673828">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 所有AI都必须在图灵登记处注册</title>
+    <link>https://x.com/steipete/status/2130804769379995941</link>
+    <guid isPermaLink="false">x-22f4521e18dca1de</guid>
+    <pubDate>Thu, 10 Dec 2026 07:20:20 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2130804769379995941">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>AI代理越来越聪明，软件反而应该越做越「笨」。对现有玩家来说，最大的考验在于：他们是否愿意砍掉那些老用户钟爱、但已经不合时宜的功能。</p>
+<p>所有AI都必须在图灵登记处注册 https://t.co/vDKN0Dchpx</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>as agents get smarter, software should get dumber. the biggest test of incumbents is whether they are willing to drop features that were loved by legacy users</p></blockquote>]]></description>
+<blockquote><p>every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Dan Shipper] 冲了！</title>
-    <link>https://x.com/danshipper/status/2130465841376604569</link>
-    <guid isPermaLink="false">x-79d1f793a1d18199</guid>
-    <pubDate>Wed, 09 Dec 2026 08:53:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2130465841376604569">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 为谷歌AI团队开放子版块点赞！</title>
+    <link>https://x.com/steipete/status/2130803316179484681</link>
+    <guid isPermaLink="false">x-66bdea56a0a313bf</guid>
+    <pubDate>Thu, 10 Dec 2026 07:14:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2130803316179484681">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>冲了！https://t.co/GWVqobJ5SX</p>
+<p>为谷歌AI团队开放他们的子版块点赞！！https://t.co/9CAX0skgdw</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>lfg https://t.co/GWVqobJ5SX</p></blockquote>]]></description>
+<blockquote><p>Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 寻找重度Pinterest用户聊AI创作</title>
-    <link>https://x.com/zarazhangrui/status/2130449822192992365</link>
-    <guid isPermaLink="false">x-8d34bb6dfa439c68</guid>
-    <pubDate>Wed, 09 Dec 2026 07:49:54 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2130449822192992365">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Vercel 携手 Google AI：把当下最强的 AI 直接搬进你的开发环境</title>
+    <link>https://x.com/rauchg/status/2130797506183467454</link>
+    <guid isPermaLink="false">x-ec7f5ac0adb45bbd</guid>
+    <pubDate>Thu, 10 Dec 2026 06:51:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130797506183467454">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>想找一些朋友聊聊：</p>
-<p>- 是Pinterest的重度用户，喜欢在Pinterest或Twitter书签里收集视觉灵感；
-- 不是专业设计师；
-- 想让自己用AI做出来的东西更好看。</p>
-<p>有兴趣的请私信我，谢谢！（我可以分享一些把Pinterest和AI创作流程结合起来的小技巧）</p>
+<p>很高兴与 @GoogleAI 达成合作，把当下可以说最好的 AI 能力，直接带到 https://t.co/3Z4NESzNKd。</p>
+<p>带上你的 Google AI Ultra 订阅，两步就能用上：</p>
+<p>① 运行命令：curl -fsSL https://t.co/PSLmoGktfV | bash</p>
+<p>② 执行 /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Looking to talk to friends who
-- are heavy Pinterest users; love collecting visual inspirations on pinterest/twitter bookmarks
-- are not professional designers
-- want to elevate the looks of stuff you create with AI</p>
-<p>pls DM me; thanks! (I can share my tips for combining pinterest with AI creation workflows)</p></blockquote>]]></description>
+<blockquote><p>Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to https://t.co/3Z4NESzNKd.</p>
+<p>Bring your Google AI Ultra subscription:
+① curl -fsSL https://t.co/PSLmoGktfV | bash
+② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Josh Woodward] 由做图像的人打造的图像体验</title>
-    <link>https://x.com/joshwoodward/status/2130430619574542407</link>
-    <guid isPermaLink="false">x-3c7707a7de07b788</guid>
-    <pubDate>Wed, 09 Dec 2026 06:33:35 +0800</pubDate>
-    <description><![CDATA[<p><code>@joshwoodward</code> · <a href="https://x.com/joshwoodward/status/2130430619574542407">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Vercel AI 助力未来创造者</title>
+    <link>https://x.com/rauchg/status/2130788550509830350</link>
+    <guid isPermaLink="false">x-9aaca0630f1f9973</guid>
+    <pubDate>Thu, 10 Dec 2026 06:15:53 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130788550509830350">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>由做图像的人打造的图像体验 https://t.co/IafxnBqkKV</p>
+<p>AI 正在改变我们学习和工作的方式。如果你正踏入今天的就业市场，直面这场变革可能会让人望而生畏。</p>
+<p>雇主越来越不看重“静态证书”，而更看重你借助 AI 放大自身能力、指挥一支智能体交响乐、把 token 用出价值的能力。</p>
+<p>这就形成了一个死循环：如果你手里没有 token，又怎么能练好用 token 的本事呢？🙃</p>
+<p>Vercel 宣布支持两个了不起的组织，帮助未来的创造者们抢先一步用上 AI：@dearcchq 和 @hackclub。</p>
+<p>① 我们向 @clarashih 创办的 https://t.co/rimEtUnIyt 捐赠价值 30 万美元的 ▲ AI Gateway 和 v0 额度。目标是帮助 Z 世代求职者利用免费 AI 加速实现职业目标，拿下前沿的好工作。</p>
+<p>② 我们向 @hackclub 成员免费发放 ▲ AI Gateway Token Pass 订阅。Hack Club 是全球最大的青少年创客非营利组织。这些青少年会用他们热情洋溢的反馈和压力测试，帮助我们改进 fx、eve 等 AI 工具 😁</p>
+<p>我今天能走到这一步，靠的是当年作为一个阿根廷自学少年，决定用开源工具在网络上做出酷东西。</p>
+<p>AI 将帮助人们达到更高的高度。Vercel 就在这里，为这一愿景提供动力。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>An image experience made by people who make images https://t.co/IafxnBqkKV</p></blockquote>]]></description>
+<blockquote><p>ⵌ Supporting future builders with Vercel AI</p>
+<p>AI is changing how we learn and work. If you&#x27;re entering today&#x27;s job market, it can be daunting to face this disruption head-on.</p>
+<p>Employers increasingly care less about &#x27;static credentials&#x27;, and more about your ability to amplify yourself with AI. To direct a symphony of agents. Your ability to put tokens to work.</p>
+<p>This creates a catch 22. How are you supposed to get good at using tokens if you have no tokens? 🙃</p>
+<p>Vercel is announcing our support for two wonderful organizations to help the builders of tomorrow get an AI head start: @dearcchq and @hackclub.</p>
+<p>① We&#x27;re donating $300,000 in ▲ AI Gateway and v0 credits to https://t.co/rimEtUnIyt by @clarashih. The goal is to help Gen Z jobseekers leverage free AI to accelerate their career goals and land awesome, cutting-edge jobs.</p>
+<p>② We&#x27;re distributing free ▲ AI Gateway Token Pass subscriptions to @hackclub members. Hack Club is the world&#x27;s largest nonprofit movement of teenagers making cool projects. These teens will help improve our AI tools like fx &amp; eve with their enthusiastic feedback and stress-testing 😁</p>
+<p>I owe where I am today to the decision to ship cool stuff on the web, powered by open source tools, as a self-taught kid in Argentina.</p>
+<p>AI will help people reach even greater heights. Vercel is here to power that vision.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] AI前后对比：会议文档泛滥，交付却跟不上</title>
-    <link>https://x.com/petergyang/status/2130426069107019928</link>
-    <guid isPermaLink="false">x-2721db97eafc17b7</guid>
-    <pubDate>Wed, 09 Dec 2026 06:15:30 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130426069107019928">查看 X 原推文 ↗</a></p>
+    <title>[Aditya Agarwal] 链接分享</title>
+    <link>https://x.com/adityaag/status/2130787575648710656</link>
+    <guid isPermaLink="false">x-ab8fbed8fbc9ec8b</guid>
+    <pubDate>Thu, 10 Dec 2026 06:12:00 +0800</pubDate>
+    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130787575648710656">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用AI之前：会议太多，文档太多，真正交付的东西太少。</p>
-<p>用AI之后：智能体和团队不停地在交付，而很多管理者根本不知道到底有什么东西被推出去了。</p>
+<p>https://t.co/jpBDffJcOc</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Before AI: Too many meetings, too many docs, not enough shipping.</p>
-<p>After AI: Agents and teams shipping nonstop, and many leaders have no idea what&#x27;s going out the door.</p></blockquote>]]></description>
+<blockquote><p>https://t.co/jpBDffJcOc</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 最好的还在后头：这次为何不同</title>
-    <link>https://x.com/rauchg/status/2130417230668325326</link>
-    <guid isPermaLink="false">x-5babe61d871f7b3d</guid>
-    <pubDate>Wed, 09 Dec 2026 05:40:23 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130417230668325326">查看 X 原推文 ↗</a></p>
+    <title>[Aditya Agarwal] 我们为何投资：更多内情</title>
+    <link>https://x.com/adityaag/status/2130778831598325805</link>
+    <guid isPermaLink="false">x-f677b4f17fc75a1e</guid>
+    <pubDate>Thu, 10 Dec 2026 05:37:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130778831598325805">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>最好的还在后头。这话你以前就听过，因为过去一百多年里，我们共同取得了了不起的进步。但这次不一样的地方在于：最好的东西来得会快得多。</p>
+<p>@NobleMachines @spc 关于我们为何投资的更多说明 https://t.co/vxi8gnHFbZ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come.</p></blockquote>]]></description>
+<blockquote><p>@NobleMachines @spc More on why we invested https://t.co/vxi8gnHFbZ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Josh Woodward] 能和大家一起合作真是太棒了！</title>
-    <link>https://x.com/joshwoodward/status/2130413862252097937</link>
-    <guid isPermaLink="false">x-1f33f20407431879</guid>
-    <pubDate>Wed, 09 Dec 2026 05:27:00 +0800</pubDate>
-    <description><![CDATA[<p><code>@joshwoodward</code> · <a href="https://x.com/joshwoodward/status/2130413862252097937">查看 X 原推文 ↗</a></p>
+    <title>[Aditya Agarwal] Moby is built for job sites. I</title>
+    <link>https://x.com/adityaag/status/2130778387258159545</link>
+    <guid isPermaLink="false">x-076e9ef32c52d130</guid>
+    <pubDate>Thu, 10 Dec 2026 05:35:30 +0800</pubDate>
+    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130778387258159545">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>能和大家一起合作真是太棒了！https://t.co/tq9iMTsdrl</p>
+<p>Moby is built for job sites. It even wears work boots.</p>
+<p>Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team.</p>
+<p>Proud supporters @spc https://t.co/bdsOytHKRR</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>So amazing team up with all of you! https://t.co/tq9iMTsdrl</p></blockquote>]]></description>
+<blockquote><p>Moby is built for job sites. It even wears work boots.</p>
+<p>Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team.</p>
+<p>Proud supporters @spc https://t.co/bdsOytHKRR</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Josh Woodward] Nano Banana 3 联手 Flow：创作者的硬核生产力</title>
-    <link>https://x.com/joshwoodward/status/2130413153288876277</link>
-    <guid isPermaLink="false">x-12ed582ce7c865f5</guid>
-    <pubDate>Wed, 09 Dec 2026 05:24:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@joshwoodward</code> · <a href="https://x.com/joshwoodward/status/2130413153288876277">查看 X 原推文 ↗</a></p>
+    <title>[Boris Cherny] In 2024, I got Sonnet 3.5 to d</title>
+    <link>https://x.com/bcherny/status/2130776914809979363</link>
+    <guid isPermaLink="false">x-4eb287b2d96aea8f</guid>
+    <pubDate>Thu, 10 Dec 2026 05:29:39 +0800</pubDate>
+    <description><![CDATA[<p><code>@bcherny</code> · <a href="https://x.com/bcherny/status/2130776914809979363">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Nano Banana 3 × Flow = 创作者的硬核生产力</p>
-<p>这是我们迄今最强的模型：
-+ 透明背景（呼声最高的需求）
-+ 对象分割（我的最爱）
-+ 字体颜色、样式与控制
-+ 拖拽移动
-+ 标注即编辑
-+ 视觉理解 https://t.co/DDodXK1F4b</p>
+<p>In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn&#x27;t believe it worked.</p>
+<p>I wrote about that sandwich, my grandfather&#x27;s punch cards, and where I think AI is headed for the New York Times.</p>
+<p>I&#x27;m not sure where this all goes, but I&#x27;m hopeful. https://t.co/bKrKDD21Pw</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Nano Banana 3 x Flow = raw power for creatives</p>
-<p>Our best model yet:
-+ transparency (top request)
-+ object segmentation (my fav)
-+ font color, style, control
-+ drag-to-move
-+ annotate-to-edit
-+ visual understanding https://t.co/DDodXK1F4b</p></blockquote>]]></description>
+<blockquote><p>In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn&#x27;t believe it worked.</p>
+<p>I wrote about that sandwich, my grandfather&#x27;s punch cards, and where I think AI is headed for the New York Times.</p>
+<p>I&#x27;m not sure where this all goes, but I&#x27;m hopeful. https://t.co/bKrKDD21Pw</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Jolly 版本发布</title>
-    <link>https://x.com/rauchg/status/2130386270778225064</link>
-    <guid isPermaLink="false">x-0e0f4fbeb4d2236e</guid>
-    <pubDate>Wed, 09 Dec 2026 03:37:22 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130386270778225064">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] Here&#x27;s my Claude profile with </title>
+    <link>https://x.com/petergyang/status/2130769744773132656</link>
+    <guid isPermaLink="false">x-facd816902e98955</guid>
+    <pubDate>Thu, 10 Dec 2026 05:01:09 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130769744773132656">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Jolly 版本发布 https://t.co/WCJnLpVZF8</p>
+<p>Here&#x27;s my Claude profile with all 5 artifacts that I built over the weekend:
+https://t.co/CIoG5acNas</p>
+<p>1. Dynamic slides</p>
+<p>Create and edit beautiful HTML slides that look better than PowerPoint
+https://t.co/LjQdhYCAFU</p>
+<p>2. 3D greeting card</p>
+<p>Send a 3D holiday card to your loved ones with a custom message and photo.
+https://t.co/VomA5irZnh</p>
+<p>3. Year in review</p>
+<p>Create a Year in Review based on all your Claude chats. Private to you only.
+https://t.co/j0dafO4xKX</p>
+<p>4. 3D space pinball</p>
+<p>What can I say I miss the old Windows 95 space pinball game.
+https://t.co/L0YcCvFpRZ</p>
+<p>5. Turbo tails kart racer</p>
+<p>A super fun kart racer complete with 4 tracks, power-ups, and more.
+https://t.co/ibV2AN1GxA</p>
+<p>If you like these artifacts, please ⭐️ them so more people can find them.</p>
+<p>📌 Watch my new tutorial that covers how I built them here: https://t.co/y3y1YLvssc</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Jolly release https://t.co/WCJnLpVZF8</p></blockquote>]]></description>
+<blockquote><p>Here&#x27;s my Claude profile with all 5 artifacts that I built over the weekend:
+https://t.co/CIoG5acNas</p>
+<p>1. Dynamic slides</p>
+<p>Create and edit beautiful HTML slides that look better than PowerPoint
+https://t.co/LjQdhYCAFU</p>
+<p>2. 3D greeting card</p>
+<p>Send a 3D holiday card to your loved ones with a custom message and photo.
+https://t.co/VomA5irZnh</p>
+<p>3. Year in review</p>
+<p>Create a Year in Review based on all your Claude chats. Private to you only.
+https://t.co/j0dafO4xKX</p>
+<p>4. 3D space pinball</p>
+<p>What can I say I miss the old Windows 95 space pinball game.
+https://t.co/L0YcCvFpRZ</p>
+<p>5. Turbo tails kart racer</p>
+<p>A super fun kart racer complete with 4 tracks, power-ups, and more.
+https://t.co/ibV2AN1GxA</p>
+<p>If you like these artifacts, please ⭐️ them so more people can find them.</p>
+<p>📌 Watch my new tutorial that covers how I built them here: https://t.co/y3y1YLvssc</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

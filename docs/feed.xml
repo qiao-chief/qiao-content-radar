@@ -9,25 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月10日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-10</link>
     <guid isPermaLink="false">qiao-brief-2026-12-10</guid>
-    <pubDate>Thu, 10 Dec 2026 08:29:13 +0800</pubDate>
+    <pubDate>Thu, 10 Dec 2026 18:20:08 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Nano Banana 3 接入 Flow：改图不用重画</h3>
-<p><code>Josh Woodward</code> · 2026-12-08 · <a href="https://x.com/joshwoodward/status/2130413153288876277">看推文 ↗</a></p>
-<blockquote><p>Google 新图像模型上线 Flow，支持透明背景、自动抠出物体、改字体颜色和样式，还能拖拽移动元素、圈出哪里就改哪里。做海报、PPT 配图、社媒素材的人，不用反复重写提示词，直接在图上动手改。</p></blockquote>
-<h3>2. 对 AI 说「skillify」让它记住你的做法</h3>
-<p><code>Garry Tan</code> · 2026-12-08 · <a href="https://x.com/garrytan/status/2130360804856004849">看推文 ↗</a></p>
-<blockquote><p>YC 总裁 Garry Tan 的常用招：让 AI 把某件事做得更好后，说一句 skillify，它就把这套做法写进技能文件，以后自动照做。不用懂代码，普通人也能让 AI 越用越顺手，省掉每次重复交代的麻烦。</p></blockquote>
-<h3>3. Claude 直连 QuickBooks 管账对账</h3>
-<p><code>Claude</code> · 2026-12-08 · <a href="https://x.com/claudeai/status/2130290328305565878">看推文 ↗</a></p>
-<blockquote><p>在 Claude 里接入 QuickBooks，能自动给公司交易分类、核对账户、管理账单，改完先给你确认再保存。美国区所有 Claude 套餐可用。小老板和行政不用在财务软件里手动翻账，说句话就能查账。</p></blockquote>
+<h3>1. Claude上线Explore：一键找模板改</h3>
+<p><code>Claude</code> · 2026-12-09 · <a href="https://x.com/claudeai/status/2130738235211129256">看推文 ↗</a></p>
+<blockquote><p>Claude新增Explore页面，能浏览别人分享的artifacts（做好的小工具、卡片、页面），点一下就能改成自己版本。团队版和企业版还有内部专属页，同事做的好东西能直接复用，不用从零开始写提示词。</p></blockquote>
+<h3>2. 周末用Claude做了5个实用小工具</h3>
+<p><code>Peter Yang</code> · 2026-12-09 · <a href="https://x.com/petergyang/status/2130769744773132656">看推文 ↗</a></p>
+<blockquote><p>Peter Yang晒出自己周末用Claude做的5个artifacts：比PPT好看的HTML幻灯片、带照片的3D贺卡、年度回顾等。都是非技术人能直接套用的模板，说明不用写代码也能做出能用的东西，可去他主页直接玩。</p></blockquote>
+<h3>3. 改文案神提示词：让AI读出声</h3>
+<p><code>Nikunj Kothari</code> · 2026-12-09 · <a href="https://x.com/nikunj/status/2130565589131477298">看推文 ↗</a></p>
+<blockquote><p>写文章结尾卡壳时，让AI「把这段读出声，确保每句都唱得起来，告诉我哪里不行」。作者实测比别的提示词都好用，能逼AI挑出别扭的句子。适合写稿、写邮件、做汇报的人直接抄去用。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3635.07</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.85</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.54</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.94%</code></td><td>🟢 ▼ -1.34%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.655</code></td><td>🟢 ▼ -0.84%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3838.3</code></td><td>🔴 ▲ +1.09%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6746</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3652.71</code></td><td>🔴 ▲ +0.49%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4016.95</code></td><td>🔴 ▲ +0.53%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.73</code></td><td>🔴 ▲ +0.14%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.94%</code></td><td>🟢 ▼ -1.34%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.709</code></td><td>🔴 ▲ +0.71%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3793.1</code></td><td>🟢 ▼ -0.23%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6731</code></td><td>🟢 ▼ -0.01%</td></tr></tbody></table>
 <h3>1. 美元霸权松动，欧元能否接棒</h3>
 <p><code>Project Syndicate</code> · 2026-12-09 · <a href="https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为特朗普重返白宫后的货币与政策失误，正在给美元之外的替代选项打开大门，全球资金可能逐步分散配置。但欧洲自身还没准备好接住这波机会。对国内投资者来说，美元一家独大的格局若松动，汇率波动和跨境资金流向会更反复，配置上不宜单押美元资产。</p></blockquote>
-<h3>2. 中美科技竞赛，真正变量不在黄仁勋</h3>
+<blockquote><p>专家认为，特朗普重返白宫后的货币和经济政策失误，可能让美元之外出现替代选择，全球资金开始寻找分散方向。但欧洲自身还没准备好接住这个机会。对国内投资者来说，这意味着美元资产不再无条件安全，配置上要留意汇率波动和资金流向变化。</p></blockquote>
+<h3>2. 中美科技竞赛，真正差距在产业投入</h3>
 <p><code>CNBC Economy</code> · 2026-12-09 · <a href="https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html">看原文 ↗</a></p>
-<blockquote><p>专家引用数据指出，2019到2024年中国产业政策投入超5万亿美元，是美国的五倍多。黄仁勋的高曝光掩盖了更关键的竞争格局变化：比拼的是国家长期投入而非单个明星企业。这提示中国相关资产的中期逻辑要看政策持续性，而非短期消息炒作。</p></blockquote>]]></description>
+<blockquote><p>专家指出，2019到2024年中国在产业政策上投入超5万亿美元，是美国的五倍多。黄仁勋的热度只是表象，真正的较量在长期产业投入。这提醒我们，中美博弈会持续影响供应链和资金流向，判断相关资产不能只看单个明星公司或短期新闻。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月9日</title>

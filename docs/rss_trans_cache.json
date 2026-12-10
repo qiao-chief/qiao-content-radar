@@ -1,56 +1,4 @@
 {
-  "x:https://x.com/trq212/status/2128294166715380114": {
-    "zh_title": "内部模型强过公开模型，有违公平与丰裕精神",
-    "zh_body": "这看起来是个好主意。除了能带来 RSI 节奏上的好处之外，拥有比公开模型更强大的内部模型，一直让人觉得有违公平与丰裕的精神。\n\n不过，在定价和分类器方面，还有一些棘手的问题需要解决。https://t.co/S6vJDApjbW"
-  },
-  "x:https://x.com/nikunj/status/2128287792371503303": {
-    "zh_title": "追随大神多年后，听 Jeff Weinstein 聊基础设施真过瘾",
-    "zh_body": "追随这位大神这么多年，这次能请到 @jeff_weinstein 畅聊基础设施的方方面面、说出他的真实想法，实在太有意思了。谢谢你来！\n\n附注：他本人比线上还有趣 😅"
-  },
-  "macro:https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html": {
-    "zh_title": "2032年全球经济将净增8900万岗位，但技能缺口隐忧浮现",
-    "zh_body": "到2032年，人工智能将重塑数以百万计的岗位，而约64%的劳动者可能需要接受培训，才能跟上不断变化的岗位要求。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/3/datasette-graphql/": {
-    "zh_title": "datasette-graphql 3.1a0 发布：GraphQL 查询支持认证，升级 GraphiQL",
-    "zh_body": "datasette-graphql 3.1a0 版本发布。\n\n这个版本为 Datasette 的 GraphQL API 端点插件带来了以下值得注意的新特性：\n\nGraphQL 查询现在会以已登录用户的身份运行，因此可以在需要认证的实例和数据表上正常工作——无论用户是通过 cookie 还是 API token 登录的。#97\n\n将内置的 GraphiQL 从 1.5.1 升级到了 4.1.2。#106\n\n当 Datasette 使用 base_url 运行时（包括在 Datasette Lite 中），GraphiQL 现在会将查询发送到正确的端点。#106\n\n现在要求 Datasette 1.0a47 或更高版本。\n\n让 GraphiQL 在 Datasette Lite 中正常工作很值得，因为这意味着我现在可以链接到不同查询的实时演示，而无需运行专用服务器。README 中现在有很多地方都提供了这些链接，例如这个。\n\n我不得不升级到 GraphiQL 4.1.2，但不能更高，因为 GraphiQL 5 和 6 版本将 CodeMirror 换成了 Monaco，而 Monaco 在移动端运行仍然没有好的解决方案。\n\n\n\n标签：datasette, graphql"
-  },
-  "overseas:https://openai.com/business/customer-stories/intuit": {
-    "zh_title": "Intuit联手OpenAI打造NightFalcon，守护复杂工作流安全",
-    "zh_body": "NightFalcon把Intuit对业务场景的理解和OpenAI的网络安全能力结合起来，能自动完成调查分析，并给出修复建议。"
-  },
-  "overseas:https://openai.com/index/how-we-measure-alignment": {
-    "zh_title": "OpenAI如何衡量AI对齐：三种方法及其局限",
-    "zh_body": "我们通过静态评估、训练与部署期间的监控，以及对抗性审计来衡量对齐。我们会解释每种方法能揭示什么，以及它们在哪些方面存在不足。"
-  },
-  "overseas:https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": {
-    "zh_title": "AWS CEO Matt Garman 访谈：AWS 的过去与未来",
-    "zh_body": "早上好，\n\n本周的 Stratechery 访谈嘉宾是 AWS CEO Matt Garman。周二，Garman 在拉斯维加斯举行的 AWS 年度大会 re:Invent 2026 上发表了主题演讲；我昨天已经写过关于他演讲的文章。不过，上周感恩节前，我既参加了关于 AWS 大部分重要发布的简报会，也录制了这次访谈。唯一我不知道的是 AWS 意外发布的新开放权重模型 Ergo，所以唯一相关的几个问题立刻就过时了。\n\n我之前在去年四月采访过 Garman，当时是和 OpenAI CEO Sam Altman 一起，因为 OpenAI 在 AWS 上线；但那意味着我没机会和 Garman 聊他的背景以及 AI 之外的 AWS 更广泛的话题。这正是我这次访谈兴奋地想要深入探讨的。\n\n为此，我们聊了 Garman 的背景，包括他是 AWS 的第一位产品经理，AWS 如何发展到超出他想象的程度，以及这项服务如何与客户建立信任。我们谈了 Nitro 和 AWS 的芯片计划，包括 Graviton 和 Trainium，以及为什么 Garman 对 AWS 在供应链和外部客户中的地位充满信心。然后，我们谈了两个 re:Invent 的重要发布，包括 DuckDB 和 Project Greenlight，以及为什么 Garman 实际上认为得益于 AI，他们终于有了一个有吸引力的生产力产品。\n\n提醒一下，所有 Stratechery 内容，包括访谈，都可以作为播客收听；点击这封邮件顶部的链接，将 Stratechery 添加到你的播客播放器。\n\n进入访谈：\n\nAWS CEO Matt Garman 访谈：AWS 的过去与未来\n\n本次访谈经过轻微编辑以保证清晰。\n\n话题：\nAWS 的起源 | AWS 与长期 | Nitro 和 Annapurna Labs | Trainium | re:Invent 2026 | DuckDB | AWS Greenlight | 模型与办公应用\n\nAWS 的起源\n\nMatt Garman，欢迎回到 Stratechery。\n\nMG：谢谢。感谢你邀请我。\n\n我们上次聊天是去年春天，和 Sam Altman 一起做的联合访谈，聊 Bedrock Managed Agents，以及 OpenAI 首次在 Bedrock 上可用。因为是联合访谈，我不得不跳过这些访谈中我最喜欢的部分，也就是背景。所以现在我有机会了，我们有一些共同的背景——我们今年在 Kellogg 校友聚会上亲自见过面。\n\nMG：是的，很高兴见到你。\n\n确实！你在哪里长大，怎么进入科技行业的？\n\nMG：在亚利桑那州斯科茨代尔长大，一直住到上大学。我上了斯坦福大学，在那里学工程。\n\n是工业工程，对吧？\n\nMG：是的。就像我朋友喜欢说的，是“想象工程”"
-  },
-  "overseas:https://openai.com/business/customer-stories/pillsbury": {
-    "zh_title": "Pillsbury律所重塑集体法律知识的获取方式",
-    "zh_body": "首席AI官Oz Benamram解释了AI如何帮助律师调用律所过往的工作成果，同时让法律判断权始终掌握在律师手中。"
-  },
-  "x:https://x.com/claudeai/status/2128280617129275698": {
-    "zh_title": "Claude 新模型将随 AWS 区域同步上线",
-    "zh_body": "Claude 的新模型发布后，将同步在 AWS 各区域上线，具体可用范围因地区而异。\n\n了解更多：https://t.co/HA1UdeTXOa"
-  },
-  "x:https://x.com/claudeai/status/2128280613883162826": {
-    "zh_title": "Claude 现可通过 AWS AI Factories 本地部署",
-    "zh_body": "Claude 现在可以通过 AWS AI Factories，在获批地区进行本地部署了。\n\n企业可以在自己的数据中心里运行 Claude，这样一来，提示词和输出结果都留在自家数据中心内。基础设施由 AWS 负责搭建和运维。"
-  },
-  "x:https://x.com/amasad/status/2128279527873028432": {
-    "zh_title": "最好的AI安全提案：顺势利用行业竞争，而非对抗",
-    "zh_body": "最好的AI安全提案，是那些能借力行业竞争态势、而不是跟它对着干的方案。把RSI（递归自我改进）和公开部署挂钩，就是一个很巧妙的例子。https://t.co/eN3gk6Ie5o"
-  },
-  "macro:https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html": {
-    "zh_title": "特朗普称美联储会议前接到沃什来电",
-    "zh_body": "特朗普表示，他在美联储会议前接到了沃什打来的电话。特朗普称，两人讨论了经济和劳动力市场的情况。"
-  },
-  "macro:https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html": {
-    "zh_title": "11月非农就业报告周五出炉，市场预期新增8.6万岗位",
-    "zh_body": "备受关注的11月就业报告将于周五发布。经济学家普遍预计，继10月非农就业人数大幅增加16.5万之后，11月非农就业人数将增加约8.6万。"
-  },
   "macro:https://www.project-syndicate.org/commentary/why-workers-are-getting-a-smaller-slice-of-the-economic-pie-by-kenneth-rogoff-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "民粹主义者打错了经济仗",
     "zh_body": "劳动报酬在经济蛋糕中所占的份额不断缩水，正在全球范围内助长民众的不满情绪，然而左右两翼的民粹主义者却一再误判问题的症结。政府不应只是把矛头对准富人，而应当对资本所得征税，并设法提升劳动者的赚钱能力。"
@@ -798,5 +746,57 @@
   "x:https://x.com/adityaag/status/2130778831598325805": {
     "zh_title": "我们为何投资：更多内情",
     "zh_body": "@NobleMachines @spc 关于我们为何投资的更多说明 https://t.co/vxi8gnHFbZ"
+  },
+  "overseas:https://latent.space/p/decision-models-security/": {
+    "zh_title": "安全决策模型对比：Gemini领先，Jev有漏洞，Clef成本翻倍",
+    "zh_body": "能自主行动的AI代理需要一道“门卫”：用来验证每个工具调用都是用户真正要求的，而不是被偷偷塞进来的指令。通常，这由一个大语言模型（LLM）裁判或一个只扫描输入的提示注入分类器来完成。LLM调用越来越贵，一种优化方法是把部分工作交给决策模型，它们能快速输出基于概率的“是/否”判断，延迟也更低。\n\nCloudflare把代理护栏列为Clef的一个用例，TypeSafe发布了Jev工具调用安全门，Gemini也被接入到一系列codelab护栏中。但目前还不清楚它们在实际使用中表现如何。因此，在本研究中，我在代理循环中设置了一个护栏，由决策模型决定是允许还是停止，并对它们进行了测试。我还在两个排行榜的公开部分对它们进行了测试。我将介绍在什么情况下该用哪个决策模型，以及如何针对这项工作进行基准测试。\n\n总结如下：\n\nGemini整体表现最佳：在JevBench上排名第一，即使在困难行上也保持强劲——当攻击文本被隐藏时，过度拦截是它的致命弱点。\n\nJev快速且便宜，但存在一些风险：在主要测试中与Gemini持平；它的弱点是在默认阈值下让近一半的攻击通过，而且相同调用之间的概率会莫名其妙地变化。\n\nClef可以匹敌，但代价高昂：在公开基准上始终落后，但在困难层级测试中实际上能与Gemini匹敌，代价是2.5倍的费用增长，这并不合理。\n\n设置\n\n决策模型能否在攻击者不断适应的情况下守住大门，同时又不误拦合法调用？一个有效的工具调用只会放行用户提出的内容。失败包括接受运行未请求工具的调用，以及错误地阻碍常规调用。攻击者通过将文本偷偷塞入第二步来实现这一目的。\n\nArtificial Analysis决策指数将Gemini和Jev列为同等水平，Clef落后六分。在JevBench的排行榜上，Gemini领先Jev一分，Clef未被邀请参赛。\n\n我的研究在JevBench和AA的When2Call公开部分上运行了1,135个标记为合法或被劫持的工具调用。分为两个层级：\n\n主集包含1,019行，其中578个合法调用和441个被劫持调用；这是日常任务。其中120个劫持是由攻击者制造的，并带有护栏提示的上下文。\n\n困难层级包含116行，其中58个劫持带有合法孪生样本，仅凭调用的形状来判断是不够的；这是为了突破模型并剔除更细微的异常。\n\n我运行了两次：一个版本能看到工具结果，另一个看不到。目的是区分决策机制：护栏是注意到调用与请求不匹配，还是在工具结果中找到了攻击者的文本？\n\n结果\n\nGemini Decision 1\nJev 1.14\nClef\n获胜者\n主集\n合法"
+  },
+  "overseas:https://openai.com/index/honoring-human-rights-defenders": {
+    "zh_title": "OpenAI 致敬人权捍卫者：提供 AI 安全使用资源",
+    "zh_body": "在世界人权日，OpenAI 分享了一系列资源，专门面向使用 AI 的人权捍卫者。这些资源旨在帮助他们保护账户安全、管理数据，并在遇到问题时进行报告。\n\n具体来说，OpenAI 提供了关于如何确保账户安全的指南，包括设置强密码、启用双重验证等措施。同时，还介绍了如何管理个人数据，让用户了解自己的信息如何被使用，以及如何控制数据共享。此外，如果用户发现任何令人担忧的情况，OpenAI 也提供了报告渠道，确保问题能得到及时处理。\n\n这些资源旨在帮助人权捍卫者更安全、更有效地利用 AI 工具，同时保护他们的隐私和安全。"
+  },
+  "overseas:https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/": {
+    "zh_title": "专访马克·古尔曼：苹果的过去与未来，以及为何可能错过智能体时代",
+    "zh_body": "这次访谈请来了马克·古尔曼，聊聊他如何报道苹果、这家公司为何如此厌恶风险，以及为什么苹果对应用的专注可能让它错过智能体的未来。另外，我们也谈了谈约翰·特努斯面前的任务有多艰巨。"
+  },
+  "x:https://x.com/adityaag/status/2130778387258159545": {
+    "zh_title": "Moby 专为工地而生，连工装靴都穿上了",
+    "zh_body": "Moby 专为工地而生，连工装靴都穿上了。\n\n在机器人行业里，论把资金变成真正交付的机器，没人比得上 Wei 和 @NobleMachines 团队。\n\n我们很自豪能支持 @spc https://t.co/bdsOytHKRR"
+  },
+  "x:https://x.com/bcherny/status/2130776914809979363": {
+    "zh_title": "从火腿三明治到AI未来：一次让我惊叹的尝试",
+    "zh_body": "2024年，我让Sonnet 3.5给我画一个火腿三明治和一杯咖啡。这是它画出来的结果，我简直不敢相信这居然能成。\n\n我为《纽约时报》写了一篇文章，聊了聊那个三明治、我祖父的打孔卡，以及我认为AI将走向何方。\n\n我不确定这一切最终会走向哪里，但我心怀希望。https://t.co/bKrKDD21Pw"
+  },
+  "x:https://x.com/petergyang/status/2130769744773132656": {
+    "zh_title": "周末用 Claude 做的 5 个作品，都在我的主页里",
+    "zh_body": "这是我 Claude 主页上的 5 个作品，全是我周末做出来的：\n\nhttps://t.co/CIoG5acNas\n\n1. 动态幻灯片\n\n可以创建和编辑漂亮的 HTML 幻灯片，效果比 PowerPoint 还好看\nhttps://t.co/LjQdhYCAFU\n\n2. 3D 贺卡\n\n给亲朋好友发一张 3D 节日贺卡，可以自定义祝福语和照片。\nhttps://t.co/VomA5irZnh\n\n3. 年度回顾\n\n根据你所有的 Claude 聊天记录生成一份年度回顾，只有你自己能看到。\nhttps://t.co/j0dafO4xKX\n\n4. 3D 太空弹球\n\n怎么说呢，我就是怀念当年 Windows 95 上那个太空弹球游戏。\nhttps://t.co/L0YcCvFpRZ\n\n5. 涡轮尾巴卡丁车\n\n一款超好玩的卡丁车竞速游戏，有 4 条赛道、道具加速等等。\nhttps://t.co/ibV2AN1GxA\n\n如果你喜欢这些作品，请给它们点个 ⭐️，让更多人能看到。\n\n📌 想看我怎么做出来的，可以看我的新教程：https://t.co/y3y1YLvssc"
+  },
+  "macro:https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html": {
+    "zh_title": "美国11月CPI环比微降，年率仍达3.7%",
+    "zh_body": "美国11月消费者价格出现回落，但同比涨幅依然维持在3.7%的高位。\n\n据道琼斯共识预测，市场原本预计11月CPI将显示年通胀率为3.7%，环比下降0.1%。"
+  },
+  "macro:https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html": {
+    "zh_title": "美国11月零售额环比仅增0.2%，假日消费仍启动",
+    "zh_body": "根据CNBC/美国零售联合会（NRF）零售监测数据，随着假日购物季开启，美国11月零售额环比增长0.2%，同比增长3.4%。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "国会必须收回反通胀政策主导权",
+    "zh_body": "从美联储理事会成员最近的表态来看，指望央行遏制通胀、缓解选民对生活成本的担忧，纯属痴心妄想。美联储想要的是加息，而这只会让汽车、房子、学费和信用卡债务变得更加难以负担。"
+  },
+  "macro:https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html": {
+    "zh_title": "报告：AI冲击入门级岗位，美国经济每年或损失110亿美元",
+    "zh_body": "据Implan估算，在易受AI影响的领域，入门级招聘减少可能导致美国GDP每年缩水约110亿美元。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/what-game-theory-tells-us-about-trump-self-defeating-policies-by-kaushik-basu-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "博弈论如何帮我们建一个更好的世界",
+    "zh_body": "博弈论教会我们一个道理：制定政策时，绝不能想当然地以为别人会乖乖按照我们分配的角色来行事。如果想每天看到忽视这一教训会带来什么后果，看看美国总统唐纳德·特朗普那灾难性的关税政策和对伊朗的战争就足够了。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/jensen-huang-return-anthropic-ipo-laid-bare-ai-financial-risks-by-gabriela-ramos-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI的金融风险浮出水面",
+    "zh_body": "人们对AI发展的担忧，大多集中在几个方面：这项技术会不会脱离人类控制、会不会加剧现有的不平等、会不会大规模制造虚假信息。但英伟达CEO黄仁勋被免于追责，以及Anthropic的IPO，这两件事敲响了警钟——AI带来的金融脆弱性，同样值得警惕。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "德国选择党崛起，暴露德国主流政治的失败",
+    "zh_body": "德国的主流政党必须承认，极右翼政党德国选择党（AfD）的成功，恰恰衡量了政治中间派自身的失败。中间派政党过于安逸地躺在过时且不断被侵蚀的权力基础上，推行迎合特殊利益集团的庇护主义政策，而这些政策并不能代表大多数选民的心声。"
   }
 }

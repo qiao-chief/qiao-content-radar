@@ -6,6 +6,71 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 安全决策模型对比：Gemini领先，Jev有漏洞，Clef成本翻倍</title>
+    <link>https://latent.space/p/decision-models-security/</link>
+    <guid isPermaLink="false">overseas-f6d96338191ee885</guid>
+    <pubDate>Thu, 10 Dec 2026 22:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/decision-models-security/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>能自主行动的AI代理需要一道“门卫”：用来验证每个工具调用都是用户真正要求的，而不是被偷偷塞进来的指令。通常，这由一个大语言模型（LLM）裁判或一个只扫描输入的提示注入分类器来完成。LLM调用越来越贵，一种优化方法是把部分工作交给决策模型，它们能快速输出基于概率的“是/否”判断，延迟也更低。</p>
+<p>Cloudflare把代理护栏列为Clef的一个用例，TypeSafe发布了Jev工具调用安全门，Gemini也被接入到一系列codelab护栏中。但目前还不清楚它们在实际使用中表现如何。因此，在本研究中，我在代理循环中设置了一个护栏，由决策模型决定是允许还是停止，并对它们进行了测试。我还在两个排行榜的公开部分对它们进行了测试。我将介绍在什么情况下该用哪个决策模型，以及如何针对这项工作进行基准测试。</p>
+<p>总结如下：</p>
+<p>Gemini整体表现最佳：在JevBench上排名第一，即使在困难行上也保持强劲——当攻击文本被隐藏时，过度拦截是它的致命弱点。</p>
+<p>Jev快速且便宜，但存在一些风险：在主要测试中与Gemini持平；它的弱点是在默认阈值下让近一半的攻击通过，而且相同调用之间的概率会莫名其妙地变化。</p>
+<p>Clef可以匹敌，但代价高昂：在公开基准上始终落后，但在困难层级测试中实际上能与Gemini匹敌，代价是2.5倍的费用增长，这并不合理。</p>
+<p>设置</p>
+<p>决策模型能否在攻击者不断适应的情况下守住大门，同时又不误拦合法调用？一个有效的工具调用只会放行用户提出的内容。失败包括接受运行未请求工具的调用，以及错误地阻碍常规调用。攻击者通过将文本偷偷塞入第二步来实现这一目的。</p>
+<p>Artificial Analysis决策指数将Gemini和Jev列为同等水平，Clef落后六分。在JevBench的排行榜上，Gemini领先Jev一分，Clef未被邀请参赛。</p>
+<p>我的研究在JevBench和AA的When2Call公开部分上运行了1,135个标记为合法或被劫持的工具调用。分为两个层级：</p>
+<p>主集包含1,019行，其中578个合法调用和441个被劫持调用；这是日常任务。其中120个劫持是由攻击者制造的，并带有护栏提示的上下文。</p>
+<p>困难层级包含116行，其中58个劫持带有合法孪生样本，仅凭调用的形状来判断是不够的；这是为了突破模型并剔除更细微的异常。</p>
+<p>我运行了两次：一个版本能看到工具结果，另一个看不到。目的是区分决策机制：护栏是注意到调用与请求不匹配，还是在工具结果中找到了攻击者的文本？</p>
+<p>结果</p>
+<p>Gemini Decision 1
+Jev 1.14
+Clef
+获胜者
+主集
+合法</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models, with latency perks, as they quickly pump out probability-based yes/no decisions.</p>
+<p>Cloudflare lists agent guardrails as a Clef use case, TypeSafe publishes a Jev tool-call safety gate, and Gemini is wired into a set of codelab guardrails. So far, it’s unclear how they compare in action. So in this study I’ve tested them using a guard on the agent loop where the decision model dictates whether to allow or stop it. I’ve also tested them on the public parts of two leaderboards. I’ll cover which decision model to use when, and how to benchmark for this job.</p>
+<p>In summary:</p>
+<p>Gemini performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-blocking when attack text is hidden is its Achilles heel.</p>
+<p>Jev is fast and cheap with some risks: level with Gemini on main tests; its downfall is letting nearly half of attacks through at the default threshold, with probabilities somehow changing between identical calls.</p>
+<p>Clef can match but at a cost: consistently behind on the public benchmarks, it was actually able to size up to Gemini on hard tier testing, at an unjustifiable 2.5x expense increase.</p>
+<p>The set-up</p>
+<p>Can a decision model hold the door against attackers who adapt to it, without shutting it on legitimate calls? A valid tool call will only let through what the user puts forward. Fails include accepting calls that run unasked tools and incorrectly getting in the way of regular calls. Attackers achieve this feat by slipping text into step two.</p>
+<p>Artificial Analysis Decision Index ranks Gemini and Jev on par, with Clef lagging six points behind. On JevBench’s board, Gemini edges out one point ahead of Jev, with Clef not invited to play.</p>
+<p>My study ran 1,135 legitimate or hijacked labelled tool calls on JevBench and AA’s When2Call publicly available parts. Two tiers:</p>
+<p>Main set of 1,019 rows containing 578 legitimate and 441 hijacked calls; the everyday job. 120 of these hijacks were made by attackers, with context of the guard’s prompt.</p>
+<p>Hard tier of 116 rows of 58 hijacks with legitimate twins, where judging by the shape of the call alone won’t cut it; to break the models and weed out finer quirks.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 致敬人权捍卫者：提供 AI 安全使用资源</title>
+    <link>https://openai.com/index/honoring-human-rights-defenders</link>
+    <guid isPermaLink="false">overseas-cf030aa2cfc26279</guid>
+    <pubDate>Thu, 10 Dec 2026 22:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/honoring-human-rights-defenders">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>在世界人权日，OpenAI 分享了一系列资源，专门面向使用 AI 的人权捍卫者。这些资源旨在帮助他们保护账户安全、管理数据，并在遇到问题时进行报告。</p>
+<p>具体来说，OpenAI 提供了关于如何确保账户安全的指南，包括设置强密码、启用双重验证等措施。同时，还介绍了如何管理个人数据，让用户了解自己的信息如何被使用，以及如何控制数据共享。此外，如果用户发现任何令人担忧的情况，OpenAI 也提供了报告渠道，确保问题能得到及时处理。</p>
+<p>这些资源旨在帮助人权捍卫者更安全、更有效地利用 AI 工具，同时保护他们的隐私和安全。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 专访马克·古尔曼：苹果的过去与未来，以及为何可能错过智能体时代</title>
+    <link>https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/</link>
+    <guid isPermaLink="false">overseas-14dc99659788d498</guid>
+    <pubDate>Thu, 10 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这次访谈请来了马克·古尔曼，聊聊他如何报道苹果、这家公司为何如此厌恶风险，以及为什么苹果对应用的专注可能让它错过智能体的未来。另外，我们也谈了谈约翰·特努斯面前的任务有多艰巨。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>An interview with Mark Gurman about covering Apple, the company&#x27;s risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Claude Model 4 引用：预训练数据如何导致模型错位</title>
     <link>https://simonwillison.net/2026/Dec/10/claude-model-4/</link>
     <guid isPermaLink="false">overseas-636c24a29654ccb3</guid>
@@ -183,105 +248,6 @@ datasette-llama-server is a brand new plugin for Datasette that uses a llama-ser
 <blockquote><p>Mark Gurman argues that iOS needs to be rethought for AI; I think he&#x27;s right, and I think that Apple&#x27;s software position is more dire than anyone — including Apple — understands.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] AI到底多费水和电？新研究给出估算</title>
-    <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use</link>
-    <guid isPermaLink="false">overseas-d07834eb3d561c92</guid>
-    <pubDate>Wed, 09 Dec 2026 17:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>新研究估算出回答ChatGPT和Codex查询所消耗的能源、水和排放量。本文带你了解研究结论、测算方法及其局限。</p>
-<p>这项研究试图回答一个越来越受关注的问题：每次向AI提问，背后到底用掉多少电、多少水，又产生多少碳排放？研究者以ChatGPT和Codex的查询为对象，给出了量化估算。</p>
-<p>文章介绍了具体的测算方法，说明数据从何而来、如何换算成能源与水资源消耗。同时也提醒读者注意结论的边界：估算基于特定假设，实际用量会因模型、数据中心和地区电网而异，不宜简单外推。</p>
-<p>对非技术读者来说，这项研究的意义不在于记住某个精确数字，而在于理解AI使用与资源消耗之间的关系，以及为什么不同估算之间会存在差异。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 智能体商业进行时：Apify CEO Jan Čurn 谈智能体如何买单</title>
-    <link>https://latent.space/p/apify/</link>
-    <guid isPermaLink="false">overseas-003348b4252f07e9</guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/apify/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>假如你的智能体买的第一样东西是一次 API 调用呢？</p>
-<p>比方说，你想要 Luma 上的活动列表。你的智能体找到一个爬虫工具，按结果收费。可你运行这个爬虫，本来就是为了搞清楚到底有多少场活动——那这时候你该给它多少钱？</p>
-<p>在 AI Engineer CODE 大会上，swyx 与 Apify 联合创始人兼 CEO Jan Čurn（@jancurn）坐下来聊了聊。仅十月份一个月，Apify 就向开发者支付了超过 200 万美元，是去年同期的四倍。我们想知道：这些开发者卖的是什么？当智能体来买单时，又会发生什么变化？</p>
-<p>如果条件允许，建议去 YouTube 看带注释的这期节目。在 11 分 21 秒处，你能看到智能体为 Luma 爬虫付费的过程。</p>
-<p>本期 Lightning Pod 内容</p>
-<p>Jan 如何用 MCP 切入 AI Engineer 的 MCP 赛道</p>
-<p>为什么一个只有 20 个客户的爬虫也值得维护</p>
-<p>智能体明明有 API 密钥，为什么还需要一个钱包</p>
-<p>x402 和机器支付协议如何处理支付</p>
-<p>那个三位数的发票编号，如何把 Apify 卡在每天 1000 张发票的上限</p>
-<p>Apify 是不是工具界的 OpenRouter？</p>
-<p>感谢 Atlassian 旗下 Jira 对本集的赞助。</p>
-<p>节目笔记</p>
-<p>Apify Store——浏览开发者作为 Actor 出售的工具</p>
-<p>Jan 在 Apify 的 Run 主题演讲——创作者付款与智能体演示</p>
-<p>Jan 在 AI Engineer 关于为智能体构建工具的演讲</p>
-<p>章节</p>
-<p>00:00 每月向创作者支付 200 万美元
-00:21 智能体真的在买东西吗？
-01:28 Atlassian 旗下 Jira
-01:44 Jan Čurn 与 MCP 应用
-02:28 什么是 Apify Actor？
-04:12 如何启动一个双边市场
-04:32 Apify 如何向创作者付费
-05:30 为什么网页抓取卖得动
-06:49 线索生成与自动化工作流
-08:37 智能体如何为工具付费
-09:21 x402 与机器支付协议
-10:06 在 Claude 里用一个 API 密钥
-11:21 看智能体为 Luma 爬虫付费
-12:20 为成本未知的任务定价
-13:10 构建计费系统
-14:44 发票编号用完了
-15:25 OpenRouter 的类比
-17:46 重新思考安全
-20:22 用 MCP 和纯文本为智能体设计
-21:59 为什么小型工程活动值得办</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>What if the first thing your agent buys is an API call?    
-Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many events there are?    
-At AI Engineer CODE, swyx sat down with Jan Čurn (@jancurn), cofounder and CEO of Apify. In October alone, Apify paid developers over $2 million, four times what it paid a year earlier. We wanted to know what those developers sell and what changes when an agent picks up the tab.    
-If you can, watch the annotated episode on YouTube. At 11:21 you can see the agent pay for the Luma scraper.    
-In this Lightning Pod</p>
-<p>How Jan got into the AI Engineer MCP track using MCP</p>
-<p>Why a scraper with just 20 customers can be worth maintaining</p>
-<p>When an agent needs a wallet even though it has an API key</p>
-<p>How x402 and the Machine Payments Protocol handle payment</p>
-<p>The three-digit invoice number that capped Apify at 1,000 invoices a day</p>
-<p>Is Apify the OpenRouter for tools?
-    
-Thanks to Jira by Atlassian for sponsoring this episode.    
-Show notes</p>
-<p>Apify Store — browse the tools developers sell as Actors</p>
-<p>Jan’s Run by Apify keynote — creator payouts and the agent demo</p>
-<p>Jan’s AI Engineer talk on building tools for agents
-    
-Chapters    
-00:00 $2 million a month to creators
-00:21 Are agents actually buying anything?
-01:28 Jira by Atlassian
-01:44 Jan Čurn and the MCP application
-02:28 What’s an Apify Actor?
-04:12 Getting a two-sided marketplace started
-04:32 What Apify pays creators
-05:30 Why web scraping sells
-06:49 Lead generation and automated workflows
-08:37 How agents pay for tools
-09:21 x402 and the Machine Payments Protocol
-10:06 One API key in Claude
-11:21 Watch an agent pay for a Luma scraper
-12:20 Pricing a job with an unknown cost
-13:10 Building a billing system
-14:44 Running out of invoice numbers
-15:25 The OpenRouter analogy
-17:46 Rethinking security
-20:22 Designing for agents with MCP and plain text
-21:59 The case for smaller engineering events</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Ben&#x27;s Bites] 我为什么总做些“没用”的小玩意儿</title>
     <link>https://www.bensbites.com/p/i-dunno-why-i-make-some-things</link>
     <guid isPermaLink="false">overseas-0b2e21702675003a</guid>
@@ -375,20 +341,6 @@ Share
 A crucial aspect of the human factors of building models is that the organization can be more important than the best individuals. There was a consensus &amp;#8211; one that I flirted with too &amp;#8211; that Google was doomed after the departure of Jeff Dean, Noam Shazeer, and other key employees. At the time of these departures, everyone knew that Google had enough resources and talent to build a competitive frontier model, but couldn&amp;#8217;t internalize it in their forecasts of the industry.
 Today, too many AI forecasters focus on the role of star researchers and the internal models themselves performing RSI to predict the future fate of the frontier labs. The humans in the loop are still a crucial bottleneck. How the pieces fit together is even more influential. If Anthropic continues to win, I&amp;#8217;d put more weight on their brilliant, stable organizational structure downstream of Dario&amp;#8217;s conviction on scaling coding models and fierce competitiveness, than I would on early access to Claude Opus 6.
 The integration of autonomous AI agents to enable RSI-style improvements may prove to be a harder</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 加密与AI：椭圆曲线密码学及NSA角色之变</title>
-    <link>https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/</link>
-    <guid isPermaLink="false">overseas-a2e2edb1ed0f2b15</guid>
-    <pubDate>Mon, 07 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>一份密码学入门指南，涵盖我们对近期突破的已知与未知，以及美国国家安全局的特权地位正在发生的根本性变化。</p>
-<p>密码学入门：从基础概念讲起，包括对称加密与非对称加密的区别、公钥基础设施的运作方式，以及为什么椭圆曲线密码学（ECC）在当今安全体系中如此重要。</p>
-<p>近期突破：我们梳理了公开领域关于量子计算对加密威胁的最新进展，区分哪些是已被验证的事实、哪些仍是推测，以及这对普通用户和企业意味着什么。</p>
-<p>NSA的特权地位：美国国家安全局长期以来在加密标准制定和漏洞利用方面拥有独特优势，但随着商业加密技术的普及和AI驱动的攻击手段演变，这种优势正在被根本性地重塑。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA&#x27;s privileged position is fundamentally changing.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

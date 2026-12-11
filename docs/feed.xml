@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月11日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-11</link>
     <guid isPermaLink="false">qiao-brief-2026-12-11</guid>
-    <pubDate>Fri, 11 Dec 2026 08:29:11 +0800</pubDate>
+    <pubDate>Fri, 11 Dec 2026 18:20:09 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Claude 用户晒出周末做的 5 个实用小工具</h3>
-<p><code>Peter Yang</code> · 2026-12-09 · <a href="https://x.com/petergyang/status/2130769744773132656">看推文 ↗</a></p>
-<blockquote><p>Peter Yang 用 Claude 的 Artifacts 功能，一个周末做出动态 HTML 幻灯片（比 PPT 好看）、3D 贺卡、年度回顾等 5 个小工具，并公开了个人主页。非技术的人也能照着做，把日常汇报、节日问候这类事交给 AI 生成，不用学编程。</p></blockquote>
-<h3>2. 一个让 AI 改文案更到位的提示词</h3>
-<p><code>Nikunj Kothari</code> · 2026-12-09 · <a href="https://x.com/nikunj/status/2130565589131477298">看推文 ↗</a></p>
-<blockquote><p>投资人 Nikunj 分享自己写文章结尾最常用的提示词：让 AI「把这段话读出声，确保每句都唱得起来，告诉我哪里不行」。他说这比别的办法都更能让 AI 抓住想表达的意思。写文案、改稿、做培训材料的人可以直接抄来用。</p></blockquote>
-<h3>3. Claude 上线 Explore 页，可找别人的作品改</h3>
-<p><code>Claude</code> · 2026-12-09 · <a href="https://x.com/claudeai/status/2130738235211129256">看推文 ↗</a></p>
-<blockquote><p>Claude 新增 Explore 页面，能浏览别人分享的 Artifacts 小工具，还能一键改成自己版本。团队和企业版有公司内部页，比如全组签名的贺卡、Slack 被点名就长大的花园。网页和桌面端测试中，不会写代码也能拿来改改就用。</p></blockquote>
+<h3>1. Claude 语音助手 Duet 正式开放</h3>
+<p><code>Boris Cherny</code> · 2026-12-10 · <a href="https://x.com/bcherny/status/2131105499487887415">看推文 ↗</a></p>
+<blockquote><p>散步时对着手机口述待办清单，回来 Claude 已经写好代码或直接改完落地。同一对话里还能开项目、启动 Claude Code 会话、查看电脑上跑着的任务。已结束研究预览，Pro、Max、Ultra、Team 用户无需排队即可用。</p></blockquote>
+<h3>2. 谷歌智能眼镜开卖：41克、9小时续航</h3>
+<p><code>Josh Woodward</code> · 2026-12-10 · <a href="https://x.com/joshwoodward/status/2131074439009947711">看推文 ↗</a></p>
+<blockquote><p>41 克重，单次充电用 9 小时，支持 70 多种语言实时翻译，带物理关闭开关。音频效果好，适合边走边打电话或听音乐。对经常跨语言沟通、开会记录的人来说，是能直接戴出门的随身工具。</p></blockquote>
+<h3>3. Vercel 用真实内部难题给模型排名</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-10 · <a href="https://x.com/rauchg/status/2131082259918938388">看推文 ↗</a></p>
+<blockquote><p>Vercel 拿自家代码库里最难、最隐蔽的 bug 案例做评测，比公开榜单更贴近真实工程。结论是 Fable 智商最高，Neon 性价比最好。对选模型的人来说，这是一份来自一线公司的实测参考，而不是营销话术。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 【ai教程】小商家上新，不用再等设计排期了</h3>
+<p><code>FredTalk</code> · 12-09 17:59 · <a href="https://www.iesdouyin.com/share/video/7717241613516279081/">看视频 ↗</a></p>
+<blockquote><p>一张手机原图生成商品主图、详情页长图和种草视频，小商家自己上新</p></blockquote>
+<h3>2. 500万人疯传的妄想提示词，我实测了</h3>
+<p><code>FredTalk</code> · 12-09 08:46 · <a href="https://www.iesdouyin.com/share/video/7717099218736794923/">看视频 ↗</a></p>
+<blockquote><p>要求快100倍而非10%，逼AI退回重想这件事为什么这么做</p></blockquote>
+<h3>3. AI什么都帮你做了，你到底学会了什么？</h3>
+<p><code>清华姜学长</code> · 12-10 23:13 · <a href="https://www.iesdouyin.com/share/video/7717693635441069363/">看视频 ↗</a></p>
+<blockquote><p>AI能做出成品却不知内部原理，发现值得解决的问题比解决问题更重要</p></blockquote>
+<h3>4. 先给改变再讲痛点</h3>
+<p><code>姜胡说</code> · 12-10 22:37 · <a href="https://www.iesdouyin.com/share/video/7717684398656976787/">看视频 ↗</a></p>
+<blockquote><p>短视频叙事结构：先给改变再讲痛点再给方法，最后压成一句金句</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3652.71</code></td><td>🔴 ▲ +0.49%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4016.95</code></td><td>🔴 ▲ +0.53%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.73</code></td><td>🔴 ▲ +0.14%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.93%</code></td><td>🟢 ▼ -0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.709</code></td><td>🔴 ▲ +0.71%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3680.8</code></td><td>🟢 ▼ -3.18%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6808</code></td><td>🟢 ▼ -0.02%</td></tr></tbody></table>
-<h3>1. 美联储不会压通胀，别指望它救购买力</h3>
-<p><code>Project Syndicate</code> · 2026-12-10 · <a href="https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，从美联储最新表态看，指望它压住通胀、缓解老百姓生活成本压力并不现实。美联储更想维持甚至推高利率，结果只会让车、房、学费和信用卡债务更贵。对国内投资者来说，这意味着美元利率短期难降，资金回流美国的动力仍在，人民币资产和新兴市场承压，别急着押注美联储转向宽松。</p></blockquote>
-<h3>2. 特朗普政策或给欧元挑战美元打开门</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.93%</code></td><td>🟢 ▼ -0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3753.0</code></td><td>🔴 ▲ +0.19%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6810</code></td><td>🟢 ▼ -0.02%</td></tr></tbody></table>
+<h3>1. 美联储主席顶住压力继续加息</h3>
+<p><code>CNBC Economy</code> · 2026-12-09 · <a href="https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html">看原文 ↗</a></p>
+<blockquote><p>专家指出，美联储主席沃什不顾股市波动和特朗普要求降息的喊话，坚持再次加息，说明美联储更怕通胀反弹而非市场下跌。这意味着美元利率还会在高位停留更久，全球资金继续往美元资产跑，中国股市和人民币汇率短期仍会承压，做投资要留好现金、别急着押注降息。</p></blockquote>
+<h3>2. 特朗普政策或动摇美元独大地位</h3>
 <p><code>Project Syndicate</code> · 2026-12-09 · <a href="https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家指出，特朗普重返白宫后多项货币和经济政策失误，可能给美元之外的替代选择打开大门，全球欧元有机会在2027年崛起。但欧洲还没真正迈出这一步。对中国投资者来说，这提醒美元独大的格局可能松动，资金流向会更分散，配置上别把全部资产押在美元上，关注欧元资产和汇率变化。</p></blockquote>]]></description>
+<blockquote><p>专家认为，特朗普重返白宫后的货币和经济政策失误，可能给美元之外的替代选择打开大门，但欧洲还没抓住这个机会。对做投资的人来说，这提醒我们美元长期一家独大的格局可能出现松动，资金若开始分散配置，黄金、欧元资产和中国资产的相对吸引力会变化，值得提前留意。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月10日</title>

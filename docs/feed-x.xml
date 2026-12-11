@@ -6,258 +6,249 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Guillermo Rauch] 苹果跟进 Chrome：ECDSA P-256 证书密钥将停用</title>
-    <link>https://x.com/rauchg/status/2130844732251324793</link>
-    <guid isPermaLink="false">x-f95ad23306e72ff9</guid>
-    <pubDate>Thu, 10 Dec 2026 09:59:08 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130844732251324793">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] 用公开数据训练的AI，理应成为公共财富</title>
+    <link>https://x.com/amasad/status/2131273343470915880</link>
+    <guid isPermaLink="false">x-c68b43ecb202361b</guid>
+    <pubDate>Fri, 11 Dec 2026 14:22:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2131273343470915880">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>苹果也加入了谷歌 Chrome 的行列，开始弃用证书颁发机构（CA）使用的 ECDSA P-256 密钥，而且时间表非常紧：2027 年 3 月 15 日。</p>
-<p>过了这个日期，苹果设备访问受影响的网站（或从 iOS/macOS 应用发起连接）时会触发安全错误并拒绝连接，和 Chrome 一样。</p>
-<p>Vercel 已经在自动推送 P-384 证书，确保你在这个日期之前就做好准备。</p>
-<p>https://t.co/rdssnXKWtk 上的指引已经更新。感谢 @MartinShkreli 提供线索。</p>
+<p>用公开数据训练出来的AI，应该成为一项公共财富。</p>
+<p>在Replit，我们是早在2022到2023年就率先训练编程模型的公司之一。在我看来，这里有个再清楚不过的伦理道理：既然模型是用开源数据训练出来的，那它本身就该开源。</p>
+<p>最起码，预训练的基础模型应当公开，而公司可以保留那些用私有数据和私有环境做后训练得到的私有模型。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p> Apple has joined Google Chrome in deprecating ECDSA P-256 keys for certificate authorities (CAs) on a very short timeline: Mar 15, 2027.</p>
-<p>After that date, Apple devices trying to visit affected websites (or connect from iOS/macOS apps) will hit a security error and refuse to connect, just like Chrome.</p>
-<p>Vercel is already rolling out P-384 certs automatically to have you covered well before this date.</p>
-<p>Guidance on https://t.co/rdssnXKWtk has been updated. h/t @MartinShkreli</p></blockquote>]]></description>
+<blockquote><p>AI trained on public data should be a public good.</p>
+<p>At Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.</p>
+<p>At minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 让输赢见真章：用结果、成本和延迟量化评估</title>
-    <link>https://x.com/garrytan/status/2130828544985149816</link>
-    <guid isPermaLink="false">x-af7818c7dc0278ef</guid>
-    <pubDate>Thu, 10 Dec 2026 08:54:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130828544985149816">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 让开放权重模型合法化</title>
+    <link>https://x.com/garrytan/status/2131265227027312837</link>
+    <guid isPermaLink="false">x-26662eabdc90b50e</guid>
+    <pubDate>Fri, 11 Dec 2026 13:50:01 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2131265227027312837">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>让输赢见真章：围绕结果、成本和延迟，搭建一套量化的评估基准。</p>
-<p>输的一方，要交出人头和 token 预算。</p>
+<p>让开放权重模型合法化 https://t.co/Rw7c40ApJx</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Make the stakes real: Quantified eval bench on outcomes, cost and latency</p>
-<p>Losing team loses headcount and token budget</p></blockquote>]]></description>
+<blockquote><p>Keep open weight models legal https://t.co/Rw7c40ApJx</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 每家创业公司或需组建秘密AI团队，每18个月颠覆自家代码库</title>
-    <link>https://x.com/garrytan/status/2130828309609255196</link>
-    <guid isPermaLink="false">x-0d856471000aa6f2</guid>
-    <pubDate>Thu, 10 Dec 2026 08:53:52 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130828309609255196">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 久别归家，星链伴我飞回艾哈迈达巴德</title>
+    <link>https://x.com/nikunj/status/2131236854351704359</link>
+    <guid isPermaLink="false">x-a1fbda87d41def34</guid>
+    <pubDate>Fri, 11 Dec 2026 11:57:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2131236854351704359">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>每家创业公司可能都需要组建一支新的“臭鼬工厂”式AI团队，每18个月对自己的代码库进行一次颠覆性重构。https://t.co/81ZyAJJfaf</p>
+<p>感觉像过了好久好久，终于要回家了（艾哈迈达巴德），心里挺激动的。</p>
+<p>（这条消息是在✈️上发的，感谢 @Starlink 提供网络）</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Every startup might need to roll on a new skunk works AI team to disrupt its own codebase every 18 months https://t.co/81ZyAJJfaf</p></blockquote>]]></description>
+<blockquote><p>Excited to head home (Ahmedabad) after what seems like an eon.</p>
+<p>(Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 产品开发的瓶颈已不是代码，而是人的注意力</title>
-    <link>https://x.com/petergyang/status/2130828048664871185</link>
-    <guid isPermaLink="false">x-485c14cf9dd8c979</guid>
-    <pubDate>Thu, 10 Dec 2026 08:52:50 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130828048664871185">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 一边发版一边无视安全报告，这操作真够离谱</title>
+    <link>https://x.com/steipete/status/2131220746634695036</link>
+    <guid isPermaLink="false">x-f20fd043405dc874</guid>
+    <pubDate>Fri, 11 Dec 2026 10:53:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2131220746634695036">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>现在产品开发的瓶颈已经不是代码了，而是人的注意力。</p>
-<p>我觉得大家太关注提交上千个 PR（拉取请求）这件事了，还有所谓的“软件工厂”。我特别喜欢 @karrisaarinen 在 Orbit 主题演讲里关注的那些真正难的问题——这些问题一点都没变得更容易回答：</p>
-<p>→ 为什么要做这个？
-→ 它解决了谁的什么问题？
-→ 它让产品变得更好了吗？
-→ 我们怎么知道？</p>
-<p>很期待 @linear 的新方向，把注意力放在真正重要的事情上：</p>
+<p>一边发版一边无视安全报告，这操作真够离谱的。</p>
+<p>每月下载量高达 2.38 亿次。https://t.co/qLikiy4HvO</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The bottleneck for product development now isn&#x27;t code, it&#x27;s human attention.</p>
-<p>I think there&#x27;s been too much focus on shipping 1,000+ PRs and (yes) software factories. I love how @karrisaarinen&#x27;s Orbit keynote focuses instead on the hard questions that haven&#x27;t gotten any easier to answer:</p>
-<p>→ Why was this made?
-→ Does it solve anyone&#x27;s problem?
-→ Does it make the product better?
-→ How do we know?</p>
-<p>Excited for @linear&#x27;s new direction to focus on what actually matters:</p></blockquote>]]></description>
+<blockquote><p>Pushing releases while ignoring security reports is pretty wild. 
+238 million downloads per month. https://t.co/qLikiy4HvO</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 亚裔美国人遭犯罪侵害，媒体圈却不愿报道</title>
-    <link>https://x.com/garrytan/status/2130826530112864439</link>
-    <guid isPermaLink="false">x-6fe614aebfb52328</guid>
-    <pubDate>Thu, 10 Dec 2026 08:46:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2130826530112864439">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] LinkedIn 被 AI 垃圾内容淹没，社交媒体要凉？</title>
+    <link>https://x.com/petergyang/status/2131199082932977989</link>
+    <guid isPermaLink="false">x-e8ac49ab4136ff1f</guid>
+    <pubDate>Fri, 11 Dec 2026 09:27:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131199082932977989">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>在媒体圈里，报道针对亚裔美国人的犯罪并不时髦。旧金山湾区的传统媒体在这方面尤其出名，尽管我们占了人口的很大一部分。</p>
-<p>我们的安全和我们的生命，不是赶不赶时髦的问题。</p>
-<p>我们不会坐视不管。https://t.co/FE3l8rT1YN</p>
+<p>LinkedIn 上的 AI 垃圾内容简直烂透了。</p>
+<p>至少在 X 上，我还能让我的 Grok 机器人把那些用 AI 生成垃圾回复的讨厌鬼全屏蔽掉。</p>
+<p>我敢说，要是这种情况不赶紧控制住，我们很快就会看到社交媒体的死亡。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>It&#x27;s not fashionable in media circles to cover crimes against Asian-Americans. SF Bay Area legacy media is notorious for this even though we are a large minority of the population.</p>
-<p>Our safety and our lives are not a matter of fashion.</p>
-<p>We won&#x27;t stand for it. https://t.co/FE3l8rT1YN</p></blockquote>]]></description>
+<blockquote><p>LinkedIn is so trash with the AI slop.</p>
+<p>At least with X I can have my Grok @bot blocking all the AI slop reply douches.</p>
+<p>I swear we&#x27;re going to see the death of social media if this doesn&#x27;t come under control soon. https://t.co/9jKRd7vjW1</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] 别搞混了：Nscale、Anyscale、Scale、Scaleway 到底谁收购了谁</title>
-    <link>https://x.com/mattturck/status/2130824300663800100</link>
-    <guid isPermaLink="false">x-e7f5dbb4fecc993f</guid>
-    <pubDate>Thu, 10 Dec 2026 08:37:56 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2130824300663800100">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 邻避派永远在邻避</title>
+    <link>https://x.com/garrytan/status/2131197890781679832</link>
+    <guid isPermaLink="false">x-504a026c7522c42b</guid>
+    <pubDate>Fri, 11 Dec 2026 09:22:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2131197890781679832">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>给所有看晕了的朋友捋一捋：做 AI 基础设施的 Nscale，并没有收购同样做 AI 基础设施的 Anyscale。真正被收购的是 Scale（也是 AI 基础设施）。另外，Scaleway 和 Nscale 一样，都是欧洲公司。希望这下说清楚了！</p>
+<p>邻避派永远在邻避 https://t.co/O3ELpty0PW</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>For anyone confused: Nscale (AI infra) is not buying Anyscale (AI infra) unlike Scale (AI Infra) which was acquired, while Scaleway (AI infra) is European like Nscale.   Hope this clears things up!</p></blockquote>]]></description>
+<blockquote><p>NIMBYs gonna NIMBY https://t.co/O3ELpty0PW</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Steinberger] 所有AI都必须在图灵登记处注册</title>
-    <link>https://x.com/steipete/status/2130804769379995941</link>
-    <guid isPermaLink="false">x-22f4521e18dca1de</guid>
-    <pubDate>Thu, 10 Dec 2026 07:20:20 +0800</pubDate>
-    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2130804769379995941">查看 X 原推文 ↗</a></p>
+    <title>[Madhu Guru] 模型智能指数级增长，我们的装逼游戏还跟得上吗？</title>
+    <link>https://x.com/realmadhuguru/status/2131193127457403283</link>
+    <guid isPermaLink="false">x-16561acd75feea3e</guid>
+    <pubDate>Fri, 11 Dec 2026 09:03:31 +0800</pubDate>
+    <description><![CDATA[<p><code>@realmadhuguru</code> · <a href="https://x.com/realmadhuguru/status/2131193127457403283">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>所有AI都必须在图灵登记处注册 https://t.co/vDKN0Dchpx</p>
+<p>模型智能正呈指数级增长。我们那套装逼的把戏还跟得上吗？</p>
+<p>今年在X上装逼真是装得风生水起——我们假装被纳维-斯托克斯方程和黎曼猜想震撼得不行，好像这辈子都在琢磨这些似的，争论什么才是真正的数学，还信心满满地发帖聊P = BQP。</p>
+<p>但我们的装逼得能跨领域通用才行。</p>
+<p>很快生物学、医学和材料科学都会迎来突破。</p>
+<p>我们得在几小时内对所有这些领域都形成强烈的个人观点。</p>
+<p>做好准备吧。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>every AI must be registered with the Turing Registry https://t.co/vDKN0Dchpx</p></blockquote>]]></description>
+<blockquote><p>model intelligence is growing exponentially. can our larp game keep up ?</p>
+<p>it’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .</p>
+<p>but our larping needs to generalize across domains.</p>
+<p>soon there will be breakthroughs in biology, medicine, and materials science.</p>
+<p>we’ll need to develop strong opinions on all of them within hours.</p>
+<p>prepare.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Steinberger] 为谷歌AI团队开放子版块点赞！</title>
-    <link>https://x.com/steipete/status/2130803316179484681</link>
-    <guid isPermaLink="false">x-66bdea56a0a313bf</guid>
-    <pubDate>Thu, 10 Dec 2026 07:14:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2130803316179484681">查看 X 原推文 ↗</a></p>
+    <title>[Nan Yu] 产品经理</title>
+    <link>https://x.com/thenanyu/status/2131187733632803158</link>
+    <guid isPermaLink="false">x-c2a956d2b6f72fcd</guid>
+    <pubDate>Fri, 11 Dec 2026 08:42:05 +0800</pubDate>
+    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2131187733632803158">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>为谷歌AI团队开放他们的子版块点赞！！https://t.co/9CAX0skgdw</p>
+<p>产品经理 https://t.co/mipmcMw4ux</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Kudos to the Google AI folks for opening up their sub!! https://t.co/9CAX0skgdw</p></blockquote>]]></description>
+<blockquote><p>product manager https://t.co/mipmcMw4ux</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 携手 Google AI：把当下最强的 AI 直接搬进你的开发环境</title>
-    <link>https://x.com/rauchg/status/2130797506183467454</link>
-    <guid isPermaLink="false">x-ec7f5ac0adb45bbd</guid>
-    <pubDate>Thu, 10 Dec 2026 06:51:28 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130797506183467454">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 与Antigravity团队Kevin Hou晚餐畅聊：他们正在憋大招</title>
+    <link>https://x.com/petergyang/status/2131183066236465495</link>
+    <guid isPermaLink="false">x-f453bba00a75ddb9</guid>
+    <pubDate>Fri, 11 Dec 2026 08:23:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131183066236465495">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>很高兴与 @GoogleAI 达成合作，把当下可以说最好的 AI 能力，直接带到 https://t.co/3Z4NESzNKd。</p>
-<p>带上你的 Google AI Ultra 订阅，两步就能用上：</p>
-<p>① 运行命令：curl -fsSL https://t.co/PSLmoGktfV | bash</p>
-<p>② 执行 /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</p>
+<p>昨晚我和@antigravity团队的@kevinhou22一起吃了顿饭，自然免不了跟他吐槽各种缺失的功能。这么说吧，他们正在围绕harness憋个大招，程度堪比从Gemini 3.5到Neon的那次跨越。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Excited to partner with @GoogleAI to bring, quite literally, the best AI available today to https://t.co/3Z4NESzNKd.</p>
-<p>Bring your Google AI Ultra subscription:
-① curl -fsSL https://t.co/PSLmoGktfV | bash
-② Run /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛 https://t.co/hDyMun9GeC</p></blockquote>]]></description>
+<blockquote><p>I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let&#x27;s just say they&#x27;re cooking something with the harness akin to the jump from Gemini 3.5 to Neon.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel AI 助力未来创造者</title>
-    <link>https://x.com/rauchg/status/2130788550509830350</link>
-    <guid isPermaLink="false">x-9aaca0630f1f9973</guid>
-    <pubDate>Thu, 10 Dec 2026 06:15:53 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2130788550509830350">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] Datadog与ClickHouse互攻腹地，数据基础设施混战正酣</title>
+    <link>https://x.com/mattturck/status/2131170165882773775</link>
+    <guid isPermaLink="false">x-91a536b693ddbb48</guid>
+    <pubDate>Fri, 11 Dec 2026 07:32:17 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131170165882773775">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>AI 正在改变我们学习和工作的方式。如果你正踏入今天的就业市场，直面这场变革可能会让人望而生畏。</p>
-<p>雇主越来越不看重“静态证书”，而更看重你借助 AI 放大自身能力、指挥一支智能体交响乐、把 token 用出价值的能力。</p>
-<p>这就形成了一个死循环：如果你手里没有 token，又怎么能练好用 token 的本事呢？🙃</p>
-<p>Vercel 宣布支持两个了不起的组织，帮助未来的创造者们抢先一步用上 AI：@dearcchq 和 @hackclub。</p>
-<p>① 我们向 @clarashih 创办的 https://t.co/rimEtUnIyt 捐赠价值 30 万美元的 ▲ AI Gateway 和 v0 额度。目标是帮助 Z 世代求职者利用免费 AI 加速实现职业目标，拿下前沿的好工作。</p>
-<p>② 我们向 @hackclub 成员免费发放 ▲ AI Gateway Token Pass 订阅。Hack Club 是全球最大的青少年创客非营利组织。这些青少年会用他们热情洋溢的反馈和压力测试，帮助我们改进 fx、eve 等 AI 工具 😁</p>
-<p>我今天能走到这一步，靠的是当年作为一个阿根廷自学少年，决定用开源工具在网络上做出酷东西。</p>
-<p>AI 将帮助人们达到更高的高度。Vercel 就在这里，为这一愿景提供动力。</p>
+<p>于是Datadog在ClickHouse的地盘上建了个数据库；而ClickHouse也一直在往Datadog的地盘里渗透；所有人都和Databricks有重叠，Databricks又和Snowflake、ClickHouse有重叠，微软则跟它们每一个既竞争又合作。</p>
+<p>关注我，获取更多有用的数据基础设施解读 https://t.co/ky3Sz145kU</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>ⵌ Supporting future builders with Vercel AI</p>
-<p>AI is changing how we learn and work. If you&#x27;re entering today&#x27;s job market, it can be daunting to face this disruption head-on.</p>
-<p>Employers increasingly care less about &#x27;static credentials&#x27;, and more about your ability to amplify yourself with AI. To direct a symphony of agents. Your ability to put tokens to work.</p>
-<p>This creates a catch 22. How are you supposed to get good at using tokens if you have no tokens? 🙃</p>
-<p>Vercel is announcing our support for two wonderful organizations to help the builders of tomorrow get an AI head start: @dearcchq and @hackclub.</p>
-<p>① We&#x27;re donating $300,000 in ▲ AI Gateway and v0 credits to https://t.co/rimEtUnIyt by @clarashih. The goal is to help Gen Z jobseekers leverage free AI to accelerate their career goals and land awesome, cutting-edge jobs.</p>
-<p>② We&#x27;re distributing free ▲ AI Gateway Token Pass subscriptions to @hackclub members. Hack Club is the world&#x27;s largest nonprofit movement of teenagers making cool projects. These teens will help improve our AI tools like fx &amp; eve with their enthusiastic feedback and stress-testing 😁</p>
-<p>I owe where I am today to the decision to ship cool stuff on the web, powered by open source tools, as a self-taught kid in Argentina.</p>
-<p>AI will help people reach even greater heights. Vercel is here to power that vision.</p></blockquote>]]></description>
+<blockquote><p>So Datadog built a database on ClickHouse&#x27;s turf; ClickHouse had been building into Datadog&#x27;s turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp;amp; ClickHouse, and Microsoft competes &amp;amp; partners with all of them</p>
+<p>Follow for more helpful data infra clarification https://t.co/ky3Sz145kU</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] 链接分享</title>
-    <link>https://x.com/adityaag/status/2130787575648710656</link>
-    <guid isPermaLink="false">x-ab8fbed8fbc9ec8b</guid>
-    <pubDate>Thu, 10 Dec 2026 06:12:00 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130787575648710656">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 现在基本只靠AI助手读邮件，但这款应用可能让我重回收件箱</title>
+    <link>https://x.com/petergyang/status/2131165678736740736</link>
+    <guid isPermaLink="false">x-cf9c08e9d0b05eb3</guid>
+    <pubDate>Fri, 11 Dec 2026 07:14:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131165678736740736">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>https://t.co/jpBDffJcOc</p>
+<p>我现在基本上只通过我的AI助手来读邮件了，不过@rsg做的这款应用说不定能让我重新回去看看收件箱。</p>
+<p>它的设计很漂亮，引导流程也做得相当用心。iOS和安卓版都有，下面可以看看。</p>
+<p>不是付费推广，我就是单纯喜欢这个应用 🙂</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/jpBDffJcOc</p></blockquote>]]></description>
+<blockquote><p>I basically only read my emails through my agents now but @rsg&#x27;s app might just bring me back to visit my inbox.</p>
+<p>It&#x27;s beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.</p>
+<p>Not a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] 我们为何投资：更多内情</title>
-    <link>https://x.com/adityaag/status/2130778831598325805</link>
-    <guid isPermaLink="false">x-f677b4f17fc75a1e</guid>
-    <pubDate>Thu, 10 Dec 2026 05:37:16 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130778831598325805">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 我们还有哪些地方需要改进？</title>
+    <link>https://x.com/thsottiaux/status/2131157105940038072</link>
+    <guid isPermaLink="false">x-562fa8094cde3a78</guid>
+    <pubDate>Fri, 11 Dec 2026 06:40:23 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131157105940038072">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@NobleMachines @spc 关于我们为何投资的更多说明 https://t.co/vxi8gnHFbZ</p>
+<p>我们还有哪些地方需要改进？https://t.co/KntPA2mMe7</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@NobleMachines @spc More on why we invested https://t.co/vxi8gnHFbZ</p></blockquote>]]></description>
+<blockquote><p>What else should we improvel? https://t.co/KntPA2mMe7</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] Moby 专为工地而生，连工装靴都穿上了</title>
-    <link>https://x.com/adityaag/status/2130778387258159545</link>
-    <guid isPermaLink="false">x-076e9ef32c52d130</guid>
-    <pubDate>Thu, 10 Dec 2026 05:35:30 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2130778387258159545">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] Entering an era of leaps and b</title>
+    <link>https://x.com/thsottiaux/status/2131156698006159392</link>
+    <guid isPermaLink="false">x-5b513acdebb0ba68</guid>
+    <pubDate>Fri, 11 Dec 2026 06:38:46 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131156698006159392">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Moby 专为工地而生，连工装靴都穿上了。</p>
-<p>在机器人行业里，论把资金变成真正交付的机器，没人比得上 Wei 和 @NobleMachines 团队。</p>
-<p>我们很自豪能支持 @spc https://t.co/bdsOytHKRR</p>
+<p>Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Moby is built for job sites. It even wears work boots.</p>
-<p>Nobody in robotics turns dollars into shipped machines like Wei and the @NobleMachines team.</p>
-<p>Proud supporters @spc https://t.co/bdsOytHKRR</p></blockquote>]]></description>
+<blockquote><p>Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Boris Cherny] 从火腿三明治到AI未来：一次让我惊叹的尝试</title>
-    <link>https://x.com/bcherny/status/2130776914809979363</link>
-    <guid isPermaLink="false">x-4eb287b2d96aea8f</guid>
-    <pubDate>Thu, 10 Dec 2026 05:29:39 +0800</pubDate>
-    <description><![CDATA[<p><code>@bcherny</code> · <a href="https://x.com/bcherny/status/2130776914809979363">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] This conversation with the exc</title>
+    <link>https://x.com/mattturck/status/2131126602989760644</link>
+    <guid isPermaLink="false">x-8aaa802944552091</guid>
+    <pubDate>Fri, 11 Dec 2026 04:39:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131126602989760644">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>2024年，我让Sonnet 3.5给我画一个火腿三明治和一杯咖啡。这是它画出来的结果，我简直不敢相信这居然能成。</p>
-<p>我为《纽约时报》写了一篇文章，聊了聊那个三明治、我祖父的打孔卡，以及我认为AI将走向何方。</p>
-<p>我不确定这一切最终会走向哪里，但我心怀希望。https://t.co/bKrKDD21Pw</p>
+<p>This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:</p>
+<p>https://t.co/45YbXNnKpW</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>In 2024, I got Sonnet 3.5 to draw me a ham sandwich and a coffee. This is what came out, and I couldn&#x27;t believe it worked.</p>
-<p>I wrote about that sandwich, my grandfather&#x27;s punch cards, and where I think AI is headed for the New York Times.</p>
-<p>I&#x27;m not sure where this all goes, but I&#x27;m hopeful. https://t.co/bKrKDD21Pw</p></blockquote>]]></description>
+<blockquote><p>This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:</p>
+<p>https://t.co/45YbXNnKpW</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 周末用 Claude 做的 5 个作品，都在我的主页里</title>
-    <link>https://x.com/petergyang/status/2130769744773132656</link>
-    <guid isPermaLink="false">x-facd816902e98955</guid>
-    <pubDate>Thu, 10 Dec 2026 05:01:09 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2130769744773132656">查看 X 原推文 ↗</a></p>
+    <title>[Matt Turck] &quot;Every piece of software will </title>
+    <link>https://x.com/mattturck/status/2131126601186189373</link>
+    <guid isPermaLink="false">x-4d2b074e0f13f861</guid>
+    <pubDate>Fri, 11 Dec 2026 04:39:10 +0800</pubDate>
+    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131126601186189373">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这是我 Claude 主页上的 5 个作品，全是我周末做出来的：</p>
-<p>https://t.co/CIoG5acNas</p>
-<p>1. 动态幻灯片</p>
-<p>可以创建和编辑漂亮的 HTML 幻灯片，效果比 PowerPoint 还好看
-https://t.co/LjQdhYCAFU</p>
-<p>2. 3D 贺卡</p>
-<p>给亲朋好友发一张 3D 节日贺卡，可以自定义祝福语和照片。
-https://t.co/VomA5irZnh</p>
-<p>3. 年度回顾</p>
-<p>根据你所有的 Claude 聊天记录生成一份年度回顾，只有你自己能看到。
-https://t.co/j0dafO4xKX</p>
-<p>4. 3D 太空弹球</p>
-<p>怎么说呢，我就是怀念当年 Windows 95 上那个太空弹球游戏。
-https://t.co/L0YcCvFpRZ</p>
-<p>5. 涡轮尾巴卡丁车</p>
-<p>一款超好玩的卡丁车竞速游戏，有 4 条赛道、道具加速等等。
-https://t.co/ibV2AN1GxA</p>
-<p>如果你喜欢这些作品，请给它们点个 ⭐️，让更多人能看到。</p>
-<p>📌 想看我怎么做出来的，可以看我的新教程：https://t.co/y3y1YLvssc</p>
+<p>&quot;Every piece of software will need to be continuously rewritten&quot;: my conversation with @matanSF, CEO of @factory</p>
+<p>0:58 AI vs. encryption: worry, but don&#x27;t panic
+3:53 &quot;Haul ass&quot;: how urgent is the migration?
+5:22 Factory shipped an open-source fix in 24 hours
+7:03 Why agents crush needle-in-a-haystack work
+10:16 Why engineers will become security engineers
+10:58 Are AI models too powerful to release fast?
+13:18 Why all software will be rewritten, nonstop
+15:30 Software factories: you already have one
+18:58 Why bragging about 50 agents misses the point
+22:17 The IDE isn&#x27;t dead, but it&#x27;s not the future
+29:09 Where enterprises start: cyber comes first
+32:15 More code, same output: the review bottleneck
+33:45 Why coding was never the hard part of software
+37:41 Agents that run for weeks: Missions, Workstreams
+40:48 Beating context rot in long-running agents
+42:46 Should agents approve other agents&#x27; code?
+44:11 Why model-agnostic harnesses perform better
+46:19 MCP tools or a sandbox? Give agents a computer
+47:29 Will the model labs swallow the harness?
+49:05 Do enterprises actually use open models? 
+51:00 Open vs. closed: how enterprises really choose
+55:39 In parts of Factory, 70% of code is AI-written
+56:42 A foot in both worlds: frontier and enterprise
+58:41 Think 2x, not 10%: who wins with agents
+1:00:58 &quot;Live every moment to the point of tears&quot;</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Here&#x27;s my Claude profile with all 5 artifacts that I built over the weekend:
-https://t.co/CIoG5acNas</p>
-<p>1. Dynamic slides</p>
-<p>Create and edit beautiful HTML slides that look better than PowerPoint
-https://t.co/LjQdhYCAFU</p>
-<p>2. 3D greeting card</p>
-<p>Send a 3D holiday card to your loved ones with a custom message and photo.
-https://t.co/VomA5irZnh</p>
-<p>3. Year in review</p>
-<p>Create a Year in Review based on all your Claude chats. Private to you only.
-https://t.co/j0dafO4xKX</p>
-<p>4. 3D space pinball</p>
-<p>What can I say I miss the old Windows 95 space pinball game.
-https://t.co/L0YcCvFpRZ</p>
-<p>5. Turbo tails kart racer</p>
-<p>A super fun kart racer complete with 4 tracks, power-ups, and more.
-https://t.co/ibV2AN1GxA</p>
-<p>If you like these artifacts, please ⭐️ them so more people can find them.</p>
-<p>📌 Watch my new tutorial that covers how I built them here: https://t.co/y3y1YLvssc</p></blockquote>]]></description>
+<blockquote><p>&quot;Every piece of software will need to be continuously rewritten&quot;: my conversation with @matanSF, CEO of @factory</p>
+<p>0:58 AI vs. encryption: worry, but don&#x27;t panic
+3:53 &quot;Haul ass&quot;: how urgent is the migration?
+5:22 Factory shipped an open-source fix in 24 hours
+7:03 Why agents crush needle-in-a-haystack work
+10:16 Why engineers will become security engineers
+10:58 Are AI models too powerful to release fast?
+13:18 Why all software will be rewritten, nonstop
+15:30 Software factories: you already have one
+18:58 Why bragging about 50 agents misses the point
+22:17 The IDE isn&#x27;t dead, but it&#x27;s not the future
+29:09 Where enterprises start: cyber comes first
+32:15 More code, same output: the review bottleneck
+33:45 Why coding was never the hard part of software
+37:41 Agents that run for weeks: Missions, Workstreams
+40:48 Beating context rot in long-running agents
+42:46 Should agents approve other agents&#x27; code?
+44:11 Why model-agnostic harnesses perform better
+46:19 MCP tools or a sandbox? Give agents a computer
+47:29 Will the model labs swallow the harness?
+49:05 Do enterprises actually use open models? 
+51:00 Open vs. closed: how enterprises really choose
+55:39 In parts of Factory, 70% of code is AI-written
+56:42 A foot in both worlds: frontier and enterprise
+58:41 Think 2x, not 10%: who wins with agents
+1:00:58 &quot;Live every moment to the point of tears&quot;</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

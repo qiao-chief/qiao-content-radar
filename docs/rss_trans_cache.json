@@ -1,56 +1,4 @@
 {
-  "x:https://x.com/swyx/status/2128728823843958893": {
-    "zh_title": "关于 @poteto 与 @mattyp 的推文分享",
-    "zh_body": "@poteto @mattyp https://t.co/iV39khWbJy"
-  },
-  "x:https://x.com/swyx/status/2128724609763877013": {
-    "zh_title": "Grok Bot 1.0 深度解析：当团队人手一个机器人",
-    "zh_body": "🆕 Grok Bot 1.0 深度解析\n\n@poteto 让她的机器人去 Slack 上找同事的机器人聊一聊，搞清楚改动内容，然后带着一个 PR 回来。\n\n我们请来了 Lauren 和 @mattyp 在 AI Engineer CODE 上，给大家展示当团队里每个人都有了一个机器人之后会发生什么。\n\n02:35 为什么 agent 会以机器人的形式出现\n04:10 Atlassian 的 Jira\n07:22 当整个团队在 Slack 里都有机器人时会怎样\n09:05 在 Cursor 入职，不用再 Slack 你的经理\n09:38 你工作里的哪部分，你愿意雇个机器人来做？\n09:49 把 X 上的反馈变成机器人的工作\n11:36 Grok Bot 1.0 发布了什么\n12:37 机器人抓到了 Lauren 在会上漏掉的一个性能点子\n13:45 那个带着武士刀来开会的机器人\n15:28 一个月 11000 个 PR，其中新功能可能不到 20%\n17:24 Lauren 一句话版的“用你自己的话说”技能\n24:13 把过去的会话变成技能\n26:58 如何给同一个技能在不同模型上打分\n31:44 harness 还得负责什么\n34:24 两个同事的机器人一起搞定一个 PR\n44:00 为什么机器人要有自己的虚拟机\n51:38 为什么 Matt 边走边讲的演示，比精修过的视频更好\n58:05 为什么这次重写把功劳算在团队学到的东西上\n1:01:19 反馈如何直达工程师"
-  },
-  "x:https://x.com/thsottiaux/status/2128718792188703039": {
-    "zh_title": "干脆加到100万美元，到时候见",
-    "zh_body": "干脆加到100万美元吧。到时候见。https://t.co/wl6cKHPpD4"
-  },
-  "x:https://x.com/amasad/status/2128710373033619560": {
-    "zh_title": "Replit 托管应用默认启用后量子加密",
-    "zh_body": "Replit 上托管的应用，现在默认就带后量子加密了。https://t.co/8tBp9gdEof"
-  },
-  "x:https://x.com/thenanyu/status/2128665631012872646": {
-    "zh_title": "Claude又从我这儿学了一手",
-    "zh_body": "Claude又从我这儿学了一手 https://t.co/XTpi9cFHtd"
-  },
-  "x:https://x.com/thenanyu/status/2128662615358611567": {
-    "zh_title": "第三次创业者：聊聊我的新项目",
-    "zh_body": "这是我第三次创业了。https://t.co/zy959i2ftp"
-  },
-  "x:https://x.com/swyx/status/2128659841426325550": {
-    "zh_title": "辟谣！我们正在招人：全职记者、制片和研究员",
-    "zh_body": "不是真的！我们（主要是 @latentspacepod 的 @ricmac）正在招聘全职记者、制片人和研究员，负责报道三个方向：1）初创公司，2）企业级应用，3）模型与产品评测。\n\n完整计划即将公布，但我们急需有才华的写作者！优先考虑旧金山湾区，美国境内远程也可以。"
-  },
-  "x:https://x.com/levie/status/2128654817367363949": {
-    "zh_title": "Box加速推进后量子安全，路还长但已在提速",
-    "zh_body": "要做的事还有很多，不过我们正在加快Box向后量子安全迁移的步伐。https://t.co/xniZZIDBw2"
-  },
-  "x:https://x.com/petergyang/status/2128651430152335718": {
-    "zh_title": "YouTube给孩子推的AI垃圾短视频，换成大人版也一样烂",
-    "zh_body": "这基本上就跟YouTube给我孩子推的那些AI垃圾短视频一个样，只不过受众换成了成年人。\n\n两者都烂得不行。https://t.co/0u3G84EQpQ"
-  },
-  "x:https://x.com/nikunj/status/2128648091540865518": {
-    "zh_title": "4%的Ramp企业用户都在用Railway，太惊人了",
-    "zh_body": "说真的，用Ramp的企业里居然有4%都在用Railway，这数字让我有点震惊。\n\n明年，我们要把这个数字往上拉一大截。\n\n给这支了不起的团队点个赞👏"
-  },
-  "x:https://x.com/GoogleLabs/status/2128643929201586491": {
-    "zh_title": "Google Labs喊你来玩Pillowfort：额度已重置，快晒作品",
-    "zh_body": "嗨！看到你在试玩 Pillowfort，我们特别开心。为了让你更有动力继续折腾，我们已经把你的额度重置了，这样你就能接着做游戏、反复打磨。\n\n把链接甩过来吧！我们也想玩啊啊啊啊啊！🥺 https://t.co/rdQR5s50mh"
-  },
-  "x:https://x.com/petergyang/status/2128634684859097546": {
-    "zh_title": "Ramp榜单最意外之处：OpenAI增速竟落后Anthropic 12位",
-    "zh_body": "@tryramp 这份榜单最让我意外的是，OpenAI 在增长上竟然比 Anthropic 落后了 12 个位次。https://t.co/DFNZg2H8O2 https://t.co/k0Yq7C0jpy"
-  },
-  "macro:https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html": {
-    "zh_title": "印度央行意外加息50个基点，通胀风险升温",
-    "zh_body": "印度10月零售通胀率达到6.09%，多位经济学家预计，这一水平将一直维持到2027年年中。"
-  },
   "overseas:https://simonwillison.net/2026/Dec/4/talk-python/": {
     "zh_title": "Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了",
     "zh_body": "Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了\n\n我上了最新一期的 Talk Python 播客，和主持人 Michael Kennedy 聊了聊。这期聊了不少话题——Datasette Lite 和 Datasette Agent，还有我之前写的那篇「为什么 Python 3.15 意味着我可以开始用 Python 3.11 了」的文章，另外还扯了不少有意思的题外话。\n\n节目最后我还顺带宣传了一下 PSF 的年度募捐活动，以及 PyCon US 2027 的议题征集（截止日期是 12 月 19 日）。\n\n标签：python、datasette、datasette-lite、psf、播客出镜、datasette-agent"
@@ -798,5 +746,57 @@
   "macro:https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "能源转型的就业困局",
     "zh_body": "随着南非逐步摆脱燃煤发电，一个事实已经很清楚：仅仅推进绿色倡议，并不能改变受影响社区的生计。要确保公正转型，就需要一套更广泛的经济多元化和技能发展战略。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {
+    "zh_title": "orjson 曝出未修复的高危漏洞",
+    "zh_body": "orjson 曝出未修复的高危漏洞\n\nTrail of Bits 在 Python/C 的 JSON 解析库 orjson 中发现了高危漏洞，而且没能让维护者发布修复版本。\n\n如果你用它来处理来自不可信来源的 JSON（这恰恰是这个库非常常见的用法），那现在就得动手了。两个好办法：要么彻底把它删掉，要么换到新出的 meteorjson 分支。\n\n你还得查一下自己用的软件或库有没有依赖 orjson。根据 gitranks 的数据，它是 PyPI 上第 155 受欢迎的包，每月下载量 2.27 亿次。依赖它的项目包括 vLLM、AutoGPT、Streamlit、DSPy 等等。\n\n标签：json、python、安全"
+  },
+  "x:https://x.com/amasad/status/2131273343470915880": {
+    "zh_title": "用公开数据训练的AI，理应成为公共财富",
+    "zh_body": "用公开数据训练出来的AI，应该成为一项公共财富。\n\n在Replit，我们是早在2022到2023年就率先训练编程模型的公司之一。在我看来，这里有个再清楚不过的伦理道理：既然模型是用开源数据训练出来的，那它本身就该开源。\n\n最起码，预训练的基础模型应当公开，而公司可以保留那些用私有数据和私有环境做后训练得到的私有模型。"
+  },
+  "x:https://x.com/garrytan/status/2131265227027312837": {
+    "zh_title": "让开放权重模型合法化",
+    "zh_body": "让开放权重模型合法化 https://t.co/Rw7c40ApJx"
+  },
+  "x:https://x.com/nikunj/status/2131236854351704359": {
+    "zh_title": "久别归家，星链伴我飞回艾哈迈达巴德",
+    "zh_body": "感觉像过了好久好久，终于要回家了（艾哈迈达巴德），心里挺激动的。\n\n（这条消息是在✈️上发的，感谢 @Starlink 提供网络）"
+  },
+  "x:https://x.com/steipete/status/2131220746634695036": {
+    "zh_title": "一边发版一边无视安全报告，这操作真够离谱",
+    "zh_body": "一边发版一边无视安全报告，这操作真够离谱的。\n\n每月下载量高达 2.38 亿次。https://t.co/qLikiy4HvO"
+  },
+  "x:https://x.com/petergyang/status/2131199082932977989": {
+    "zh_title": "LinkedIn 被 AI 垃圾内容淹没，社交媒体要凉？",
+    "zh_body": "LinkedIn 上的 AI 垃圾内容简直烂透了。\n\n至少在 X 上，我还能让我的 Grok 机器人把那些用 AI 生成垃圾回复的讨厌鬼全屏蔽掉。\n\n我敢说，要是这种情况不赶紧控制住，我们很快就会看到社交媒体的死亡。"
+  },
+  "x:https://x.com/garrytan/status/2131197890781679832": {
+    "zh_title": "邻避派永远在邻避",
+    "zh_body": "邻避派永远在邻避 https://t.co/O3ELpty0PW"
+  },
+  "x:https://x.com/realmadhuguru/status/2131193127457403283": {
+    "zh_title": "模型智能指数级增长，我们的装逼游戏还跟得上吗？",
+    "zh_body": "模型智能正呈指数级增长。我们那套装逼的把戏还跟得上吗？\n\n今年在X上装逼真是装得风生水起——我们假装被纳维-斯托克斯方程和黎曼猜想震撼得不行，好像这辈子都在琢磨这些似的，争论什么才是真正的数学，还信心满满地发帖聊P = BQP。\n\n但我们的装逼得能跨领域通用才行。\n\n很快生物学、医学和材料科学都会迎来突破。\n\n我们得在几小时内对所有这些领域都形成强烈的个人观点。\n\n做好准备吧。"
+  },
+  "x:https://x.com/thenanyu/status/2131187733632803158": {
+    "zh_title": "产品经理",
+    "zh_body": "产品经理 https://t.co/mipmcMw4ux"
+  },
+  "x:https://x.com/petergyang/status/2131183066236465495": {
+    "zh_title": "与Antigravity团队Kevin Hou晚餐畅聊：他们正在憋大招",
+    "zh_body": "昨晚我和@antigravity团队的@kevinhou22一起吃了顿饭，自然免不了跟他吐槽各种缺失的功能。这么说吧，他们正在围绕harness憋个大招，程度堪比从Gemini 3.5到Neon的那次跨越。"
+  },
+  "x:https://x.com/mattturck/status/2131170165882773775": {
+    "zh_title": "Datadog与ClickHouse互攻腹地，数据基础设施混战正酣",
+    "zh_body": "于是Datadog在ClickHouse的地盘上建了个数据库；而ClickHouse也一直在往Datadog的地盘里渗透；所有人都和Databricks有重叠，Databricks又和Snowflake、ClickHouse有重叠，微软则跟它们每一个既竞争又合作。\n\n关注我，获取更多有用的数据基础设施解读 https://t.co/ky3Sz145kU"
+  },
+  "x:https://x.com/petergyang/status/2131165678736740736": {
+    "zh_title": "现在基本只靠AI助手读邮件，但这款应用可能让我重回收件箱",
+    "zh_body": "我现在基本上只通过我的AI助手来读邮件了，不过@rsg做的这款应用说不定能让我重新回去看看收件箱。\n\n它的设计很漂亮，引导流程也做得相当用心。iOS和安卓版都有，下面可以看看。\n\n不是付费推广，我就是单纯喜欢这个应用 🙂"
+  },
+  "x:https://x.com/thsottiaux/status/2131157105940038072": {
+    "zh_title": "我们还有哪些地方需要改进？",
+    "zh_body": "我们还有哪些地方需要改进？https://t.co/KntPA2mMe7"
   }
 }

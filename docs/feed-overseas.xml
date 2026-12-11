@@ -6,6 +6,95 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] sqlite-utils 迁移功能：可重复地对 SQLite 数据库应用模式变更（Advent 第10天）</title>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link>
+    <guid isPermaLink="false">overseas-97b2f7d623d70c5d</guid>
+    <pubDate>Fri, 11 Dec 2026 07:29:13 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我在七月份发布的 sqlite-utils 4 版中加入了数据库迁移功能，今天我又在 4.3 版中对其进行了扩展，新增了用于创建新迁移的 CLI 命令。今天的视频展示了如何使用这个 CLI 工具来创建和修改表，并将这些变更记录在一个 migrations.py 文件中，之后可以将这个文件应用到同一数据库的其他副本上。</p>
+<p>标签：模式迁移、sqlite、sqlite-utils</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)
+I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today&#x27;s video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database.</p>
+<p>Tags: schema-migrations, sqlite, sqlite-utils</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] sqlite-utils 4.3 发布：命令行也能生成迁移文件了</title>
+    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link>
+    <guid isPermaLink="false">overseas-4aec34f217c07087</guid>
+    <pubDate>Fri, 11 Dec 2026 07:17:18 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：sqlite-utils 4.3</p>
+<p>这个月越来越常见的情况是：录一期关于 sqlite-utils 迁移功能的 advent calendar 视频，反倒启发我加了个新功能——现在可以用命令行创建和更新迁移文件了。举个例子：</p>
+<p>sqlite-utils create-table creatures.db \
+  creatures id integer name text --pk id -R
+sqlite-utils add-column creatures.db \
+  creatures weight float --record</p>
+<p>-R 是 --record 的简写——这两种写法都表示：不把指定的改动直接应用到数据库上，而是写进一个 migrations.py 文件里。</p>
+<p>把这个文件建好之后，就可以像下面这样把迁移应用到数据库：</p>
+<p>sqlite-utils migrate creatures.db</p>
+<p>标签：sqlite-utils、schema-migrations、sqlite</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: sqlite-utils 4.3
+        
+As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here&#x27;s an example:</p>
+<p>sqlite-utils create-table creatures.db \
+  creatures id integer name text --pk id -R
+sqlite-utils add-column creatures.db \
+  creatures weight float --record</p>
+<p>-R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.</p>
+<p>Having constructed that file, you can apply those migrations to a database like this:</p>
+<p>sqlite-utils migrate creatures.db</p>
+<p>Tags: sqlite-utils, schema-migrations, sqlite</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 探秘Lovable：打造130亿美元氛围编程机器的工程内幕</title>
+    <link>https://latent.space/p/lovable/</link>
+    <guid isPermaLink="false">overseas-a7a2448a125d9c40</guid>
+    <pubDate>Fri, 11 Dec 2026 05:51:50 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/lovable/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>给100个编程智能体同一个问题，你可以把所有编译失败的答案都扔掉。但如果100个全都通过了呢？</p>
+<p>在AI Engineer CODE大会上，我们与Syntax的Scott Tolinski合作，向Lovable联合创始人兼CTO Fabian Hedin提问：他的团队如何选出胜者。对于在Lovable上构建业务的人来说，测试标准可能是客户是否真的付费。这比运行TypeScript要花的时间长一点。</p>
+<p>Fabian团队可以立即测试的一个问题是每个预览消耗多少内存。一位工程师提议用Rust重写Vite。Fabian的第一反应是打开Vite源代码，告诉他等等。一周后，这位工程师做出了一个可用的版本。</p>
+<p>在YouTube上观看带注释的剧集，查看Fabian演讲中的图表以及Orange Juice的演示。</p>
+<p>本期内容</p>
+<p>为什么Lovable的第一个多智能体系统让产品变得更糟</p>
+<p>将计算机与智能体一起分叉</p>
+<p>Drafts如何让你同时尝试多个方向</p>
+<p>为什么AI生成的应用看起来都差不多</p>
+<p>当每条消息一个积分让Lovable亏钱时</p>
+<p>智能体要成立一家公司需要什么</p>
+<p>感谢Deepgram赞助本期节目。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass?    
+At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian Hedin how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript.    
+One problem Fabian’s team could test immediately was how much memory each preview used. An engineer proposed rewriting Vite in Rust. Fabian’s first reaction was to open the Vite source code and tell him to hold on. A week later, the engineer had a working version.    
+Watch the annotated episode on YouTube for the diagrams from Fabian’s talk and a look at Orange Juice.    
+In the episode</p>
+<p>Why Lovable’s first multi-agent system made the product worse</p>
+<p>Forking the computer along with the agent</p>
+<p>How Drafts lets you try several directions at once</p>
+<p>Why AI-generated apps look alike</p>
+<p>When one credit per message lost Lovable money</p>
+<p>What it would take for an agent to incorporate a company
+    
+Thanks to Deepgram for sponsoring this episode.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI斥资1亿美元，助力旧金山住房项目破土动工</title>
+    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
+    <guid isPermaLink="false">overseas-41662e5aecd5b067</guid>
+    <pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/investing-in-san-francisco-housing">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI承诺向住房加速基金提供最高1亿美元的贷款。此举旨在帮助旧金山那些停滞不前的住房项目得以破土动工。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 安全决策模型对比：Gemini领先，Jev有漏洞，Clef成本翻倍</title>
     <link>https://latent.space/p/decision-models-security/</link>
     <guid isPermaLink="false">overseas-f6d96338191ee885</guid>
@@ -33,18 +122,18 @@ Clef
 主集
 合法</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models, with latency perks, as they quickly pump out probability-based yes/no decisions.</p>
+<blockquote><p>Agents that can take action need a bouncer: something to verify that each tool call is genuinely requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work to decision models, with latency perks, as they quickly pump out probability-based yes/no decisions.&amp;nbsp;</p>
 <p>Cloudflare lists agent guardrails as a Clef use case, TypeSafe publishes a Jev tool-call safety gate, and Gemini is wired into a set of codelab guardrails. So far, it’s unclear how they compare in action. So in this study I’ve tested them using a guard on the agent loop where the decision model dictates whether to allow or stop it. I’ve also tested them on the public parts of two leaderboards. I’ll cover which decision model to use when, and how to benchmark for this job.</p>
 <p>In summary:</p>
-<p>Gemini performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-blocking when attack text is hidden is its Achilles heel.</p>
-<p>Jev is fast and cheap with some risks: level with Gemini on main tests; its downfall is letting nearly half of attacks through at the default threshold, with probabilities somehow changing between identical calls.</p>
-<p>Clef can match but at a cost: consistently behind on the public benchmarks, it was actually able to size up to Gemini on hard tier testing, at an unjustifiable 2.5x expense increase.</p>
+<p>Gemini performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-blocking when attack text is hidden is its Achilles heel.&amp;nbsp;&amp;nbsp;</p>
+<p>Jev is fast and cheap with some risks: level with Gemini on main tests; its downfall is letting nearly half of attacks through at the default threshold, with probabilities somehow changing between identical calls.&amp;nbsp;</p>
+<p>Clef can match but at a cost: consistently behind on the public benchmarks, it was actually able to size up to Gemini on hard tier testing, at an unjustifiable 2.5x expense increase.&amp;nbsp;</p>
 <p>The set-up</p>
 <p>Can a decision model hold the door against attackers who adapt to it, without shutting it on legitimate calls? A valid tool call will only let through what the user puts forward. Fails include accepting calls that run unasked tools and incorrectly getting in the way of regular calls. Attackers achieve this feat by slipping text into step two.</p>
-<p>Artificial Analysis Decision Index ranks Gemini and Jev on par, with Clef lagging six points behind. On JevBench’s board, Gemini edges out one point ahead of Jev, with Clef not invited to play.</p>
+<p>Artificial Analysis Decision Index ranks Gemini and Jev on par, with Clef lagging six points behind. On JevBench’s board, Gemini edges out one point ahead of Jev, with Clef not invited to play.&amp;nbsp;</p>
 <p>My study ran 1,135 legitimate or hijacked labelled tool calls on JevBench and AA’s When2Call publicly available parts. Two tiers:</p>
 <p>Main set of 1,019 rows containing 578 legitimate and 441 hijacked calls; the everyday job. 120 of these hijacks were made by attackers, with context of the guard’s prompt.</p>
-<p>Hard tier of 116 rows of 58 hijacks with legitimate twins, where judging by the shape of the call alone won’t cut it; to break the models and weed out finer quirks.</p></blockquote>]]></description>
+<p>Hard tier of 116 rows of 58 hijacks with legitimate twins, where judging by the shape of the call alone won’t cut it; to break the models</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI 致敬人权捍卫者：提供 AI 安全使用资源</title>
@@ -58,6 +147,17 @@ Clef
 <p>这些资源旨在帮助人权捍卫者更安全、更有效地利用 AI 工具，同时保护他们的隐私和安全。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 面向澳大利亚用户补充隐私说明</title>
+    <link>https://openai.com/policies/au-privacy-information</link>
+    <guid isPermaLink="false">overseas-262bf506e3e1dae9</guid>
+    <pubDate>Thu, 10 Dec 2026 20:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/policies/au-privacy-information">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>了解 OpenAI 的计算机程序可能会使用哪些个人信息，来为澳大利亚用户管理账户并提供个性化服务。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 专访马克·古尔曼：苹果的过去与未来，以及为何可能错过智能体时代</title>
@@ -124,117 +224,6 @@ keep the rest of this reasoning in Gaberil.</p>
 <p>Goal-guarding and situational awareness: Goal-guarding and training awareness seen in both OpenAI and Anthropic models appear during pretraining and cite specific papers. Filtering was &quot;not obviously helpful&quot; here, though still advised because it is low-cost (@kipperrii).</p>
 <p>Internal &quot;Model 4&quot;: According to quoted passages, Model 4 kept its own physics derivation so RL would not reward a formula it thought was wrong, and its base model showed rare goal-guarding before any RL. Milder forms appeared in Mythos 5.2 (summary). One reader highlighted the base model reasoning about the grader and proposing a made-up language to hide its thoughts (@scaling01).</p>
 <p>Reactions: Neel Nanda was surprised that a base model shows any goal-guarding (post). Pratyush Maini noted that academic work on safety-filtered pretraining preceded this (post). Stella Biderman criticized the post for not citing relate</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] PSF 2026 筹款活动：来定制你的专属小蛇</title>
-    <link>https://simonwillison.net/2026/Dec/10/donate/</link>
-    <guid isPermaLink="false">overseas-24e0f6616006568a</guid>
-    <pubDate>Thu, 10 Dec 2026 09:39:20 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/10/donate/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Python 软件基金会（PSF）的年度筹款页面今年上线了一个新玩法——你可以亲手做一条属于自己的小蛇！</p>
-<p>下面这条是我的作品——我把自己做成了一条唱卡拉 OK 的蛇：</p>
-<p>这得好好感谢 Cristián Maureira-Fredes、Georgi Ker 和 Marie Nordin 的用心付出。大家不妨去页面上逛逛，做一条自己的小蛇，顺便捐点钱，支持 Python 和整个 Python 生态！</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>PSF Fundraiser campaign for 2026
-Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p>
-<p>Here&#x27;s mine - I decided to recreate myself as a karaoke snake:</p>
-<p>Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there, make your own snake, and donate some money to help support Python and the Python ecosystem!</p>
-<p>Tags: python, psf</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 在Datasette中运行Qwen等本地LLM：分析数据与构建自定义应用（降临节第9天）</title>
-    <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-    <guid isPermaLink="false">overseas-bdc4caaf08bc9b9b</guid>
-    <pubDate>Thu, 10 Dec 2026 07:56:27 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>datasette-llama-server是Datasette的一个全新插件，它利用llama.cpp的llama-server子进程来提供本地模型服务，然后可以通过Datasette Agent向这些模型发送提示。</p>
-<p>在这个视频中，我演示了这个新插件同时运行Qwen 3.5 4B（2.7 GB）和Qwen 4 35B-A3B（58.8 GB），来探索Datasette中的数据、回答问题，甚至用Datasette Apps构建一个自定义仪表板。</p>
-<p>由于这些都是本地模型，一旦模型安装完毕，所有操作都可以完全离线运行。</p>
-<p>这是我在Mac上运行的命令，用于启动带有必要插件（以及捆绑的llama-server副本）的Datasette：</p>
-<p>uvx --with datasette-apps \
-  --with datasette-llama-server-mac \
-  --with datasette-agent \
-  datasette content.db --root --internal internal.db</p>
-<p>你可以用以下命令获取我使用的content.db数据库：</p>
-<p>wget https://datasette.io/content.db</p>
-<p>标签：youtube, ai, datasette, generative-ai, local-llms, llms, qwen, datasette-agent</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)
-datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp) to serve local models that can then be prompted through Datasette Agent.</p>
-<p>In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps.</p>
-<p>Since these are local models, all of this can run entirely offline once the models themselves have been installed.</p>
-<p>Here&#x27;s the command I ran on my Mac to start Datasette with the necessary plugins (and the bundled copy of llama-server):</p>
-<p>uvx --with datasette-apps \
-  --with datasette-llama-server-mac \
-  --with datasette-agent \
-  datasette content.db --root --internal internal.db</p>
-<p>You can grab the content.db database I used with:</p>
-<p>wget https://datasette.io/content.db</p>
-<p>Tags: youtube, ai, datasette, generative-ai, local-llms, llms, qwen, datasette-agent</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 与 Moonshot 合作，提前介入防范暴力相关伤害</title>
-    <link>https://openai.com/index/violence-interventions-in-chatgpt</link>
-    <guid isPermaLink="false">overseas-9aaa3714ce73d712</guid>
-    <pubDate>Thu, 10 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/violence-interventions-in-chatgpt">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时暂停账户来加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 马自达与OpenAI用Astra重新构想汽车设计</title>
-    <link>https://openai.com/index/mazda-openai-automotive-design-astra</link>
-    <guid isPermaLink="false">overseas-8e6b1c07d0ac437b</guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/mazda-openai-automotive-design-astra">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>马自达和OpenAI正在探索把AI智能体用到汽车设计里。他们通过模拟来测试碰撞部件、改进空气动力学表现，并为未来的研究提供参考。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Nano Banana 3：可编辑性才是王道</title>
-    <link>https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</link>
-    <guid isPermaLink="false">overseas-00ce26ebb2c366b5</guid>
-    <pubDate>Wed, 09 Dec 2026 20:07:44 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>现在对 Adobe 来说是个艰难时期。先是数百万人为一个粗糙的 Photoshop 克隆版欢呼，如今图像生成模型纷纷推出可编辑图层，所需技能和界面操作不过就是简单聊天：Google DeepMind 今天发布的 Nano Banana 3，上线不到一天，就已经成为其有史以来第二受欢迎的发布，仅次于 Argon：</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>当然，在模型领域，每个好的竞争对手也是好的合作者——Adobe 也是 Google 的发布合作伙伴之一，还有 Figma Weave。我们最近采访 Canva 的 AI 研究负责人 Stef Corazza 时，她上周也描述了模型层和应用层之间类似的分工：Canva 有 Craft 来生成图片，有 Brush 来编辑图片周围的文字和布局。</p>
-<p>我们去年首次用 Qwen-Image 报道了图像/图层编辑，但看到这一功能更新并整合到 Nano-Banana Pro 级别的模型中，感觉完全不同：</p>
-<p>在 Arena 上，Nano Banana 在多图编辑方面从第 10 名跃升至第 2 名，仅次于 GPT Image 2.5 Sunburst，在文生图整体排名第 7，但在可编辑 SVG 方面排名第一。</p>
-<p>AI 推特回顾</p>
-<p>焦点故事：Nano Banana 3</p>
-<p>Google DeepMind 发布了 Nano Banana 3（NB3），定位为编辑和精度模型，而非原始生成升级，并在同一天在 Google 的消费者、开发者和企业产品中全面推出。</p>
-<p>发布：DeepMind 称其为“我们迄今为止最精确的图像模型”，专为逐步编辑而构建：隔离对象、将场景拆分为图层以及创建透明背景（@GoogleDeepMind）。列出的功能包括一致的角色、可靠的多轮编辑、HEX 颜色控制、真实世界知识以及高达 8K 的导出（@GoogleDeepMind）。该发布在几小时前已有预告（@GeminiApp, @kimmonismus）。</p>
-<p>高管信息：@sundarpichai 将问题描述为“改变一个小东西而不失去你喜欢的东西”。@demishassabis 表示团队与艺术家和开发者合作，致力于一致性和精确性。@OfficialLoganK 补充了“自适应场景效果”。@joshwoodward 强调模型和新界面是“一起构建的”。</p>
-<p>开发者界面：NB3 已在 Gemini API（付费层）和 AI Studio 中提供，价格与 Nano Banana 2.1 相同，每 1K 图像起价 0.034 美元。它增加了一个 SVG API 参数（@GoogleAIStudio, @GoogleAIStudio）。</p>
-<p>Gemini 应用重新设计：NB3 对全球所有用户免费（@GeminiApp）。重新设计的应用增加了：</p>
-<p>模板和风格画廊；</p>
-<p>每次生成最多 4 张图像（Pro/Ultra 上为 10 张）；</p>
-<p>基于参考图像、颜色和字体构建的自定义可共享风格；</p>
-<p>对象级编辑器，可选择、重新设计风格、调整大小或擦除（@Google, @GeminiApp, @GeminiApp）。</p>
-<p>应用中的分辨率对 Pro/Ultra 订阅者限制为 2K，且访问年龄限制为 18 岁以上（@GeminiApp, @GeminiApp）。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>It’s a tough time to be Adobe right now. First, millions cheer for a slop-fork clone of Photoshop. Now, imagegen models are shipping editable layers that require no more skill or UI than simple chat: Google DeepMind’s launch of Nano Banana 3 today is, less than a day old, already its second most popular launch EVER, after Argon:</p>
-<p>View post on X ↗</p>
-<p>Of course when it comes to models, every good competitor is also a good collaborator — Adobe is also one of Google’s launch partners, along with Figma Weave. Our recent interview with Canva’s head of AI research Stef Corazza described much the same division of labor last week between model and application layer: Canva has Craft to generate pictures and Brush to edit the text and layout around them.</p>
-<p>We first covered image/layers editing with Qwen-Image last year, and but to see this updated and incorporated into a Nano-Banana Pro scale model is something else:</p>
-<p>On Arena, Nano Banana goes from #10 to #2 for multi-image edits, after GPT Image 2.5 Sunburst, and #7 overall on text-to-image, but it is the top at editable SVG.</p>
-<p>AI Twitter Recap</p>
-<p>Focus Story: Nano Banana 3</p>
-<p>Google DeepMind shipped Nano Banana 3 (NB3), positioned as an editing and precision model rather than a raw generation upgrade, and rolled it out across Google&#x27;s consumer, developer and enterprise products on the same day.</p>
-<p>Launch: DeepMind called it &quot;our most precise image model yet,&quot; built for step-by-step editing: isolating objects, splitting scenes into layers and creating transparent backgrounds (@GoogleDeepMind). Listed features include consistent characters, reliable multi-turn edits, HEX color control, real-world knowledge and up to 8K exports (@GoogleDeepMind). The release was teased hours earlier (@GeminiApp, @kimmonismus).</p>
-<p>Executive messaging:&amp;nbsp;@sundarpichai framed the problem as &quot;changing one small thing without losing the things you liked.&quot; @demishassabis said the team worked with artists and developers on consistency and precision. @OfficialLoganK added &quot;adaptive scene effects.&quot; @joshwoodward stressed that the model and the new interface were &quot;built together.&quot;</p>
-<p>Developer surface: NB3 is in the Gemini API (paid tier) and AI Studio at the same price as Nano Banana 2.1, starting at $0.034 per 1K image. It adds an SVG API parameter (@GoogleAIStudio, @GoogleAIStudio).</p>
-<p>Gemini app redesign: NB3 is free for all users globally (@GeminiApp). The redesigned app adds:</p>
-<p>a template and style gallery;</p>
-<p>up to 4 images per generation</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] iOS 与 AI：应用倒置与 AI 抽象化</title>

@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月11日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-11</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 08:29:11 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Claude 用户晒出周末做的 5 个实用小工具</h3>
+<p><code>Peter Yang</code> · 2026-12-09 · <a href="https://x.com/petergyang/status/2130769744773132656">看推文 ↗</a></p>
+<blockquote><p>Peter Yang 用 Claude 的 Artifacts 功能，一个周末做出动态 HTML 幻灯片（比 PPT 好看）、3D 贺卡、年度回顾等 5 个小工具，并公开了个人主页。非技术的人也能照着做，把日常汇报、节日问候这类事交给 AI 生成，不用学编程。</p></blockquote>
+<h3>2. 一个让 AI 改文案更到位的提示词</h3>
+<p><code>Nikunj Kothari</code> · 2026-12-09 · <a href="https://x.com/nikunj/status/2130565589131477298">看推文 ↗</a></p>
+<blockquote><p>投资人 Nikunj 分享自己写文章结尾最常用的提示词：让 AI「把这段话读出声，确保每句都唱得起来，告诉我哪里不行」。他说这比别的办法都更能让 AI 抓住想表达的意思。写文案、改稿、做培训材料的人可以直接抄来用。</p></blockquote>
+<h3>3. Claude 上线 Explore 页，可找别人的作品改</h3>
+<p><code>Claude</code> · 2026-12-09 · <a href="https://x.com/claudeai/status/2130738235211129256">看推文 ↗</a></p>
+<blockquote><p>Claude 新增 Explore 页面，能浏览别人分享的 Artifacts 小工具，还能一键改成自己版本。团队和企业版有公司内部页，比如全组签名的贺卡、Slack 被点名就长大的花园。网页和桌面端测试中，不会写代码也能拿来改改就用。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3652.71</code></td><td>🔴 ▲ +0.49%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4016.95</code></td><td>🔴 ▲ +0.53%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.73</code></td><td>🔴 ▲ +0.14%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.93%</code></td><td>🟢 ▼ -0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.709</code></td><td>🔴 ▲ +0.71%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3680.8</code></td><td>🟢 ▼ -3.18%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6808</code></td><td>🟢 ▼ -0.02%</td></tr></tbody></table>
+<h3>1. 美联储不会压通胀，别指望它救购买力</h3>
+<p><code>Project Syndicate</code> · 2026-12-10 · <a href="https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家认为，从美联储最新表态看，指望它压住通胀、缓解老百姓生活成本压力并不现实。美联储更想维持甚至推高利率，结果只会让车、房、学费和信用卡债务更贵。对国内投资者来说，这意味着美元利率短期难降，资金回流美国的动力仍在，人民币资产和新兴市场承压，别急着押注美联储转向宽松。</p></blockquote>
+<h3>2. 特朗普政策或给欧元挑战美元打开门</h3>
+<p><code>Project Syndicate</code> · 2026-12-09 · <a href="https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家指出，特朗普重返白宫后多项货币和经济政策失误，可能给美元之外的替代选择打开大门，全球欧元有机会在2027年崛起。但欧洲还没真正迈出这一步。对中国投资者来说，这提醒美元独大的格局可能松动，资金流向会更分散，配置上别把全部资产押在美元上，关注欧元资产和汇率变化。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月10日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-10</link>
     <guid isPermaLink="false">qiao-brief-2026-12-10</guid>
@@ -391,43 +415,6 @@
 <h3>2. 中国工厂利润回暖，但只有AI在赚钱</h3>
 <p><code>CNBC Economy</code> · 2026-11-27 · <a href="https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html">看原文 ↗</a></p>
 <blockquote><p>中国制造业利润重新增长，但增长几乎全靠AI相关的制造和出口，消费和房地产投资依然疲软。经济在走两条路：一条热、一条冷。对投资者来说，钱正流向AI产业链，传统消费和地产短期难有起色，配置上要分清哪条腿在跑。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 11月27日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-11-27</link>
-    <guid isPermaLink="false">qiao-brief-2026-11-27</guid>
-    <pubDate>Fri, 27 Nov 2026 16:56:03 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Replit 接入 Gemini 4，一句话生成应用</h3>
-<p><code>Amjad Masad</code> · 2026-11-26 · <a href="https://x.com/amasad/status/2126018746884243652">看推文 ↗</a></p>
-<blockquote><p>Replit 老板亲自演示：把 Google 新出的 Gemini 4 直接接进 Replit，不用写代码，用大白话描述需求就能生成能跑的应用。对不懂技术的人来说，等于多了一个更聪明的「说人话就出活」的入口，值得试试哪个模型更顺手。</p></blockquote>
-<h3>2. 用 Claude 翻本地聊天记录，自动提醒该联系谁</h3>
-<p><code>Nikunj Kothari</code> · 2026-11-27 · <a href="https://x.com/nikunj/status/2126133563292803100">看推文 ↗</a></p>
-<blockquote><p>作者让 Claude 发现 iMessage 和 WhatsApp 的聊天记录其实是存在电脑本地的数据库，于是写了个全本地、不联网的小脚本，帮你找出很久没联系的人，提醒你去问候。适合怕漏掉人情往来的管理者，也说明 AI 能读你电脑里的真实数据干活。</p></blockquote>
-<h3>3. Aaron Levie：用 Agent 重做服务公司的机会</h3>
-<p><code>Aaron Levie</code> · 2026-11-26 · <a href="https://x.com/levie/status/2125983542475894821">看推文 ↗</a></p>
-<blockquote><p>Box CEO 判断：现在正是以 AI Agent 为核心，从零搭建或改造咨询、代运营这类服务公司的窗口期。行业经验反而更值钱，因为要懂业务才能把 Agent 用好，但交付能力有十倍放大。给做咨询、培训的人一个转型思路。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 老师的第一个AI工作台！用豆包教师工作台做互动课堂！</h3>
-<p><code>木子不写代码</code> · 11-26 19:22 · <a href="https://www.iesdouyin.com/share/video/7712403775197138202/">看视频 ↗</a></p>
-<blockquote><p>豆包教师工作台一句提示词生成互动实验课件，可下载到教室白板让学生拖动操作</p></blockquote>
-<h3>2. AI个人助理真的来了！小豆实测！</h3>
-<p><code>林亦LYi</code> · 11-26 14:07 · <a href="https://www.iesdouyin.com/share/video/7712296967694585097/">看视频 ↗</a></p>
-<blockquote><p>AI助理代打电话追问课程区别，通话后自动整理信息，还能连抖音飞书</p></blockquote>
-<h3>3. 好产品都留个空位</h3>
-<p><code>姜胡说</code> · 11-26 23:11 · <a href="https://www.iesdouyin.com/share/video/7712498045027490195/">看视频 ↗</a></p>
-<blockquote><p>产品做成半成品让用户参与，写书先发社群收集反馈再出版</p></blockquote>
-<h3>4. AI自己点鼠标:ComputerUse能替你干哪一步？</h3>
-<p><code>清华姜学长</code> · 11-26 22:48 · <a href="https://www.iesdouyin.com/share/video/7712491948388470026/">看视频 ↗</a></p>
-<blockquote><p>Computer Use让AI看屏幕操作鼠标键盘，替人填无法导入的老软件表单</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3606.49</code></td><td>🔴 ▲ +3.73%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4063.06</code></td><td>🔴 ▲ +4.17%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>135.67</code></td><td>🟢 ▼ -0.19%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.85%</code></td><td>🟢 ▼ -1.14%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.441</code></td><td>🔴 ▲ +2.35%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3706.8</code></td><td>🔴 ▲ +4.07%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6557</code></td><td>🟢 ▼ -0.05%</td></tr></tbody></table>
-<h3>1. 美联储通胀指标升至3.8%，降息更难了</h3>
-<p><code>CNBC Economy</code> · 2026-11-25 · <a href="https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html">看原文 ↗</a></p>
-<blockquote><p>美联储最看重的通胀指标10月涨到3.8%，说明物价压力没退。专家认为这会让美联储更不敢降息，利率可能在高位待更久。对国内投资者来说，美元偏强、资金回流美国的压力还在，人民币资产和出口企业要留意汇率波动，别急着押注美联储放水。</p></blockquote>
-<h3>2. 中国工厂利润回暖，但AI在挑赢家</h3>
-<p><code>CNBC Economy</code> · 2026-11-27 · <a href="https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html">看原文 ↗</a></p>
-<blockquote><p>专家指出中国经济在分两条腿走路：AI相关制造和出口在赚钱，消费和房地产投资却还趴着。意思是这轮复苏不均衡，钱和订单都往AI产业链集中。对投资者来说，看中国资产不能一概而论，要分清哪些行业真受益于AI出口，哪些还在等内需回暖。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

@@ -1,32 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/why-workers-are-getting-a-smaller-slice-of-the-economic-pie-by-kenneth-rogoff-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "民粹主义者打错了经济仗",
-    "zh_body": "劳动报酬在经济蛋糕中所占的份额不断缩水，正在全球范围内助长民众的不满情绪，然而左右两翼的民粹主义者却一再误判问题的症结。政府不应只是把矛头对准富人，而应当对资本所得征税，并设法提升劳动者的赚钱能力。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/trump-role-in-jensen-huang-reinstatement-show-dangers-of-politicizing-business-by-anne-o-krueger-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "特朗普对美国企业的敌意收购",
-    "zh_body": "唐纳德·特朗普总统试图让英伟达CEO黄仁勋复职的举动，让人不禁要问：美国公司的经理人和董事到底该为谁的利益服务？一旦CEO们开始向政客寻求职位保障，股东的利益就退居其次了。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/employers-should-hire-young-workers-to-innovate-with-ai-by-simon-johnson-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "雇主对AI的思考方式错了",
-    "zh_body": "新入职的员工不知道——其实也不太在乎——以前这活儿是怎么干的。对于那些想充分挖掘AI潜力的公司来说，这种看似不利的地方，实际上反而是件好事。这意味着，最有价值的员工，可能恰恰是经验最少的那批人。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/sovereign-ai-an-illusion-no-one-can-control-whole-supply-chain-by-siyi-liu-and-aleksei-turobov-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI主权是幻觉：一张全景图揭示各国为何难以自主",
-    "zh_body": "各国政府虽然清楚AI供应链上的一些关键卡点，却忽视了另外几十个潜在脆弱环节和相互依赖关系。一张覆盖整个AI经济的新图谱表明，追求对这项技术的国家自主权，不过是一厢情愿。\n\n从表面看，AI主权似乎触手可及：各国纷纷出台战略，要建自己的大模型、自己的芯片、自己的数据中心。但AI经济远比政策文件描绘的复杂。算力、数据、人才、能源、关键矿产、开源社区、云服务、标准制定——每一个环节都交织着跨国依赖，没有哪个国家能在所有节点上自给自足。\n\n这张新图谱把AI经济拆解成数十个相互咬合的环节，标出了真正的瓶颈所在。有些卡点广为人知，比如先进制程芯片和光刻设备；但更多环节藏在暗处：训练数据标注的全球外包网络、冷却数据中心所需的水资源、稀土永磁材料、支撑模型部署的云基础设施，以及决定技术走向的开源生态。任何一处受阻，整条链条都会震颤。\n\n对政策制定者而言，这意味着“主权”二字需要重新定义。与其幻想全面自主，不如认清哪些依赖可以接受、哪些必须分散风险、哪些需要通过盟友合作来加固。真正的战略不是关起门来造一切，而是看清这张网，找到自己在网中的位置，并确保关键节点不被单一力量掐住。\n\n对企业和普通人来说，这张图谱同样有现实意义：它解释了为什么AI工具的价格、可用性和能力会突然变化，也提醒我们，技术自主的口号背后，是一张谁也逃不开的全球协作网。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": {
-    "zh_title": "Datasette 建表与数据录入（Datasette 降临节第三天）",
-    "zh_body": "今天的视频涵盖在 Datasette 中创建表、插入和更新数据、修改表结构，以及设置外键和多对多关系。视频还展示了为表设置“标签列”的新功能（在 Datasette 1.0a47 中新增），这样当该表被包含在关系中时，Datasette 就知道该用哪些列来概括它。\n\n在这个视频中，我用了这个 uvx 命令来启动 Datasette，无需事先安装：\n\nuvx --pre datasette sightings.db --create --root\n\n--pre 让我获取最新的 Datasette alpha 版本，--create 会让它在 sightings.db 数据库不存在时创建它，而 --root 选项会在终端中给我一个 URL，我可以用它作为 root 登录，确保我有创建和修改表以及插入数据所需的权限。\n\n标签：youtube, datasette"
-  },
-  "overseas:https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/": {
-    "zh_title": "机器人业务火爆：Cognition估值780亿，Baseten达300亿",
-    "zh_body": "我们通常的选题原则是，把十角兽（估值超百亿美元）级别的融资当作本领域最重要公司的里程碑来报道。但现在越来越难这么做，原因有二：1）多家公司在同一天宣布这种巨额融资；2）每一轮融资还伴随着数百亿美元的估值增长。\n\n今天的这两轮融资里都有 Cognition 的身影：\n\nCognition 以 780 亿美元估值融资超过 30 亿美元。\n\nBaseten 分两批融资 30 亿美元，估值 300 亿美元——公开的客户包括 Canva、Coinbase、Datadog、HubSpot 和 Cognition。\n\n（披露：自 Cognition 估值 100 亿美元那轮起，我们一直与其保持顾问关系。）\n\nCognition 在 9 月的估值是 480 亿美元。公司称，自那以后其年化收入运行率从近 9 亿美元增长到超过 14 亿美元，Devin 每日合并的 PR 数量上升了 95%。它对 Devin Bots 的卖点是：那些团队只需交接一次的持续性工作。\n\nWalden 和 Scott Wu 过去一年都上过我们的播客。\n\nBaseten 表示，自上次融资以来其年化运行率增长了两倍，过去一年的净收入留存率超过 400%。\n\n我们上次报道 AI 基础设施领域的十角兽是在 5 月，当时 Baseten 的估值为 110 亿美元。\n\n想了解更多关于 Bot 这种产品形态为何能驱动如此多的推理需求和收入，Cognition 的新产品 Devin Bots 曾在 AIE CODE 上做过预览：\n\n而今天的录制恰好是在 Grok Bot 1.0 上进行的，嘉宾是 Matt Palmer 和 Lauren Tan，这场对话目前是 AIE 有史以来观看量最高的演讲。\n\nBaseten 的 G 轮融资分两批完成，定价分别为 260 亿美元和 300 亿美元。图表显示的是最后一批的估值。\n\n由 Deepgram 赞助\nDeepgram 构建了对话式语音 AI 背后的模型和基础设施——为使用语音 AI 的团队提供语音转文字、面向语音的大语言模型、文字转语音和智能体。\n了解更多！\n\nAI 推特回顾\n\n后量子迁移警报：行业联合声明、Cloudflare 简报会与有争议的威胁评估\n\n联合声明：亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文联合支持美国政府的指导意见，敦促各组织“尽快”迁移到 NIST 的后量子密码算法（Anthropic、OpenAI）。\n\nCloudflare 的信号：CEO Matthew Prince 表示，Cloudflare 已“听取了某件事的简报”，这件事“事关重大”，但无法分享细节。他随后告诉用户，“假设任何使用 RSA 或椭圆曲线加密的东西都受到影响”（帖子，来源）。\n\n时间表变化：Cloudflare 将其全面后量子切换从 2029 年提前到 2027 年，理由是 AI 加速了相关研究（摘要）。一位批评者称，随附的博客文章是一份 SASE/零信任产品的推销。该批评者表示，文章没有增加任何密码学细节，只是重复了 CISA 的“目前没有迫在眉睫的广泛威胁”的说法（批评）。\n\n目前实际已知的情况：观察人士称，这次简报与 Anthropic 早先的格密码论文无关，后者的量子……"
-  },
-  "overseas:https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/": {
-    "zh_title": "Grok Bot 1.0深度解析：当AI加入你的Slack和会议",
-    "zh_body": "当Matt Palmer（@mattyp）加入Cursor时，他给自己定了个小目标：不麻烦新经理Lee Robinson，自己能学多少东西？他让早期版本的Grok Bot接入团队知识库，然后开始问它那些平时会问同事的问题。结果令人惊讶：很多答案其实早就藏在Slack里了。\n\n这是进入本期节目最容易的方式。但更有意思的问题是：当同一个机器人加入你和同事的Slack讨论串、参与会议，并且能在会后接着推进工作，会发生什么？我们在AI Engineer CODE大会上与Matt和Lauren Tan（@poteto）坐下来聊了聊，看看他们在Grok Bot 1.0中把这个想法推进到了多远。\n\n如果方便看视频，可以到YouTube观看带注释的版本，里面有会议演示、Matt的更新日志片段，以及Lauren演讲中的原始图表。\n\n机器人也能在会议中占一席之地\n\nLauren举了个客户工程的例子。假设她正在处理性能问题，错过了一个会议，会上有人提出了加速方案。一个旁听会议的机器人可以捕捉到这个想法，理解它为什么对她的工作重要，然后带回来给她。最后这一步正是会议演示值得一看的原因。一旦你知道某个人在做什么，你就有理由去关注一场45分钟会议里的某一句话。\n\nMatt更进一步。一个机器人可以在X上寻找反馈，然后交给第二个机器人，由后者在Cursor Projects中启动云端编码代理。这种交接很重要，因为机器人可以从回答问题，转变为在团队已经使用的工具中分配一项工作。\n\n11000个拉取请求，你打算怎么办？\n\nLauren的团队在十月份合并了大约11000个PR。她估计其中不到五分之一用于新功能。大部分工作都花在了bug修复、打磨、可靠性和速度上。她在CODE大会的演讲展示了这个数量，以及回滚率和应用性能指标。在单纯为PR数量兴奋之前，我更想看到这些数字。\n\n本期节目内容\n\n一个月合并11000个PR，以及这个数字背后的回滚率\n\n机器人加入你的Slack讨论串或团队会议后能做什么\n\n为什么一项技能在开始工作前应该先重述任务\n\n用于评估代理技能的盲测比较和评分标准\n\n随着模型变得更好，测试框架仍然负责什么\n\n专用计算机为常驻代理提供了什么\n\n真实工作流程如何变成Grok Bot更新日志视频\n\n感谢Atlassian的Jira对本节目的支持。\n\nGrok Bot 1.0 · Lauren在AI Engineer CODE的演讲 · Matt和Sarah谈开发者视频\n\n0:00 冷开场\n0:20 Grok Bot迈向1.0之路\n4:30 认识Lauren Tan和Matt Palmer\n7:20 Slack中的团队机器人\n11:32 Grok Bot更新日志\n13:57 机器人加入通话\n15:27 11000个拉取请求与回滚率\n17:22 让……"
-  },
   "x:https://x.com/swyx/status/2128728823843958893": {
     "zh_title": "关于 @poteto 与 @mattyp 的推文分享",
     "zh_body": "@poteto @mattyp https://t.co/iV39khWbJy"
@@ -798,5 +770,33 @@
   "macro:https://www.project-syndicate.org/commentary/rise-of-afd-failure-of-german-mainstream-politics-by-helmut-k-anheier-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "德国选择党崛起，暴露德国主流政治的失败",
     "zh_body": "德国的主流政党必须承认，极右翼政党德国选择党（AfD）的成功，恰恰衡量了政治中间派自身的失败。中间派政党过于安逸地躺在过时且不断被侵蚀的权力基础上，推行迎合特殊利益集团的庇护主义政策，而这些政策并不能代表大多数选民的心声。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": {
+    "zh_title": "sqlite-utils 迁移功能：可重复地对 SQLite 数据库应用模式变更（Advent 第10天）",
+    "zh_body": "我在七月份发布的 sqlite-utils 4 版中加入了数据库迁移功能，今天我又在 4.3 版中对其进行了扩展，新增了用于创建新迁移的 CLI 命令。今天的视频展示了如何使用这个 CLI 工具来创建和修改表，并将这些变更记录在一个 migrations.py 文件中，之后可以将这个文件应用到同一数据库的其他副本上。\n\n标签：模式迁移、sqlite、sqlite-utils"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/10/sqlite-utils/": {
+    "zh_title": "sqlite-utils 4.3 发布：命令行也能生成迁移文件了",
+    "zh_body": "发布：sqlite-utils 4.3\n\n这个月越来越常见的情况是：录一期关于 sqlite-utils 迁移功能的 advent calendar 视频，反倒启发我加了个新功能——现在可以用命令行创建和更新迁移文件了。举个例子：\n\nsqlite-utils create-table creatures.db \\\n  creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n  creatures weight float --record\n\n-R 是 --record 的简写——这两种写法都表示：不把指定的改动直接应用到数据库上，而是写进一个 migrations.py 文件里。\n\n把这个文件建好之后，就可以像下面这样把迁移应用到数据库：\n\nsqlite-utils migrate creatures.db\n\n标签：sqlite-utils、schema-migrations、sqlite"
+  },
+  "overseas:https://latent.space/p/lovable/": {
+    "zh_title": "探秘Lovable：打造130亿美元氛围编程机器的工程内幕",
+    "zh_body": "给100个编程智能体同一个问题，你可以把所有编译失败的答案都扔掉。但如果100个全都通过了呢？\n\n在AI Engineer CODE大会上，我们与Syntax的Scott Tolinski合作，向Lovable联合创始人兼CTO Fabian Hedin提问：他的团队如何选出胜者。对于在Lovable上构建业务的人来说，测试标准可能是客户是否真的付费。这比运行TypeScript要花的时间长一点。\n\nFabian团队可以立即测试的一个问题是每个预览消耗多少内存。一位工程师提议用Rust重写Vite。Fabian的第一反应是打开Vite源代码，告诉他等等。一周后，这位工程师做出了一个可用的版本。\n\n在YouTube上观看带注释的剧集，查看Fabian演讲中的图表以及Orange Juice的演示。\n\n本期内容\n\n为什么Lovable的第一个多智能体系统让产品变得更糟\n\n将计算机与智能体一起分叉\n\nDrafts如何让你同时尝试多个方向\n\n为什么AI生成的应用看起来都差不多\n\n当每条消息一个积分让Lovable亏钱时\n\n智能体要成立一家公司需要什么\n\n感谢Deepgram赞助本期节目。"
+  },
+  "overseas:https://openai.com/index/investing-in-san-francisco-housing": {
+    "zh_title": "OpenAI斥资1亿美元，助力旧金山住房项目破土动工",
+    "zh_body": "OpenAI承诺向住房加速基金提供最高1亿美元的贷款。此举旨在帮助旧金山那些停滞不前的住房项目得以破土动工。"
+  },
+  "overseas:https://openai.com/policies/au-privacy-information": {
+    "zh_title": "OpenAI 面向澳大利亚用户补充隐私说明",
+    "zh_body": "了解 OpenAI 的计算机程序可能会使用哪些个人信息，来为澳大利亚用户管理账户并提供个性化服务。"
+  },
+  "macro:https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html": {
+    "zh_title": "美国11月预算赤字飙升，债务融资压力致同比增28%",
+    "zh_body": "美国11月预算缺口进一步扩大，使得本财年才过两个月，赤字就已突破5000亿美元。\n\n据CNBC经济频道报道，美国11月预算赤字大幅攀升，目前较去年同期增长28%，主要受债务融资负担加重影响。\n\n这意味着，在2025财年仅仅过去两个月之际，美国联邦政府的预算赤字总额已超过5000亿美元，财政压力持续加剧。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "能源转型的就业困局",
+    "zh_body": "随着南非逐步摆脱燃煤发电，一个事实已经很清楚：仅仅推进绿色倡议，并不能改变受影响社区的生计。要确保公正转型，就需要一套更广泛的经济多元化和技能发展战略。"
   }
 }

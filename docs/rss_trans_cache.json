@@ -1,44 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/4/talk-python/": {
-    "zh_title": "Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了",
-    "zh_body": "Talk Python 播客：Python 3.15 来了，我终于能用上 3.11 了\n\n我上了最新一期的 Talk Python 播客，和主持人 Michael Kennedy 聊了聊。这期聊了不少话题——Datasette Lite 和 Datasette Agent，还有我之前写的那篇「为什么 Python 3.15 意味着我可以开始用 Python 3.11 了」的文章，另外还扯了不少有意思的题外话。\n\n节目最后我还顺带宣传了一下 PSF 的年度募捐活动，以及 PyCon US 2027 的议题征集（截止日期是 12 月 19 日）。\n\n标签：python、datasette、datasette-lite、psf、播客出镜、datasette-agent"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/4/datasette-lite/": {
-    "zh_title": "用 WebAssembly 在浏览器中运行 Datasette：Datasette Lite 简介（Datasette 降临节日历第4天）",
-    "zh_body": "Datasette Lite 是一个在浏览器中运行 Datasette 的工具，地址是 lite.datasette.io。它借助 WebAssembly 和 Pyodide，把原本需要服务器端运行的 Datasette Python Web 应用完全搬到了浏览器里。下面这个视频介绍了它能做什么，以及为什么有用。\n\n视频里还展示了 2019 年松鼠普查的数据！在 Datasette Lite 里，这些松鼠被标在了地图上。\n\n关于这个工具支持的各种选项的完整说明，请参阅 Datasette Lite 文档。\n\n标签：youtube, datasette, webassembly, pyodide, datasette-lite"
-  },
-  "overseas:https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/": {
-    "zh_title": "Anthropic豪赌15亿：Ode如何用AI重塑服务生意",
-    "zh_body": "Ode与Anthropic相信，你现在就能打造一家万亿美元的服务公司。Anthropic、黑石和赫尔曼·弗里德曼等投资者为此押注15亿美元。在本期节目中，我们与Ode的CTO兼联合创始人Eddie Siegel以及资深软件工程师Hugh Wimberly聊了聊，当代码和智能变得廉价，服务行业会发生什么。\n\nEddie和CEO Chris Taylor花了两年半时间默默打造Fractional AI。后来消息在私募圈传开，今年5月，Anthropic选择Fractional作为团队来构建其新的服务业务。Ode于7月成立，从Anthropic、黑石、赫尔曼·弗里德曼等投资者那里获得了总计15亿美元的资金。\n\n有几件事出乎我的意料。Ode接手了一个服务公司的项目，那家公司有30多人在做这个项目。到了交接源代码的时候，那家公司发来了一份Word文档。Eddie从未见过AI代码现代化项目成功过，但Ode即将接手一个，因为客户说这个项目对他们每年价值超过30亿美元。而且Ode没有构建平台的计划。在他们看来，模型就是平台。\n\n我们还讨论了为什么基于结果的定价在实践中会变得棘手，为什么按小时收费的公司会遇到麻烦，Ode是否会开始收购公司，以及什么样的工程师能在前置部署工作中茁壮成长。\n\n最大的AI机会卡在现有巨头内部\n\nEddie和Chris最初并没打算成立服务公司。他们一直在产品创意之间跳来跳去。每当他们考虑构建跨行业适用的东西时，他们认为实验室最终会自己构建它。如果他们选择一个行业，他们将面对那些花了几十年学习行业运作方式、拥有数千名员工并且已经认识所有客户的公司。\n\n他们的第三位联合创始人Travis May（创立了Datavant）帮助他们看到了另一条路。他认为医疗保健领域最大的AI机会在大型支付方和医院系统内部。这些公司无法独自建立世界级的应用AI团队，所以Fractional成为了那个团队。Eddie说，一想到要经营服务业务他就呻吟。改变他想法的是，他意识到即使有很好的模型可用，企业内部的工程师仍要承担大量工作。\n\n跳转到起源故事讨论 →\n\n超预期交付就是销售团队\n\nFractional在私募圈没有人脉。后来它接手了一个对其首个私募支持客户CEO至关重要的项目。工作进展顺利，客户在董事会会议上提到了它。很快投资者纷纷打电话来问Fractional能否为其他公司做同样的事情"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/4/november/": {
-    "zh_title": "Simon Willison 十一月赞助者专属通讯",
-    "zh_body": "我刚发出了十一月那期只面向赞助者的月度通讯。如果你是赞助者（或者现在开始赞助），可以在这里查看。本月内容：\n\nAIE Code Summit 上的 LLM 拐点\n\nLLM 对工程的影响——做客 Lenny's Podcast\n\n我与 Claude Fable 5.2 相处的一个月\n\n为编程智能体做外部沙箱\n\nClaude 帮忙解决了黎曼猜想\n\n十一月的模型发布\n\n我十月的通讯现在可以在这里看到，当作你能获得内容的预览。每月付 10 美元，就能比免费版提前一个月看到内容！\n\n标签：newsletter"
-  },
-  "overseas:https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/": {
-    "zh_title": "Artificial Analysis v5 揭秘：AI 排行榜如何重建",
-    "zh_body": "我们第一次邀请 Artificial Analysis 做客时，聊了一个悉尼的副业项目如何变成工程师们每次新模型发布都要查看的排行榜。这次回访，我们问了联合创始人 Micah Hill-Smith（@micahhsmith）和 George Cameron（@georgecameron）：当实验室都开始针对大家用来评判进展的同一套公开测试进行训练时，会发生什么？\n\n在 Intelligence Index v5 中，60% 的权重来自使用私有测试集或留出答案的评估。编码、科学、知识工作和通用能力各占相同份额。我们详细讨论了这次重新设计，包括团队可以公开什么，同时保持实际评分任务私密。\n\n了解测试有多重要的最好方法，是观看一个智能体构建投资委员会演示文稿的过程。在一次 AA-Briefcase 运行中，智能体花了大约两个小时，在数据室中走了数百步，才产出一份可供评分的演示文稿。你可以预先计算 token 成本。但轮次数量、上下文复用程度，以及最终演示文稿的质量，才是让比较有意义的关键。\n\n录制后的新消息。Artificial Analysis 推出了 Tokedex，一个开源的 token 路由器和网关。你可以利用他们的基准分数设定质量下限，并路由到符合条件的最低成本模型。这是利用我们在本期节目中讨论的权衡取舍的一种具体方式。\n\n如果方便观看，请到 YouTube 查看带注释的节目，里面有成本明细、投资演示文稿和机械臂演示。\n\n本期节目内容\n\n为什么更便宜的 token 可能导致更昂贵的智能体运行\n\n单个 Intelligence Index 分数掩盖了什么\n\n如何在保持评分任务私密的同时公开示例\n\n更多推理何时能换来更好的答案\n\n比较两个模型时，为什么测试框架很重要\n\nAA-Briefcase 如何给投资委员会演示文稿评分\n\n为什么 Artificial Analysis 将训练数据销售排除在基准测试业务之外\n\n当物理基准允许模型运行代码时，会发生什么变化\n\n何时需要每秒 20、200 或 2000 个 token\n\n如何在你自己的工作负载上对模型进行基准测试\n\n模型要用真实机械臂写出“Hello World”需要什么\n\n赞助商：Deepgram\n\nDeepgram。上下文就是一切。\n\n章节\n\n0:00 介绍\n1:48 Deepgram\n3:33 冷开场\n4:25 任务成本\n11:14 指数内部\n15:22 模型个性\n25:01 私有测试集\n30:03 针对测试训练\n38:33 推理努力\n44:11 参考测试框架\n50:02 网关与预算\n58:33 Briefcase\n1:05:10 评估者独立性\n1:08:13 构建指数 v5\n1:23:33 随时间进展\n1:30:59 成本前沿\n1:37:43 决策模型\n1:46:03 自定义评估\n1:54:13 机器人技术\n2:01:18 下一步测量什么"
-  },
-  "overseas:https://stratechery.com/2026/agent-questions/": {
-    "zh_title": "2026.49：智能体之问",
-    "zh_body": "（图片来源：Noah Berger/Getty Images for Amazon Web Services）\n\n欢迎回到本周的 Stratechery 精选！\n\n提醒一下，每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。此外，您完全可以控制我们发送给您的邮件。如果您不想收到 This Week in Stratechery 的邮件（没有播客），请在投递设置中取消勾选。\n\n言归正传，以下是本周我们最喜欢的几篇内容。\n\n商业与定义。我最喜欢的 Stratechery 文章之一是 2022 年的《数据与定义》，当时 Ben 通过剖析苹果广告政策中的精确措辞，探讨了 ATT 变化的广泛影响。与 2022 年的那次练习不同，本周的 Stratechery 文章接受了另一个挑战：在一个所有语言都不完美的“智能体商务”类别中，我们应如何理解消费者行为？Ben 认为，当前的定义过于狭窄，依赖当代指标是短视的。我们在本周 Sharp Tech 的第一小时里讨论了所有这些——包括各种机构、分析师和听众，他们怀疑“智能体商务”是否或将会是一件大事。—— Andrew Sharp\n\n亚马逊的全栈策略。本周对 AWS CEO Matt Garman 的 Stratechery 采访提前一周录制，这意味着它涵盖了亚马逊智能体基础设施方法的每一个组成部分，只差一个：本周出人意料地发布了 Ergo，一个看似非常强大的新开放权重模型。周三的更新补上了这个缺口，不仅报道了 Ergo 的到来，还涵盖了 AWS 战略逻辑的整体连贯性。如果提供计算最终成为商品化业务，这与 AWS 过去 20 年主导的业务并无不同，而该公司已经在为未来几十年部署类似的策略。—— AS\n\n清洗与政治。本周的 Sharp China 是一期繁忙的节目，我们将其放在付费墙外，Bill 和我首先带您一窥中共各级持续进行的清洗。与经济长期低迷的报道并行的是，中国官僚体系可能陷入瘫痪，反馈回路可能断裂，干部反腐运动无疑让人想起 50 年前的毛泽东时代。然后：美国的动荡，本周黄仁勋的回忆（或缺乏回忆）成为焦点，两党对芯片的愤怒可能引发地缘政治不稳定，因为漏洞被突然关闭，中国 AI 进展受挫，而中国可能别无选择，只能部署自己的政策升级。—— AS\n\n呈现：\n\nT"
-  },
-  "overseas:https://openai.com/index/expanding-ai-access-california-government": {
-    "zh_title": "OpenAI扩大加州公务员AI使用权限",
-    "zh_body": "符合条件的加州州级和地方机构可以免费使用ChatGPT企业版，无需支付每用户每月的平台费用，使用费还可享受五折优惠。了解如何申请报价。"
-  },
-  "overseas:https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/": {
-    "zh_title": "Sharp Tech视频版：购物未来、亚马逊障碍与加密隐忧",
-    "zh_body": "Sharp Tech 现已推出视频版。你可以通过三种方式观看：YouTube、Spotify，以及 Stratechery 网站。"
-  },
-  "overseas:https://openai.com/business/customer-stories/sierra-internal-ai-codex": {
-    "zh_title": "Sierra借助Codex两天完成三个月工作量",
-    "zh_body": "Sierra利用Codex搭建并扩展了一个内部AI平台，帮助员工查找答案、准备会议、交付代码等。"
-  },
-  "x:https://x.com/thenanyu/status/2128621372033339544": {
-    "zh_title": "糟了",
-    "zh_body": "糟了 https://t.co/XsmbYQT0Tt"
-  },
   "x:https://x.com/rauchg/status/2128619417483592118": {
     "zh_title": "Vercel CDN 测试 P-384 证书：抗量子加密再进一步",
     "zh_body": "我们正在 Vercel CDN 上测试 P-384 证书的部署。\n\n现在 https://t.co/wUkPIaYw5v 在 https://t.co/n9stFPWFpq 上能拿到 96/100 分，这已经是当下你能做到的最接近“抗量子”的水平了 😉\n\nP-384 是什么？它是一种更强的 384 位椭圆曲线（比 P-256 和 RSA-2048 更强），符合 @NSACyber 的临时指导建议。再配上我们的抗量子流量加密（X25519MLKEM768），这就是目前公开网络上能部署的最强 TLS 配置。\n\n剩下的 4 分是留给原生抗量子证书的（比如 Merkle Tree Certificates），浏览器和 CA 机构的目标是 2027 年落地。\n\nPS：如果你想参与这个实验、帮我们提供反馈，在这条帖子下回复，我会通过 X 私信联系你。"
@@ -798,5 +758,45 @@
   "x:https://x.com/thsottiaux/status/2131157105940038072": {
     "zh_title": "我们还有哪些地方需要改进？",
     "zh_body": "我们还有哪些地方需要改进？https://t.co/KntPA2mMe7"
+  },
+  "overseas:https://www.interconnects.ai/p/advice-for-new-people-in-ml": {
+    "zh_title": "给机器学习新人的建议：如何被看见",
+    "zh_body": "我受邀在NeurIPS 2026的New in ML研讨会上做演讲。这个研讨会专为首次参加机器学习会议的人设计，旨在帮助他们如何在研究社区中立足，并成长为成功的贡献者。我想借此机会，把我曾告诉许多人的关于如何被注意到的行动指南写下来，其核心是“公开构建”。这个想法在我脑中盘桓已久，但此前只在零散的邮件和推文中分享过片段。\n\n在准备过程中，我还向一群我认识的人征集了建议，他们要么在指导他人上投入大量精力，要么深谙自己工作的背景，要么从事教育。我在这里做了一个建议页面，上面有过去曾出现在Interconnects上的朋友，比如[名字]，以及其他一些人。\n\n我很快会在我的@natolambert YouTube频道上发布研讨会演讲的录像，请订阅！下面是完整文章。\n\n分享\n\n大多数领域的初级工作者都太容易受影响。当一个人有机会向自己领域的领袖或个人偶像提问时，对答案戴上玫瑰色眼镜是人之常情。在许多情况下，这甚至是明确内置的——你往往应该按照经理和/或导师的建议去做，因为那是职业发展的路径！我知道我自己就容易受影响。这就是为什么，当受邀在专为热切、易受影响的人设计的活动上演讲或参与时，我必须加上一段反思和提醒的开场白。\n\n不言而喻，我尽力给人好的建议。现实是，我给出的建议对你们中的许多人来说并不完美。对少数人来说会完美，甚至对一些人可能有害。\n\n反思这一点时，我听过一种说法，即“对我最好的建议”和“普遍最好的建议”之间的区别。在给个人或群体建议时，你试图同时做两件事。一是帮助受指导者解决职业生涯的下一步。二是帮助受指导者看清世界的真实面貌——这其实不算建议，而是帮助某人理解你的推荐所需的工作。我觉得自己在给建议时，很多时候是在告诉别人该优化什么，以及为什么在同伴群体或网上这可能不会立即显现为正确选项。是在告诉人们隐形守门发生在哪里，或者未被记录在案的技能如何带来回报。\n\n这些规则并没有被清楚地写下来。它们往往还需要有意义的个人背景才能内化。我会告诉你们所有人我是怎么看事情的，但在初次阅读或初次接触我的想法时，很难串成一个改变的计划。"
+  },
+  "overseas:https://www.bensbites.com/p/ai-debates-debunked": {
+    "zh_title": "AI 争议大揭秘：水、电、数据中心，一次说清",
+    "zh_body": "我对 AI 略知一二，所以圣诞晚餐上，大家总爱问我 AI 的事。每个人都用过一点 AI，读过一两条吓人的标题，想知道到底怎么回事。所以，与其嘟囔着“看情况”然后伸手去拿烤土豆，我提前准备了我们会遇到的问题。\n\n我有图。咱们来练练。\n\n附：这篇文章的完整互动版在这里。\n\n“它喝光了所有的水。”\n这似乎总是第一个问题，或者至少是最响的那个。但事实证明，它根本喝不了多少水。一个典型的提示词大约用掉一粒芝麻那么多的水。\n\n对比一下我们在家用的水。\n\n少洗一次澡，就够你问它一千年的问题。每天一百个提示词，天天如此。\n\n但严格来说，这只是数据中心用的水。为数据中心供电的发电厂在发电时也用水（以防你的家人要较真）。\n\n把这两者都算上，冲一次马桶大约相当于 5500 个提示词。每天 100 个的话，就是两个月。水还是不多。\n\n你的水壶、烤箱和电视也都用那些水。所以水的问题其实是个电的问题。\n\n“好吧。那电呢？”\n也不多。这是我的圣诞节用量，作为参照。\n\n给美国读者：英国的圣诞晚餐就像你们的感恩节。个人观点——火鸡是很糟糕的肉，我们应该直接吃鸡肉。\n\n“我还是不想让那种数据中心靠近我们。”\n有道理。最大的担忧是它会喝光镇上的水，推高所有人的账单。天哪，又是水。\n\n但这都取决于它如何冷却。旧的数据中心通过蒸发水来冷却。新的数据中心则让同样的水在密封回路中循环，就像汽车散热器一样。\n\n效率高得多，但密封式确实多用一点电。\n\n那么所有数据中心的总用水量呢？\n\n所以放下球杆，修修你的管道吧。\n\n账单的事倒是有几分道理。在东海岸，账单确实涨了，因为每个人都分摊了新电力的费用。归根结底是谁来付钱。弗吉尼亚州现在要求数据中心为其申请的电缆付费，无论是否使用。而且它还要交税。在全球数据中心最多的那个县，它们承担了该县 39% 的支出，而十年间住宅税率下降了近三分之一。\n\n“好吧，那人们到底用它来干什么？”\n大多是无聊的事。Anthropic（Claude 的团队）按每个聊天产生的用途进行了分类。\n\n所以，与其说是机器人起义，不如说是“你能在我发送前检查一下这封邮件吗”。\n\n你可能会注意到代码"
+  },
+  "overseas:https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/": {
+    "zh_title": "Sharp Tech视频版上线：苹果AI困局、智能体如何改变手机、芯片管制与中国担忧",
+    "zh_body": "Sharp Tech首次推出视频版。你可以通过两种方式观看：YouTube或Spotify。\n\nYouTube\n\nSpotify\n\n此外，周日将在订阅者专属频道上线一期订阅者专属节目；本周话题包括：机器人拦截智能体、技术怀疑论、《纽约时报》、内部模型以及节日礼物。\n\n如果你还没有把订阅源添加到播客播放器，可以前往 sharptech.fm 操作。\n\n我们每周都会发送这类新视频通知邮件；如果你不想接收，可以在 Passport 上更新你的邮件偏好设置。\n\n周末愉快！"
+  },
+  "x:https://x.com/thsottiaux/status/2131156698006159392": {
+    "zh_title": "迈入跃迁与突破的时代",
+    "zh_body": "迈入一个跃迁与突破的时代 https://t.co/NT5pOKp8f9"
+  },
+  "x:https://x.com/mattturck/status/2131126602989760644": {
+    "zh_title": "对话Matan：AI与加密、软件工厂及自写代码",
+    "zh_body": "这场与@matanSF的精彩对话，聊了AI与加密、软件工厂以及代码自己写自己这些话题，现在也可以在Spotify、Apple Podcasts和YouTube上收听：\n\nhttps://t.co/45YbXNnKpW"
+  },
+  "x:https://x.com/mattturck/status/2131126601186189373": {
+    "zh_title": "“所有软件都需要持续重写”：与Factory CEO Matan的对话",
+    "zh_body": "“每一款软件都需要持续重写”：我与Factory CEO @matanSF 的对话\n\n0:58 AI与加密：担忧，但不必恐慌\n3:53 “拼命干”：迁移有多紧迫？\n5:22 Factory在24小时内发布了一个开源修复方案\n7:03 为什么智能体擅长大海捞针式的工作\n10:16 为什么工程师将变成安全工程师\n10:58 AI模型是否过于强大，不宜快速发布？\n13:18 为什么所有软件都将被不断重写\n15:30 软件工厂：你其实已经有一个了\n18:58 为什么吹嘘50个智能体是没抓住重点\n22:17 IDE没有死，但它不是未来\n29:09 企业从哪里开始：网络安全优先\n32:15 更多代码，相同产出：评审瓶颈\n33:45 为什么编码从来不是软件中最难的部分\n37:41 运行数周的智能体：任务与工作流\n40:48 克服长期运行智能体中的上下文腐化\n42:46 智能体应该批准其他智能体的代码吗？\n44:11 为什么模型无关的框架表现更好\n46:19 MCP工具还是沙盒？给智能体一台电脑\n47:29 模型实验室会吞掉框架吗？\n49:05 企业真的使用开源模型吗？\n51:00 开源与闭源：企业如何真正选择\n55:39 在Factory的部分部门，70%的代码是AI写的\n56:42 脚踏两个世界：前沿与企业\n58:41 思考2倍，而非10%：谁能在智能体时代胜出\n1:00:58 “把每一刻都活到流泪”"
+  },
+  "macro:https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html": {
+    "zh_title": "民调：近半选民最盼新国会禁止官员炒股",
+    "zh_body": "CNBC最新调查显示，美国选民对腐败问题的担忧日益加剧，政府官员炒股禁令成为他们最关心的议题。\n\n48%的登记选民认为，新一届国会最该优先处理的事，就是禁止政府官员持有股票。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/bjp-expansion-of-lok-sabha-will-undermine-india-democracy-by-shashi-tharoor-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "印度议席越多，代表越少？",
+    "zh_body": "印度执政的印度人民党（BJP）强行通过了一项修正案，为了一己短期的选举利益，要把人民院（Lok Sabha）变成一个臃肿不堪的回音壁。可议会多数从来都是暂时的，而这项修正案对印度联邦体制和协商民主造成的伤害，却可能延续几代人。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-wealth-belongs-to-society-which-produced-it-by-yanis-varoufakis-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "别对科技巨头征税，直接拿他们的股份",
+    "zh_body": "对科技巨头征收财富税，问题不仅在于这类措施面临难以逾越的现实障碍。更隐蔽的问题是，财富税反而让一种本就不属于他们的私有产权变得名正言顺——那些东西从一开始就不该归他们所有。"
+  },
+  "macro:https://www.project-syndicate.org/onpoint/ps-commentators-best-reads-2026-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "2026年PS评论员推荐书单：在动荡中读懂当下",
+    "zh_body": "当技术剧变与地缘政治动荡冲击全球经济之际，今年推荐的书目促使我们深入探究当下困境的根源。从经济学论著到教皇利奥关于人工智能的通谕，这些书提醒我们彼此共有的人性，并敦促我们去守护它。"
   }
 }

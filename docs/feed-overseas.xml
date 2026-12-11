@@ -6,6 +6,107 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Interconnects] 给机器学习新人的建议：如何被看见</title>
+    <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
+    <guid isPermaLink="false">overseas-a0896579290995b9</guid>
+    <pubDate>Fri, 11 Dec 2026 22:29:50 +0800</pubDate>
+    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/advice-for-new-people-in-ml">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我受邀在NeurIPS 2026的New in ML研讨会上做演讲。这个研讨会专为首次参加机器学习会议的人设计，旨在帮助他们如何在研究社区中立足，并成长为成功的贡献者。我想借此机会，把我曾告诉许多人的关于如何被注意到的行动指南写下来，其核心是“公开构建”。这个想法在我脑中盘桓已久，但此前只在零散的邮件和推文中分享过片段。</p>
+<p>在准备过程中，我还向一群我认识的人征集了建议，他们要么在指导他人上投入大量精力，要么深谙自己工作的背景，要么从事教育。我在这里做了一个建议页面，上面有过去曾出现在Interconnects上的朋友，比如[名字]，以及其他一些人。</p>
+<p>我很快会在我的@natolambert YouTube频道上发布研讨会演讲的录像，请订阅！下面是完整文章。</p>
+<p>分享</p>
+<p>大多数领域的初级工作者都太容易受影响。当一个人有机会向自己领域的领袖或个人偶像提问时，对答案戴上玫瑰色眼镜是人之常情。在许多情况下，这甚至是明确内置的——你往往应该按照经理和/或导师的建议去做，因为那是职业发展的路径！我知道我自己就容易受影响。这就是为什么，当受邀在专为热切、易受影响的人设计的活动上演讲或参与时，我必须加上一段反思和提醒的开场白。</p>
+<p>不言而喻，我尽力给人好的建议。现实是，我给出的建议对你们中的许多人来说并不完美。对少数人来说会完美，甚至对一些人可能有害。</p>
+<p>反思这一点时，我听过一种说法，即“对我最好的建议”和“普遍最好的建议”之间的区别。在给个人或群体建议时，你试图同时做两件事。一是帮助受指导者解决职业生涯的下一步。二是帮助受指导者看清世界的真实面貌——这其实不算建议，而是帮助某人理解你的推荐所需的工作。我觉得自己在给建议时，很多时候是在告诉别人该优化什么，以及为什么在同伴群体或网上这可能不会立即显现为正确选项。是在告诉人们隐形守门发生在哪里，或者未被记录在案的技能如何带来回报。</p>
+<p>这些规则并没有被清楚地写下来。它们往往还需要有意义的个人背景才能内化。我会告诉你们所有人我是怎么看事情的，但在初次阅读或初次接触我的想法时，很难串成一个改变的计划。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I&amp;#8217;ve told many people on getting noticed, which revolves around building in public. I&amp;#8217;ve had this in my mind for a long time, but only shared pieces of it across disparate emails and Tweets. 
+In preparing for this, I also crowdsourced advice from a set of people who I know spend a lot of effort on mentorship, understanding the context of their work, and/or education and made a advice page here. It features friends who have appeared on Interconnects in the past, like , , , and others. 
+I&amp;#8217;ll be posting the recording of my workshop talk soon on my @natolambert YouTube channel, please subscribe! Onto the full post.
+Share</p>
+<p>Junior workers in most fields are too impressionable. It&amp;#8217;s only human nature for someone, when given the chance to ask questions to a leader in their field or a personal idol, to have rose tinted glasses for their answer. In many cases this is explicitly baked in &amp;#8211; you should tend to do what your manager and/or advisor suggests, as that&amp;#8217;s a path to career progress! I know I was susceptible to it. This is why, when invited to speak or participate in an event that is designed for eager, impressionable souls, I have to add a preamble of reflection and caution.
+It should go without saying that I do my best to give good advice to people. The reality is the advice I give will be imperfect to plenty of you. It&amp;#8217;ll be perfect for a handful, and even potentially actively detrimental to a few.
+In reflecting on this, I&amp;#8217;ve heard it described as the difference between the best advice for me and the best advice in general. In giving advice to individuals or groups of people, you are trying to do two things at once. One is helping the mentee resolve the next step in their career. The other is helping the mentee see the world for what it really is &amp;#8212; this isn&amp;#8217;t quite really advice, but is the work needed in order to help someone understand your recommendations. Much of what I feel like I&amp;#8217;m doing when I give advice is telling someone what to optimize for, and why it may not be immediately obvious as the right option in their peer group or online. It&amp;#8217;s telling people where invisible gatekeeping happ</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Ben&#x27;s Bites] AI 争议大揭秘：水、电、数据中心，一次说清</title>
+    <link>https://www.bensbites.com/p/ai-debates-debunked</link>
+    <guid isPermaLink="false">overseas-71e45eb1c00da6a9</guid>
+    <pubDate>Fri, 11 Dec 2026 22:02:23 +0800</pubDate>
+    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/ai-debates-debunked">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我对 AI 略知一二，所以圣诞晚餐上，大家总爱问我 AI 的事。每个人都用过一点 AI，读过一两条吓人的标题，想知道到底怎么回事。所以，与其嘟囔着“看情况”然后伸手去拿烤土豆，我提前准备了我们会遇到的问题。</p>
+<p>我有图。咱们来练练。</p>
+<p>附：这篇文章的完整互动版在这里。</p>
+<p>“它喝光了所有的水。”
+这似乎总是第一个问题，或者至少是最响的那个。但事实证明，它根本喝不了多少水。一个典型的提示词大约用掉一粒芝麻那么多的水。</p>
+<p>对比一下我们在家用的水。</p>
+<p>少洗一次澡，就够你问它一千年的问题。每天一百个提示词，天天如此。</p>
+<p>但严格来说，这只是数据中心用的水。为数据中心供电的发电厂在发电时也用水（以防你的家人要较真）。</p>
+<p>把这两者都算上，冲一次马桶大约相当于 5500 个提示词。每天 100 个的话，就是两个月。水还是不多。</p>
+<p>你的水壶、烤箱和电视也都用那些水。所以水的问题其实是个电的问题。</p>
+<p>“好吧。那电呢？”
+也不多。这是我的圣诞节用量，作为参照。</p>
+<p>给美国读者：英国的圣诞晚餐就像你们的感恩节。个人观点——火鸡是很糟糕的肉，我们应该直接吃鸡肉。</p>
+<p>“我还是不想让那种数据中心靠近我们。”
+有道理。最大的担忧是它会喝光镇上的水，推高所有人的账单。天哪，又是水。</p>
+<p>但这都取决于它如何冷却。旧的数据中心通过蒸发水来冷却。新的数据中心则让同样的水在密封回路中循环，就像汽车散热器一样。</p>
+<p>效率高得多，但密封式确实多用一点电。</p>
+<p>那么所有数据中心的总用水量呢？</p>
+<p>所以放下球杆，修修你的管道吧。</p>
+<p>账单的事倒是有几分道理。在东海岸，账单确实涨了，因为每个人都分摊了新电力的费用。归根结底是谁来付钱。弗吉尼亚州现在要求数据中心为其申请的电缆付费，无论是否使用。而且它还要交税。在全球数据中心最多的那个县，它们承担了该县 39% 的支出，而十年间住宅税率下降了近三分之一。</p>
+<p>“好吧，那人们到底用它来干什么？”
+大多是无聊的事。Anthropic（Claude 的团队）按每个聊天产生的用途进行了分类。</p>
+<p>所以，与其说是机器人起义，不如说是“你能在我发送前检查一下这封邮件吗”。</p>
+<p>你可能会注意到代码</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Today&amp;#8217;s research powered by friend of the Bites, Parallel.
+I know a bit about AI, so at Christmas dinner I&amp;#8217;m the one who gets asked about AI. Everyone&amp;#8217;s used AI a bit, read a scary headline or two, and wants to know what&amp;#8217;s actually going on. So instead of mumbling &amp;#8220;it depends&amp;#8221; and reaching for more roast potatoes, I prepped the questions we&amp;#8217;ll get.
+I&amp;#8217;ve got pictures. Let&amp;#8217;s practise.</p>
+<p>P.s. The full interactive version of this post is here.</p>
+<p>&amp;#8220;It drinks all the water.&amp;#8221;
+This seems to always be the first question, or, at least, the loudest one. And it turns out it doesn&amp;#8217;t drink much at all. A typical prompt uses about a sesame seed of water.1
+Compare that to the water we use at home.2</p>
+<p>Skip a bath and that&amp;#8217;s a thousand years&amp;#8217; worth of asking it stuff. A hundred prompts a day, every day.
+But that&amp;#8217;s technically only the water used at the data centre. The power plant powering the data centre making its electricity uses water too (in case your family decide to be pedantic).1</p>
+<p>Taking both into account, a toilet flush is about 5,500 prompts. At 100 a day, that&amp;#8217;s two months. Still not a lot of water.
+Your kettle, oven and TV all use that water too. So the water argument is really an electricity argument.
+&amp;#8220;Fine. What about the electricity?&amp;#8221;
+Also not a lot. Here&amp;#8217;s my Christmas Day for scale.1 3</p>
+<p>For my US audience, UK Christmas dinner is like your Thanksgiving. Hot take - turkey is terrible meat and we should just eat chicken.
+&amp;#8220;I still don&amp;#8217;t want one of those data centres near us.&amp;#8221;
+Fair. The biggest worry is that it drinks the town&amp;#8217;s water and puts everyone&amp;#8217;s bills up. Geez, you and your water.
+But it all depends on how it keeps cool. Older data centres cool by evaporating water. The newer ones run the same water round a sealed loop, like a car radiator.4</p>
+<p>Much more efficient but the sealed kind does use a bit more electricity.
+So what about the total water use for all of the data centres?5</p>
+<p>So put the clubs down and fix your pipes.
+Bills are kinda right though. On the east coast, bills did go up, because everyone got a share of the bill for the new power.6 It comes down to who&amp;#8217;s made to pay. Virginia now makes a data centre pay for the cables it asked for, whether it uses them or not. And it pays tax. In the county with the most data centres on earth, they cover 39% of what the county spends, and the tax rate on homes has</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] Sharp Tech视频版上线：苹果AI困局、智能体如何改变手机、芯片管制与中国担忧</title>
+    <link>https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/</link>
+    <guid isPermaLink="false">overseas-4101b773e6dbcad2</guid>
+    <pubDate>Fri, 11 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Sharp Tech首次推出视频版。你可以通过两种方式观看：YouTube或Spotify。</p>
+<p>YouTube</p>
+<p>Spotify</p>
+<p>此外，周日将在订阅者专属频道上线一期订阅者专属节目；本周话题包括：机器人拦截智能体、技术怀疑论、《纽约时报》、内部模型以及节日礼物。</p>
+<p>如果你还没有把订阅源添加到播客播放器，可以前往 sharptech.fm 操作。</p>
+<p>我们每周都会发送这类新视频通知邮件；如果你不想接收，可以在 Passport 上更新你的邮件偏好设置。</p>
+<p>周末愉快！</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.</p>
+<p>YouTube</p>
+<p>Spotify</p>
+<p>In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week&amp;#8217;s topics include bots blocking agents, tech skepticism, The New York Times, internal models, and holiday gifts.</p>
+<p>If you haven&amp;#8217;t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm.</p>
+<p>We are going to send out these emails about new videos every week; if you don&amp;#8217;t want to receive them, you can update your email preferences on Passport:</p>
+<p>Have a great weekend!</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] orjson 曝出未修复的高危漏洞</title>
     <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
     <guid isPermaLink="false">overseas-fb3cbca66bd377f5</guid>
@@ -294,41 +395,6 @@ I like to call this procrastination creative exercise.</p>
 <p>Interoperable Context - a letter committing to extending standards like shared docs, instructions and skills across agents.</p>
 <p>Juice - a model trained to work like a designer (from someone I highly respect)</p>
 <p>The fastest growing companies o</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd</title>
-    <link>https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/</link>
-    <guid isPermaLink="false">overseas-12eefa27063a6761</guid>
-    <pubDate>Tue, 08 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>英伟达和Mellanox的这段故事，讲的是取舍。而取舍这件事的真实分量，恰恰是那些批评英伟达的人不愿承认的。</p>
-<p>接着聊纽约时报——它做了一笔聪明的收购。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] AI模型背后的人事难题：组织比明星研究员更重要</title>
-    <link>https://www.interconnects.ai/p/rsis-human-factors</link>
-    <guid isPermaLink="false">overseas-d19a1cf9f7a4482b</guid>
-    <pubDate>Tue, 08 Dec 2026 06:01:39 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/rsis-human-factors">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>这个假期，送一份Interconnects订阅（可以在圣诞节当天送达！）、我的后训练书（付费订阅者通过我们的优惠页面可享40%折扣），或者我们新推出的周边商品——我花了不少时间打磨，只做高质量、耐用的东西。感谢大家，忙碌的秋天过后，我回来写更多内容了。</p>
-<p>AI行业有一个盲点：人类对于构建领先模型至关重要。还有一个更大的盲点：把一大群人组织成能高效运转、构建模型的组织有多难。多年来我一直对此很感兴趣，试图从有限的信息中理清前沿模型公司的组织架构是怎样的。</p>
-<p>为了重获在前沿竞争的机会， drastic的组织变革是必要的。Meta烧掉原有的Llama组织是正确的，那个组织以政治内斗闻名，然后重启，走上今天与Muse一起更有成果的道路。成功需要微妙的平衡，并不总能如愿。xAI是个反例：一批又一批人才流失却没有计划，会让组织窒息。更好的组织结构以充分利用人才和算力，一直是我的一个假设，用来解释为什么中国顶尖实验室能在资源少得多的情况下跟上步伐。</p>
-<p>分享</p>
-<p>构建模型的人力因素中一个关键方面是：组织可能比最优秀的个体更重要。曾经有一种共识——我也曾附和过——认为谷歌在Jeff Dean、Noam Shazeer和其他关键员工离职后就完了。在这些离职发生时，大家都知道谷歌有足够的资源和人才来构建有竞争力的前沿模型，但无法在行业预测中内化这一点。</p>
-<p>如今，太多AI预测者关注明星研究员的角色以及内部模型本身执行RSI来预测前沿实验室的未来命运。但循环中的人类仍然是关键瓶颈。各部分如何组合甚至更有影响力。如果Anthropic继续获胜，我会更看重他们在Dario对扩展编码模型的信念和激烈竞争精神下游的卓越、稳定的组织结构，而不是早期访问Claude Opus 6。</p>
-<p>整合自主AI代理以实现RSI式改进，在规模化时可能比设计一个高效的人类模型构建组织更难。这看起来像是token支出快速增长，而模型质量却呈线性或递减回报。我认为我们不会遇到这种情况的唯一原因是，模型将变得极其便宜。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I&amp;#8217;m back to writing more after a busy fall.
-The AI industry has a blindspot for how crucial humans are to building the leading models. There&amp;#8217;s a much bigger blindspot for how hard it is to arrange large groups of humans into functional organizations building models. This has been a personal interest of mine for years, making sense of the little information there is on how frontier models org charts are structured.
-Drastic organizational changes have been needed to recover the chance of competing at the frontier. Meta was right to torch the pre-existing Llama org, which was known for political infighting, to reboot and go down today&amp;#8217;s more fruitful path with Muse. There&amp;#8217;s a fine balance to success here, which will not always pan out. xAI is a counterexample, where one too many batches of talent turnover without a plan can leave an organization stifled. Better organizational structure to exploit talent and compute has been one of my hypotheses as to why the top Chinese labs can keep up in face of drastically fewer resources.
-Share
-A crucial aspect of the human factors of building models is that the organization can be more important than the best individuals. There was a consensus &amp;#8211; one that I flirted with too &amp;#8211; that Google was doomed after the departure of Jeff Dean, Noam Shazeer, and other key employees. At the time of these departures, everyone knew that Google had enough resources and talent to build a competitive frontier model, but couldn&amp;#8217;t internalize it in their forecasts of the industry.
-Today, too many AI forecasters focus on the role of star researchers and the internal models themselves performing RSI to predict the future fate of the frontier labs. The humans in the loop are still a crucial bottleneck. How the pieces fit together is even more influential. If Anthropic continues to win, I&amp;#8217;d put more weight on their brilliant, stable organizational structure downstream of Dario&amp;#8217;s conviction on scaling coding models and fierce competitiveness, than I would on early access to Claude Opus 6.
-The integration of autonomous AI agents to enable RSI-style improvements may prove to be a harder</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

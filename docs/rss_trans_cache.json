@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/swyx/status/2128964891298144590": {
-    "zh_title": "前向部署工程师：增长最快的技术岗位",
-    "zh_body": "据 @lennysan 说，前向部署工程（Forward Deployed Engineering）是增长最快的技术岗位领域——我们也很兴奋地在 @latentspacepod 推出新一期 FDE 专题！\n\n这是 Anthropic 的 @OdeDevs 有史以来第一次做客播客——完整讲述了从创立到从 Ant、Blackstone、Hellman & Friedman、Goldman Sachs 等机构融资 15 亿美元的全过程，而这一切靠的是一支约 100 人的团队做服务型业务——以及为什么高质量的 FDE 既这么难做，又这么有价值。\n\n留下来听一会儿吧！当然，记得订阅。"
-  },
-  "x:https://x.com/zarazhangrui/status/2128948875327349053": {
-    "zh_title": "更新：我找到了完美咖啡馆，这事要成了！",
-    "zh_body": "更新：我找到了完美咖啡馆，这事要成了！\n\nhttps://t.co/cXxRb8suIX"
-  },
-  "x:https://x.com/zarazhangrui/status/2128939420158169112": {
-    "zh_title": "下周六来旧金山，重新设计你的个人网站！",
-    "zh_body": "下周六来旧金山，重新设计你的个人网站！\n\nhttps://t.co/YVblfit7VP"
-  },
   "x:https://x.com/zarazhangrui/status/2128939130004570338": {
     "zh_title": "下周六我在旧金山办快闪咖啡馆，专为想让数字作品好看的非专业设计师",
     "zh_body": "下周六我将在旧金山办一个快闪咖啡馆！这是为那些想让自己的数字作品看起来好看、但不是专业设计师的人准备的。来用我一直在做的一款产品给你的数字内容做个大改造吧。\n\n不需要任何设计技能！我们会提供糕点、咖啡和氛围🥐 上午10点到下午1点半之间随时来。\n\n报名：https://t.co/Hmlf9yMDEI"
@@ -798,5 +786,17 @@
   "x:https://x.com/petergyang/status/2131563954426290339": {
     "zh_title": "99%的AI生成游戏都活不过20秒演示",
     "zh_body": "奇怪的是，这些生成内容里99%都不会变成真正能玩的游戏，或者任何能长久留存的东西。\n\n如果“天哪我做出了《GTA 7》”是真的，那为什么大家不继续投入把游戏做好？把它上架到App Store或Steam，让它真正好玩？\n\n还是说，这已经超出了20秒推特技术演示所能承受的努力范围？"
+  },
+  "x:https://x.com/rauchg/status/2131560563985756662": {
+    "zh_title": "基于英伟达NeDO的Vercel商店演示",
+    "zh_body": "基于英伟达与大连理工大学联合提出的神经可变形优化器（NeDO），我做了一个 Vercel 商店演示。\n\nhttps://t.co/FhpF4YRGre\n\n@AnkaHeChen 这项开放研究贡献简直不可思议。她不仅“解决”（懂这个梗吧？）了布料物理模拟问题，而且还能在浏览器里流畅运行。https://t.co/cAQONFDYM6"
+  },
+  "x:https://x.com/amasad/status/2131551171441827898": {
+    "zh_title": "我们始终为客户寻找最划算的Token",
+    "zh_body": "我们一直在努力，帮客户找到最合适的 token，而且价格还最便宜。https://t.co/0rYYBHLyeq"
+  },
+  "x:https://x.com/sama/status/2131546209353634026": {
+    "zh_title": "乐见其成",
+    "zh_body": "我很高兴看到这个 https://t.co/RRkc0cm1sl"
   }
 }

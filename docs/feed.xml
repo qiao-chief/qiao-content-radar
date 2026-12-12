@@ -9,38 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月12日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-12</link>
     <guid isPermaLink="false">qiao-brief-2026-12-12</guid>
-    <pubDate>Sat, 12 Dec 2026 18:20:13 +0800</pubDate>
+    <pubDate>Sat, 12 Dec 2026 22:59:41 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 给AI加时间限制，回答质量大不同</h3>
-<p><code>Thibault Sottiaux</code> · 2026-12-12 · <a href="https://x.com/thsottiaux/status/2131634402371518654">看推文 ↗</a></p>
-<blockquote><p>GPT-6.3 Astra 的工程师分享：直接告诉 AI「我两分钟内要」或「你有20分钟，不急，要精雕细琢」，它会按时间压力调整输出。赶活儿就催它快，要质量就给它充裕时间，一句话就能控制节奏。</p></blockquote>
-<h3>2. 软件分发新玩法：发需求让对方本地生成</h3>
+<h3>1. 发一份需求文档，让对方AI现场生成软件</h3>
 <p><code>Nan Yu</code> · 2026-12-11 · <a href="https://x.com/thenanyu/status/2131499527731589212">看推文 ↗</a></p>
-<blockquote><p>模型够强了，单机软件最有效的分发方式变成：把一份完整需求文档发给对方，让他在自己电脑上用 Codex 现场生成。不满意就改几句提示词定制。不用打包安装，人人拿到贴合自己需求的版本。</p></blockquote>
-<h3>3. Google Project Genie 开放，无需邀请</h3>
-<p><code>Google Labs</code> · 2026-12-11 · <a href="https://x.com/GoogleLabs/status/2131529602875174973">看推文 ↗</a></p>
-<blockquote><p>Google Labs 的 Project Genie 现在任何人登录就能进实时会话，不用订阅也不用邀请码，还能和其他人一起实时推动事件走向。想自己开直播的，Google AI Ultra 订阅用户可直接选直播应用开播。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 【ai 教程】豆包工作一键出动态账号复盘看板！ 月底做账号复盘还在手动合表格、熬</h3>
-<p><code>FredTalk</code> · 12-11 18:00 · <a href="https://www.iesdouyin.com/share/video/7717912666290785555/">看视频 ↗</a></p>
-<blockquote><p>把两期后台导出表拖进豆包数据分析工作台，一句话生成环比复盘看板。</p></blockquote>
-<h3>2. 去医院做AI，医生先给了洪申达老师一摞纸</h3>
-<p><code>清华姜学长</code> · 12-11 23:38 · <a href="https://www.iesdouyin.com/share/video/7718071292742237113/">看视频 ↗</a></p>
-<blockquote><p>医院AI项目90%时间在洗数据，原始数据是一摞纸质心电图报告。</p></blockquote>
-<h3>3. 对话感来自产品思维</h3>
-<p><code>姜胡说</code> · 12-11 20:30 · <a href="https://www.iesdouyin.com/share/video/7718022903338218347/">看视频 ↗</a></p>
-<blockquote><p>对话感来自产品思维：想清楚跟谁说话、他的卡点在哪，而非话术表演。</p></blockquote>
-<h3>4. 人也是有上下文窗口的</h3>
-<p><code>晓辉博士</code> · 12-11 17:28 · <a href="https://www.iesdouyin.com/share/video/7717976013318190459/">看视频 ↗</a></p>
-<blockquote><p>人也有上下文窗口，装太多概念会转不动，需梳理脉络而非硬扛。</p></blockquote>
+<blockquote><p>YC的Nan Yu提出新的软件分发方式：不再发安装包，而是把一份完整的需求说明发给对方，让对方的AI在自己电脑上直接生成软件。不满意就改几句提示词定制。对非技术管理者来说，这意味着以后交付工具可以像发文档一样简单。</p></blockquote>
+<h3>2. 给AI加时间限制，回答质量会变</h3>
+<p><code>Thibault Sottiaux</code> · 2026-12-12 · <a href="https://x.com/thsottiaux/status/2131634402371518654">看推文 ↗</a></p>
+<blockquote><p>OpenAI的Thibault分享实用技巧：告诉模型「我2分钟内要」或「可以花20分钟，不急，要精致」，它会根据时间约束调整思考深度和打磨程度。日常写方案、做汇报时，用一句话控制AI是快速给草稿还是慢工出细活。</p></blockquote>
+<h3>3. 写文档别迷信多智能体，一天自己写完更快</h3>
+<p><code>Madhu Guru</code> · 2026-12-11 · <a href="https://x.com/realmadhuguru/status/2131527015643902347">看推文 ↗</a></p>
+<blockquote><p>Madhu Guru用反讽讲了个真实教训：把想法丢给AI、开一堆并行智能体、反复挑刺，折腾三天五十版最后还是自己写。不如打开空文档直接写，一天完成。提醒非技术工作者：AI适合打草稿和查漏，别把简单任务复杂化。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.88%</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3743.7</code></td><td>🟢 ▼ -0.06%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.03%</td></tr></tbody></table>
-<h3>1. 美联储想加息，通胀压力难降</h3>
+<h3>1. 美联储不压通胀反推高利率，国会该收回政策权</h3>
 <p><code>Project Syndicate</code> · 2026-12-10 · <a href="https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家指出，美联储最新表态显示它并不打算压通胀，反而倾向更高利率，这会让车、房、学费和信用卡更贵。对国内投资者来说，意味着美元可能继续偏紧、资金回流美国，中国资产和人民币汇率短期承压，别急着押注美联储转向降息。</p></blockquote>
-<h3>2. 美国通胀仍3.7%，降息预期要落空</h3>
-<p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html">看原文 ↗</a></p>
-<blockquote><p>美国11月物价环比小降，但同比仍涨3.7%，说明通胀黏性还在。专家解读这会让美联储不敢轻易降息，美元利率维持高位，全球资金继续往美元资产跑。对国内而言，外资流入受限、A股和港股风险偏好受压制，做资产配置时要留足防守仓位。</p></blockquote>]]></description>
+<blockquote><p>专家认为别指望美联储主动压通胀、缓解物价压力，它反而倾向更高利率，让车房学费和信用卡更贵。逻辑是央行目标和老百姓感受脱节。对中国的启示：美元利率居高不下，资金回流美国，人民币资产和新兴市场承压，要留意利率长期偏高的风险。</p></blockquote>
+<h3>2. 美国赤字两月破五千亿，债务利息成财政大包袱</h3>
+<p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html">看原文 ↗</a></p>
+<blockquote><p>美国新财年才两个月，预算缺口就超五千亿美元，同比多出28%，主因是还债利息越滚越大。逻辑是政府借钱成本高，财政越紧越要发债，推高长期利率。对中国的启示：美债供给多、利率难降，美元流向和全球资金价格都会被牵动，大类资产波动加大。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月11日</title>

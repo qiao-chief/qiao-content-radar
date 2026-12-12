@@ -6,249 +6,211 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Amjad Masad] 用公开数据训练的AI，理应成为公共财富</title>
-    <link>https://x.com/amasad/status/2131273343470915880</link>
-    <guid isPermaLink="false">x-c68b43ecb202361b</guid>
-    <pubDate>Fri, 11 Dec 2026 14:22:16 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2131273343470915880">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] GPT-6.3 Astra 对时间限制的回应很到位</title>
+    <link>https://x.com/thsottiaux/status/2131634402371518654</link>
+    <guid isPermaLink="false">x-059f66e7829126b2</guid>
+    <pubDate>Sat, 12 Dec 2026 14:17:00 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131634402371518654">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用公开数据训练出来的AI，应该成为一项公共财富。</p>
-<p>在Replit，我们是早在2022到2023年就率先训练编程模型的公司之一。在我看来，这里有个再清楚不过的伦理道理：既然模型是用开源数据训练出来的，那它本身就该开源。</p>
-<p>最起码，预训练的基础模型应当公开，而公司可以保留那些用私有数据和私有环境做后训练得到的私有模型。</p>
+<p>GPT-6.3 Astra 对时间限制的回应很到位。</p>
+<p>你可以试试这样跟它说：“快，我两分钟内就要”或者“这个你可以花20分钟慢慢来，没问题，不着急，我更希望它打磨得非常精细”。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>AI trained on public data should be a public good.</p>
-<p>At Replit we were one of the first companies to train coding models back in 22-23, and to me it made obvious ethical sense that since the model was trained on open-source it had to be open-source.</p>
-<p>At minimum pretrained base models should be public while companies can keep private models post-trained on private data and environments.</p></blockquote>]]></description>
+<blockquote><p>GPT-6.3 Astra answers well to time-based constraints.</p>
+<p>Try telling it &quot;Quick, I need this in 2 mins&quot; or &quot;You can take 20 mins on this, no problem it&#x27;s not urgent and I prefer it to be very polished&quot;.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 让开放权重模型合法化</title>
-    <link>https://x.com/garrytan/status/2131265227027312837</link>
-    <guid isPermaLink="false">x-26662eabdc90b50e</guid>
-    <pubDate>Fri, 11 Dec 2026 13:50:01 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2131265227027312837">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] @pangram 再补几条看法，大多是垃圾</title>
+    <link>https://x.com/swyx/status/2131621015105294557</link>
+    <guid isPermaLink="false">x-f484ee57fda0b0e2</guid>
+    <pubDate>Sat, 12 Dec 2026 13:23:48 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2131621015105294557">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>让开放权重模型合法化 https://t.co/Rw7c40ApJx</p>
+<p>@pangram 再补几条看法，大多是垃圾</p>
+<p>- https://t.co/idzmetKLfO
+- https://t.co/gr5TYflTbp
+- https://t.co/Ce8d1Iz8Lk</p>
+<p>垃圾内容一直都存在，关键是怎么从中找到真正有价值的东西。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Keep open weight models legal https://t.co/Rw7c40ApJx</p></blockquote>]]></description>
+<blockquote><p>@pangram few more takes, mostly slop</p>
+<p>- https://t.co/idzmetKLfO
+- https://t.co/gr5TYflTbp
+- https://t.co/Ce8d1Iz8Lk</p>
+<p>slop has always existed, the game is finding the signal</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 久别归家，星链伴我飞回艾哈迈达巴德</title>
-    <link>https://x.com/nikunj/status/2131236854351704359</link>
-    <guid isPermaLink="false">x-a1fbda87d41def34</guid>
-    <pubDate>Fri, 11 Dec 2026 11:57:17 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2131236854351704359">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 期待 6.3 Astra，但 OpenAI 这模型选择器我真看不懂了</title>
+    <link>https://x.com/nikunj/status/2131605451796275568</link>
+    <guid isPermaLink="false">x-407cf7632faf434c</guid>
+    <pubDate>Sat, 12 Dec 2026 12:21:57 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2131605451796275568">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>感觉像过了好久好久，终于要回家了（艾哈迈达巴德），心里挺激动的。</p>
-<p>（这条消息是在✈️上发的，感谢 @Starlink 提供网络）</p>
+<p>我很期待 6.3 Astra，但 @OpenAI，你们这模型选择器到底是怎么回事……</p>
+<p>默认、最新、6.3 Astra，到底哪个是哪个？</p>
+<p>连我这种每天花 3 个多小时泡在模型上的人，都已经搞不清什么场景该用哪个了 😅 https://t.co/S4lyoRsibN</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Excited to head home (Ahmedabad) after what seems like an eon.</p>
-<p>(Sent in the ✈️ courtesy @Starlink) https://t.co/WdvJeGRqHe</p></blockquote>]]></description>
+<blockquote><p>I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..</p>
+<p>What’s default vs latest vs 6.3 Astra?</p>
+<p>Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅 https://t.co/S4lyoRsibN</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Steinberger] 一边发版一边无视安全报告，这操作真够离谱</title>
-    <link>https://x.com/steipete/status/2131220746634695036</link>
-    <guid isPermaLink="false">x-f20fd043405dc874</guid>
-    <pubDate>Fri, 11 Dec 2026 10:53:16 +0800</pubDate>
-    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2131220746634695036">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] AI代理管理：从限制到放手，让模型做更多</title>
+    <link>https://x.com/levie/status/2131605029044044078</link>
+    <guid isPermaLink="false">x-e5f82ebeba9444ad</guid>
+    <pubDate>Sat, 12 Dec 2026 12:20:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2131605029044044078">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>一边发版一边无视安全报告，这操作真够离谱的。</p>
-<p>每月下载量高达 2.38 亿次。https://t.co/qLikiy4HvO</p>
+<p>每过一个季度，你都会发现自己移除越来越多为了让代理勉强有效而构建的东西，同时扩展代理可以安全工作的周边系统，让它们能完成比以往多得多的事情。</p>
+<p>以前，即使是最基本的任务，你也得把AI模型层层包裹起来，给它们提供极其精确的工作流程和规则去遵循。现在，随着模型在保持正轨、想出比你所能描述的更好的任务处理方式方面变得强得多，所有这些反而成了代理发挥最佳表现的障碍。</p>
+<p>如今，代理产品管理的工作重点大量放在如何安全地支持代理能够处理的不断增长的技能集上，启用沙盒、更广泛的工具使用，然后通过评估在任务上不断攀登。这不再是把AI限制在特定任务上以确保成功，而是安全地让AI去做大得多的工作。</p>
+<p>我们还没到那一步，但最终状态可能只是让模型处理几乎所有事情，而工作主要在于定义领域、用户体验，以及处理安全、计算、数据访问、工具等等。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Pushing releases while ignoring security reports is pretty wild. 
-238 million downloads per month. https://t.co/qLikiy4HvO</p></blockquote>]]></description>
+<blockquote><p>As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.</p>
+<p>To do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.</p>
+<p>The work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.</p>
+<p>We’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] LinkedIn 被 AI 垃圾内容淹没，社交媒体要凉？</title>
-    <link>https://x.com/petergyang/status/2131199082932977989</link>
-    <guid isPermaLink="false">x-e8ac49ab4136ff1f</guid>
-    <pubDate>Fri, 11 Dec 2026 09:27:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131199082932977989">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] GPT-6.3 Astra 发布日：重置已到位</title>
+    <link>https://x.com/thsottiaux/status/2131602423676641488</link>
+    <guid isPermaLink="false">x-c889deaa4bbcac2c</guid>
+    <pubDate>Sat, 12 Dec 2026 12:09:55 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131602423676641488">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>LinkedIn 上的 AI 垃圾内容简直烂透了。</p>
-<p>至少在 X 上，我还能让我的 Grok 机器人把那些用 AI 生成垃圾回复的讨厌鬼全屏蔽掉。</p>
-<p>我敢说，要是这种情况不赶紧控制住，我们很快就会看到社交媒体的死亡。</p>
+<p>GPT-6.3 Astra 发布日快乐。重置已经落地。https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>LinkedIn is so trash with the AI slop.</p>
-<p>At least with X I can have my Grok @bot blocking all the AI slop reply douches.</p>
-<p>I swear we&#x27;re going to see the death of social media if this doesn&#x27;t come under control soon. https://t.co/9jKRd7vjW1</p></blockquote>]]></description>
+<blockquote><p>Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 邻避派永远在邻避</title>
-    <link>https://x.com/garrytan/status/2131197890781679832</link>
-    <guid isPermaLink="false">x-504a026c7522c42b</guid>
-    <pubDate>Fri, 11 Dec 2026 09:22:27 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2131197890781679832">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] Capy Captains 改变了我对软件工厂运作方式的理解</title>
+    <link>https://x.com/garrytan/status/2131598959835853265</link>
+    <guid isPermaLink="false">x-acb6c1d33c886c8e</guid>
+    <pubDate>Sat, 12 Dec 2026 11:56:09 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2131598959835853265">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>邻避派永远在邻避 https://t.co/O3ELpty0PW</p>
+<p>Capy Captains 改变了我对自己这套「软件工厂」能怎么运转的理解。</p>
+<p>就它为你的智能体编程（agentic coding）所能做到的事情而言，它几乎可以确定是目前最顶尖的（SOTA）。https://t.co/a9NpWXuh6R</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>NIMBYs gonna NIMBY https://t.co/O3ELpty0PW</p></blockquote>]]></description>
+<blockquote><p>Capy Captains changed the way I even understand how my software factory can work</p>
+<p>It is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Madhu Guru] 模型智能指数级增长，我们的装逼游戏还跟得上吗？</title>
-    <link>https://x.com/realmadhuguru/status/2131193127457403283</link>
-    <guid isPermaLink="false">x-16561acd75feea3e</guid>
-    <pubDate>Fri, 11 Dec 2026 09:03:31 +0800</pubDate>
-    <description><![CDATA[<p><code>@realmadhuguru</code> · <a href="https://x.com/realmadhuguru/status/2131193127457403283">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] 总得从某处开始</title>
+    <link>https://x.com/trq212/status/2131588023511032238</link>
+    <guid isPermaLink="false">x-d73b4d182a9f78bb</guid>
+    <pubDate>Sat, 12 Dec 2026 11:12:42 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2131588023511032238">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>模型智能正呈指数级增长。我们那套装逼的把戏还跟得上吗？</p>
-<p>今年在X上装逼真是装得风生水起——我们假装被纳维-斯托克斯方程和黎曼猜想震撼得不行，好像这辈子都在琢磨这些似的，争论什么才是真正的数学，还信心满满地发帖聊P = BQP。</p>
-<p>但我们的装逼得能跨领域通用才行。</p>
-<p>很快生物学、医学和材料科学都会迎来突破。</p>
-<p>我们得在几小时内对所有这些领域都形成强烈的个人观点。</p>
-<p>做好准备吧。</p>
+<p>总得从某处开始 https://t.co/YCq4EknZi1</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>model intelligence is growing exponentially. can our larp game keep up ?</p>
-<p>it’s been a great year for larping on X -  we pretended to be mind blown over navier stokes and riemann hypothesis like we’ve been thinking about it our whole life, argued about what true math is and confidently posted about p = bqp .</p>
-<p>but our larping needs to generalize across domains.</p>
-<p>soon there will be breakthroughs in biology, medicine, and materials science.</p>
-<p>we’ll need to develop strong opinions on all of them within hours.</p>
-<p>prepare.</p></blockquote>]]></description>
+<blockquote><p>you have to start somewhere https://t.co/YCq4EknZi1</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] 产品经理</title>
-    <link>https://x.com/thenanyu/status/2131187733632803158</link>
-    <guid isPermaLink="false">x-c2a956d2b6f72fcd</guid>
-    <pubDate>Fri, 11 Dec 2026 08:42:05 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2131187733632803158">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 都说 Astra 6.3 是 AGI，我让它复刻 GTA 6 预告片</title>
+    <link>https://x.com/petergyang/status/2131582821026369825</link>
+    <guid isPermaLink="false">x-213797d0aa5ddb6e</guid>
+    <pubDate>Sat, 12 Dec 2026 10:52:02 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131582821026369825">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>产品经理 https://t.co/mipmcMw4ux</p>
+<p>大家都在说 Astra 6.3 已经算 AGI 了，那我就让它用 threeJS 和 Blender 复刻《GTA 6》预告片里的 4 个场景。</p>
+<p>我把预告片视频直接丢给它，把强度调到超高，还给了它 5 次修改机会。</p>
+<p>下面是并排对比图。效果还行，但我本来期待更高。</p>
+<p>有什么建议吗？是我哪里操作不对？</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>product manager https://t.co/mipmcMw4ux</p></blockquote>]]></description>
+<blockquote><p>Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender.</p>
+<p>I pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.</p>
+<p>Here&#x27;s a side by side collage. It&#x27;s decent but I was expecting better.</p>
+<p>Any tips? Am I doing something wrong?</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 与Antigravity团队Kevin Hou晚餐畅聊：他们正在憋大招</title>
-    <link>https://x.com/petergyang/status/2131183066236465495</link>
-    <guid isPermaLink="false">x-f453bba00a75ddb9</guid>
-    <pubDate>Fri, 11 Dec 2026 08:23:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131183066236465495">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 靠虚拟女友Lucia赚到200万美元，今晚准备通关GTA6</title>
+    <link>https://x.com/petergyang/status/2131576138317336586</link>
+    <guid isPermaLink="false">x-eb560a920592fd5b</guid>
+    <pubDate>Sat, 12 Dec 2026 10:25:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131576138317336586">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>昨晚我和@antigravity团队的@kevinhou22一起吃了顿饭，自然免不了跟他吐槽各种缺失的功能。这么说吧，他们正在围绕harness憋个大招，程度堪比从Gemini 3.5到Neon的那次跨越。</p>
+<p>我终于靠虚拟女友Lucia赚到了200万美元，今晚准备把GTA6打通关。别剧透啊。</p>
+<p>另外，不管AI多厉害，它也比不过5000多人花10多年时间、把这款神作每个角落都打磨到位的那股劲儿。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let&#x27;s just say they&#x27;re cooking something with the harness akin to the jump from Gemini 3.5 to Neon.</p></blockquote>]]></description>
+<blockquote><p>I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.</p>
+<p>Also, I don&#x27;t care how good AI is it&#x27;s not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] Datadog与ClickHouse互攻腹地，数据基础设施混战正酣</title>
-    <link>https://x.com/mattturck/status/2131170165882773775</link>
-    <guid isPermaLink="false">x-91a536b693ddbb48</guid>
-    <pubDate>Fri, 11 Dec 2026 07:32:17 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131170165882773775">查看 X 原推文 ↗</a></p>
+    <title>[Sam Altman] 看看它的波浪模拟，哈哈</title>
+    <link>https://x.com/sama/status/2131570395572842785</link>
+    <guid isPermaLink="false">x-676070442f97b02d</guid>
+    <pubDate>Sat, 12 Dec 2026 10:02:39 +0800</pubDate>
+    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2131570395572842785">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>于是Datadog在ClickHouse的地盘上建了个数据库；而ClickHouse也一直在往Datadog的地盘里渗透；所有人都和Databricks有重叠，Databricks又和Snowflake、ClickHouse有重叠，微软则跟它们每一个既竞争又合作。</p>
-<p>关注我，获取更多有用的数据基础设施解读 https://t.co/ky3Sz145kU</p>
+<p>看看它的波浪模拟，哈哈</p>
+<p>https://t.co/B9xYkTdpug</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>So Datadog built a database on ClickHouse&#x27;s turf; ClickHouse had been building into Datadog&#x27;s turf; everyone overlaps with Databricks, which overlaps with Snowflake &amp;amp; ClickHouse, and Microsoft competes &amp;amp; partners with all of them</p>
-<p>Follow for more helpful data infra clarification https://t.co/ky3Sz145kU</p></blockquote>]]></description>
+<blockquote><p>check out its wave simulation lol</p>
+<p>https://t.co/B9xYkTdpug</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 现在基本只靠AI助手读邮件，但这款应用可能让我重回收件箱</title>
-    <link>https://x.com/petergyang/status/2131165678736740736</link>
-    <guid isPermaLink="false">x-cf9c08e9d0b05eb3</guid>
-    <pubDate>Fri, 11 Dec 2026 07:14:27 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131165678736740736">查看 X 原推文 ↗</a></p>
+    <title>[Sam Altman] GPT-5.2 发布一周年</title>
+    <link>https://x.com/sama/status/2131569901655429287</link>
+    <guid isPermaLink="false">x-790ba7e66b4d69a8</guid>
+    <pubDate>Sat, 12 Dec 2026 10:00:41 +0800</pubDate>
+    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2131569901655429287">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我现在基本上只通过我的AI助手来读邮件了，不过@rsg做的这款应用说不定能让我重新回去看看收件箱。</p>
-<p>它的设计很漂亮，引导流程也做得相当用心。iOS和安卓版都有，下面可以看看。</p>
-<p>不是付费推广，我就是单纯喜欢这个应用 🙂</p>
+<p>GPT-5.2 发布至今，已经整整一年了。</p>
+<p>🫡</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I basically only read my emails through my agents now but @rsg&#x27;s app might just bring me back to visit my inbox.</p>
-<p>It&#x27;s beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/Android.</p>
-<p>Not a paid promo I just like the app 🙂 https://t.co/yCONaR6x6e https://t.co/dZWBGN9DGZ</p></blockquote>]]></description>
+<blockquote><p>GPT-5.2 launched a year ago today</p>
+<p>🫡</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 我们还有哪些地方需要改进？</title>
-    <link>https://x.com/thsottiaux/status/2131157105940038072</link>
-    <guid isPermaLink="false">x-562fa8094cde3a78</guid>
-    <pubDate>Fri, 11 Dec 2026 06:40:23 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131157105940038072">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 99%的AI生成游戏都活不过20秒演示</title>
+    <link>https://x.com/petergyang/status/2131563954426290339</link>
+    <guid isPermaLink="false">x-fa82dfadb00515e6</guid>
+    <pubDate>Sat, 12 Dec 2026 09:37:03 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2131563954426290339">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我们还有哪些地方需要改进？https://t.co/KntPA2mMe7</p>
+<p>奇怪的是，这些生成内容里99%都不会变成真正能玩的游戏，或者任何能长久留存的东西。</p>
+<p>如果“天哪我做出了《GTA 7》”是真的，那为什么大家不继续投入把游戏做好？把它上架到App Store或Steam，让它真正好玩？</p>
+<p>还是说，这已经超出了20秒推特技术演示所能承受的努力范围？</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>What else should we improvel? https://t.co/KntPA2mMe7</p></blockquote>]]></description>
+<blockquote><p>The weird thing is 99% of these generations don&#x27;t turn into any real playable games or things that last.</p>
+<p>If &quot;OMGZZZ I made GTA 7&quot; was real then why don&#x27;t people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?</p>
+<p>Or is that too much effort beyond a 20s twitter tech demo?</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 迈入跃迁与突破的时代</title>
-    <link>https://x.com/thsottiaux/status/2131156698006159392</link>
-    <guid isPermaLink="false">x-5b513acdebb0ba68</guid>
-    <pubDate>Fri, 11 Dec 2026 06:38:46 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2131156698006159392">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Made a Vercel store demo based</title>
+    <link>https://x.com/rauchg/status/2131560563985756662</link>
+    <guid isPermaLink="false">x-f86ad82334892e1a</guid>
+    <pubDate>Sat, 12 Dec 2026 09:23:35 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2131560563985756662">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>迈入一个跃迁与突破的时代 https://t.co/NT5pOKp8f9</p>
+<p>Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp;amp; Dalian University.</p>
+<p>https://t.co/FhpF4YRGre</p>
+<p>Absolutely incredible open research contribution by @AnkaHeChen. Not only did she &quot;solve&quot; (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9</p></blockquote>]]></description>
+<blockquote><p>Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp;amp; Dalian University.</p>
+<p>https://t.co/FhpF4YRGre</p>
+<p>Absolutely incredible open research contribution by @AnkaHeChen. Not only did she &quot;solve&quot; (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] 对话Matan：AI与加密、软件工厂及自写代码</title>
-    <link>https://x.com/mattturck/status/2131126602989760644</link>
-    <guid isPermaLink="false">x-8aaa802944552091</guid>
-    <pubDate>Fri, 11 Dec 2026 04:39:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131126602989760644">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] We’re always working to find o</title>
+    <link>https://x.com/amasad/status/2131551171441827898</link>
+    <guid isPermaLink="false">x-12f78dd2351de6d9</guid>
+    <pubDate>Sat, 12 Dec 2026 08:46:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2131551171441827898">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这场与@matanSF的精彩对话，聊了AI与加密、软件工厂以及代码自己写自己这些话题，现在也可以在Spotify、Apple Podcasts和YouTube上收听：</p>
-<p>https://t.co/45YbXNnKpW</p>
+<p>We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube:</p>
-<p>https://t.co/45YbXNnKpW</p></blockquote>]]></description>
+<blockquote><p>We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] “所有软件都需要持续重写”：与Factory CEO Matan的对话</title>
-    <link>https://x.com/mattturck/status/2131126601186189373</link>
-    <guid isPermaLink="false">x-4d2b074e0f13f861</guid>
-    <pubDate>Fri, 11 Dec 2026 04:39:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2131126601186189373">查看 X 原推文 ↗</a></p>
+    <title>[Sam Altman] i love to see this https://t.c</title>
+    <link>https://x.com/sama/status/2131546209353634026</link>
+    <guid isPermaLink="false">x-1cfd7e9451cab027</guid>
+    <pubDate>Sat, 12 Dec 2026 08:26:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2131546209353634026">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>“每一款软件都需要持续重写”：我与Factory CEO @matanSF 的对话</p>
-<p>0:58 AI与加密：担忧，但不必恐慌
-3:53 “拼命干”：迁移有多紧迫？
-5:22 Factory在24小时内发布了一个开源修复方案
-7:03 为什么智能体擅长大海捞针式的工作
-10:16 为什么工程师将变成安全工程师
-10:58 AI模型是否过于强大，不宜快速发布？
-13:18 为什么所有软件都将被不断重写
-15:30 软件工厂：你其实已经有一个了
-18:58 为什么吹嘘50个智能体是没抓住重点
-22:17 IDE没有死，但它不是未来
-29:09 企业从哪里开始：网络安全优先
-32:15 更多代码，相同产出：评审瓶颈
-33:45 为什么编码从来不是软件中最难的部分
-37:41 运行数周的智能体：任务与工作流
-40:48 克服长期运行智能体中的上下文腐化
-42:46 智能体应该批准其他智能体的代码吗？
-44:11 为什么模型无关的框架表现更好
-46:19 MCP工具还是沙盒？给智能体一台电脑
-47:29 模型实验室会吞掉框架吗？
-49:05 企业真的使用开源模型吗？
-51:00 开源与闭源：企业如何真正选择
-55:39 在Factory的部分部门，70%的代码是AI写的
-56:42 脚踏两个世界：前沿与企业
-58:41 思考2倍，而非10%：谁能在智能体时代胜出
-1:00:58 “把每一刻都活到流泪”</p>
+<p>i love to see this https://t.co/RRkc0cm1sl</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>&quot;Every piece of software will need to be continuously rewritten&quot;: my conversation with @matanSF, CEO of @factory</p>
-<p>0:58 AI vs. encryption: worry, but don&#x27;t panic
-3:53 &quot;Haul ass&quot;: how urgent is the migration?
-5:22 Factory shipped an open-source fix in 24 hours
-7:03 Why agents crush needle-in-a-haystack work
-10:16 Why engineers will become security engineers
-10:58 Are AI models too powerful to release fast?
-13:18 Why all software will be rewritten, nonstop
-15:30 Software factories: you already have one
-18:58 Why bragging about 50 agents misses the point
-22:17 The IDE isn&#x27;t dead, but it&#x27;s not the future
-29:09 Where enterprises start: cyber comes first
-32:15 More code, same output: the review bottleneck
-33:45 Why coding was never the hard part of software
-37:41 Agents that run for weeks: Missions, Workstreams
-40:48 Beating context rot in long-running agents
-42:46 Should agents approve other agents&#x27; code?
-44:11 Why model-agnostic harnesses perform better
-46:19 MCP tools or a sandbox? Give agents a computer
-47:29 Will the model labs swallow the harness?
-49:05 Do enterprises actually use open models? 
-51:00 Open vs. closed: how enterprises really choose
-55:39 In parts of Factory, 70% of code is AI-written
-56:42 A foot in both worlds: frontier and enterprise
-58:41 Think 2x, not 10%: who wins with agents
-1:00:58 &quot;Live every moment to the point of tears&quot;</p></blockquote>]]></description>
+<blockquote><p>i love to see this https://t.co/RRkc0cm1sl</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

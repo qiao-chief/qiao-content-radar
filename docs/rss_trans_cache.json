@@ -1,68 +1,4 @@
 {
-  "macro:https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html": {
-    "zh_title": "11月就业市场急刹车：岗位骤减6000个，美联储决策迷雾重重",
-    "zh_body": "最新的就业数据打破了此前劳动力市场企稳的迹象，不过失业率倒是略有下降。\n\n11月就业岗位意外减少了6000个，这一“令人震惊”的跌幅给美联储的前景蒙上了阴影。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/how-to-support-communities-affected-by-super-el-nino-by-michael-chapman-and-hannes-einsporn-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "超级厄尔尼诺来袭，如何拯救生命",
-    "zh_body": "随着气候变化不断加剧，流离失所和人口迁移的压力只会越来越大。当前的超级厄尔尼诺现象应当成为一股推动力，促使资助方投资于相关体系：监测风险、预判并防范灾害，以及帮扶那些生活被彻底打乱的人们。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/mexico-welfare-trap-expanding-commitments-without-productivity-growth-by-guillermo-ortiz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "墨西哥的福利陷阱",
-    "zh_body": "毫无疑问，墨西哥的民粹主义政党莫雷纳党近年来大幅减少了贫困。然而，要保持这一进展，不仅取决于日益紧张的财政状况，还取决于经济能否实现生产率增长——而普遍存在的非正规就业几乎使这种增长无从谈起。"
-  },
-  "macro:https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html": {
-    "zh_title": "OECD警告：AI抛售或拖累全球增长，经济缓冲垫越来越薄",
-    "zh_body": "经济合作与发展组织（OECD）周五上调了全球经济增长预期，但同时警告称，通胀、高债务和金融市场风险可能考验日益薄弱的经济缓冲垫。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/5/lawrence-lessig/": {
-    "zh_title": "莱斯格：反对AI羞辱，先看看权贵用幕僚",
-    "zh_body": "关键在于，我们身处的社会里，各种重要人物一直在让别人替他们写作、发言、准备发言稿。我们所有人都适应了这个现实，办法就是忽略一个事实：那些号称由某人写出来的东西，其实并不全是那个人自己写的。我们都明白，这些重要人物有别人替他们干活。\n\n那为什么普通人就享受不到同样的特权呢？……\n\n或者说，至少如果我们这个文化真打算开始羞辱使用AI的普通人，那好歹要一视同仁。如果相对无权的人用AI要挨骂，那就也去骂那些相对有权的人用幕僚吧。\n\n——劳伦斯·莱斯格，《反对AI羞辱》"
-  },
-  "overseas:https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/": {
-    "zh_title": "Anthropic 加入 OpenAI 与 MAI 行列，展示预训练曲线",
-    "zh_body": "Jared Kaplan 公布了 Anthropic 的预训练损失曲线，涵盖从 Claude 1 到三个未公开的内部模型。两周前，我们结束了对 OpenAI 曲线的报道，当时指出这一进度指标能否成功，关键在于 Anthropic 是否会加入。\n\n现在，它加入了。\n\nAnthropic 提供的完整图表\n\n与 MAI 经许可使用 OpenAI 测试集不同，Anthropic 使用的是自己的代码库，因此无法将两条曲线放在同一尺度上比较。不过，它们“足够接近”。\n\nAnthropic 在这样做时，对过度执着于预训练损失持明确的保留态度。根据图表，Sonnet 3.5、3.6 和 3.7 的预训练损失几乎相同，但在 Anthropic 版本的 Epoch 能力指数（该指数综合了多项任务的得分）上，它们分别为 130 → 133 → 140，因为基础模型保持不变，但后训练得到了改进。\n\n他们还指出，基于 FLOP 数量来管理模型训练将是无效的，因为大多数 2026 年的 Claude 模型都低于此前拟议的 SB 53 门槛。\n\n在 X 上查看帖子 ↗\n\n2026 年 12 月 3 日至 12 月 4 日的 AI 新闻。我们检查了 12 个子版块、544 个 Twitter 账号，未再检查 Discord。AINews 网站允许你搜索所有过往期刊。提醒一下，AINews 现在是 Latent Space 的一部分。你可以选择加入或退出邮件推送频率！\n\nAI Twitter 回顾\n\nQwen4-35B-A3B：开放权重发布与首日生态\n\n发布：阿里巴巴以 Apache 2.0 许可证发布了 Qwen4-35B-A3B。这是一个原生多模态 MoE 模型，总参数 35B，激活参数 3B，原生上下文长度 100 万 token。阿里巴巴称其性能超过稠密的 Qwen3.8-27B，并以约三分之一的大小匹配 Qwen3.8-Flash-Next。\n\n架构：40 层中有 30 层运行 Gated DeltaNet，其余 10 层运行 Qwen 稀疏注意力（@rasbt）。MoE 使用 256 个专家，每个 token 激活 8 个（@ben_burtenshaw）。\n\n真实大小：Artificial Analysis 统计了一个 20B 的 n-gram 嵌入加上一个 2B 的 MTP 模块，总参数为 57B（AA）。这使得它在磁盘上的大小大约是 Inkling 2 Mini 的两倍（@teortaxesTex）。\n\n定价：阿里云收费为每 100 万输入 token 0.06 美元，每 100 万缓存命中 token 0.003 美元。根据 AA，输出为每 100 万 token 0.36 美元，而 Arena 引用的是 0.48 美元。\n\n独立评估：AA 在其智能指数上给它打了 25 分，称这是总参数低于 150B、激活参数低于 5B 的最佳结果。这比 Inkling 2 Mini、Nanbeige4.3-33B 和 Qwen3.8-27B 领先 5 分。\n\n进步与退步：该模型在 Terminal-Bench 4.1 上提高了 16 分，在 CritPt v2 上提高了 10 分。HLE-Diamond 下降了 4 分。\n\n成本：每项任务成本为 0.55 美元，约为 Qwen3.8-27B 的六分之一。\n\nAgent Arena：在开放模型中排名第 11，总排名第 46，得分为 1087。这与 Qwen3.8-Max（1088 分）相当，但每项任务成本中位数为 0.10 美元对 1.67 美元（Arena）。\n\nQwen 自己的比较：阿里巴巴报告称 61.8 对 58.7 的……"
-  },
-  "x:https://x.com/petergyang/status/2129099347719782838": {
-    "zh_title": "喜欢这篇？免费订阅我的通讯，获取最佳AI与产品指南",
-    "zh_body": "如果觉得这篇内容对你有用，欢迎免费订阅我的通讯，我会把最好的 AI 和产品指南发给你。\n\n已有超过 11 万订阅者，点这里加入：\nhttps://t.co/yz9xcsfrhF"
-  },
-  "x:https://x.com/levie/status/2129092696388354389": {
-    "zh_title": "Agent驱动公司：10人干出100人的活，传统企业怎么跟上？",
-    "zh_body": "这话越来越对了。那些主要靠知识工作的公司——软件、IT、咨询、设计、交易等等——如果今天才开始创业，它们比同领域的传统企业轻松就能占尽先机。\n\n当大部分工作都由Agent执行时，你如何驱动工作流、如何管理信息让Agent和人能轻松协作，甚至你如何思考产出和目标，都会发生翻天覆地的变化——前提是你把Agent当作生产力的核心驱动力来设计公司。\n\n如今，这让10人的公司越来越能像100人的公司那样运作。而1000人的公司最终将能产出10000人公司的成果。以此类推。\n\n结果就是，这会改变许多行业的竞争格局。很多行业会出现新的初创公司，它们从头就用这种方式建立公司，为更多客户提供更高质量或更低价格的服务。同时你也会看到，相邻领域的玩家因为AI让公司能提高野心、进入邻近市场，从而跨界进入新品类。\n\n未来几年将是一个非常动态的时期，但公司如果愿意，完全可以提前布局、走在前面。这就是大多数组织面前的工作。"
-  },
-  "x:https://x.com/rauchg/status/2129077574764732546": {
-    "zh_title": "Vercel 2.0 真漂亮",
-    "zh_body": "Vercel 2.0 真漂亮。\n\n（配图链接：https://t.co/1E7u3garwR）"
-  },
-  "x:https://x.com/rauchg/status/2129060506384380266": {
-    "zh_title": "▲ AI Gateway 免费送 token：非 ZDR，但由美国大厂提供美国境内推理",
-    "zh_body": "▲ AI Gateway 现在免费送 token。\n\n不是 ZDR（零数据留存），但这是由一家大型实验室提供的 🇺🇸 美国境内推理。https://t.co/nMMl4zSFDM"
-  },
-  "x:https://x.com/rauchg/status/2129048868176507177": {
-    "zh_title": "我在旧金山找到了最好吃的寿司",
-    "zh_body": "我在旧金山找到了最好吃的寿司。"
-  },
-  "x:https://x.com/thenanyu/status/2129013217884270813": {
-    "zh_title": "我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家",
-    "zh_body": "我长期看好那些在《魔兽世界》和《万智牌》里取得过成就的玩家。https://t.co/IiHCoed4dn"
-  },
-  "x:https://x.com/nikunj/status/2129012237709004931": {
-    "zh_title": "我两年做了四笔领投，每笔都走了不少路",
-    "zh_body": "过去两年我领投了四笔投资，每一笔都伴随着大量的实地走访。\n\n第一笔是在金门公园走了三个小时。直到现在，我们每个季度的聚会仍然是在金门公园散步一小时。\n\n第二笔是开车两小时到特雷西，在多个地点体验产品。\n\n第三笔是坐 overnight 航班飞到纽约，直接出现在创始人家里去说服他们。\n\n第四笔始于一场90分钟的争论，主题是这家公司为什么不行，接着又花了两小时讨论为什么它行。全程都在内河码头。\n\n甚至那笔我最终亏了的投资（😢），也是先在鹤湾公园走了三小时，然后在RH的屋顶餐厅聚会。\n\n我说这些不是为了炫耀，而是自我反思：最好的合作关系是随时间锻造出来的。要深入了解一个人、一门生意和一个市场，根本没有捷径。至少对我来说是这样。你或许可以加速尽职调查或市场理解，但那种感觉无法加速。\n\n这对我来说也是一个很好的信号：如果我有幸投资那家公司，我只会在我也希望有幸与他们共度时光时才去做（反之亦然）。\n\n当然，在时间压力和交易热度下，你往往没有奢侈去这样做。但我通常会想办法在当天延长同样的时间！"
-  },
-  "x:https://x.com/garrytan/status/2128996104624832709": {
-    "zh_title": "3位创始人7个月从零做到8000万美元年化营收，靠一支智能体大军",
-    "zh_body": "从零起步，7个月做到8000万美元年化营收，只有3位联合创始人，外加一支智能体大军。\n\n靠“智能体拉满”实现规模化的新时代，已经来了。https://t.co/r7JuPbuihd"
-  },
-  "x:https://x.com/mattturck/status/2128970909243330820": {
-    "zh_title": "临时创投登场",
-    "zh_body": "临时创投登场 https://t.co/cZThhW5jRK"
-  },
-  "x:https://x.com/swyx/status/2128964998018019495": {
-    "zh_title": "swyx 转发 Lenny 播客与 OdeDevs 链接",
-    "zh_body": "@lennysan @latentspacepod @OdeDevs https://t.co/LTUrPevlya"
-  },
   "x:https://x.com/swyx/status/2128964891298144590": {
     "zh_title": "前向部署工程师：增长最快的技术岗位",
     "zh_body": "据 @lennysan 说，前向部署工程（Forward Deployed Engineering）是增长最快的技术岗位领域——我们也很兴奋地在 @latentspacepod 推出新一期 FDE 专题！\n\n这是 Anthropic 的 @OdeDevs 有史以来第一次做客播客——完整讲述了从创立到从 Ant、Blackstone、Hellman & Friedman、Goldman Sachs 等机构融资 15 亿美元的全过程，而这一切靠的是一支约 100 人的团队做服务型业务——以及为什么高质量的 FDE 既这么难做，又这么有价值。\n\n留下来听一会儿吧！当然，记得订阅。"
@@ -798,5 +734,69 @@
   "overseas:https://openai.com/business/customer-stories/mozilla-firefox-security": {
     "zh_title": "Mozilla用GPT-6 Cyber三周揪出146个Firefox漏洞",
     "zh_body": "Mozilla报告称，他们用GPT-6 Cyber测试了大约三周，在Firefox中发现了146个漏洞。这些发现会先由浏览器工程师评估，并审核修复方案，之后才会推送给用户。"
+  },
+  "overseas:https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/": {
+    "zh_title": "GPT-6.3 Astra：OpenAI 11岁生日礼物，更聪明、成本降3倍、原生音视频、3D渲染惊艳、持久模式",
+    "zh_body": "今天的模型发布来得有点晚，但时机恰到好处：\n\n上个月 GPT 6.2 的评价非常两极分化，而 Neon 抢走了不少市场份额，OpenAI 早该来一次大调整了，而且从各方面来看，它做到了：\n\n在 X 上查看帖子 ↗\n\n完整细节如下——不像某些“颜值至上”的评论者，我们不会说它已经完全追平了 Gemini 和 Claude，但它已经走了很长很长的路，而且即便基准测试大多只是打平，新功能也足够亮眼，从 10 倍的成本效率（这里可视化）：\n\n在 X 上查看帖子 ↗\n\n到原生音频：\n\n在 X 上查看帖子 ↗\n\n以及原生视频理解：\n\n在 X 上查看帖子 ↗\n\n虽然对新“持久模式”的评价褒贬不一，但它需要一些重新学习，和旧的 /goal 不一样：新的《长时运行工作指南》值得一读——在 OpenAI 的 KernelGen 1P 上，该任务要求 Astra 为定制 AI 硬件编写快速、正确的内核，从最大努力模式切换到持久模式后，成绩从 60.8% 提升到了 76.5%。\n\n干得漂亮，OpenAI 生日快乐。\n\nAI 推特回顾\n\n头条：GPT-6.3 Astra 发布与评测\n\nOpenAI 在其 11 周年纪念日发布了 GPT-6.3 Astra，几周前 GPT-6.2 Astra 反响不佳。此次发布结合了接近前沿的基准测试成绩、大幅降低的每任务成本、原生音频/视频输入、24 小时“持久推理”模式，以及 3 倍的订阅额度。\n\n发布时间：一位过往记录良好的爆料者当天早上称，发布的就是“仅仅”Astra，而不是 6.3 Sol（@kimmonismus）。持久推理功能先是在应用中现身（@kimmonismus）。随后该模型出现在 Azure（@synthwavedd, @kimmonismus）和 API（@synthwavedd, @testingcatalog）上，之后才是官方帖子（@OpenAI）。它在 12 月 11 日 11:11 发布，正好是 OpenAI 的 11 岁生日（@stevenheidel）。\n\n定位：OpenAI 称其为“面向编程、专业工作和设计的新旗舰模型”，以及“迄今为止最快的前沿模型”（@OpenAIDevs）。\n\n可用性：正在向 ChatGPT 和 Codex 中的 Plus、Pro、Business、Enterprise 和 Edu 用户推出，API 价格与 6.2 相同（@OpenAIDevs）。\n\n被定位为一次修正：Altman 表示“显然人们对 6.2 有些不喜欢的地方”（The Information  via @jemimacmcevoy），并说“请原谅我们上一个模型”（@sama）。Mark Chen 表示下一个版本还有“很多容易摘到的果子”（@markchen90）。\n\n使用量与定价：\n\n在 Plus、Pro 和 Business 套餐中，Astra 的使用量是 6.2 的 3 倍（@sama）。\n\nAPI 速度提升 25%，价格不变（@reach_vb）。\n\n使用限制在太平洋时间晚上 8 点重置（@thsottiaux）。\n\n新的持久模式：它取代了努力等级，让模型可以在一项任务上持续工作长达 24 小时（@ArtificialAnlys）。Noam Brown 表示它运行时间更长，“但能带来更好的输出”（@polynoamial）。\n\n原生音频/视频……"
+  },
+  "overseas:https://latent.space/p/ainews-template-substack-style-02ee96225573512b/": {
+    "zh_title": "TRACE法案盯上开源模型下载：谁下谁登记",
+    "zh_body": "昨天我们提到，有报道称国会想知道谁在下载开源模型权重。我们翻查了周三提出的《TRACE法案》，想找到政府身份证件要求的具体条款。它在第2页，写在“上传者”那一栏下面。\n\n个人如果上传受监管的模型，必须出示政府身份证件。要下载的话，你得向平台提供姓名、国家、所属机构、经过验证的邮箱和电话号码，如果涉及付费还要提供支付信息。从命令行拉取权重也算下载。\n\n第8页最关键的一个词是“并且”。基础模型必须来自受关注的外国实体，或者衍生自这类实体的模型，并且满足参数门槛、被商务部点名指定，或者上传者声明了受监管用途——三个条件得同时满足。\n\n参数门槛由商务部来定，依据是总参数量。量化到4位能让文件变小，MoE路由每个token只激活30亿参数，但这两者都不减少参数总数。就连名字里的350亿也漏算了一些：Qwen还列了另外200亿的n-gram嵌入参数和20亿的多token预测参数。\n\n另一份《SAFE AI讨论草案》同样要求把权重追溯回原始检查点。前沿模型的量化版本也会被推定为前沿模型，不过开发者可以提出反驳。下一页那个1000万美元的测试，针对的是开发者在这个衍生模型上的投入。两份提案都还没成为法律，但已经有不少人当真了。\n\nAI推特回顾\n\n国会出手针对开源权重模型\n\nTRACE法案：据Semafor报道，众议员Josh Gottheimer和John Moolenaar提出了一项两党法案，要求Hugging Face和GitHub核实任何上传或下载来自外国对手的强大AI模型的人的身份（摘要）。\n\n适用范围：中国模型是主要目标。法案还会覆盖任何超过商务部设定的规模或能力门槛的模型（摘要）。\n\n处罚：平台罚款最高5万美元，用户最高1万美元。\n\n时机：这项法案出台不到24小时前，微软刚公开提出对开源权重实行用户实名认证（@Conner_Brown）。\n\nSAFE AI法案：一个被广泛转发的帖子介绍了众议员Sara Jacobs、Celeste Maloy和Don Beyer提出的第二份众议院法案（帖子）。\n\n发布禁令：一旦CAISI发出调查结论函，美国将禁止发布权重，每天罚款100万到1000万美元。\n\n衍生模型与责任：量化、蒸馏、微调和模型合并，只要超过1000万美元门槛，都会被算作前沿模型，创作者将承担严格责任。\n\n有出处的说法：同一个帖子还提到Anthropic员工向TRACE法案提案人提供政治捐款的联邦选举委员会记录。这个说法来自发帖人，尚未经过独立核实。\n\n参议院委员会：即将上任的参议院民主党党团投票决定成立一个两党、两院的联合……"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/11/gpt-63-astra/": {
+    "zh_title": "GPT-6.3 Astra：OpenAI 2026 年收官旗舰？",
+    "zh_body": "GPT-6.3 Astra\n\n这大概是 OpenAI 在 2026 年的最后一款旗舰模型了吧？看起来确实非常能打。\n\nOpenAI 自己公布的基准测试成绩很亮眼：\n\n在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过了 Gemini 4 Neon 和 Claude Fable 5.2，而每任务成本只有 Fable 的十分之一。\n\nArtificial Analysis 仍然把 Fable 5.2 Max 排在 GPT 6 Astra Max 前面，领先一分，但附带了关于成本的说明：\n\nGPT-6.3 Astra 比 GPT-6.2 Astra 高 2 分，代价只是每任务多花约 4k 输出 token。而 Claude Fable 5.2 为了领先 1 分，每任务要比 GPT-6.3 Astra 多花约 230k 输出 token。\n\n对 OpenAI 订阅用户和 API 用户来说，还有一点值得注意：\n\n我们为 ChatGPT Plus、Pro 和 Business 用户把 GPT-6.3 Astra 的使用额度提升到 GPT-6.2 Astra 的 3 倍，让更多人能在更多工作中用上我们的前沿模型。在 API 方面，我们把标准模式和快速模式的服务速度都提升了 25%，让 GPT-6.3 Astra 成为我们迄今最快的前沿模型。\n\n使用额度提升 3 倍可是件大事。我估计接下来几周能用新的 Astra 干完一大堆活。\n\n这个模型的多模态能力也不止于图像输入。从新的模型页面来看：\n\n在 Responses API 中，你可以直接发送音频，用视频理解工具检查一段录像，或者用持久推理让 Astra 在多次工具调用中朝着一个目标持续推进。\n\n视频理解是基于工具的：你要么先把视频上传给 OpenAI，要么自己实现客户端执行他们新的 video_read_call 工具——它会请求比如 1 到 3 秒内、2fps、768x432 分辨率的帧，然后需要你返回四张 base64 编码的帧图像，外加编码后的 audio/wav 音频数据。\n\n持久推理模式让你能跑超长的提示——你可以向 Responses API 发送下面这段 JSON，给模型最多 24 小时来得出结论：\n\nreasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}\n\n我分别用低、中、高、xhigh 和 max 档位跑了几张骑自行车的鹈鹕图。下面是 xhigh 和 max 档的结果：\n\n  \n  \n\n我很喜欢这里的插画风格（可以对比之前的 OpenAI 模型）。max 档的鹈鹕把图层搞错了一点点——后腿和踏板跑到了后轮前面。不过整体还是相当不错的尝试。\n\n与此同时，Twitter 上到处都是用新 Astra 生成的惊艳 3D 场景例子。目前我最喜欢的是 Sharif Shameem 重现的旧金山 Sutro Baths 视频。\n\n    \n来自 Hacker News\n\n    \n标签：ai, openai, generative-ai, llms, pelican-riding-a-bicycle, llm-release, gpt"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/11/datasette-graphql/": {
+    "zh_title": "datasette-graphql 3.2a0 发布",
+    "zh_body": "发布：datasette-graphql 3.2a0\n\n可选集成 Datasette Agent。如果你把 datasette-graphql 和 Datasette Agent 一起安装，这个 agent 就会获得一些工具，用来帮忙编写和测试 GraphQL 查询。#110\n\n我在最新的 advent 视频里演示了这个功能。\n\n标签：datasette、graphql"
+  },
+  "x:https://x.com/thsottiaux/status/2131634402371518654": {
+    "zh_title": "GPT-6.3 Astra 对时间限制的回应很到位",
+    "zh_body": "GPT-6.3 Astra 对时间限制的回应很到位。\n\n你可以试试这样跟它说：“快，我两分钟内就要”或者“这个你可以花20分钟慢慢来，没问题，不着急，我更希望它打磨得非常精细”。"
+  },
+  "x:https://x.com/swyx/status/2131621015105294557": {
+    "zh_title": "@pangram 再补几条看法，大多是垃圾",
+    "zh_body": "@pangram 再补几条看法，大多是垃圾\n\n- https://t.co/idzmetKLfO\n- https://t.co/gr5TYflTbp\n- https://t.co/Ce8d1Iz8Lk\n\n垃圾内容一直都存在，关键是怎么从中找到真正有价值的东西。"
+  },
+  "x:https://x.com/nikunj/status/2131605451796275568": {
+    "zh_title": "期待 6.3 Astra，但 OpenAI 这模型选择器我真看不懂了",
+    "zh_body": "我很期待 6.3 Astra，但 @OpenAI，你们这模型选择器到底是怎么回事……\n\n默认、最新、6.3 Astra，到底哪个是哪个？\n\n连我这种每天花 3 个多小时泡在模型上的人，都已经搞不清什么场景该用哪个了 😅 https://t.co/S4lyoRsibN"
+  },
+  "x:https://x.com/levie/status/2131605029044044078": {
+    "zh_title": "AI代理管理：从限制到放手，让模型做更多",
+    "zh_body": "每过一个季度，你都会发现自己移除越来越多为了让代理勉强有效而构建的东西，同时扩展代理可以安全工作的周边系统，让它们能完成比以往多得多的事情。\n\n以前，即使是最基本的任务，你也得把AI模型层层包裹起来，给它们提供极其精确的工作流程和规则去遵循。现在，随着模型在保持正轨、想出比你所能描述的更好的任务处理方式方面变得强得多，所有这些反而成了代理发挥最佳表现的障碍。\n\n如今，代理产品管理的工作重点大量放在如何安全地支持代理能够处理的不断增长的技能集上，启用沙盒、更广泛的工具使用，然后通过评估在任务上不断攀登。这不再是把AI限制在特定任务上以确保成功，而是安全地让AI去做大得多的工作。\n\n我们还没到那一步，但最终状态可能只是让模型处理几乎所有事情，而工作主要在于定义领域、用户体验，以及处理安全、计算、数据访问、工具等等。"
+  },
+  "x:https://x.com/thsottiaux/status/2131602423676641488": {
+    "zh_title": "GPT-6.3 Astra 发布日：重置已到位",
+    "zh_body": "GPT-6.3 Astra 发布日快乐。重置已经落地。https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj"
+  },
+  "x:https://x.com/garrytan/status/2131598959835853265": {
+    "zh_title": "Capy Captains 改变了我对软件工厂运作方式的理解",
+    "zh_body": "Capy Captains 改变了我对自己这套「软件工厂」能怎么运转的理解。\n\n就它为你的智能体编程（agentic coding）所能做到的事情而言，它几乎可以确定是目前最顶尖的（SOTA）。https://t.co/a9NpWXuh6R"
+  },
+  "x:https://x.com/trq212/status/2131588023511032238": {
+    "zh_title": "总得从某处开始",
+    "zh_body": "总得从某处开始 https://t.co/YCq4EknZi1"
+  },
+  "x:https://x.com/petergyang/status/2131582821026369825": {
+    "zh_title": "都说 Astra 6.3 是 AGI，我让它复刻 GTA 6 预告片",
+    "zh_body": "大家都在说 Astra 6.3 已经算 AGI 了，那我就让它用 threeJS 和 Blender 复刻《GTA 6》预告片里的 4 个场景。\n\n我把预告片视频直接丢给它，把强度调到超高，还给了它 5 次修改机会。\n\n下面是并排对比图。效果还行，但我本来期待更高。\n\n有什么建议吗？是我哪里操作不对？"
+  },
+  "x:https://x.com/petergyang/status/2131576138317336586": {
+    "zh_title": "靠虚拟女友Lucia赚到200万美元，今晚准备通关GTA6",
+    "zh_body": "我终于靠虚拟女友Lucia赚到了200万美元，今晚准备把GTA6打通关。别剧透啊。\n\n另外，不管AI多厉害，它也比不过5000多人花10多年时间、把这款神作每个角落都打磨到位的那股劲儿。"
+  },
+  "x:https://x.com/sama/status/2131570395572842785": {
+    "zh_title": "看看它的波浪模拟，哈哈",
+    "zh_body": "看看它的波浪模拟，哈哈\n\nhttps://t.co/B9xYkTdpug"
+  },
+  "x:https://x.com/sama/status/2131569901655429287": {
+    "zh_title": "GPT-5.2 发布一周年",
+    "zh_body": "GPT-5.2 发布至今，已经整整一年了。\n\n🫡"
+  },
+  "x:https://x.com/petergyang/status/2131563954426290339": {
+    "zh_title": "99%的AI生成游戏都活不过20秒演示",
+    "zh_body": "奇怪的是，这些生成内容里99%都不会变成真正能玩的游戏，或者任何能长久留存的东西。\n\n如果“天哪我做出了《GTA 7》”是真的，那为什么大家不继续投入把游戏做好？把它上架到App Store或Steam，让它真正好玩？\n\n还是说，这已经超出了20秒推特技术演示所能承受的努力范围？"
   }
 }

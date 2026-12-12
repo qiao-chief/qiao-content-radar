@@ -1,20 +1,4 @@
 {
-  "x:https://x.com/rauchg/status/2128619417483592118": {
-    "zh_title": "Vercel CDN 测试 P-384 证书：抗量子加密再进一步",
-    "zh_body": "我们正在 Vercel CDN 上测试 P-384 证书的部署。\n\n现在 https://t.co/wUkPIaYw5v 在 https://t.co/n9stFPWFpq 上能拿到 96/100 分，这已经是当下你能做到的最接近“抗量子”的水平了 😉\n\nP-384 是什么？它是一种更强的 384 位椭圆曲线（比 P-256 和 RSA-2048 更强），符合 @NSACyber 的临时指导建议。再配上我们的抗量子流量加密（X25519MLKEM768），这就是目前公开网络上能部署的最强 TLS 配置。\n\n剩下的 4 分是留给原生抗量子证书的（比如 Merkle Tree Certificates），浏览器和 CA 机构的目标是 2027 年落地。\n\nPS：如果你想参与这个实验、帮我们提供反馈，在这条帖子下回复，我会通过 X 私信联系你。"
-  },
-  "x:https://x.com/amasad/status/2128602747851116555": {
-    "zh_title": "Replit用户开始让Agent接手长达数周的项目",
-    "zh_body": "Replit的用户正开始把Agent用在为期一周甚至更长的项目上，而且效果相当不错。现在，AI真有点像团队里的一员了。https://t.co/C9huaq1ooe"
-  },
-  "macro:https://www.project-syndicate.org/commentary/icj-finding-that-myanmar-committed-genocide-could-change-state-behavior-by-aarif-abraham-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "国际法院新裁决：反种族灭绝斗争添新利器",
-    "zh_body": "国际法院（ICJ）作出了一项重要裁决：不仅认定缅甸实施了种族灭绝行为，还明确即使种族灭绝尚未发生或并未实际发生，只要未能履行预防这一罪行的义务，也可被认定构成违约。这一裁决为弱势群体带来了寻求正义的希望，同时也向所有国家发出了警示。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/technological-independence-means-decoupling-from-american-big-tech-platforms-by-cecilia-rikap-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "科技依赖是政治选择：英国如何摆脱美国巨头掌控",
-    "zh_body": "少数几家大公司正试图掌控人工智能的未来，却把代价留给劳动者、政府和地球来承担。英国有能力开发一种更民主的替代方案，但前提是它必须首先挣脱美国科技巨头的控制。"
-  },
   "macro:https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html": {
     "zh_title": "11月就业市场急刹车：岗位骤减6000个，美联储决策迷雾重重",
     "zh_body": "最新的就业数据打破了此前劳动力市场企稳的迹象，不过失业率倒是略有下降。\n\n11月就业岗位意外减少了6000个，这一“令人震惊”的跌幅给美联储的前景蒙上了阴影。"
@@ -798,5 +782,21 @@
   "macro:https://www.project-syndicate.org/onpoint/ps-commentators-best-reads-2026-by-ps-editors-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "2026年PS评论员推荐书单：在动荡中读懂当下",
     "zh_body": "当技术剧变与地缘政治动荡冲击全球经济之际，今年推荐的书目促使我们深入探究当下困境的根源。从经济学论著到教皇利奥关于人工智能的通谕，这些书提醒我们彼此共有的人性，并敦促我们去守护它。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
+    "zh_title": "为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第11天）",
+    "zh_body": "datasette-graphql 插件为 Datasette 添加了一个 GraphQL 端点，这样你就可以对 SQLite 中的数据运行 GraphQL 查询了。\n\n该插件的最新版本增加了对 Datasette Agent 的支持，因此你可以获得 AI 辅助来构建你的 GraphQL 查询。\n\n这个视频演示了 datasette-graphql 和 Datasette Agent 的实际运行情况，其中包括一个瞬间：新的 GPT-6.3 Astra 为我错误反规范化的鹈鹕数据想出了一个创造性的变通方法。\n\n标签：sqlite, youtube, graphql, datasette, datasette-agent"
+  },
+  "overseas:https://openai.com/index/introducing-gpt-6-3-astra": {
+    "zh_title": "OpenAI 发布 GPT‑6.3 Astra：新一代旗舰模型登场",
+    "zh_body": "我们正式推出 GPT‑6.3 Astra，这是我们的全新旗舰模型，专为应对你最棘手的工作而生。"
+  },
+  "overseas:https://stratechery.com/2026/apple-apps-and-ai/": {
+    "zh_title": "2026.50：苹果、应用与AI",
+    "zh_body": "（图片：Justin Sullivan/Getty Images）\n\n欢迎回到本周的 Stratechery！\n\n提醒一下：每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。另外，你完全可以控制我们发给你的内容。如果你不想收到 This Week in Stratechery 邮件（没有播客），请在投递设置里取消勾选。\n\n话说回来，以下是本周我们最喜欢的几篇。\n\n和苹果一起玩的一周。如果你曾经好奇，在智能体计算时代，应用和 iOS 的未来会怎样，那你走运了！iPhone 的未来整整一周都是反复出现的话题，包括周二和周五两期精彩的 Dithering；Sharp Tech 的第一小时解释了为什么 AI 会颠覆移动计算；以及周三的更新，综合了 Ben 关于苹果战略和短视（至少到目前为止）的各种想法。最重要的是，一定要看看 Ben 和 Mark Gurman 的那场生动对话——Gurman 本周在彭博的专栏，正是这场计划外的观点盛宴的灵感来源。那是 Gurman 第一次上 Stratechery，聊到最后，我完全还能再和他们俩聊一个小时。—— Andrew Sharp\n\n完美的芯片执法可能要付出什么代价？黄仁勋在华盛顿一个月的愤怒，看起来会带来戏剧性的政策升级：对中国的芯片获取、芯片制造设备的出口管制，以及对模型蒸馏的打击。本周的 Sharp Text 里，我解释了自己对这种多维度转变的不安。简而言之，美国正在采取的这些步骤，对中国科技雄心造成的短期和中期损害，比大多数议员意识到的更大；而一旦北京消化了这些影响，由此产生的回应可能造成的不稳定，会比中国实验室还能远程访问东南亚数据中心里的英伟达芯片时我们所见的任何情况都更严重。—— AS\n\n密码学的问题与担忧。在 ominous 的密码学警告和比特币市场全面崩盘之后，周一的 Update 是一篇极好的解释文章，讲清了科技领袖们警觉的可能原因，同时也指出了许多信息仍不公开、因而悬而未决的问题。这篇文章是对一周来推特上歇斯底里长帖的一次愉快告别；对于那些不了解情况的人来说，这些细节（或者说细节的缺失）是有用（且令人不安）的背景。—— AS\n\n由以下赞助商呈现\n\n做一家公司需要多少人？越来越可能只需要一个人。\n\nStripe Economics 最近结合 Stripe 和外部数据，研究了 solo 创业者（solopreneur）的崛起。2025 年收入超过 100 万美元的 solo 创业者人数是 2023 年的两倍多，收入跨过 500 万美元和 1000 万美元门槛的人数则是三倍。\n\n对于 mo"
+  },
+  "overseas:https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "zh_title": "Mozilla用GPT-6 Cyber三周揪出146个Firefox漏洞",
+    "zh_body": "Mozilla报告称，他们用GPT-6 Cyber测试了大约三周，在Firefox中发现了146个漏洞。这些发现会先由浏览器工程师评估，并审核修复方案，之后才会推送给用户。"
   }
 }

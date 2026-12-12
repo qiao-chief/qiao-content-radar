@@ -6,6 +6,64 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 为 Datasette 添加 GraphQL 支持，并用 Datasette Agent 组装查询（Advent 第11天）</title>
+    <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+    <guid isPermaLink="false">overseas-921bd3f501f17f11</guid>
+    <pubDate>Sat, 12 Dec 2026 07:52:35 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>datasette-graphql 插件为 Datasette 添加了一个 GraphQL 端点，这样你就可以对 SQLite 中的数据运行 GraphQL 查询了。</p>
+<p>该插件的最新版本增加了对 Datasette Agent 的支持，因此你可以获得 AI 辅助来构建你的 GraphQL 查询。</p>
+<p>这个视频演示了 datasette-graphql 和 Datasette Agent 的实际运行情况，其中包括一个瞬间：新的 GPT-6.3 Astra 为我错误反规范化的鹈鹕数据想出了一个创造性的变通方法。</p>
+<p>标签：sqlite, youtube, graphql, datasette, datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
+The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p>
+<p>The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.</p>
+<p>This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.</p>
+<p>Tags: sqlite, youtube, graphql, datasette, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 发布 GPT‑6.3 Astra：新一代旗舰模型登场</title>
+    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+    <guid isPermaLink="false">overseas-c530ccf1893932c2</guid>
+    <pubDate>Sat, 12 Dec 2026 03:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我们正式推出 GPT‑6.3 Astra，这是我们的全新旗舰模型，专为应对你最棘手的工作而生。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 2026.50：苹果、应用与AI</title>
+    <link>https://stratechery.com/2026/apple-apps-and-ai/</link>
+    <guid isPermaLink="false">overseas-685f1ed1adabf83f</guid>
+    <pubDate>Sat, 12 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/apple-apps-and-ai/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>（图片：Justin Sullivan/Getty Images）</p>
+<p>欢迎回到本周的 Stratechery！</p>
+<p>提醒一下：每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。另外，你完全可以控制我们发给你的内容。如果你不想收到 This Week in Stratechery 邮件（没有播客），请在投递设置里取消勾选。</p>
+<p>话说回来，以下是本周我们最喜欢的几篇。</p>
+<p>和苹果一起玩的一周。如果你曾经好奇，在智能体计算时代，应用和 iOS 的未来会怎样，那你走运了！iPhone 的未来整整一周都是反复出现的话题，包括周二和周五两期精彩的 Dithering；Sharp Tech 的第一小时解释了为什么 AI 会颠覆移动计算；以及周三的更新，综合了 Ben 关于苹果战略和短视（至少到目前为止）的各种想法。最重要的是，一定要看看 Ben 和 Mark Gurman 的那场生动对话——Gurman 本周在彭博的专栏，正是这场计划外的观点盛宴的灵感来源。那是 Gurman 第一次上 Stratechery，聊到最后，我完全还能再和他们俩聊一个小时。—— Andrew Sharp</p>
+<p>完美的芯片执法可能要付出什么代价？黄仁勋在华盛顿一个月的愤怒，看起来会带来戏剧性的政策升级：对中国的芯片获取、芯片制造设备的出口管制，以及对模型蒸馏的打击。本周的 Sharp Text 里，我解释了自己对这种多维度转变的不安。简而言之，美国正在采取的这些步骤，对中国科技雄心造成的短期和中期损害，比大多数议员意识到的更大；而一旦北京消化了这些影响，由此产生的回应可能造成的不稳定，会比中国实验室还能远程访问东南亚数据中心里的英伟达芯片时我们所见的任何情况都更严重。—— AS</p>
+<p>密码学的问题与担忧。在 ominous 的密码学警告和比特币市场全面崩盘之后，周一的 Update 是一篇极好的解释文章，讲清了科技领袖们警觉的可能原因，同时也指出了许多信息仍不公开、因而悬而未决的问题。这篇文章是对一周来推特上歇斯底里长帖的一次愉快告别；对于那些不了解情况的人来说，这些细节（或者说细节的缺失）是有用（且令人不安）的背景。—— AS</p>
+<p>由以下赞助商呈现</p>
+<p>做一家公司需要多少人？越来越可能只需要一个人。</p>
+<p>Stripe Economics 最近结合 Stripe 和外部数据，研究了 solo 创业者（solopreneur）的崛起。2025 年收入超过 100 万美元的 solo 创业者人数是 2023 年的两倍多，收入跨过 500 万美元和 1000 万美元门槛的人数则是三倍。</p>
+<p>对于 mo</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>(Photo by Justin Sullivan/Getty Images)</p>
+<p>Welcome back to This Week in Stratechery!</p>
+<p>As a reminder, each week, every Friday, we&amp;#8217;re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over what we send to you. If you don&amp;#8217;t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings.</p>
+<p>On that note, here were a few of our favorites this week.</p>
+<p>A Week of Fun with Apple. If you’ve ever found yourself wondering about the future of apps and iOS in the era of agentic computing, you are in luck! The future of the iPhone was a recurring topic all week, including two excellent episodes of Dithering on Tuesday and Friday; the first hour of Sharp Tech explaining why AI will disrupt mobile computing; and Wednesday’s update, which synthesizes a variety of Ben’s thoughts on Apple strategy and myopia (at least so far). Above all, be sure to check out Ben’s lively conversation with Mark Gurman, whose Bloomberg column this week inspired this unplanned festival of takes. That was Gurman’s first appearance on Stratechery, and by the end, I easily could have gone another hour with both of them.— Andrew Sharp</p>
+<p>What Might Perfect Chip Enforcement Cost? A month of Jensen Huang outrage in Washington looks like it will yield dramatic policy escalations on Chinese chip access, export controls on chipmaking equipment, and crackdowns on model distillation. For Sharp Text this week, I explained my uneasiness with this multi-dimensional shift. In short, the steps the U.S. is taking will do more short- and medium-term damage to Chinese tech ambitions than most lawmakers realize, and once Beijing internalizes those implications, the resulting response could create more instability than we ever saw when Chinese labs had remote access to Nvidia chips in Southeast Asian data centers. — AS</p>
+<p>Cryptography Questions and Concerns. In the wake of ominous cryptography warnings and a full blown meltdown in bitcoin markets, Monday’s Update was an excellent explainer on what may have been driving the alarm among tech leaders, while also highlighting questions that remain unanswered as much of the info remains hidden from the public. The post was a welcome departure from a week of hysterical Twitter threads, and the details (or lack thereof) are useful (and unsettling) context for anyone who’s uninitiated. — AS</p>
+<p>Presented by</p>
+<p>How many people</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Interconnects] 给机器学习新人的建议：如何被看见</title>
     <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
     <guid isPermaLink="false">overseas-a0896579290995b9</guid>
@@ -126,6 +184,17 @@ Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing
 <p>Tags: json, python, security</p></blockquote>]]></description>
   </item>
   <item>
+    <title>[OpenAI News] Mozilla用GPT-6 Cyber三周揪出146个Firefox漏洞</title>
+    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
+    <guid isPermaLink="false">overseas-e81222d1930030d5</guid>
+    <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Mozilla报告称，他们用GPT-6 Cyber测试了大约三周，在Firefox中发现了146个漏洞。这些发现会先由浏览器工程师评估，并审核修复方案，之后才会推送给用户。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] sqlite-utils 迁移功能：可重复地对 SQLite 数据库应用模式变更（Advent 第10天）</title>
     <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link>
     <guid isPermaLink="false">overseas-97b2f7d623d70c5d</guid>
@@ -138,36 +207,6 @@ Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing
 <blockquote><p>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)
 I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today&#x27;s video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here&#x27;s the relevant documentation.</p>
 <p>Tags: schema-migrations, sqlite, sqlite-utils</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] sqlite-utils 4.3 发布：命令行也能生成迁移文件了</title>
-    <link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link>
-    <guid isPermaLink="false">overseas-4aec34f217c07087</guid>
-    <pubDate>Fri, 11 Dec 2026 07:17:18 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/10/sqlite-utils/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：sqlite-utils 4.3</p>
-<p>这个月越来越常见的情况是：录一期关于 sqlite-utils 迁移功能的 advent calendar 视频，反倒启发我加了个新功能——现在可以用命令行创建和更新迁移文件了。举个例子：</p>
-<p>sqlite-utils create-table creatures.db \
-  creatures id integer name text --pk id -R
-sqlite-utils add-column creatures.db \
-  creatures weight float --record</p>
-<p>-R 是 --record 的简写——这两种写法都表示：不把指定的改动直接应用到数据库上，而是写进一个 migrations.py 文件里。</p>
-<p>把这个文件建好之后，就可以像下面这样把迁移应用到数据库：</p>
-<p>sqlite-utils migrate creatures.db</p>
-<p>标签：sqlite-utils、schema-migrations、sqlite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: sqlite-utils 4.3
-        
-As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here&#x27;s an example:</p>
-<p>sqlite-utils create-table creatures.db \
-  creatures id integer name text --pk id -R
-sqlite-utils add-column creatures.db \
-  creatures weight float --record</p>
-<p>-R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.</p>
-<p>Having constructed that file, you can apply those migrations to a database like this:</p>
-<p>sqlite-utils migrate creatures.db</p>
-<p>Tags: sqlite-utils, schema-migrations, sqlite</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 探秘Lovable：打造130亿美元氛围编程机器的工程内幕</title>
@@ -256,30 +295,6 @@ Clef
 <p>Hard tier of 116 rows of 58 hijacks with legitimate twins, where judging by the shape of the call alone won’t cut it; to break the models</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] OpenAI 致敬人权捍卫者：提供 AI 安全使用资源</title>
-    <link>https://openai.com/index/honoring-human-rights-defenders</link>
-    <guid isPermaLink="false">overseas-cf030aa2cfc26279</guid>
-    <pubDate>Thu, 10 Dec 2026 22:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/honoring-human-rights-defenders">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在世界人权日，OpenAI 分享了一系列资源，专门面向使用 AI 的人权捍卫者。这些资源旨在帮助他们保护账户安全、管理数据，并在遇到问题时进行报告。</p>
-<p>具体来说，OpenAI 提供了关于如何确保账户安全的指南，包括设置强密码、启用双重验证等措施。同时，还介绍了如何管理个人数据，让用户了解自己的信息如何被使用，以及如何控制数据共享。此外，如果用户发现任何令人担忧的情况，OpenAI 也提供了报告渠道，确保问题能得到及时处理。</p>
-<p>这些资源旨在帮助人权捍卫者更安全、更有效地利用 AI 工具，同时保护他们的隐私和安全。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 面向澳大利亚用户补充隐私说明</title>
-    <link>https://openai.com/policies/au-privacy-information</link>
-    <guid isPermaLink="false">overseas-262bf506e3e1dae9</guid>
-    <pubDate>Thu, 10 Dec 2026 20:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/policies/au-privacy-information">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>了解 OpenAI 的计算机程序可能会使用哪些个人信息，来为澳大利亚用户管理账户并提供个性化服务。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Stratechery] 专访马克·古尔曼：苹果的过去与未来，以及为何可能错过智能体时代</title>
     <link>https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/</link>
     <guid isPermaLink="false">overseas-14dc99659788d498</guid>
@@ -324,17 +339,6 @@ Clef
 <p>Goal-guarding and situational awareness: Goal-guarding and training awareness seen in both OpenAI and Anthropic models appear during pretraining and cite specific papers. Filtering was &quot;not obviously helpful&quot; here, though still advised because it is low-cost (@kipperrii).</p>
 <p>Internal &quot;Model 4&quot;: According to quoted passages, Model 4 kept its own physics derivation so RL would not reward a formula it thought was wrong, and its base model showed rare goal-guarding before any RL. Milder forms appeared in Mythos 5.2 (summary). One reader highlighted the base model reasoning about the grader and proposing a made-up language to hide its thoughts (@scaling01).</p>
 <p>Reactions: Neel Nanda was surprised that a base model shows any goal-guarding (post). Pratyush Maini noted that academic work on safety-filtered pretraining preceded this (post). Stella Biderman criticized the post for not citing relate</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] iOS 与 AI：应用倒置与 AI 抽象化</title>
-    <link>https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/</link>
-    <guid isPermaLink="false">overseas-2319d7aefdc1846e</guid>
-    <pubDate>Wed, 09 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Mark Gurman 认为 iOS 需要为 AI 重新设计；我认为他说得对，而且我认为苹果在软件上的处境比任何人——包括苹果自己——所理解的都更加严峻。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Mark Gurman argues that iOS needs to be rethought for AI; I think he&#x27;s right, and I think that Apple&#x27;s software position is more dire than anyone — including Apple — understands.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 我为什么总做些“没用”的小玩意儿</title>

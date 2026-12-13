@@ -9,38 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月13日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-13</link>
     <guid isPermaLink="false">qiao-brief-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 18:20:15 +0800</pubDate>
+    <pubDate>Sun, 13 Dec 2026 21:44:20 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Swyx：做搜索功能直接插这个组件</h3>
+<h3>1. Swyx 推荐：搜索应用直接嵌这个组件</h3>
 <p><code>Swyx</code> · 2026-12-12 · <a href="https://x.com/swyx/status/2131660072971342019">看推文 ↗</a></p>
-<blockquote><p>Swyx 公开推荐：任何带搜索功能的应用，都可以直接接入 bramus 做的现成搜索组件，不用自己从零写。对不懂代码的人来说，这意味着做内部知识库、文档检索这类工具时，搜索这块可以直接拿来用，省掉最麻烦的一环。</p></blockquote>
-<h3>2. 回家一小时，AI 把全家网络修好了</h3>
+<blockquote><p>Swyx 说，任何带搜索功能的应用，都应该立刻把 bramus 做的这个搜索组件嵌进去。对不懂代码的人意义在于：不用自己从零写搜索，直接拿来用，省掉一大块开发时间，做内部工具或小产品时特别省事。</p></blockquote>
+<h3>2. 回家一小时，AI 修好全家网络和电视</h3>
 <p><code>Nikunj Kothari</code> · 2026-12-12 · <a href="https://x.com/nikunj/status/2131728344714772732">看推文 ↗</a></p>
-<blockquote><p>Nikunj 用最新模型处理父母家的实际问题：发现一根坏掉的网线让网速只有三分之一，换掉后提速 3 倍；还顺手优化了路由器设置、清理了两台电视的预装软件，让操作界面更好用。说明 AI 已经能接手这类生活里的技术杂活。</p></blockquote>
-<h3>3. Astra 三种模式跑同一任务对比图</h3>
+<blockquote><p>Nikunj 回家后用最新模型处理家里杂事：找出拖慢网速的坏网线，网速提升 3 倍，重设网络参数，还把两台电视的臃肿系统清理干净、界面变好用。说明 AI 能直接接手生活里的琐碎技术活，非技术人也能指挥它干。</p></blockquote>
+<h3>3. Astra 持久模式实测：同一任务三种跑法对比</h3>
 <p><code>Dan Shipper</code> · 2026-12-12 · <a href="https://x.com/danshipper/status/2131880392089075846">看推文 ↗</a></p>
-<blockquote><p>Dan Shipper 把 GPT-6.3 Astra 的普通、超高、持久三种模式放在同一个任务上跑——重写一个随手拼出来的烂代码库，并做了可视化对比。想知道该给 AI 多大“耐心”和算力、不同档位效果差多少，这张图能直接看出区别。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 没钱没用户先借场</h3>
-<p><code>姜胡说</code> · 12-12 21:01 · <a href="https://www.iesdouyin.com/share/video/7718401880586175571/">看视频 ↗</a></p>
-<blockquote><p>没钱没用户时先借别人已有客流的场地小批量试水，用供货换销量和反馈，销路好再开店</p></blockquote>
-<h3>2. 我们起底了AI变现产业</h3>
-<p><code>林亦LYi</code> · 12-12 20:00 · <a href="https://www.iesdouyin.com/share/video/7717972233724955954/">看视频 ↗</a></p>
-<blockquote><p>闲鱼AI代做服务成交量981.6万单，卖家月均成交额仅897元，赚的是信息差与交付包装</p></blockquote>
-<h3>3. 手把手教你搭建专属</h3>
-<p><code>木子不写代码</code> · 12-12 19:34 · <a href="https://www.iesdouyin.com/share/video/7718006703316307263/">看视频 ↗</a></p>
-<blockquote><p>用豆包工作把AI学习拆成懂原理、跟前沿、做科普、用到工作四条线，搭成可一键生成提示词的工作台</p></blockquote>
-<h3>4. 还在一条条扒提示词？随变AI发个链接，你就能复刻爆款！</h3>
-<p><code>柱子哥TzFilm</code> · 12-12 18:56 · <a href="https://www.iesdouyin.com/share/video/7718336317674769690/">看视频 ↗</a></p>
-<blockquote><p>抖音随变AI发视频链接即可1:1复刻爆款，自动拆解剧本分镜，约20分钟出片</p></blockquote>
+<blockquote><p>Dan Shipper 把 Astra 6.3 的持久模式可视化：同一个任务（重写一个随手拼出来的烂代码库），分别用 high、xhigh、persistent 三种模式跑，直观看出差别。想搞懂该选哪种模式、多花时间值不值的人，看这张对比图最快。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.88%</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3743.7</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.03%</td></tr></tbody></table>
-<h3>1. 美联储不压通胀反推高利率，别指望它救场</h3>
-<p><code>Project Syndicate</code> · 2026-12-10 · <a href="https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为美联储并不真想压通胀，反而倾向更高利率，这会让车房、学费和信用卡更贵，普通人生活成本更难降。对国内投资者启示是：别把降息当必然，美元可能继续偏紧，资金回流美国的压力还在，A股和人民币资产要防外部抽水。</p></blockquote>
-<h3>2. 美国赤字两月破五千亿，债务利息成无底洞</h3>
+<h3>1. 美国通胀仍3.7%，降息预期要降温</h3>
+<p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html">看原文 ↗</a></p>
+<blockquote><p>美国11月物价环比小跌，但同比仍涨3.7%，说明通胀没真正退烧。专家逻辑是：只要这个数不继续往下走，美联储就不敢快速降息，美元会偏强，全球资金回流美国的动力还在。对国内投资者来说，别急着赌美联储大放水，人民币资产短期仍受美元压制，A股和港股更依赖国内政策发力。</p></blockquote>
+<h3>2. 美国赤字暴增28%，美元信用被透支</h3>
 <p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html">看原文 ↗</a></p>
-<blockquote><p>美国新财年才两个月，预算缺口就超五千亿美元，同比多出近三成，主因是还债利息越来越重。逻辑是政府借钱成本高、财政越滚越大，长期会推高美债利率、挤压美元流动性。对中国市场启示：美元资金面易紧难松，外资流向波动加大，大类资产要留安全垫。</p></blockquote>]]></description>
+<blockquote><p>美国新财年才两个月，预算缺口就超5000亿美元，同比多出28%，主因是债务利息越滚越大。专家提醒：政府借钱成本高企，会推高长期利率，也让美元资产的吸引力打折扣。对中国的启示是，部分资金可能寻找美元以外的配置，黄金和人民币资产的避险需求会慢慢抬头，但过程不会一蹴而就。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月12日</title>

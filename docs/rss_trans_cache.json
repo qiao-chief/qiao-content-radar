@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/rauchg/status/2129347953827668189": {
-    "zh_title": "𝕏 MCP 太好用了：让任何智能体都能基于实时动态作答",
-    "zh_body": "𝕏 MCP 实在太好用了。它让任何智能体都能基于当下正在发生的事来作答，不再凭空瞎猜。"
-  },
-  "x:https://x.com/nikunj/status/2129344905403412983": {
-    "zh_title": "证据 34",
-    "zh_body": "证据 34\n\nhttps://t.co/OKNDj2lrak https://t.co/2EmMthJQuO"
-  },
-  "x:https://x.com/steipete/status/2129344796506657146": {
-    "zh_title": "苦涩教训再次应验：新一代模型不再需要我的CLI",
-    "zh_body": "苦涩教训再次应验。最新一代模型已经不需要我的命令行工具了，它们直接打开SQLite数据库，毫无障碍。https://t.co/loPxgArtJ6"
-  },
   "x:https://x.com/mattturck/status/2129334177736904812": {
     "zh_title": "美国AI，中国根？谁在蒸馏谁",
     "zh_body": "美国AI，中国根？谁在蒸馏谁——@natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB"
@@ -798,5 +786,17 @@
   "x:https://x.com/danshipper/status/2131883963006468135": {
     "zh_title": "完整实验报告见 @every 前沿动态",
     "zh_body": "完整实验报告见 @every 前沿动态：https://t.co/PqUtuPDOZF"
+  },
+  "x:https://x.com/danshipper/status/2131880392089075846": {
+    "zh_title": "GPT-6.3 Astra 持久模式可视化：同一任务三种模式对比",
+    "zh_body": "GPT-6.3 Astra 的持久模式，一图看懂：\n\n这是 Astra 6.3 在做同一个任务——重写一个靠“感觉”拼凑出来的烂代码库——分别在 high、xhigh 和 persistent 三种模式下的表现对比。https://t.co/7JUJXepkhY"
+  },
+  "x:https://x.com/sama/status/2131870791688175710": {
+    "zh_title": "Astra 6.3：能写复杂软件、发现新数学，还能帮你点龙虾沙拉",
+    "zh_body": "6.3 版本的 Astra 能搭建复杂的软件系统，能发现新的数学成果，能把大量枯燥的工作自动化，还能控制机器人，\n\n甚至能帮你点一份龙虾沙拉。"
+  },
+  "x:https://x.com/thsottiaux/status/2131869234397696476": {
+    "zh_title": "速度已回归目标区间，尽情用吧",
+    "zh_body": "速度已回到目标范围内。放开用吧。https://t.co/eP713RGAkg"
   }
 }

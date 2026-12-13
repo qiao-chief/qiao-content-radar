@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月13日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-13</link>
     <guid isPermaLink="false">qiao-brief-2026-12-13</guid>
-    <pubDate>Sun, 13 Dec 2026 08:29:19 +0800</pubDate>
+    <pubDate>Sun, 13 Dec 2026 18:20:15 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 发一份需求文档，让对方AI自己造软件</h3>
-<p><code>Nan Yu</code> · 2026-12-11 · <a href="https://x.com/thenanyu/status/2131499527731589212">看推文 ↗</a></p>
-<blockquote><p>YC的Nan Yu说，现在分发单机软件最有效的办法不是发安装包，而是把一份写得足够完整的需求说明发给对方，让对方的AI在自己电脑上直接生成。用着不顺手就再改几句提示词，按需定制。这才是真正可塑的软件，而不是一堆零件。</p></blockquote>
-<h3>2. 给AI加时间限制，效果差别很大</h3>
-<p><code>Thibault Sottiaux</code> · 2026-12-12 · <a href="https://x.com/thsottiaux/status/2131634402371518654">看推文 ↗</a></p>
-<blockquote><p>OpenAI的Thibault分享一个实用技巧：直接告诉模型时间预算。急着要就说“我两分钟内要”，想让它打磨就说“可以花20分钟，不急，我要很精致”。模型会据此调整思考深度和输出精细度，同一个问题能出两种质量。</p></blockquote>
-<h3>3. 用Agent不用再层层包裹，外围系统反而要扩</h3>
-<p><code>Aaron Levie</code> · 2026-12-12 · <a href="https://x.com/levie/status/2131605029044044078">看推文 ↗</a></p>
-<blockquote><p>Box的Aaron Levie观察到：以前让AI干最基础的事，都得给它套一堆限制、写死流程规则。现在每过一季度，这些“包裹”越拆越少，反而要扩建的是Agent能安全操作的外围系统，让它能碰更多真实业务。这是企业落地Agent的路线变化。</p></blockquote>
+<h3>1. Swyx：做搜索功能直接插这个组件</h3>
+<p><code>Swyx</code> · 2026-12-12 · <a href="https://x.com/swyx/status/2131660072971342019">看推文 ↗</a></p>
+<blockquote><p>Swyx 公开推荐：任何带搜索功能的应用，都可以直接接入 bramus 做的现成搜索组件，不用自己从零写。对不懂代码的人来说，这意味着做内部知识库、文档检索这类工具时，搜索这块可以直接拿来用，省掉最麻烦的一环。</p></blockquote>
+<h3>2. 回家一小时，AI 把全家网络修好了</h3>
+<p><code>Nikunj Kothari</code> · 2026-12-12 · <a href="https://x.com/nikunj/status/2131728344714772732">看推文 ↗</a></p>
+<blockquote><p>Nikunj 用最新模型处理父母家的实际问题：发现一根坏掉的网线让网速只有三分之一，换掉后提速 3 倍；还顺手优化了路由器设置、清理了两台电视的预装软件，让操作界面更好用。说明 AI 已经能接手这类生活里的技术杂活。</p></blockquote>
+<h3>3. Astra 三种模式跑同一任务对比图</h3>
+<p><code>Dan Shipper</code> · 2026-12-12 · <a href="https://x.com/danshipper/status/2131880392089075846">看推文 ↗</a></p>
+<blockquote><p>Dan Shipper 把 GPT-6.3 Astra 的普通、超高、持久三种模式放在同一个任务上跑——重写一个随手拼出来的烂代码库，并做了可视化对比。想知道该给 AI 多大“耐心”和算力、不同档位效果差多少，这张图能直接看出区别。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 没钱没用户先借场</h3>
+<p><code>姜胡说</code> · 12-12 21:01 · <a href="https://www.iesdouyin.com/share/video/7718401880586175571/">看视频 ↗</a></p>
+<blockquote><p>没钱没用户时先借别人已有客流的场地小批量试水，用供货换销量和反馈，销路好再开店</p></blockquote>
+<h3>2. 我们起底了AI变现产业</h3>
+<p><code>林亦LYi</code> · 12-12 20:00 · <a href="https://www.iesdouyin.com/share/video/7717972233724955954/">看视频 ↗</a></p>
+<blockquote><p>闲鱼AI代做服务成交量981.6万单，卖家月均成交额仅897元，赚的是信息差与交付包装</p></blockquote>
+<h3>3. 手把手教你搭建专属</h3>
+<p><code>木子不写代码</code> · 12-12 19:34 · <a href="https://www.iesdouyin.com/share/video/7718006703316307263/">看视频 ↗</a></p>
+<blockquote><p>用豆包工作把AI学习拆成懂原理、跟前沿、做科普、用到工作四条线，搭成可一键生成提示词的工作台</p></blockquote>
+<h3>4. 还在一条条扒提示词？随变AI发个链接，你就能复刻爆款！</h3>
+<p><code>柱子哥TzFilm</code> · 12-12 18:56 · <a href="https://www.iesdouyin.com/share/video/7718336317674769690/">看视频 ↗</a></p>
+<blockquote><p>抖音随变AI发视频链接即可1:1复刻爆款，自动拆解剧本分镜，约20分钟出片</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.88%</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3743.7</code></td><td>🟢 ▼ -0.06%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.03%</td></tr></tbody></table>
-<h3>1. 美联储想加息压通胀，反让百姓更买不起</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.88%</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3743.7</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.03%</td></tr></tbody></table>
+<h3>1. 美联储不压通胀反推高利率，别指望它救场</h3>
 <p><code>Project Syndicate</code> · 2026-12-10 · <a href="https://www.project-syndicate.org/commentary/us-congress-should-address-inflation-directly-by-james-k-galbraith-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家指出，美联储官员最新表态说明别指望它压通胀、缓解生活成本。美联储其实想要更高利率，结果只会让车、房、学费和信用卡债更贵。对国内启示：美国利率若居高不下，美元偏强，资金回流美国，中国等新兴市场承压，A股和人民币短期波动加大，需留意资金外流风险。</p></blockquote>
-<h3>2. 美国11月物价小降，年通胀仍3.7%偏高</h3>
-<p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html">看原文 ↗</a></p>
-<blockquote><p>美国11月CPI环比小跌0.1%，但同比仍涨3.7%，与市场预期一致，说明通胀黏性还在。逻辑是物价没真正降下来，美联储难快速降息，美元利率维持高位。对中国启示：美元利率高企会吸引资金流向美国，人民币和国内资产承压，出口企业也要留意美国消费走弱。</p></blockquote>]]></description>
+<blockquote><p>专家认为美联储并不真想压通胀，反而倾向更高利率，这会让车房、学费和信用卡更贵，普通人生活成本更难降。对国内投资者启示是：别把降息当必然，美元可能继续偏紧，资金回流美国的压力还在，A股和人民币资产要防外部抽水。</p></blockquote>
+<h3>2. 美国赤字两月破五千亿，债务利息成无底洞</h3>
+<p><code>CNBC Economy</code> · 2026-12-10 · <a href="https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html">看原文 ↗</a></p>
+<blockquote><p>美国新财年才两个月，预算缺口就超五千亿美元，同比多出近三成，主因是还债利息越来越重。逻辑是政府借钱成本高、财政越滚越大，长期会推高美债利率、挤压美元流动性。对中国市场启示：美元资金面易紧难松，外资流向波动加大，大类资产要留安全垫。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月12日</title>

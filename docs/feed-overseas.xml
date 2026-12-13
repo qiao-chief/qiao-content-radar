@@ -24,6 +24,29 @@ This video introduces the brand new datasette-auth-atproto plugin for Datasette,
 <p>Tags: youtube, datasette, bluesky</p></blockquote>]]></description>
   </item>
   <item>
+    <title>[Simon Willison] datasette-auth-atproto 0.1 发布</title>
+    <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
+    <guid isPermaLink="false">overseas-4c67cf659ca71700</guid>
+    <pubDate>Sun, 13 Dec 2026 07:35:39 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette-auth-atproto 0.1</p>
+<p>这是 Datasette 的一个新认证插件，也是今天 advent 视频的主题。它让你可以用 Bluesky 账号或其他兼容的 AT Protocol 标识符登录任何 Datasette 实例。</p>
+<p>整个体验很像 OpenAI，甚至也用类似 URL 的标识符（我的 Bluesky/AT Protocol 句柄是 simonwillison.net）作为身份来发起登录流程。</p>
+<p>不过，用 Bluesky/AT Protocol 登录我最喜欢的一点是：不需要任何设置。如果你想用 GitHub 或 Google 这类提供商做 OAuth，得先到它们迷宫般的后台面板里配置集成。而用 AT Protocol，你只要装上这个 Datasette 插件就完事了。</p>
+<p>标签：bluesky、datasette、openai</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-auth-atproto 0.1
+        
+A new authentication plugin for Datasette, and the subject of today&#x27;s advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p>
+<p>The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net) as the identity to kick off the sign in process.</p>
+<p>My favorite thing about sign in with Bluesky/AT Protocol though is that there&#x27;s no setup required. If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you&#x27;re done.
+    
+    
+        
+Tags: bluesky, datasette, openai</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] GPT-6.3 Astra：OpenAI 11岁生日礼物，更聪明、成本降3倍、原生音视频、3D渲染惊艳、持久模式</title>
     <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
     <guid isPermaLink="false">overseas-319eda35164f606a</guid>
@@ -133,52 +156,6 @@ The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can ru
 <p>The latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.</p>
 <p>This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.</p>
 <p>Tags: sqlite, youtube, graphql, datasette, datasette-agent</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] GPT-6.3 Astra：OpenAI 2026 年收官旗舰？</title>
-    <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
-    <guid isPermaLink="false">overseas-ba4a52074ba01104</guid>
-    <pubDate>Sat, 12 Dec 2026 06:30:41 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>GPT-6.3 Astra</p>
-<p>这大概是 OpenAI 在 2026 年的最后一款旗舰模型了吧？看起来确实非常能打。</p>
-<p>OpenAI 自己公布的基准测试成绩很亮眼：</p>
-<p>在 Terminal-Bench 4.1 上，GPT‑6.3 Astra 的得分超过了 Gemini 4 Neon 和 Claude Fable 5.2，而每任务成本只有 Fable 的十分之一。</p>
-<p>Artificial Analysis 仍然把 Fable 5.2 Max 排在 GPT 6 Astra Max 前面，领先一分，但附带了关于成本的说明：</p>
-<p>GPT-6.3 Astra 比 GPT-6.2 Astra 高 2 分，代价只是每任务多花约 4k 输出 token。而 Claude Fable 5.2 为了领先 1 分，每任务要比 GPT-6.3 Astra 多花约 230k 输出 token。</p>
-<p>对 OpenAI 订阅用户和 API 用户来说，还有一点值得注意：</p>
-<p>我们为 ChatGPT Plus、Pro 和 Business 用户把 GPT-6.3 Astra 的使用额度提升到 GPT-6.2 Astra 的 3 倍，让更多人能在更多工作中用上我们的前沿模型。在 API 方面，我们把标准模式和快速模式的服务速度都提升了 25%，让 GPT-6.3 Astra 成为我们迄今最快的前沿模型。</p>
-<p>使用额度提升 3 倍可是件大事。我估计接下来几周能用新的 Astra 干完一大堆活。</p>
-<p>这个模型的多模态能力也不止于图像输入。从新的模型页面来看：</p>
-<p>在 Responses API 中，你可以直接发送音频，用视频理解工具检查一段录像，或者用持久推理让 Astra 在多次工具调用中朝着一个目标持续推进。</p>
-<p>视频理解是基于工具的：你要么先把视频上传给 OpenAI，要么自己实现客户端执行他们新的 video_read_call 工具——它会请求比如 1 到 3 秒内、2fps、768x432 分辨率的帧，然后需要你返回四张 base64 编码的帧图像，外加编码后的 audio/wav 音频数据。</p>
-<p>持久推理模式让你能跑超长的提示——你可以向 Responses API 发送下面这段 JSON，给模型最多 24 小时来得出结论：</p>
-<p>reasoning={&quot;experimental&quot;: {&quot;persistent&quot;: {&quot;deadline&quot;: &quot;24h&quot;}}}</p>
-<p>我分别用低、中、高、xhigh 和 max 档位跑了几张骑自行车的鹈鹕图。下面是 xhigh 和 max 档的结果：</p>
-<p>我很喜欢这里的插画风格（可以对比之前的 OpenAI 模型）。max 档的鹈鹕把图层搞错了一点点——后腿和踏板跑到了后轮前面。不过整体还是相当不错的尝试。</p>
-<p>与此同时，Twitter 上到处都是用新 Astra 生成的惊艳 3D 场景例子。目前我最喜欢的是 Sharif Shameem 重现的旧金山 Sutro Baths 视频。</p>
-<p>来自 Hacker News</p>
-<p>标签：ai, openai, generative-ai, llms, pelican-riding-a-bicycle, llm-release, gpt</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>GPT-6.3 Astra
-Presumably OpenAI&#x27;s last flagship model of 2026? It looks like it&#x27;s a really good one.</p>
-<p>OpenAI&#x27;s self-reported benchmarks are strong:</p>
-<p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p>
-<p>Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:</p>
-<p>GPT-6.3 Astra&#x27;s 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead</p>
-<p>And notably for OpenAI subscribers and API users:</p>
-<p>We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.</p>
-<p>A 3x usage boost is a really big deal. I expect I&#x27;ll be getting a whole lot done with the new Astra over the next few weeks.</p>
-<p>The model is also multi-modal beyond just image inputs. From the new model page:</p>
-<p>In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls.</p>
-<p>Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data.</p>
-<p>That persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:</p>
-<p>reasoning={&quot;experimental&quot;: {&quot;persistent&quot;: {&quot;deadline&quot;: &quot;24h&quot;}}}</p>
-<p>I ran some pelicans at low, medium, high, xhigh, and max. Here&#x27;s xhigh and max:</p>
-<p>I really like the illustration style here (previous OpenAI models for comparison). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.</p>
-<p>Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem.</p>
-<p>Via Ha</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI 发布 GPT‑6.3 Astra：新一代旗舰模型登场</title>

@@ -1,56 +1,4 @@
 {
-  "x:https://x.com/GoogleLabs/status/2128938416318677249": {
-    "zh_title": "Project Genie 向 Google AI Ultra 订阅用户开放",
-    "zh_body": "Project Genie 现已向 Google AI Ultra 订阅用户开放，Google AI Pro 会员也可以加入候补名单（我们正在陆续放行更多用户！）\n\n今天就试试吧：https://t.co/2UNMXtCjWl"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/5/datasette-agent/": {
-    "zh_title": "Datasette Agent：SQLite 数据分析的 AI 助手（Datasette 降临节日历第 4 天）",
-    "zh_body": "Datasette Agent 是一个为 Datasette 打造的 AI 助手，能帮你分析和探索 SQLite 数据库里的数据。这段视频就是它的入门介绍。\n\n演示里还展示了 Datasette Agent 和 Datasette Charts 的集成效果，比如你可以让助手在图表上添加注释，解释可视化数据中出现的缺口。\n\n我录制这段视频用的是 agent.datasette.io 预览实例，你可以用 GitHub 账号登录（登录只是为了防滥用）亲自试试 Datasette Agent。\n\n另外，我也更新了 datasette.io 首页，把降临节日历放上去了。\n\n标签：sqlite、youtube、ai、datasette、生成式 AI、llms、datasette-agent、datasette-charts"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/5/datasette-llm/": {
-    "zh_title": "datasette-llm 0.2a0 发布",
-    "zh_body": "发布：datasette-llm 0.2a0\n\n安装 Datasette Agent 时总会一并拉入 datasette-llm 这个依赖，而 datasette-llm 本身又会拉入 LLM。\n\ndatasette-llm 现在给 Datasette 增加了一个 datasette llm 子命令，把 LLM 的标准命令全都带了过来。这意味着你可以这样配置 API 密钥：\n\ndatasette llm keys set openai\n# 在这里粘贴密钥\n\n以前你得直接用 LLM，但如果你是用 Homebrew 安装的 Datasette，或者先 uv tool install datasette 再装插件，那 LLM 根本不在你的 $PATH 里。\n\n标签：llm、datasette、生成式 AI、datasette-agent、ai、llms"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": {
-    "zh_title": "OpenAI与Anthropic联合声明：AI发现互联网加密弱点",
-    "zh_body": "近几个月，OpenAI和Anthropic的研究人员各自在测试未发布的模型时，发现了保护互联网的部分加密技术存在弱点。这些弱点出在底层数学原理上，而且一直就存在。这些发现不影响NIST的后量子标准，对公众也不构成迫在眉睫的威胁。[...]\n\n我们强烈支持政府呼吁加快向后量子密码学迁移——新标准依赖不同的数学原理，不存在同样的弱点。这些弱点也与Anthropic近期关于格密码的论文无关。\n\n——OpenAI与Anthropic联合声明，谈密码学近期进展\n\n标签：anthropic、ai-security-research、openai、密码学、ai"
-  },
-  "overseas:https://openai.com/index/joint-statement-recent-advances-cryptography": {
-    "zh_title": "OpenAI与Anthropic联合声明：在线加密存弱点，呼吁加快采用NIST后量子标准",
-    "zh_body": "OpenAI与Anthropic报告称，目前网上使用的一些加密技术存在弱点，并支持加快采用美国国家标准与技术研究院（NIST）的后量子标准——这些标准不受上述弱点影响。"
-  },
-  "macro:https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html": {
-    "zh_title": "AI正在改变劳动力市场——即便它没有消灭岗位",
-    "zh_body": "AI并没有造成美国大规模失业，但数据表明，它正在改变招聘方式、求职过程，以及员工花时间的方式。"
-  },
-  "overseas:https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/": {
-    "zh_title": "2026年必读的100篇AI论文：NeurIPS前瞻与alphaXiv精选",
-    "zh_body": "2026年有哪些AI论文值得全文细读？我们请五位行家各推荐一篇，最终收获了四篇。Daniel和swyx不约而同都选了递归语言模型（Recursive Language Models）。\n\n在我们的2026年论文索引中探索全部100篇论文 · 节目上线后可在YouTube观看带注释的版本\n\n去年NeurIPS上，我们与alphaXiv团队聊了聊如何找到好论文、如何让论文背后的工作更容易上手。今年悉尼NeurIPS开幕前，Vibhu和swyx约上了Rehaan Ahmad、Daniel Kim和Lino Le Van，问他们2026年真正会回头去读的论文是哪篇。\n\n团队先从alphaXiv的阅读数据入手，然后又去问研究人员：这些数字漏掉了什么？我们为这期节目做了一个可搜索的配套页面，方便你建立自己的阅读清单。你可以选一个主题，比如智能体记忆或GPU内核，筛选短篇PDF，或者对比被引用最多的论文和在X上讨论最热烈的论文。NeurIPS标签页会显示哪些论文入选了会议日程。你也可以直接浏览alphaXiv的NeurIPS 2026论文索引。\n\n我们的四篇精选\n\nRehaan选了《Finetuning with Sampling》，重新审视监督微调到底能走多远。Lino选了LeJEPA，看重的是它在学习表征上的思路。Daniel选了《Recursive Language Models》，它让模型用代码来检查长输入。swyx也选了同一篇。Vibhu选了MiMo-V2.6，看中的是多教师蒸馏，以及团队公开分享的一次大规模强化学习运行。\n\n本期内容\n\n递归语言模型如何读取超出上下文窗口的提示词\n\n为什么你采样的示例会改变微调的效果\n\nDFlash中的扩散草稿与DSpark中的负载感知验证\n\n循环Transformer以及何时停止推理\n\n为什么Lino会把DeepSeek-V4.1-Flash叫作“DeepSeek V5”\n\n可解释性方法的“死鲑鱼测试”\n\n单遍生成与连续潜在扩散\n\nFast-WAM如何从视频中学习，并在叠毛巾时跳过生成帧\n\n用OpenResearch运行和追踪实验\n\n节目中的论文亮点\n\n我们按alphaXiv的分类逐一过了一遍，聊了聊哪些论文让人眼前一亮。下面挑几篇重点说说。\n\n智能体\n\nDaniel选的《递归语言模型》让模型把长提示词拆开，把更多算力花在难啃的部分上。递归语言模型\n\n后训练\n\nRehaan选的《Finetuning with Sampling》探讨的是：当专家示例被重塑得更接近模型自己会产出的内容时，监督微调能走多远。Finetuning with Sampling\n\n推理\n\nRehaan把DFlash和DSpark配成一对：DFlash用扩散来起草token，DSpark则在服务器变忙时调整验证的力度。DFlash · DSpark\n\n架构\n\nRehaan特别挑出两篇循环Transformer论文。《Fixed-Point Reasoners》探讨的是……"
-  },
-  "x:https://x.com/rauchg/status/2129406860239520128": {
-    "zh_title": "Vercel 核心测试突破 2 万项，验证闭环成产品加速器",
-    "zh_body": "https://t.co/3Z4NESzNKd 已经通过了 2 万项核心测试，而每次发布总共要跑大约 3 万项验证。这是一笔会不断复利增值的投入……验证闭环越强，智能体就能越快地把 PR 合进来，产品质量也就越高…… https://t.co/M2WSZxMaoK"
-  },
-  "x:https://x.com/garrytan/status/2129401771231785389": {
-    "zh_title": "这才是真正ASI的预警信号",
-    "zh_body": "我会把这看作真正ASI（超级人工智能）的一个真实预警信号。https://t.co/cvveAdMSwf"
-  },
-  "x:https://x.com/garrytan/status/2129401196611793354": {
-    "zh_title": "恢复SAT考试：加州大学系统必须重拾学术卓越",
-    "zh_body": "恢复SAT考试。加州大学系统必须重新致力于学术卓越和择优录取，而不是图省事地搞道德作秀。https://t.co/wqjZ2cH9ZD"
-  },
-  "x:https://x.com/rauchg/status/2129391942257746216": {
-    "zh_title": "酷！速度还会越来越快 :)",
-    "zh_body": "酷！速度还会越来越快 :)\n\nhttps://t.co/dsayFoW73d"
-  },
-  "x:https://x.com/joshwoodward/status/2129386299610267982": {
-    "zh_title": "Gemini iOS版重写：代码减90%，体验大提升",
-    "zh_body": "✅ 小毛病修好了：Gemini iOS 应用的消息加载更快了，动画更顺滑，布局精度也更高了。\n\n日积月累，我们 Gemini iOS 的聊天视图控制器膨胀到了 6.4 万行，全是架构上的历史包袱和各种小毛病。我们的一位工程师把它重写成了 6000 行。代码量少了 90%。各项指标全面上升。给你的工程师配上强大的 Gemini 4 模型吧！\n\n目前整个应用里还有好几个这样的重写正在进行中。后续还有更多！"
-  },
-  "x:https://x.com/amasad/status/2129380162903130561": {
-    "zh_title": "Nuance Labs新虚拟人几乎跨过恐怖谷，AI精神错乱感升级",
-    "zh_body": "Nuance Labs 推出的这些新虚拟形象，似乎刚刚好跨过了恐怖谷，结果反倒解锁了一种更高级的“AI 精神错乱感”。\n\n（配视频链接：https://t.co/acGfVLlEoa）"
-  },
   "x:https://x.com/rauchg/status/2129347953827668189": {
     "zh_title": "𝕏 MCP 太好用了：让任何智能体都能基于实时动态作答",
     "zh_body": "𝕏 MCP 实在太好用了。它让任何智能体都能基于当下正在发生的事来作答，不再凭空瞎猜。"
@@ -798,5 +746,57 @@
   "overseas:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": {
     "zh_title": "Datasette 支持 Bluesky 登录，并介绍 Datasette 权限系统（降临节日第12天）",
     "zh_body": "这个视频介绍了全新的 datasette-auth-atproto 插件，它为 Datasette 实例添加了“用 Bluesky 登录”的功能，或者任何其他 AT Protocol 身份。\n\n与 datasette-auth-github 不同，这个插件不需要你先在第三方服务上配置 OAuth 提供方。安装插件后，它就会立即开始工作。\n\n这里是关于 Datasette 认证和权限方法的完整文档。\n\n标签：youtube, datasette, bluesky"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
+    "zh_title": "datasette-auth-atproto 0.1 发布",
+    "zh_body": "发布：datasette-auth-atproto 0.1\n\n这是 Datasette 的一个新认证插件，也是今天 advent 视频的主题。它让你可以用 Bluesky 账号或其他兼容的 AT Protocol 标识符登录任何 Datasette 实例。\n\n整个体验很像 OpenAI，甚至也用类似 URL 的标识符（我的 Bluesky/AT Protocol 句柄是 simonwillison.net）作为身份来发起登录流程。\n\n不过，用 Bluesky/AT Protocol 登录我最喜欢的一点是：不需要任何设置。如果你想用 GitHub 或 Google 这类提供商做 OAuth，得先到它们迷宫般的后台面板里配置集成。而用 AT Protocol，你只要装上这个 Datasette 插件就完事了。\n\n标签：bluesky、datasette、openai"
+  },
+  "x:https://x.com/thsottiaux/status/2131982894872789205": {
+    "zh_title": "怕错过GPT-6.3 Astra？私信我领一个月Pro 100免费体验",
+    "zh_body": "如果你有错失恐惧症（FOMO），觉得自己订错了套餐，那就私信我，我会送你一个月免费的 Pro 100，让你试试 GPT-6.3 Astra。\n\n我手上有 500 个兑换码可以发。"
+  },
+  "x:https://x.com/ryolu_/status/2131953317786083708": {
+    "zh_title": "在台湾日月潭路上用GPT-6.3 Astra做的实时雨景",
+    "zh_body": "刚去了台湾的日月潭 🇹🇼\n\n回程路上用 gpt-6.3 astra 做了这个\n\n它在浏览器里靠 WebGPU 实时运行。打开声音，让雨下起来，留下来看日落\n\nhttps://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1"
+  },
+  "x:https://x.com/rauchg/status/2131950687844233453": {
+    "zh_title": "代际云：新一代云服务",
+    "zh_body": "代际云 https://t.co/BmxcK2uuQV"
+  },
+  "x:https://x.com/thenanyu/status/2131950127984291859": {
+    "zh_title": "Gotchu",
+    "zh_body": "Gotchu\n\nhttps://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me"
+  },
+  "x:https://x.com/thsottiaux/status/2131944016975696273": {
+    "zh_title": "让Astra从推文串挑10个例子剪成视频",
+    "zh_body": "我让Astra从这条推文串里挑出10个例子，剪成一个视频。\n\n“翻一遍 https://t.co/V4ec9oRSxo ，找出10个让人眼前一亮、类型各异的例子，配上音乐做成视频，再发回X上。要视觉化的，但别把底下的例子都搞成游戏或动画——这类东西大家见得多了，也都知道它在这方面已经强得离谱。”"
+  },
+  "x:https://x.com/garrytan/status/2131933774892118036": {
+    "zh_title": "用 Astra 6.3 同时搞定手头所有项目，比周六玩 GTA6 还爽",
+    "zh_body": "用 Astra 6.3 同时修复我手头正在推进的每一个项目，这感觉比周六窝着打 GTA6 还要带劲。"
+  },
+  "x:https://x.com/nikunj/status/2131925572175433783": {
+    "zh_title": "每年回家，妈妈都为我们准备新主题的庆祝",
+    "zh_body": "每年我们回家，妈妈都会为我们策划一个新的主题庆祝活动。\n\n今年的主题是汽车，为了庆祝我儿子对各种汽车的痴迷。往年有过“船长”主题、我落地时为我花主题婚礼准备的玫瑰花瓣、为我女儿准备的公主/瑞秋女士主题，还有数不清的其他主题。\n\n每年我们都告诉父母，我们会打车回家，因为所有国际航班通常都在当地时间凌晨1点到4点之间到达。\n\n每年爸爸都礼貌地婉拒，然后依然带着最灿烂的笑容出现，尽管他几乎一夜没睡（这次我们的航班凌晨1点提前到达）。他的孙辈，5岁和2岁，跑向他，迫不及待地告诉他飞行的一切，以及他们回家有多兴奋。现在我的婆婆和小叔子也会来接孩子们回家。\n\n最后当我们到家时，我的祖父母通常还醒着迎接我们，喂他们的曾孙们。年龄不饶人，但他们的温暖无穷无尽。当然，他们总是责怪我们没给孩子吃饱😅\n\n不知道我做了什么才配得上这么好的长辈，但很感激拥有他们所有人。重要的不是他们做了多少，而是那份纯粹的心意。直到我自己有了孩子，我才意识到他们的价值，坦白说，我仍然把他们的付出视为理所当然。但如果这引起了你的共鸣，那就多拥抱他们，然后告诉他们你爱他们！"
+  },
+  "x:https://x.com/petergyang/status/2131902599259681186": {
+    "zh_title": "为Jacky讨个公道",
+    "zh_body": "为Jacky讨个公道 https://t.co/aM3fboMNF2"
+  },
+  "x:https://x.com/swyx/status/2131898680370516135": {
+    "zh_title": "两条链接：AI 时代的资源与思考",
+    "zh_body": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7"
+  },
+  "x:https://x.com/petergyang/status/2131891791440019772": {
+    "zh_title": "70小时通关《GTA 6》后，我的真实评测",
+    "zh_body": "我花了70小时通关《GTA 6》，以下是评测：\n\n1. 杰森和露西亚的斗嘴是游戏的核心。只要有机会，我就让他俩一起行动。我喜欢这两个角色想要摆脱犯罪、开始新生活的动机，以及这如何迫使你选择把钱花在哪里（比如家庭储蓄，或者新车和枪械）。\n\n2. 策划银行抢劫总是让人兴奋。我喜欢某些准备工作能帮你更轻松地抢劫银行金库（比如在附近车库藏一辆车以便快速换车），但我也喜欢抢劫出错时那种疯狂的局面。例如，我操控露西亚时，为了摆脱四星通缉逃进沼泽，差点被鳄鱼吃掉。不得不以几乎为零的血量等待杰森来救我。\n\n3. 最精彩的时刻是每一章的最终任务。一个小建议：让AI给你一份无剧透的章节列表，这样你就能在最终任务前存档并重玩。我最喜欢的是第一章结尾，因为它太出人意料了；还有第三章结尾，因为完美完成抢劫所需的技巧。这些任务比99%的大片都更刺激。\n\n4. 故事并不完美。主要反派本可以在整个游戏中更有存在感，而不是几乎没什么镜头。第五章也有点离谱，新角色我毫不关心，任务也荒诞不经。但结局很感人，甚至令人惊讶，也许是因为我打出了最好的结局🙂 露西亚的配音演员Manni值得所有的赞美。\n\n5. Justice乐队的音乐太棒了。原创歌曲都是神曲，而且出现在恰当的时刻。我喜欢Dua Lipa的《Go Easy》，现在是我健身时的必听曲目：）\n\n6. 我对游戏毫无自制力，所以只玩杰作，比如《博德之门3》、《赛博朋克2077》，现在还有《GTA 6》。这款游戏和《赛博朋克》的《往日之影》是我玩过的最好的剧情驱动开放世界游戏。我不后悔花了70小时，还打算完成剩下的支线任务。\n\n7. 很明显，这款游戏的每个角落都是手工打造的，因为有人在乎每一句NPC台词、每一个随机事件和每一个小细节。我不认为任何AI能在没有人类指导的情况下生成接近这样的内容。我期待更多既关心工艺、又能运用最佳AI工具将梦想变为现实的游戏开发者带来杰作，而不是一键生成的垃圾。\n\n简而言之：这是有史以来最好的开放世界爱情故事，去玩吧。"
+  },
+  "x:https://x.com/danshipper/status/2131884080262238450": {
+    "zh_title": "完整报道见 @every 前沿动态",
+    "zh_body": "完整报道请见 @every 前沿动态：https://t.co/4xsreOvWuq"
+  },
+  "x:https://x.com/danshipper/status/2131883963006468135": {
+    "zh_title": "完整实验报告见 @every 前沿动态",
+    "zh_body": "完整实验报告见 @every 前沿动态：https://t.co/PqUtuPDOZF"
   }
 }

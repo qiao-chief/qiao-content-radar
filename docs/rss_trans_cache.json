@@ -1,8 +1,4 @@
 {
-  "x:https://x.com/zarazhangrui/status/2128939130004570338": {
-    "zh_title": "下周六我在旧金山办快闪咖啡馆，专为想让数字作品好看的非专业设计师",
-    "zh_body": "下周六我将在旧金山办一个快闪咖啡馆！这是为那些想让自己的数字作品看起来好看、但不是专业设计师的人准备的。来用我一直在做的一款产品给你的数字内容做个大改造吧。\n\n不需要任何设计技能！我们会提供糕点、咖啡和氛围🥐 上午10点到下午1点半之间随时来。\n\n报名：https://t.co/Hmlf9yMDEI"
-  },
   "x:https://x.com/GoogleLabs/status/2128938416318677249": {
     "zh_title": "Project Genie 向 Google AI Ultra 订阅用户开放",
     "zh_body": "Project Genie 现已向 Google AI Ultra 订阅用户开放，Google AI Pro 会员也可以加入候补名单（我们正在陆续放行更多用户！）\n\n今天就试试吧：https://t.co/2UNMXtCjWl"
@@ -798,5 +794,9 @@
   "x:https://x.com/sama/status/2131546209353634026": {
     "zh_title": "乐见其成",
     "zh_body": "我很高兴看到这个 https://t.co/RRkc0cm1sl"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": {
+    "zh_title": "Datasette 支持 Bluesky 登录，并介绍 Datasette 权限系统（降临节日第12天）",
+    "zh_body": "这个视频介绍了全新的 datasette-auth-atproto 插件，它为 Datasette 实例添加了“用 Bluesky 登录”的功能，或者任何其他 AT Protocol 身份。\n\n与 datasette-auth-github 不同，这个插件不需要你先在第三方服务上配置 OAuth 提供方。安装插件后，它就会立即开始工作。\n\n这里是关于 Datasette 认证和权限方法的完整文档。\n\n标签：youtube, datasette, bluesky"
   }
 }

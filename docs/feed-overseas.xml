@@ -6,6 +6,24 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette 支持 Bluesky 登录，并介绍 Datasette 权限系统（降临节日第12天）</title>
+    <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
+    <guid isPermaLink="false">overseas-809d5ea15c65ed5e</guid>
+    <pubDate>Sun, 13 Dec 2026 07:54:53 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这个视频介绍了全新的 datasette-auth-atproto 插件，它为 Datasette 实例添加了“用 Bluesky 登录”的功能，或者任何其他 AT Protocol 身份。</p>
+<p>与 datasette-auth-github 不同，这个插件不需要你先在第三方服务上配置 OAuth 提供方。安装插件后，它就会立即开始工作。</p>
+<p>这里是关于 Datasette 认证和权限方法的完整文档。</p>
+<p>标签：youtube, datasette, bluesky</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
+This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &quot;Sign in with Bluesky&quot;, or any other AT Protocol identity, to your Datasette instance.</p>
+<p>Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>
+<p>Here&#x27;s full documentation on Datasette&#x27;s approach to authentication and permissions.</p>
+<p>Tags: youtube, datasette, bluesky</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] GPT-6.3 Astra：OpenAI 11岁生日礼物，更聪明、成本降3倍、原生音视频、3D渲染惊艳、持久模式</title>
     <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
     <guid isPermaLink="false">overseas-319eda35164f606a</guid>
@@ -161,26 +179,6 @@ Presumably OpenAI&#x27;s last flagship model of 2026? It looks like it&#x27;s a 
 <p>I really like the illustration style here (previous OpenAI models for comparison). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.</p>
 <p>Meanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem.</p>
 <p>Via Ha</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-graphql 3.2a0 发布</title>
-    <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-    <guid isPermaLink="false">overseas-ceabf40805ab1a5b</guid>
-    <pubDate>Sat, 12 Dec 2026 05:16:05 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/11/datasette-graphql/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-graphql 3.2a0</p>
-<p>可选集成 Datasette Agent。如果你把 datasette-graphql 和 Datasette Agent 一起安装，这个 agent 就会获得一些工具，用来帮忙编写和测试 GraphQL 查询。#110</p>
-<p>我在最新的 advent 视频里演示了这个功能。</p>
-<p>标签：datasette、graphql</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-graphql 3.2a0</p>
-<p>Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110</p>
-<p>Demonstrated in my latest advent video.
-    
-    
-        
-Tags: datasette, graphql</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] OpenAI 发布 GPT‑6.3 Astra：新一代旗舰模型登场</title>

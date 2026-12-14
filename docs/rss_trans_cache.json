@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/mattturck/status/2129334177736904812": {
-    "zh_title": "美国AI，中国根？谁在蒸馏谁",
-    "zh_body": "美国AI，中国根？谁在蒸馏谁——@natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB"
-  },
-  "x:https://x.com/steipete/status/2129332031926800569": {
-    "zh_title": "Claw、Grokbot，还是你最近在用的那个？",
-    "zh_body": "/r/dot/claw、grokbot，或者你最近在用的随便哪个。"
-  },
-  "x:https://x.com/steipete/status/2129331569391550546": {
-    "zh_title": "通过iMessage向你的Dot分享位置",
-    "zh_body": "你可以通过 iMessage 把你的位置分享给你的 dot。\n\n把这个和 https://t.co/fz4chu9IHW 结合起来，现在我一去健身房，我的 dot 就会自动当起 DJ。"
-  },
   "x:https://x.com/sama/status/2129317661616337322": {
     "zh_title": "那个能成事的小点",
     "zh_body": "那个能成事的小点：https://t.co/7HH3cayq3f"
@@ -798,5 +786,17 @@
   "x:https://x.com/thsottiaux/status/2131869234397696476": {
     "zh_title": "速度已回归目标区间，尽情用吧",
     "zh_body": "速度已回到目标范围内。放开用吧。https://t.co/eP713RGAkg"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/13/shot-scraper-video/": {
+    "zh_title": "shot-scraper video：让 AI 代理给自己的操作录视频",
+    "zh_body": "今年早些时候，我在 shot-scraper 这个命令行工具里加了个 video 命令。shot-scraper 本来就是用来在终端里截图、跟网页打交道的，现在它能录视频了。\n\nshot-scraper video 用 YAML 格式来描述一串操作：对着某个网站按顺序执行这些动作，同时把整个过程录成视频。这个格式是特意设计成方便 AI 代理来写的——代理先读一遍 shot-scraper video --help 的输出，学会语法，然后就能自己写脚本了。\n\n标签：youtube、shot-scraper、coding-agents"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/13/astra-is-a-beast/": {
+    "zh_title": "GPT-6.3 Astra 在视频创作与3D建模上堪称猛兽",
+    "zh_body": "它才正式开放大约48小时，但已经很快让人看明白：OpenAI 新模型 GPT-6.3 Astra 最令人印象深刻的能力之一，就是它在2D和3D动画与建模上的天赋。\n\n我会分享一些我自己的实验，并深入聊聊它是怎么做出这些结果的。\n\n2D动画AI大杂烩\n\nMatthew Berman 分享了他用提示词“制作你能做出来的最像AI大杂烩的视频”得到的结果。我忍不住自己也试了完全一样的提示词。\n\n我是在 ChatGPT iOS 应用里跑的，开了一个全新的“工作”会话，用的是 GPT-6.3 Astra Ultra。下面就是产出的那个怪东西：\n\n\n\nAstra 显然对“大杂烩美学”有着大师级的理解。从推理轨迹里能看到：\n\n小猫过生日零点赞，哭得把迪拜都淹了。我已经有了开场镜头，现在要拉一只骑自行车的鹈鹕来救援。\n\nOpenAI 今年早些时候已经让他们的视频生成模型 Sora 退役了。那 Astra 是怎么做出这个动画视频的？\n\n不出所料，答案是代码，再加上他们的静态图像生成模型。\n\nAstra 一开始先用 image_gen 工具生成了几张参考图。烦人的是，这个工具不暴露底层图像模型的具体版本，但我猜是 ChatGPT Images 2.6，11月4日发布的。\n\n这是其中一张参考图：\n\n我把它发给图像生成器的提示词提取到了这个 markdown 文件里。几个亮点：\n\n几乎冒犯人的煽情超写实 CGI，细节丰富，过饱和的橙青色调，过曝的金色轮廓光，巨大圆润湿漉漉玻璃般无辜的眼睛带着多重高光。纯媚俗，虚幻引擎式的极繁主义，获奖级病毒式社交媒体大杂烩。[...]\n\n救援者是一只拟人化的白鹈鹕，长着橙色喉囊和喙，身体是职业健美运动员那种夸张的肌肉身材，覆盖白色羽毛，穿着亮红色背心和金链子。滑稽地肌肉发达，极其英雄气概。\n\n为什么是骑自行车的鹈鹕？有一瞬间我以为它从模型权重里学到了我的基准测试，但结果是 ChatGPT 的记忆功能在我没要求的情况下，悄悄把关于“骑自行车的鹈鹕”（以及一长串吓人的其他个人上下文）的笔记注入了对话。我继续不喜欢这个功能。\n\n当我问它为什么选鹈鹕时，它说：\n\n这是给你故意埋的彩蛋。我从之前的对话里知道，骑自行车的鹈鹕是你标志性的AI图像生成基准测试。\n\n把它变成一个荒谬地肌肉发达的47岁单亲爸爸，骑车穿越被淹的迪拜，看起来是这个基准测试的自然进化。\n\nAstra 有一种冷幽默，我还挺享受的。\n\n但咱们聊聊代码\n\n在 Astra 自己的……"
+  },
+  "macro:https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html": {
+    "zh_title": "沃什接棒美联储，库克案恐难再回避",
+    "zh_body": "丽莎·库克的案子考验了杰罗姆·鲍威尔。接下来，轮到凯文·沃什了。"
   }
 }

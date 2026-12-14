@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月14日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-14</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 08:29:14 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Swyx 推荐：任何带搜索的应用直接嵌入这个组件</h3>
+<p><code>Swyx</code> · 2026-12-12 · <a href="https://x.com/swyx/status/2131660072971342019">看推文 ↗</a></p>
+<blockquote><p>Swyx 说，只要你的应用里有搜索功能，就该立刻用 bramus 做的这个现成组件。不用自己从零写搜索界面，直接嵌进去就能用，省掉一大块开发时间。对不懂代码、靠 AI 搭工具的人来说，这类拿来即用的零件最实用。</p></blockquote>
+<h3>2. 回家一小时，AI 修好全家网络和电视</h3>
+<p><code>Nikunj Kothari</code> · 2026-12-12 · <a href="https://x.com/nikunj/status/2131728344714772732">看推文 ↗</a></p>
+<blockquote><p>Nikunj 回家后把最新模型用在父母家：一小时内查出坏掉的网线、网速提了 3 倍，还重新调好网络设置，顺手把两台电视里没用的预装应用清掉、界面改得更顺手。说明 AI 能直接接手家里的真实杂活，不只是聊天。</p></blockquote>
+<h3>3. Astra 持久模式实测：同一任务三种模式对比</h3>
+<p><code>Dan Shipper</code> · 2026-12-12 · <a href="https://x.com/danshipper/status/2131880392089075846">看推文 ↗</a></p>
+<blockquote><p>Dan Shipper 把 Astra 6.3 的持久模式做了可视化对比：同一个任务（重写一个随手拼出来的烂代码库），分别用 high、xhigh 和 persistent 三种模式跑。能直观看出多花时间让 AI 持续干活，结果差多少，帮你判断什么时候值得开持久模式。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3629.10</code></td><td>🟢 ▼ -0.65%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3989.75</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🔴 ▲ +0.03%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.88%</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.473</code></td><td>🟢 ▼ -3.06%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3768.7</code></td><td>🔴 ▲ +0.67%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
+<h3>1. 美联储换帅在即，库克案成关键变量</h3>
+<p><code>CNBC Economy</code> · 2026-12-13 · <a href="https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html">看原文 ↗</a></p>
+<blockquote><p>专家指出，美联储理事库克相关案件此前考验了鲍威尔，接下来可能轮到新主席沃什面对。这意味着美联储人事与决策独立性存在不确定性，利率路径可能受政治因素干扰。对国内投资者来说，美元资产波动会加大，资金流向对美联储换届和内部博弈更敏感，需留意政策信号反复带来的大类资产震荡。</p></blockquote>
+<h3>2. 别对科技巨头征税，直接拿股份</h3>
+<p><code>Project Syndicate</code> · 2026-12-11 · <a href="https://www.project-syndicate.org/commentary/ai-wealth-belongs-to-society-which-produced-it-by-yanis-varoufakis-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家认为，对科技巨头征财富税不仅操作上难以落地，更隐蔽的问题是它默认了巨头对某些本不属于它们的资源拥有私人所有权。主张改用直接持股方式分享收益。这反映全球对科技垄断和财富集中的政策收紧倾向，对理解美股科技板块估值风险和中国科技企业监管环境有参考意义，也提示资金对政策风向的敏感度。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月13日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-13</link>
     <guid isPermaLink="false">qiao-brief-2026-12-13</guid>
@@ -378,30 +402,6 @@
 <h3>2. 中国收紧对外投资，资金出海变难</h3>
 <p><code>CNBC Economy</code> · 2026-12-01 · <a href="https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html">看原文 ↗</a></p>
 <blockquote><p>中国开始执行更严的对外投资规则，对资金、技术和人才外流加强审查，企业出海也更谨慎。这意味着官方在管住资本流向，国内资金想大规模流出更难，反过来可能让部分资金留在境内寻找机会，对人民币汇率和国内资产价格是偏稳的信号。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 11月30日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-11-30</link>
-    <guid isPermaLink="false">qiao-brief-2026-11-30</guid>
-    <pubDate>Mon, 30 Nov 2026 18:20:12 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 长跑型AI代理难在哪：集成与人工介入</h3>
-<p><code>Aaron Levie</code> · 2026-11-29 · <a href="https://x.com/levie/status/2127123010494865813">看推文 ↗</a></p>
-<blockquote><p>Box CEO 点评：AI 代理不只在写代码时好用，放到其他业务里就难「设置完不管」。集成、升级、评测、上下文衰减、关键节点要人拍板，每个场景都得单独调。想用 AI 跑长流程的人，先想清楚这些坑。</p></blockquote>
-<h3>2. YC掌门把AI代理群切到Neon，撞上限流</h3>
-<p><code>Garry Tan</code> · 2026-11-30 · <a href="https://x.com/garrytan/status/2127257333114036375">看推文 ↗</a></p>
-<blockquote><p>Garry Tan 说自己把「代理群」换到 Neon 上跑，结果连企业版密钥都触发限流。说明多代理并行干活已是真实工作流，但配额和限流是当下绕不开的瓶颈，动手前要算好调用量。</p></blockquote>
-<h3>3. 投资人实测一周最惊艳的新AI产品</h3>
-<p><code>Nikunj Kothari</code> · 2026-11-30 · <a href="https://x.com/nikunj/status/2127261837637148904">看推文 ↗</a></p>
-<blockquote><p>Nikunj Kothari 说这周试了一堆产品，最炸的是其中一个，预言它会像 Replit 一样催生上百万个小项目。适合想找「下一个值得上手试」的工具的人，先记下这个信号，等它开放就去玩。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3674.49</code></td><td>🔴 ▲ +1.89%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4114.32</code></td><td>🔴 ▲ +1.26%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.03</code></td><td>🔴 ▲ +0.26%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.94%</code></td><td>🔴 ▲ +1.82%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.442</code></td><td>🔴 ▲ +0.01%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3679.2</code></td><td>🔴 ▲ +0.29%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6539</code></td><td>🟢 ▼ -0.00%</td></tr></tbody></table>
-<h3>1. 日本核心通胀或破3%，加息预期升温</h3>
-<p><code>CNBC Economy</code> · 2026-11-30 · <a href="https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html">看原文 ↗</a></p>
-<blockquote><p>日本央行行长植田和男表示，受AI相关需求、油价高企和日元贬值影响，日本生产者价格指数仍高达约7%，2027年核心通胀可能超过3%，市场对加息预期升温。这意味着日元套利资金可能回流，全球美元流动性趋紧，对新兴市场包括中国股市和债市的外资流向形成压力，投资者需关注日元汇率和日债收益率变化。</p></blockquote>
-<h3>2. 美国假日消费缩水，通胀侵蚀购买力</h3>
-<p><code>CNBC Economy</code> · 2026-11-27 · <a href="https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html">看原文 ↗</a></p>
-<blockquote><p>美国家庭在2026年面临食品、出行和礼物全面涨价，通胀与伊朗冲突引发的能源冲击挤压假日预算，连玩具价格都在上涨，消费者被迫缩减开支。这说明美国内需韧性正在被高物价侵蚀，美联储降息空间受限，美元可能维持强势，中国出口企业需警惕订单走弱，同时关注资金避险流向美元资产对人民币汇率的扰动。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

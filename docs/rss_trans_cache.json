@@ -1,60 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/7/datasette-llm-2/": {
-    "zh_title": "datasette-llm 0.3a0 版本发布",
-    "zh_body": "发布：datasette-llm 0.3a0\n\n拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面上为每个用途选择默认模型，并设置允许或禁止使用哪些模型。datasette.yaml 中的设置优先级更高。更改会存储在 Datasette 的内部数据库中，页面会显示谁更改了什么的历史记录。#14\n\n今天的降临节日历视频在 4 分 26 秒处演示了这个功能。它看起来是这样的：\n\n标签：llm, datasette"
-  },
-  "x:https://x.com/levie/status/2130181274728046692": {
-    "zh_title": "上下文决定一切：企业AI成败的关键",
-    "zh_body": "对于AI代理来说，上下文就是一切，它将完全决定企业能否真正从AI中获得实实在在的杠杆效应。如果人们需要获取正确的数据才能高效工作，那么AI代理对此的需求要强100倍。\n\n基本上在整个IT发展史上，知识管理一直是最费力不讨好的企业工作类别之一。而现在，它可能突然成为最重要的领域之一。\n\n在大多数企业中，这些项目和计划之所以失败，是因为信息会变得过时和失效。好处相当有限，因为最好的情况也不过是员工在查找所需信息时每天节省一个小时。大量的维护工作，有限的收益。\n\n现在，AI代理登场了。AI代理是我们第一次拥有可以以机器速度读取和处理的信息。而且规模几乎是无限的。这意味着获取正确信息所带来的杠杆效应急剧增加，而使用错误信息所带来的灾难也相应地严重。\n\n这些上下文存在于我们的企业信息中，公司如何组织、治理并在人与AI代理之间连接这些信息，几乎将决定它们能用AI走多快。\n\n各种规模的企业都需要解决这个巨大的问题。对于今天能够为企业构建这一能力的任何人来说，都有大量的机会。这一切都不会自然发生——它需要真正的纪律和努力，但产出收益将变得巨大。"
-  },
-  "x:https://x.com/swyx/status/2130162035245937082": {
-    "zh_title": "ScottWu46 招募「复仇者」的底层逻辑",
-    "zh_body": "说白了，这就是 @ScottWu46 招募「复仇者」的方式。https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct"
-  },
-  "x:https://x.com/amasad/status/2130156093502579165": {
-    "zh_title": "用重复性劳损（RSI）换高薪，工程师这钱挣得值吗？",
-    "zh_body": "给工程师开出高薪，代价却是让他们患上重复性劳损（RSI），这事儿听着还挺“不错”的。https://t.co/pN8msfOX1K"
-  },
-  "x:https://x.com/swyx/status/2130149628951793938": {
-    "zh_title": "Codex悄悄停更增长数据，没人察觉；Antigravity用户破500万",
-    "zh_body": "我觉得挺有意思的：Codex突然有一天就不再公布每日增长数字了，结果既没人抱怨，也没人惦记。\n\n上面这张图是@petergostev 最后更新的版本。\n\n另一边，@_mohansolo 现在公布 Antigravity 有 500 万用户，这个量级正好是 Codex 五月份时的水平。"
-  },
-  "x:https://x.com/joshwoodward/status/2130138895178506438": {
-    "zh_title": "多数创作工具逼你从零开始，Pillowfort 让你从零或一键 Remix",
-    "zh_body": "大多数创作工具都逼着你从零开始。而用 Google Labs 的 Pillowfort，你既可以从零创作，也可以随手抓一个有趣的示例，点一下 Remix，就能把它变成全新的东西。如今 Remix 在表情包、视频和游戏里很流行，但我们觉得，随着时间推移，它会扩散到更多领域！"
-  },
-  "x:https://x.com/nikunj/status/2130134221817802837": {
-    "zh_title": "AI 内部，住着两只狼",
-    "zh_body": "AI 内部，住着两只狼。\n\n有些人一辈子深耕一门手艺，突然感到无力。想想那些写了五到十年代码的人，一觉醒来发现，自己可能再也不用写代码了。手写代码已经不重要了，更重要的是它上面的抽象层。我很多写代码的朋友都有那种失落感：“我甚至都不想再写代码了。”\n\n那些在一个数学问题上钻研了五到十年的人也一样。一个又一个实验，像纳维-斯托克斯方程或黎曼猜想这样的难题，被 AI 攻克了。我确实在数学家里看到很多恐惧、不确定和怀疑。作为一个不在那两个领域的人，我对此有很深的共情。我绝不是说说完了。但你能感觉到他们身上的一点冷漠，就像，天哪，我一辈子磨这门手艺到底在干嘛？这完全合理。\n\n然后是另一边，人们突然如此自由。想想普通消费者，或者像我这样的产品人。我最后聊到的人更多在光明面，那些有行动力的人，突然被解开了枷锁。一个有强大分销或销售能力的人，终于能打造自己梦想中的产品了。\n\n那个曾被软件束缚的外科医生，现在自己做了软件，端到端地跑通一切。一个朋友的奶奶，只是通过和 Muse 聊天发现了这个，现在就能开店、做教学工具。这些人简直乐上天了。他们不必再受限于自己做事的知识。只要他们和 AI，加上大量坚持和行动力，问出深入、好奇的问题，就能实现我这辈子想都想不到的事。他们最大的障碍只是时间和行动力。\n\n疯狂的是，这就是我们生活的分裂世界：人们要么在经历存在危机，要么在狂喜，中间隔着巨大的山谷。我不认为有谁真正赢了。随着这些模型的递归自我改进增强，抽象层次会不断升高，我们需要开放心态，未来在于继续更有野心，是我们 AND AI。"
-  },
-  "x:https://x.com/petergyang/status/2130132842059534504": {
-    "zh_title": "12岁少年跳起踩踏倒地者头颈，至今难以置信",
-    "zh_body": "还是不敢相信，一个12岁的孩子竟然跳起来，踩在已经倒地的Jacky的头部和脖子上。说实话，我现在想起来还是很生气。"
-  },
-  "x:https://x.com/garrytan/status/2130125584378528197": {
-    "zh_title": "AI时代：会说话，就能造东西",
-    "zh_body": "AI意味着：只要你能开口说话，你就能动手做东西。\n\nhttps://t.co/me2vJrhTih https://t.co/jzFf5nuE4R"
-  },
-  "x:https://x.com/adityaag/status/2130122426575204644": {
-    "zh_title": "赶紧给这孩子颁个菲尔兹奖吧",
-    "zh_body": "赶紧给这孩子颁个菲尔兹奖吧。https://t.co/M46eA2mO7x"
-  },
-  "x:https://x.com/petergyang/status/2130105107627102466": {
-    "zh_title": "“我们永远不会招一千个人”",
-    "zh_body": "“我们永远不会招一千个人。”\n\n来自 @spawn 的 @jsnnsa 说：\n\n“这主要是因为智能体现在能完成大约一千人份的工作量。\n\n2024 年我刚创办 Spawn 时，发过一条推文，大意是：我觉得一家公司只靠不到 20 个人，也有可能做到上市。\n\n这个看法到现在没变。真要说的话，我觉得人数还会更少。”\n\n📌 观看我们的完整节目：https://t.co/DQer8P4J21"
-  },
-  "x:https://x.com/petergyang/status/2130101382900510794": {
-    "zh_title": "人们最想知道的5个问题是什么？",
-    "zh_body": "@ahuja_karan @grok 人们最想知道的5个问题是什么？"
-  },
-  "x:https://x.com/swyx/status/2130027441737568402": {
-    "zh_title": "@pangram 我的主题演讲在直播开始约20分钟后登场",
-    "zh_body": "@pangram 我的主题演讲在直播开始约20分钟后登场 https://t.co/Y0rIGYoml7"
-  },
-  "macro:https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html": {
-    "zh_title": "彼得森：凯文·沃什想让美联储闭门辩论更开放",
-    "zh_body": "这位新任主席想重塑美联储的辩论与沟通方式。但他面前是一堵阻力之墙。"
-  },
   "overseas:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": {
     "zh_title": "英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd",
     "zh_body": "英伟达和Mellanox的这段故事，讲的是取舍。而取舍这件事的真实分量，恰恰是那些批评英伟达的人不愿承认的。\n\n接着聊纽约时报——它做了一笔聪明的收购。"
@@ -798,5 +742,61 @@
   "macro:https://www.project-syndicate.org/commentary/israel-likely-trajectory-under-new-eisenkot-government-by-shlomo-ben-ami-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "内塔尼亚胡之后的以色列",
     "zh_body": "总理加迪·艾森科特为组建政府做出了经过盘算的让步，他很可能会推动以色列在关键问题上的处理方式有所改善。但他并不支持两国方案——不是因为他拒绝巴勒斯坦自决，而是因为他知道，过去的和平愿景与当前的现实并不相符。"
+  },
+  "overseas:https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/": {
+    "zh_title": "OpenAI 发布 Skydive：实时电脑操作提速 10-26 倍",
+    "zh_body": "半年前，大家对“电脑操作”的吐槽就一个字：慢。慢到我们把它做成了 DevDay 2026 报道的重头戏，还专门采访了 Ari Weinstein。今天，他在 OpenAI 的团队在 Mac 上推出了 Skydive，收获一片叫好：\n\n在 X 上查看帖子 ↗\n\n旧的电脑操作循环是这样的：先请求截图，把截图发给模型，执行一个动作，再请求一张新截图，看看发生了什么。看 OpenAI 示意图的下半部分。模型在动手的同时一直在看。整个桌面以实时视频流的形式传进来，你的声音直接以音频 token 的形式进入模型。等你说出“再往左一点……对，就这儿”的时候，你们俩盯着的屏幕已经变了。\n\n那到底快了 10 倍的是什么？OpenAI 测了 Terra 从“看到屏幕上发生变化”到“点击响应”要花多久。默认模式下快了 17 倍，最快模式下快了 26 倍。应用本身该花的时间你还是得等。在 OSWorld 2.1 上，同一个模型把每个任务从 11 分钟缩短到了大约 2 分钟，准确率差不多。\n\nCodex 电脑操作简史：\n\nAI 推特回顾\n\n头条：OpenAI 发布 Skydive，实时语音驱动的电脑操作\n\n发生了什么\n\n12 月 14 日，OpenAI 推出了 Skydive，这是 ChatGPT/Codex 的一个模式，可以在你说话或打字的同时实时操作你的 Mac。OpenAI 把它定位为一种新的输入范式，而不是一个渐进式的智能体功能。\n\n预热与直播。OpenAI 的“Dive in.”和 Altman 的“今天给你们整点魔法！”之后，是一场太平洋时间上午 11 点的直播（@gdb、@BorisMPower），标签是“以思维的速度使用你的电脑”。@kimmonismus 指出，“即时电脑操作”的传闻得到了证实。\n\n官方发布帖（@OpenAI，约 8.66 万互动）：“你开口。Skydive 动手。”你用语音或文字告诉它你想要什么，然后看着它“以闪电般的速度”发生。\n\n怎么用（@OpenAI）：\n\n更新桌面应用，点击左下角、个人资料旁边的新图标。\n\n你还在说话的时候，它就可以开始动手了。\n\n你可以随时在语音和文字之间切换。\n\nCodex 集成（@OpenAIDevs）：Skydive 也随 Codex 桌面应用一起发布。你可以在动作进行中用语音或文字打断它。开发者示例包括翻查云控制台、测试本地构建，以及摸索不熟悉的工具。\n\n可用范围（@OpenAI、@OpenAIDevs、文档）：\n\n仅限 macOS。\n\n面向欧洲经济区、英国和瑞士以外的 ChatGPT Pro 用户，以及全球的 Business Premium 用户。\n\nWindows 和被排除的地区承诺“很快”推出。\n\n媒体定调。彭博社的 @markgurman：Altman 把 Skydive 比作继多点触控之后的下一代输入范式，控制速度达到“人类或快于人类”的水平。Axios 和 The Rundown 也有报道（“比该公司旧的电脑操作快 10 倍以上”）。\n\n无障碍演示。OpenAI 传播最广的一段视频（@OpenAI，8700 次互动）请来了喜剧演员 Steve Way，他失去了 k"
+  },
+  "x:https://x.com/zarazhangrui/status/2132711133861847322": {
+    "zh_title": "去 YouTube 看视频：https://t.co/Tzc6TiPE6S",
+    "zh_body": "去 YouTube 看视频：https://t.co/Tzc6TiPE6S"
+  },
+  "x:https://x.com/zarazhangrui/status/2132711008917688417": {
+    "zh_title": "手把手教程：我是怎么做出来的",
+    "zh_body": "手把手教程：我是怎么做出来的：https://t.co/7mncnXmnJt"
+  },
+  "x:https://x.com/petergyang/status/2132709803478905193": {
+    "zh_title": "Skydive 打星际2：能赢简单电脑，打不过困难",
+    "zh_body": "又打了几局《星际争霸2》，Skydive 能打赢简单电脑，中等难度可能也行，但遇到困难难度就挂了。\n\n它大局观（宏观运营）不错，但单位微操很差。也许我得买那个 500 的套餐，才能用上 Skydive 的快速模式。"
+  },
+  "x:https://x.com/levie/status/2132709049334734938": {
+    "zh_title": "AI时代，真正的护城河是什么？",
+    "zh_body": "这条推文抓住了未来护城河的一大块核心。\n\n你得先接受一个前提：处理或产出任何数字内容所需的时间和精力，至少被加速了100倍。软件、研究、洞察、网络安全决策、娱乐内容、制造设计，等等，都是如此。\n\n这些东西的产出速度会比以前快上好几个数量级。这意味着，你的护城河不能再像过去某些领域那样，仅仅靠组织产出的数字成果来撑着了。\n\n既然如此，那从长远看，护城河就得是那些因为别的原因而没法以同样速度被加速的东西——比如物理规律的限制、用户或客户之间的网络效应、跟客户建立信任、积累或获取海量数据、深度应对监管或知识产权、基于客户反馈闭环打磨出独特专长或洞察（这些反馈因为某些原因没法被模型捕捉到），等等。\n\n就目前而言，AI还远不能以处理数字内容那样的速度去加速这些领域。随着时间推移，这些护城河的部分强度会减弱，但总体来看，押注它们还是比押注其他选项更稳妥。关键在于搞清楚该重点打磨哪几条。"
+  },
+  "x:https://x.com/zarazhangrui/status/2132707199801819352": {
+    "zh_title": "推文链接：https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU",
+    "zh_body": "https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU"
+  },
+  "x:https://x.com/petergyang/status/2132699950538805428": {
+    "zh_title": "Skydive 电脑操作提速的关键：能看懂视频和音频的模型",
+    "zh_body": "好，Skydive 的电脑操作之所以能提速，关键在于用上了能理解视频和音频的模型。据我所知，OpenAI 和 Gemini 现在都具备这种能力。https://t.co/e09RCsbprJ"
+  },
+  "x:https://x.com/adityaag/status/2132698868924170478": {
+    "zh_title": "苹果可能还没意识到，自家软件生态正被颠覆",
+    "zh_body": "我觉得苹果压根没意识到，他们的软件、操作系统和应用生态现在正被颠覆到什么程度。\n\n而且没错，咱们还是继续聊那个连语音转文字都做不好的 SiriAI 吧。"
+  },
+  "x:https://x.com/petergyang/status/2132694300727406712": {
+    "zh_title": "FarzaTV 与 heyclicky 半年前就开创了这条路",
+    "zh_body": "得给 @FarzaTV 和 @heyclicky 记一功，他们半年前就开创了这条路 https://t.co/jZHNJTwzvL"
+  },
+  "x:https://x.com/rauchg/status/2132663978543534086": {
+    "zh_title": "Vercel 的正确读法：ver·cél，不是 vér·cel",
+    "zh_body": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM"
+  },
+  "x:https://x.com/danshipper/status/2132646244057034927": {
+    "zh_title": "看看我们对 @every 的完整解读",
+    "zh_body": "看看我们对 @every 的完整解读：https://t.co/xjbqR3dBHL"
+  },
+  "x:https://x.com/swyx/status/2132643502832169199": {
+    "zh_title": "6个月前，电脑操作还被嫌太慢",
+    "zh_body": "6个月前，电脑操作还被认为“太慢”，以至于需要一套全新的训练范式 https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N"
+  },
+  "x:https://x.com/alexalbert__/status/2132636504531046574": {
+    "zh_title": "小时候的梦想成真了：AI 实时看着你干活，像托尼·斯塔克一样手把手教你",
+    "zh_body": "这要是我小时候，简直是做梦都想有的东西。一个 AI 看着你干活，一边跟你聊，一边带你把你想要的东西做出来，就跟你是托尼·斯塔克似的。\n\n用不了多久，架个摄像头、实时接受指导就会变成稀松平常的事——从焊接手艺到高尔夫挥杆，什么都能教。https://t.co/9F1J692Ohj"
+  },
+  "macro:https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html": {
+    "zh_title": "中国经济11月持续疲软，关键指标不及预期",
+    "zh_body": "中国经济11月投资低迷态势延续，这个全球第二大经济体的多项关键经济指标表现均不及预期。"
   }
 }

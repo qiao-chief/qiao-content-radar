@@ -6,6 +6,58 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] OpenAI 发布 Skydive：实时电脑操作提速 10-26 倍</title>
+    <link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
+    <guid isPermaLink="false">overseas-025282bf58f887a4</guid>
+    <pubDate>Tue, 15 Dec 2026 15:03:53 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>半年前，大家对“电脑操作”的吐槽就一个字：慢。慢到我们把它做成了 DevDay 2026 报道的重头戏，还专门采访了 Ari Weinstein。今天，他在 OpenAI 的团队在 Mac 上推出了 Skydive，收获一片叫好：</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>旧的电脑操作循环是这样的：先请求截图，把截图发给模型，执行一个动作，再请求一张新截图，看看发生了什么。看 OpenAI 示意图的下半部分。模型在动手的同时一直在看。整个桌面以实时视频流的形式传进来，你的声音直接以音频 token 的形式进入模型。等你说出“再往左一点……对，就这儿”的时候，你们俩盯着的屏幕已经变了。</p>
+<p>那到底快了 10 倍的是什么？OpenAI 测了 Terra 从“看到屏幕上发生变化”到“点击响应”要花多久。默认模式下快了 17 倍，最快模式下快了 26 倍。应用本身该花的时间你还是得等。在 OSWorld 2.1 上，同一个模型把每个任务从 11 分钟缩短到了大约 2 分钟，准确率差不多。</p>
+<p>Codex 电脑操作简史：</p>
+<p>AI 推特回顾</p>
+<p>头条：OpenAI 发布 Skydive，实时语音驱动的电脑操作</p>
+<p>发生了什么</p>
+<p>12 月 14 日，OpenAI 推出了 Skydive，这是 ChatGPT/Codex 的一个模式，可以在你说话或打字的同时实时操作你的 Mac。OpenAI 把它定位为一种新的输入范式，而不是一个渐进式的智能体功能。</p>
+<p>预热与直播。OpenAI 的“Dive in.”和 Altman 的“今天给你们整点魔法！”之后，是一场太平洋时间上午 11 点的直播（@gdb、@BorisMPower），标签是“以思维的速度使用你的电脑”。@kimmonismus 指出，“即时电脑操作”的传闻得到了证实。</p>
+<p>官方发布帖（@OpenAI，约 8.66 万互动）：“你开口。Skydive 动手。”你用语音或文字告诉它你想要什么，然后看着它“以闪电般的速度”发生。</p>
+<p>怎么用（@OpenAI）：</p>
+<p>更新桌面应用，点击左下角、个人资料旁边的新图标。</p>
+<p>你还在说话的时候，它就可以开始动手了。</p>
+<p>你可以随时在语音和文字之间切换。</p>
+<p>Codex 集成（@OpenAIDevs）：Skydive 也随 Codex 桌面应用一起发布。你可以在动作进行中用语音或文字打断它。开发者示例包括翻查云控制台、测试本地构建，以及摸索不熟悉的工具。</p>
+<p>可用范围（@OpenAI、@OpenAIDevs、文档）：</p>
+<p>仅限 macOS。</p>
+<p>面向欧洲经济区、英国和瑞士以外的 ChatGPT Pro 用户，以及全球的 Business Premium 用户。</p>
+<p>Windows 和被排除的地区承诺“很快”推出。</p>
+<p>媒体定调。彭博社的 @markgurman：Altman 把 Skydive 比作继多点触控之后的下一代输入范式，控制速度达到“人类或快于人类”的水平。Axios 和 The Rundown 也有报道（“比该公司旧的电脑操作快 10 倍以上”）。</p>
+<p>无障碍演示。OpenAI 传播最广的一段视频（@OpenAI，8700 次互动）请来了喜剧演员 Steve Way，他失去了 k</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Six months ago the knock on computer use was slow; so much that we made it a centerpiece of our DevDay 2026 coverage, interviewing Ari Weinstein. Today his team at OpenAI shipped Skydive on the Mac to enormous acclaim:</p>
+<p>View post on X ↗</p>
+<p>The old computer use loop had to request a screenshot, send it to the model, take an action and ask for another screenshot to find out what happened. Look at the bottom half of OpenAI’s diagram. The model keeps watching while it acts.&amp;nbsp;The entire desktop streams in as live video, and your voice goes straight into the model as audio tokens. By the time you say “a little further… there,” the screen you’re both looking at has already changed.</p>
+<p>So what got 10x faster? OpenAI timed how long it took Terra to see something change on screen and click in response. 17x faster on Default, 26x on Fastest. You still have to wait for the app to do its part. On OSWorld 2.1, the same model went from 11 minutes per task to about 2, at similar accuracy.</p>
+<p>A brief history of codex Computer Use:</p>
+<p>AI Twitter Recap</p>
+<p>Top Story: OpenAI Skydive launch, real-time voice-driven computer use</p>
+<p>What happened</p>
+<p>On Dec 14, OpenAI launched Skydive, a ChatGPT/Codex mode that operates your Mac in real time while you talk or type. OpenAI positions it as a new input paradigm, not an incremental agent feature.</p>
+<p>Teaser and livestream. OpenAI&#x27;s &quot;Dive in.&quot; and Altman&#x27;s &quot;got some magic for you today!&quot; preceded an 11am PT livestream (@gdb, @BorisMPower) tagged &quot;Use your computer at the speed of thought&quot;. @kimmonismus noted the &quot;instant computer use&quot; rumors were confirmed.</p>
+<p>Official launch post (@OpenAI, ~86.6K engagement): &quot;You speak. Skydive does.&quot; You tell it what you want by voice or text and watch it happen &quot;at lightning speed.&quot;</p>
+<p>How to use it (@OpenAI):</p>
+<p>Update the desktop app and click the new icon bottom-left, next to your profile.</p>
+<p>It can start acting while you are still talking.</p>
+<p>You can switch between voice and text at any time.</p>
+<p>Codex integration (@OpenAIDevs): Skydive also ships in the Codex desktop app. You can interrupt mid-action by voice or text. Developer examples include digging through a cloud console, testing a local build and navigating unfamiliar tools.</p>
+<p>Availability (@OpenAI, @OpenAIDevs, docs):</p>
+<p>macOS only.</p>
+<p>ChatGPT Pro users outside the EEA, UK and Switzerland, plus Business Premium users everywhere.</p>
+<p>Windows and the excluded regions are promised &quot;soon.&quot;</p>
+<p>Press framing. Bloomberg&#x27;s @markgurman: Altman likens Skydive</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</title>
     <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
     <guid isPermaLink="false">overseas-3d130829cffe16e6</guid>
@@ -369,40 +421,6 @@ Bills are kinda right though. On the east coast, bills did go up, because everyo
 <p>If you haven&amp;#8217;t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm.</p>
 <p>We are going to send out these emails about new videos every week; if you don&amp;#8217;t want to receive them, you can update your email preferences on Passport:</p>
 <p>Have a great weekend!</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 探秘Lovable：打造130亿美元氛围编程机器的工程内幕</title>
-    <link>https://latent.space/p/lovable/</link>
-    <guid isPermaLink="false">overseas-a7a2448a125d9c40</guid>
-    <pubDate>Fri, 11 Dec 2026 05:51:50 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/lovable/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>给100个编程智能体同一个问题，你可以把所有编译失败的答案都扔掉。但如果100个全都通过了呢？</p>
-<p>在AI Engineer CODE大会上，我们与Syntax的Scott Tolinski合作，向Lovable联合创始人兼CTO Fabian Hedin提问：他的团队如何选出胜者。对于在Lovable上构建业务的人来说，测试标准可能是客户是否真的付费。这比运行TypeScript要花的时间长一点。</p>
-<p>Fabian团队可以立即测试的一个问题是每个预览消耗多少内存。一位工程师提议用Rust重写Vite。Fabian的第一反应是打开Vite源代码，告诉他等等。一周后，这位工程师做出了一个可用的版本。</p>
-<p>在YouTube上观看带注释的剧集，查看Fabian演讲中的图表以及Orange Juice的演示。</p>
-<p>本期内容</p>
-<p>为什么Lovable的第一个多智能体系统让产品变得更糟</p>
-<p>将计算机与智能体一起分叉</p>
-<p>Drafts如何让你同时尝试多个方向</p>
-<p>为什么AI生成的应用看起来都差不多</p>
-<p>当每条消息一个积分让Lovable亏钱时</p>
-<p>智能体要成立一家公司需要什么</p>
-<p>感谢Deepgram赞助本期节目。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass?    
-At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian Hedin how his team picks a winner. For someone building a business on Lovable, the test might be whether a customer actually pays. That takes a little longer than running TypeScript.    
-One problem Fabian’s team could test immediately was how much memory each preview used. An engineer proposed rewriting Vite in Rust. Fabian’s first reaction was to open the Vite source code and tell him to hold on. A week later, the engineer had a working version.    
-Watch the annotated episode on YouTube for the diagrams from Fabian’s talk and a look at Orange Juice.    
-In the episode</p>
-<p>Why Lovable’s first multi-agent system made the product worse</p>
-<p>Forking the computer along with the agent</p>
-<p>How Drafts lets you try several directions at once</p>
-<p>Why AI-generated apps look alike</p>
-<p>When one credit per message lost Lovable money</p>
-<p>What it would take for an agent to incorporate a company
-    
-Thanks to Deepgram for sponsoring this episode.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

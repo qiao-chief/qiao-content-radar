@@ -6,6 +6,160 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[OpenAI News] 判断力泡沫：AI 时代，人类判断为何仍不可替代</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="false">overseas-4e15380ee7ce05b5</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-judgement-bubble">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI用GPT-6 Cyber与动态怪机器编程评估NGINX漏洞</title>
+    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
+    <guid isPermaLink="false">overseas-e86aae62215a24bc</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/dynamic-weird-machine-programming">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 使用 GPT-6 Cyber 和动态怪机器编程（dynamic weird machine programming）对 NGINX HTTP/2 的一个漏洞进行了评估。结果显示，某些缺陷可能比此前认为的更容易被稳定利用。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 如何让自己不越用越笨？保持好奇，往底层学</title>
+    <link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
+    <guid isPermaLink="false">overseas-74d255a1c32cdbed</guid>
+    <pubDate>Tue, 15 Dec 2026 23:58:40 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/hn-50906511/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这是我在 Hacker News 上对「Ask HN：我该怎么让自己不越用越笨」这个问题的回答。</p>
+<p>保持好奇心。</p>
+<p>我听过最有用的编程建议之一，来自 Brad Fitzpatrick——他做出了 LiveJournal，还搞出了 memcached 等等一堆东西。</p>
+<p>在《Coders at Work》那本书的访谈里，他（大意）说：他不断发现，去学技术栈里更底层的东西，回报特别大。比如在 LiveJournal 的时候，弄明白数据在旋转硬盘盘片上是怎么排布的，就帮他找到了优化网站的新办法。</p>
+<p>另外也推荐 Joel Spolsky 的《抽象泄漏定律》：https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</p>
+<p>AI 让这件事变容易了，因为你能加快自己学不同主题的速度——前提是你用得有心，并且想清楚怎么把它当成学习资源来用。比如我最近就玩得很开心，让它给我做一些能动手操作的讲解小工具。</p>
+<p>如果你现在正担心自己没在学东西，那说明你其实已经处在不错的位置上了，因为你正在主动思考自己的成长。顺着这个劲头走，给自己设点挑战，并且提醒自己：要学的新东西永远学不完。</p>
+<p>（职业生涯后期我还发现，去学那些远远超出自己舒适区的东西，能让我保持谦卑，也让我一直琢磨怎么成长。比如我一直在社区大学上踢踏舞课，而且我跳得很烂。）</p>
+<p>标签：joel-spolsky、brad-fitzpatrick、ai、hacker-news、careers</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>My comment on Ask HN: How do I stop getting dumber &amp;mdash; Hacker News.
+Stay curious.</p>
+<p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p>
+<p>In an interview in the &quot;Coders at Work&quot; book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.</p>
+<p>See also &quot;The Law of Leaky Abstractions&quot; by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</p>
+<p>AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I&#x27;m having a ton of fun getting it to build me interactive explainers for things at the moment, for example.</p>
+<p>If you&#x27;re worried about not learning right now that means you&#x27;re already in a good position, because you&#x27;re actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.</p>
+<p>(Later in my career I&#x27;ve also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I&#x27;ve been taking tap dancing classes at community college for example, and I suck at that.)
+    
+    
+        
+Tags: joel-spolsky, brad-fitzpatrick, ai, hacker-news, careers</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Ben&#x27;s Bites] 电脑与脚踏板：跟AI说话的新姿势</title>
+    <link>https://www.bensbites.com/p/computers-and-feet</link>
+    <guid isPermaLink="false">overseas-5a5eced86ae50f41</guid>
+    <pubDate>Tue, 15 Dec 2026 22:19:43 +0800</pubDate>
+    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/computers-and-feet">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>今天的研究由 Parallel 赞助：
+为 AI 规模打造的最快、最准的网页搜索。让你的智能体从实时网络中拿到最新鲜的答案，还带来源。Harvey、Notion 和 Rogo 都在生产环境里用它。今天注册，最高可领 80 美元免费额度。</p>
+<p>过去几天，我看到一个叫 xQc 的主播用脚踏板跟电脑说话，让 AI 帮他做游戏。
+然后昨天我读 Stratechery，发现 Ben Thompson 桌子底下有三个踏板。
+我听说过有创业公司爱脚爱到实行「进门脱鞋」的办公室政策，但这也太离谱了……
+这是 xQc 演示怎么让 AI 知道他想要角色怎么翻滚的。</p>
+<p>附：这篇文章的完整交互版在这里。</p>
+<p>他不是游戏开发者。但他知道自己玩的时候，游戏该长什么样、手感该是什么样。
+我也做类似的事（只不过不会在房间里滚来滚去）。我不懂技术，所以我就描述我想怎么体验我要做的东西。
+「我不知道你该怎么弄，你自己想办法。」
+如果我知道怎么搭，我大概会花一半的提示词去教智能体怎么做。但它可能知道更好的办法。
+昨天 OpenAI 发布了 Skydive。它能看见你的屏幕，你一边跟它说话，它一边操作你的电脑。
+英国还没上线，所以我用 Astra 给自己做了个 VPN 应用。
+现在我在芝加哥了。</p>
+<p>我想让这个应用好看点，就开始口述提示词，让 Astra 出几张效果图。结果 Skydive 开着，它替我把提示词写好并发出去了。
+效果图回来的时候，「我们俩」一起在看，我问它「你觉得怎么样？」
+它告诉我哪些地方说不通、它会怎么调整。
+「行，就这么办。」
+它就去了，给 Astra 写了一段比我写得强得多的提示词。
+我低估了 Skydive 的能力。这让我想起 Shopify CEO Tobi Lütke 说的「不够有野心的提示」。
+他告诉 AI，有个虚构的工程师朋友找到了让代码快 10 倍的办法；AI 道了歉，然后做到了 6 倍。
+我们对让 AI 做什么、对想象电脑能成为什么，都太没野心了。
+我的孩子已经在看着我对着电脑说话、把东西做出来。我在想，他们会不会比我更擅长回答这个问题：「你想让电脑做什么？」
+看 Skydive 发布会的时候我想，好吧，如果大家都要整天跟电脑说话，那我们得把格子间请回来了。
+我知道这想法挺大胆。
+但我为什么非得跟我的电脑待在一个房间？我直接给它打电话不就行了？或者它直接打给我。
+就算这样，我脑子里还是浮现出它坐在那儿、用我 MacBook 上所有应用的画面。而且我为什么还需要</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Today&amp;#8217;s research is powered by Parallel:
+The fastest, most accurate web search built for AI scale. Give your agents the freshest answers from the live web, with sources. Harvey, Notion and Rogo run it in production. Sign up and get up to $80 in free credits today.</p>
+<p>Over the last few days I&amp;#8217;ve seen a streamer called xQc make games with AI by using a foot pedal to talk to his computer.
+Then yesterday I read Stratechery and Ben Thompson&amp;#8217;s got three pedals under his desk.
+I&amp;#8217;ve heard of startups loving feet so much they have a &amp;#8216;shoes off&amp;#8217; office policy, but this is absurd...
+Here&amp;#8217;s how xQc showed the AI how he wanted his character to roll.</p>
+<p>P.S. The full interactive version of this post is here.</p>
+<p>He&amp;#8217;s not a game developer. But he knows how he wants the game to look and feel when he&amp;#8217;s playing it.
+I do a version of this (with less rolling around my room). I&amp;#8217;m not technical so I explain how I&amp;#8217;d like to experience whatever it is I&amp;#8217;m building.
+&amp;#8220;I dunno how you&amp;#8217;d do that, figure it out.&amp;#8221;
+If I knew how to build it, I&amp;#8217;d probably spend half the prompt telling the agent how. But it might know a better way.
+Yesterday OpenAI launched Skydive. It can see your screen and use your computer as you talk to it.
+Not available in the UK yet, so I used Astra to make me a VPN app.
+Now I&amp;#8217;m in Chicago.</p>
+<p>I wanted the app to look nicer so I started dictating a prompt asking Astra for a few mockups. Except Skydive was on, it wrote the prompt and sent it for me.
+When the mockups came back &amp;#8216;we&amp;#8217; were both looking at them and I said &amp;#8220;what do you think?&amp;#8221;
+It told me which bits didn&amp;#8217;t make sense and what it&amp;#8217;d move where.
+&amp;#8220;Yep. Do that.&amp;#8221;
+Off it went and wrote Astra a much better prompt than I&amp;#8217;d have written.
+I&amp;#8217;d underestimated what Skydive could do. It made me think of what Shopify CEO Tobi L&amp;#252;tke calls &amp;#8220;insufficiently ambitious prompting&amp;#8221;.
+He told the AI a made-up engineering friend had found a way to make his code run 10x faster; it apologised and managed 6x.
+We&amp;#8217;re insufficiently ambitious about what we ask AI to do, and what we imagine a computer could be.
+My kids already watch me talk to computers to get things made. I wonder if they&amp;#8217;ll be better than I am at answering: &amp;#8220;What do you want a computer to do?&amp;#8221;
+Watching the Skydive launch I thought, well, if everyone&amp;#8217;s going to be talking to</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Interconnects] Hugging Face下载量还能当成功指标吗？</title>
+    <link>https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads</link>
+    <guid isPermaLink="false">overseas-93b7b93175665666</guid>
+    <pubDate>Tue, 15 Dec 2026 20:02:51 +0800</pubDate>
+    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这是我在研究开放模型经济与生态系列中的一篇。系列里的更多文章在这里（付费），数据在这里（免费）。这类以图表为主的文章没有语音讲解。</p>
+<p>长期以来，Hugging Face 上所谓的模型“下载量”一直是整个开放模型生态中最流行的采用指标。几年来，我们一直仔细追踪所有最热门大语言模型的下载量，以了解开放模型之间的增长和影响力平衡。最近几个月，我们看到了两个明显的新趋势：</p>
+<p>整体下载量放缓，这与 Hugging Face 团队对工具的调整有关。</p>
+<p>本地模型的采用量大幅激增，例如 GGML Universal File（GGUF）——这是本地模型最流行的格式。</p>
+<p>这让最近的分析变得相当混乱，但也讲出了一些关于人们如何使用开放模型的有趣故事。其他趋势，比如小模型的下载量远超大型模型，则更容易通过我们的“相对采用指标”（RAM）之类的方法来控制。</p>
+<p>分享</p>
+<p>首先，让我们回顾一下“下载”的定义。通俗地说，它可以被理解为任何从 Hugging Face 仓库中的文件获取信息的网络请求。具体定义见下载文档：</p>
+<p>统计模型的下载次数并不是一件简单的事，因为单个模型仓库可能包含多个文件，包括多个模型权重文件（例如分片模型）以及取决于库的不同格式（GGUF、PyTorch、TensorFlow 等）。为了避免重复计算下载（例如把一次模型下载算成多次下载），Hub 使用一组查询文件来进行下载计数。不会从用户那里发送任何信息，也不会为此发起额外调用。计数是在服务器端完成的，由 Hub 在提供文件下载时进行。</p>
+<p>对这些文件的每一次 HTTP 请求，包括 GET 和 HEAD，都会被计为一次下载。默认情况下，当没有指定库时，Hub 使用 config.json 作为默认查询文件。否则，查询文件取决于各个库，Hub 可能会检查 pytorch_model.bin 或 adapter_config.json 等文件。</p>
+<p>1. 是什么导致了下载量放缓？</p>
+<p>工具方面有一个核心变化导致了下载数字的变化。以前，每次用 Transformers 或 vLLM 加载模型，比如 model.from_pretrained(…)，都会被算作一次下载。现在，这些命令会传入一个 resolve_revision 标志，用于检查基础设施上是否有缓存的模型。如果模型已缓存，就不再算作下载。由于许多下载来自 CI/CD 等自动化系统，这导致了下载量的明显下降。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>This is part of my new series researching the open model economy &amp;amp; ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.
+So-called &amp;#8220;downloads&amp;#8221; of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we&amp;#8217;ve been seeing two clear (new) trends:</p>
+<p>An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.</p>
+<p>A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 &amp;#8212; the most popular format for local models.
+This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).
+Share
+To start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:
+Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.
+Every HTTP request to these files, including GET and HEAD, will be counted as a download. By default, when no library is specified, the Hub uses config.json as the default query file. Otherwise, the query file depends on each library, and the Hub might examine files such as pytorch_model.bin or adapter_config.json.
+1. What caused the download slowdown?
+There has been one core change in tooling that caused the download numbers to change. Previously, every time a model was loaded with Transformers or vLLM like model.from_pretrained(&amp;#8230;)</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 湖人转播权交易与MLB停摆：免费分发改变一切</title>
+    <link>https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/</link>
+    <guid isPermaLink="false">overseas-341f1b6273e46e68</guid>
+    <pubDate>Tue, 15 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>湖人队可能失去他们的区域体育网络（RSN）转播协议；这背后的原因也解释了另一桩体育大事：美国职业棒球大联盟（MLB）的停摆。免费分发改变了一切。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] OpenAI 发布 Skydive：实时电脑操作提速 10-26 倍</title>
     <link>https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/</link>
     <guid isPermaLink="false">overseas-025282bf58f887a4</guid>
@@ -58,6 +212,17 @@
 <p>Press framing. Bloomberg&#x27;s @markgurman: Altman likens Skydive</p></blockquote>]]></description>
   </item>
   <item>
+    <title>[OpenAI News] AI应用加速，企业间的差距也在拉大</title>
+    <link>https://openai.com/index/enterprise-ai-in-2027</link>
+    <guid isPermaLink="false">overseas-297804c941d40c1c</guid>
+    <pubDate>Tue, 15 Dec 2026 14:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/enterprise-ai-in-2027">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2026年，企业级AI的使用量增长了一倍多，智能体（Agent）也在各行业铺开。来看看前沿企业是怎么用AI的，以及如何为2027年的智能体企业做好准备。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</title>
     <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
     <guid isPermaLink="false">overseas-3d130829cffe16e6</guid>
@@ -92,48 +257,6 @@ Today&#x27;s demo is a feature that I just landed but have not yet released in a
 <p>Tags: sandboxing, webassembly</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] sqlite-utils 4.4 发布</title>
-    <link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link>
-    <guid isPermaLink="false">overseas-b578db562ab91744</guid>
-    <pubDate>Tue, 15 Dec 2026 06:41:58 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：sqlite-utils 4.4</p>
-<p>table.transform() 和 table.extract() 现在接受 before_swap= 回调。你可以在数据行复制完成之后、替换表正式取代原表之前，用它来检查或修改替换表。（#1064）</p>
-<p>这个功能是 GPT-6.3 Astra 建议的，用来帮助解决 Datasette 中列提取实现的一个边缘情况。</p>
-<p>标签：sqlite-utils、annotated-release-notes</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: sqlite-utils 4.4</p>
-<p>table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064)</p>
-<p>That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette.
-    
-    
-        
-Tags: sqlite-utils, annotated-release-notes</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 携手 NORAD，为“NORAD 追踪圣诞老人”增添节日魔法</title>
-    <link>https://openai.com/index/norad-tracks-santa-2026</link>
-    <guid isPermaLink="false">overseas-974ad9b2839a5e5f</guid>
-    <pubDate>Tue, 15 Dec 2026 04:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/norad-tracks-santa-2026">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在节日工坊里，探索 OpenAI 与 NORAD 带来的三项节日活动：给精灵换装、设计你自己的玩具，或者为经典节日故事添上你的创意。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 认识 Skydive：让 ChatGPT 实时看并操作你的 Mac</title>
-    <link>https://openai.com/index/meet-skydive</link>
-    <guid isPermaLink="false">overseas-db0dc8bb8f489155</guid>
-    <pubDate>Tue, 15 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/meet-skydive">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音给它下指令，并在它干活时随时引导它。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Interconnects] 最新开源成果（第26期）：DeepSeek新作、Thinking Machines登顶，Qwen 4在监管迷雾中终于现身</title>
     <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
     <guid isPermaLink="false">overseas-ff4daafcc383bc0f</guid>
@@ -157,17 +280,6 @@ Share
 The SAFE AI Act would be a much more direct attack on the open model economy, as open model makers have far less established DC presences and/or the option of higher safety standards for open-weight models. Both are frankly bad, early attempts at regulating open models. They don&amp;#8217;t attempt to understand the trade-offs inherent to open models.
 I take the most minuscule amount of solace in the fact that these bills are very unlikely to pass with the current administration. Still, controlling AI is a very bipartisan position, so federal action isn&amp;#8217;t impossible. Many states will likely follow in the footsteps of these federal proposals, making the open model regulatory debate much harder to follow (and faster, more time consuming, etc.).
 Despite all thi</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 超智能时代，如何守住人类的理解力</title>
-    <link>https://openai.com/index/preserving-human-understanding</link>
-    <guid isPermaLink="false">overseas-062ab09e0119b326</guid>
-    <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/preserving-human-understanding">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 阐述了它打算如何让 AI 研究始终处于人类的掌控之下，以及为什么它不会追求完全递归式的自我改进。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] AI 电脑：从 MacBook 到 231 磅的工作台</title>
@@ -320,107 +432,6 @@ Despite all thi</p></blockquote>]]></description>
 <p>Cryptography Questions and Concerns. In the wake of ominous cryptography warnings and a full blown meltdown in bitcoin markets, Monday’s Update was an excellent explainer on what may have been driving the alarm among tech leaders, while also highlighting questions that remain unanswered as much of the info remains hidden from the public. The post was a welcome departure from a week of hysterical Twitter threads, and the details (or lack thereof) are useful (and unsettling) context for anyone who’s uninitiated. — AS</p>
 <p>Presented by</p>
 <p>How many people</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] 给机器学习新人的建议：如何被看见</title>
-    <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
-    <guid isPermaLink="false">overseas-a0896579290995b9</guid>
-    <pubDate>Fri, 11 Dec 2026 22:29:50 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/advice-for-new-people-in-ml">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我受邀在NeurIPS 2026的New in ML研讨会上做演讲。这个研讨会专为首次参加机器学习会议的人设计，旨在帮助他们如何在研究社区中立足，并成长为成功的贡献者。我想借此机会，把我曾告诉许多人的关于如何被注意到的行动指南写下来，其核心是“公开构建”。这个想法在我脑中盘桓已久，但此前只在零散的邮件和推文中分享过片段。</p>
-<p>在准备过程中，我还向一群我认识的人征集了建议，他们要么在指导他人上投入大量精力，要么深谙自己工作的背景，要么从事教育。我在这里做了一个建议页面，上面有过去曾出现在Interconnects上的朋友，比如[名字]，以及其他一些人。</p>
-<p>我很快会在我的@natolambert YouTube频道上发布研讨会演讲的录像，请订阅！下面是完整文章。</p>
-<p>分享</p>
-<p>大多数领域的初级工作者都太容易受影响。当一个人有机会向自己领域的领袖或个人偶像提问时，对答案戴上玫瑰色眼镜是人之常情。在许多情况下，这甚至是明确内置的——你往往应该按照经理和/或导师的建议去做，因为那是职业发展的路径！我知道我自己就容易受影响。这就是为什么，当受邀在专为热切、易受影响的人设计的活动上演讲或参与时，我必须加上一段反思和提醒的开场白。</p>
-<p>不言而喻，我尽力给人好的建议。现实是，我给出的建议对你们中的许多人来说并不完美。对少数人来说会完美，甚至对一些人可能有害。</p>
-<p>反思这一点时，我听过一种说法，即“对我最好的建议”和“普遍最好的建议”之间的区别。在给个人或群体建议时，你试图同时做两件事。一是帮助受指导者解决职业生涯的下一步。二是帮助受指导者看清世界的真实面貌——这其实不算建议，而是帮助某人理解你的推荐所需的工作。我觉得自己在给建议时，很多时候是在告诉别人该优化什么，以及为什么在同伴群体或网上这可能不会立即显现为正确选项。是在告诉人们隐形守门发生在哪里，或者未被记录在案的技能如何带来回报。</p>
-<p>这些规则并没有被清楚地写下来。它们往往还需要有意义的个人背景才能内化。我会告诉你们所有人我是怎么看事情的，但在初次阅读或初次接触我的想法时，很难串成一个改变的计划。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I was invited to give a talk at the New in ML workshop at NeurIPS 2026. This workshop is designed for people attending their first ML conference in how to establish themselves in the research community, and to grow into successful contributors. I wanted to use this chance to write up the playbook I&amp;#8217;ve told many people on getting noticed, which revolves around building in public. I&amp;#8217;ve had this in my mind for a long time, but only shared pieces of it across disparate emails and Tweets. 
-In preparing for this, I also crowdsourced advice from a set of people who I know spend a lot of effort on mentorship, understanding the context of their work, and/or education and made a advice page here. It features friends who have appeared on Interconnects in the past, like , , , and others. 
-I&amp;#8217;ll be posting the recording of my workshop talk soon on my @natolambert YouTube channel, please subscribe! Onto the full post.
-Share</p>
-<p>Junior workers in most fields are too impressionable. It&amp;#8217;s only human nature for someone, when given the chance to ask questions to a leader in their field or a personal idol, to have rose tinted glasses for their answer. In many cases this is explicitly baked in &amp;#8211; you should tend to do what your manager and/or advisor suggests, as that&amp;#8217;s a path to career progress! I know I was susceptible to it. This is why, when invited to speak or participate in an event that is designed for eager, impressionable souls, I have to add a preamble of reflection and caution.
-It should go without saying that I do my best to give good advice to people. The reality is the advice I give will be imperfect to plenty of you. It&amp;#8217;ll be perfect for a handful, and even potentially actively detrimental to a few.
-In reflecting on this, I&amp;#8217;ve heard it described as the difference between the best advice for me and the best advice in general. In giving advice to individuals or groups of people, you are trying to do two things at once. One is helping the mentee resolve the next step in their career. The other is helping the mentee see the world for what it really is &amp;#8212; this isn&amp;#8217;t quite really advice, but is the work needed in order to help someone understand your recommendations. Much of what I feel like I&amp;#8217;m doing when I give advice is telling someone what to optimize for, and why it may not be immediately obvious as the right option in their peer group or online. It&amp;#8217;s telling people where invisible gatekeeping happ</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Ben&#x27;s Bites] AI 争议大揭秘：水、电、数据中心，一次说清</title>
-    <link>https://www.bensbites.com/p/ai-debates-debunked</link>
-    <guid isPermaLink="false">overseas-71e45eb1c00da6a9</guid>
-    <pubDate>Fri, 11 Dec 2026 22:02:23 +0800</pubDate>
-    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/ai-debates-debunked">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我对 AI 略知一二，所以圣诞晚餐上，大家总爱问我 AI 的事。每个人都用过一点 AI，读过一两条吓人的标题，想知道到底怎么回事。所以，与其嘟囔着“看情况”然后伸手去拿烤土豆，我提前准备了我们会遇到的问题。</p>
-<p>我有图。咱们来练练。</p>
-<p>附：这篇文章的完整互动版在这里。</p>
-<p>“它喝光了所有的水。”
-这似乎总是第一个问题，或者至少是最响的那个。但事实证明，它根本喝不了多少水。一个典型的提示词大约用掉一粒芝麻那么多的水。</p>
-<p>对比一下我们在家用的水。</p>
-<p>少洗一次澡，就够你问它一千年的问题。每天一百个提示词，天天如此。</p>
-<p>但严格来说，这只是数据中心用的水。为数据中心供电的发电厂在发电时也用水（以防你的家人要较真）。</p>
-<p>把这两者都算上，冲一次马桶大约相当于 5500 个提示词。每天 100 个的话，就是两个月。水还是不多。</p>
-<p>你的水壶、烤箱和电视也都用那些水。所以水的问题其实是个电的问题。</p>
-<p>“好吧。那电呢？”
-也不多。这是我的圣诞节用量，作为参照。</p>
-<p>给美国读者：英国的圣诞晚餐就像你们的感恩节。个人观点——火鸡是很糟糕的肉，我们应该直接吃鸡肉。</p>
-<p>“我还是不想让那种数据中心靠近我们。”
-有道理。最大的担忧是它会喝光镇上的水，推高所有人的账单。天哪，又是水。</p>
-<p>但这都取决于它如何冷却。旧的数据中心通过蒸发水来冷却。新的数据中心则让同样的水在密封回路中循环，就像汽车散热器一样。</p>
-<p>效率高得多，但密封式确实多用一点电。</p>
-<p>那么所有数据中心的总用水量呢？</p>
-<p>所以放下球杆，修修你的管道吧。</p>
-<p>账单的事倒是有几分道理。在东海岸，账单确实涨了，因为每个人都分摊了新电力的费用。归根结底是谁来付钱。弗吉尼亚州现在要求数据中心为其申请的电缆付费，无论是否使用。而且它还要交税。在全球数据中心最多的那个县，它们承担了该县 39% 的支出，而十年间住宅税率下降了近三分之一。</p>
-<p>“好吧，那人们到底用它来干什么？”
-大多是无聊的事。Anthropic（Claude 的团队）按每个聊天产生的用途进行了分类。</p>
-<p>所以，与其说是机器人起义，不如说是“你能在我发送前检查一下这封邮件吗”。</p>
-<p>你可能会注意到代码</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Today&amp;#8217;s research powered by friend of the Bites, Parallel.
-I know a bit about AI, so at Christmas dinner I&amp;#8217;m the one who gets asked about AI. Everyone&amp;#8217;s used AI a bit, read a scary headline or two, and wants to know what&amp;#8217;s actually going on. So instead of mumbling &amp;#8220;it depends&amp;#8221; and reaching for more roast potatoes, I prepped the questions we&amp;#8217;ll get.
-I&amp;#8217;ve got pictures. Let&amp;#8217;s practise.</p>
-<p>P.s. The full interactive version of this post is here.</p>
-<p>&amp;#8220;It drinks all the water.&amp;#8221;
-This seems to always be the first question, or, at least, the loudest one. And it turns out it doesn&amp;#8217;t drink much at all. A typical prompt uses about a sesame seed of water.1
-Compare that to the water we use at home.2</p>
-<p>Skip a bath and that&amp;#8217;s a thousand years&amp;#8217; worth of asking it stuff. A hundred prompts a day, every day.
-But that&amp;#8217;s technically only the water used at the data centre. The power plant powering the data centre making its electricity uses water too (in case your family decide to be pedantic).1</p>
-<p>Taking both into account, a toilet flush is about 5,500 prompts. At 100 a day, that&amp;#8217;s two months. Still not a lot of water.
-Your kettle, oven and TV all use that water too. So the water argument is really an electricity argument.
-&amp;#8220;Fine. What about the electricity?&amp;#8221;
-Also not a lot. Here&amp;#8217;s my Christmas Day for scale.1 3</p>
-<p>For my US audience, UK Christmas dinner is like your Thanksgiving. Hot take - turkey is terrible meat and we should just eat chicken.
-&amp;#8220;I still don&amp;#8217;t want one of those data centres near us.&amp;#8221;
-Fair. The biggest worry is that it drinks the town&amp;#8217;s water and puts everyone&amp;#8217;s bills up. Geez, you and your water.
-But it all depends on how it keeps cool. Older data centres cool by evaporating water. The newer ones run the same water round a sealed loop, like a car radiator.4</p>
-<p>Much more efficient but the sealed kind does use a bit more electricity.
-So what about the total water use for all of the data centres?5</p>
-<p>So put the clubs down and fix your pipes.
-Bills are kinda right though. On the east coast, bills did go up, because everyone got a share of the bill for the new power.6 It comes down to who&amp;#8217;s made to pay. Virginia now makes a data centre pay for the cables it asked for, whether it uses them or not. And it pays tax. In the county with the most data centres on earth, they cover 39% of what the county spends, and the tax rate on homes has</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] Sharp Tech视频版上线：苹果AI困局、智能体如何改变手机、芯片管制与中国担忧</title>
-    <link>https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/</link>
-    <guid isPermaLink="false">overseas-4101b773e6dbcad2</guid>
-    <pubDate>Fri, 11 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Sharp Tech首次推出视频版。你可以通过两种方式观看：YouTube或Spotify。</p>
-<p>YouTube</p>
-<p>Spotify</p>
-<p>此外，周日将在订阅者专属频道上线一期订阅者专属节目；本周话题包括：机器人拦截智能体、技术怀疑论、《纽约时报》、内部模型以及节日礼物。</p>
-<p>如果你还没有把订阅源添加到播客播放器，可以前往 sharptech.fm 操作。</p>
-<p>我们每周都会发送这类新视频通知邮件；如果你不想接收，可以在 Passport 上更新你的邮件偏好设置。</p>
-<p>周末愉快！</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.</p>
-<p>YouTube</p>
-<p>Spotify</p>
-<p>In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week&amp;#8217;s topics include bots blocking agents, tech skepticism, The New York Times, internal models, and holiday gifts.</p>
-<p>If you haven&amp;#8217;t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm.</p>
-<p>We are going to send out these emails about new videos every week; if you don&amp;#8217;t want to receive them, you can update your email preferences on Passport:</p>
-<p>Have a great weekend!</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

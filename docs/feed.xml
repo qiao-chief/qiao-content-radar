@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月16日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-16</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 03:46:22 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. 谷歌新 Gemini 智能体上线，像发消息一样派活</h3>
+<p><code>Josh Woodward</code> · 2026-12-14 · <a href="https://x.com/joshwoodward/status/2132521071551402326">看推文 ↗</a></p>
+<blockquote><p>谷歌推出新版 Gemini 智能体，一个连续对话线程就能同时问问题、派后台任务，像给助理发消息。目前免费，已在美国、加拿大、澳大利亚、韩国逐步开放。内部测试时关掉它，大家会抱怨，说明真能融进日常。</p></blockquote>
+<h3>2. Vercel 接入 bot 智能体，一句话搭起在线生意</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-14 · <a href="https://x.com/rauchg/status/2132615010811851148">看推文 ↗</a></p>
+<blockquote><p>Vercel CEO 宣布支持 bot 智能体：一个 bot 团队可以端到端搭建并运营任意类型的线上业务，从第一个访客到十亿级规模。对不懂代码的创业者，这意味着把想法变成能跑的产品，门槛又降了一截。</p></blockquote>
+<h3>3. Astra 原生看懂音视频，一批工作流变快变便宜</h3>
+<p><code>Peter Steinberger</code> · 2026-12-14 · <a href="https://x.com/steipete/status/2132570587646365909">看推文 ↗</a></p>
+<blockquote><p>开发者实测：Astra 原生理解音频和视频，不再靠转写或取巧。会议录音、视频素材、直播回放这类内容，可以直接丢给它分析、总结、生成文档，省掉中间转写环节，速度和成本都明显改善。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3627.56</code></td><td>🟢 ▼ -0.14%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3991.33</code></td><td>🟢 ▼ -0.17%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.01</code></td><td>🔴 ▲ +0.04%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.84%</code></td><td>🟢 ▼ -0.41%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.563</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3734.0</code></td><td>🔴 ▲ +1.20%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7057</code></td><td>🔴 ▲ +0.13%</td></tr></tbody></table>
+<h3>1. 中国11月经济数据走弱，投资拖累明显</h3>
+<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
+<blockquote><p>中国11月投资继续下滑，多项关键指标不及预期，说明内需和地产链仍未稳住。对普通人来说，这意味着国内经济复苏偏慢，资金更倾向流向政策支持方向或海外资产；做投资要盯紧后续刺激政策，别把短期反弹当趋势。</p></blockquote>
+<h3>2. 美国批发通胀降温，但核心压力仍在</h3>
+<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html">看原文 ↗</a></p>
+<blockquote><p>美国11月批发物价环比降0.1%，但剔除食品能源的核心涨0.4%，说明通胀只是表面缓和，底层压力没消。这会影响美联储降息节奏，美元和全球资金流向因此反复；对中国投资者来说，汇率和外资进出仍会跟着美国数据摇摆。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月15日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-15</link>
     <guid isPermaLink="false">qiao-brief-2026-12-15</guid>
@@ -365,43 +389,6 @@
 <h3>2. 欧元区通胀回落，但加息压力未消</h3>
 <p><code>CNBC Economy</code> · 2026-12-01 · <a href="https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html">看原文 ↗</a></p>
 <blockquote><p>欧洲通胀从三年高点回落，但能源价格冲击还在，伊朗战争和俄乌冲突继续推高成本，央行可能仍要加息。这说明全球利率环境短期难松，美元和欧元资金流向会更敏感。对中国市场而言，外部融资成本居高不下，人民币资产和出口企业要提前应对资金波动。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月2日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-02</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 18:20:13 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Gemini Neon 当性能工程师，两句提示词查慢</h3>
-<p><code>Swyx</code> · 2026-12-01 · <a href="https://x.com/swyx/status/2127851987467444559">看推文 ↗</a></p>
-<blockquote><p>Swyx 实测：给 Gemini Neon 发「找出速度问题」「修复性能与感知性能」两句提示词，它就能像资深性能工程师一样快速、全面地定位并修复应用卡顿，月费 200 美元基本不限量。非技术管理者也能用它给自家产品做性能体检。</p></blockquote>
-<h3>2. Codex 自动填网页表单，订酒店餐厅真能用</h3>
-<p><code>Peter Yang</code> · 2026-12-02 · <a href="https://x.com/petergyang/status/2127991805526634948">看推文 ↗</a></p>
-<blockquote><p>Peter Yang 实测：用 OpenAI 的 Codex 处理订日本酒店、餐厅这类老网站上的杂活，自动填表单、走流程，省下大量时间。浏览器操作是目前 AI 最实用的场景之一，普通人日常跟旧网站打交道的琐事都能交给它。</p></blockquote>
-<h3>3. Vercel CEO 喊你跑一条代码安全自查</h3>
-<p><code>Guillermo Rauch</code> · 2026-12-02 · <a href="https://x.com/rauchg/status/2127953419788865985">看推文 ↗</a></p>
-<blockquote><p>Guillermo Rauch 提醒：在代码库里跑一下这个安全检查，结果大概率会让你吃惊，然后立刻把安全提上公司第一优先级。对不懂代码的管理者来说，这是让 AI 帮你发现项目隐患、再决定要不要请人处理的具体入口。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 不知自己适合干什么？试试斯坦福这三个工具</h3>
-<p><code>清华姜学长</code> · 12-01 19:21 · <a href="https://www.iesdouyin.com/share/video/7714294219791207723/">看视频 ↗</a></p>
-<blockquote><p>用斯坦福人生设计课的经历日志等工具，低成本试错找方向。</p></blockquote>
-<h3>2. 把努力攒成资产</h3>
-<p><code>姜胡说</code> · 12-01 22:22 · <a href="https://www.iesdouyin.com/share/video/7714340745406963881/">看视频 ↗</a></p>
-<blockquote><p>公开做项目过程，把一次努力变成可反复售卖的资产。</p></blockquote>
-<h3>3. AI连声音都能抠了！</h3>
-<p><code>FredTalk</code> · 12-01 18:33 · <a href="https://www.iesdouyin.com/share/video/7714281745134210338/">看视频 ↗</a></p>
-<blockquote><p>AI配音从念字升级到表演，可复刻声音并保持音色一致。</p></blockquote>
-<h3>4. 做视频必备的5个Skill，装对了才有用</h3>
-<p><code>FredTalk</code> · 12-01 12:00 · <a href="https://www.iesdouyin.com/share/video/7714122831172308267/">看视频 ↗</a></p>
-<blockquote><p>按能否带来画面风格、流程或剪真实素材，筛选视频Skill。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3667.76</code></td><td>🔴 ▲ +0.40%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4076.09</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.33</code></td><td>🔴 ▲ +0.05%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.05%</code></td><td>🔴 ▲ +2.66%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.348</code></td><td>🟢 ▼ -0.85%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3648.6</code></td><td>🔴 ▲ +0.58%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6639</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
-<h3>1. 美国职位空缺创两年新高，降息预期生变</h3>
-<p><code>CNBC Economy</code> · 2026-12-01 · <a href="https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html">看原文 ↗</a></p>
-<blockquote><p>美国10月职位空缺升至774万个，是2024年5月以来最高，说明劳动力市场仍有韧性。专家逻辑是：就业不冷，美联储就没有急着降息的理由，美元可能维持偏强，资金更愿意留在美国。对中国的启示是，外资回流新兴市场的节奏会放慢，A股和人民币短期承压，别急着押注美元走弱。</p></blockquote>
-<h3>2. 中国收紧对外投资，资金出海变难了</h3>
-<p><code>CNBC Economy</code> · 2026-12-01 · <a href="https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html">看原文 ↗</a></p>
-<blockquote><p>中国开始执行更严的对外投资规则，对资金、技术和人才外流加强审查。专家认为这会让企业出海更谨慎，跨境资金流动受抑制。对国内投资者的启示是：想靠配置海外资产分散风险会更麻烦，同时也要留意政策鼓励的方向，资金留在境内可能更多流向政策支持的行业。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

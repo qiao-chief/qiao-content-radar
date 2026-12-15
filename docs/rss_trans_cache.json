@@ -1,68 +1,4 @@
 {
-  "overseas:https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/": {
-    "zh_title": "英伟达与Mellanox的取舍真相，纽约时报收购Letterboxd",
-    "zh_body": "英伟达和Mellanox的这段故事，讲的是取舍。而取舍这件事的真实分量，恰恰是那些批评英伟达的人不愿承认的。\n\n接着聊纽约时报——它做了一笔聪明的收购。"
-  },
-  "x:https://x.com/joshwoodward/status/2130022205451026576": {
-    "zh_title": "小企业不缺素材，缺的是剪辑：Pomelli 一键生成品牌风短视频",
-    "zh_body": "大多数小企业手里其实早就有照片和手机拍的片段，真正的卡点在于剪辑。现在，@GoogleLabs 里的 Pomelli 能把这些素材直接变成竖版宣传视频、精彩集锦和循环短片，而且自动套用你品牌的配色和字体。用起来吧！https://t.co/1C91QUuvBJ"
-  },
-  "x:https://x.com/amasad/status/2130021644710396273": {
-    "zh_title": "《用Replit做企业氛围编程》登顶日本大型书店商业畅销榜",
-    "zh_body": "《用Replit做企业氛围编程》在日本一家大型书店的商业类畅销书榜上排名第一。https://t.co/oadL8NUJku"
-  },
-  "x:https://x.com/rauchg/status/2130009338416951585": {
-    "zh_title": "我本想发个「创业召集令」，找能建自主公司的智能体",
-    "zh_body": "我本来打算发一篇「创业召集令」，专门找那些能打造自主运营公司的智能体。\n\n结果发现，它们已经出现了。未来来得太快了 😊 https://t.co/qyhxCJI7zt"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/8/earshot/": {
-    "zh_title": "Earshot：设备端语音转文字，隐私不出门",
-    "zh_body": "昨天我写了关于 Cohere Transcript 2 Nano 的文章，讲了我怎么让它在 Mac 上实现实时转录。不过那个模型仍有 933MB，放在浏览器里跑 WebAssembly 还是太大了，不太方便……\n\n……至少我原本是这么想的。Robert Wittams 用 Opus 5.5 帮忙把模型移植到了 ONNX，并量化到 4 位，大小一下子降到了约 290 MB。然后他让模型在浏览器里跑了起来——这是 Hugging Face Spaces 上的演示，我在 iPhone 的 Mobile Safari 上加载后，成功用这个模型跑通了实时转录！\n\n来自 @rjwittams\n\n标签：ai、webassembly、生成式 AI、大语言模型、claude、cohere、编程智能体、语音转文字"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/8/anthropic/": {
-    "zh_title": "Anthropic 更新使用政策：禁止用 Claude 破解密码学",
-    "zh_body": "从今天起，我们的使用政策将禁止利用 Claude 开发新颖或改良的方法来破解广泛使用的密码学，也禁止用它求解这些密码学安全所依赖的数学难题。\n\n—— Anthropic，《使用政策更新及密码分析网络防护措施》\n\n标签：anthropic、claude、ai、llms、ai-ethics、generative-ai、ai-security-research、cryptography"
-  },
-  "overseas:https://openai.com/index/vulnerability-response-with-ai": {
-    "zh_title": "OpenAI如何用Codex协调漏洞响应、评估风险并提前测试防御",
-    "zh_body": "了解OpenAI如何借助Codex来协调漏洞响应、评估各软件产品面临的风险，并在补丁发布之前就测试防御措施。"
-  },
-  "overseas:https://latent.space/p/apify/": {
-    "zh_title": "智能体商业进行时：Apify CEO Jan Čurn 谈智能体如何买单",
-    "zh_body": "假如你的智能体买的第一样东西是一次 API 调用呢？\n\n比方说，你想要 Luma 上的活动列表。你的智能体找到一个爬虫工具，按结果收费。可你运行这个爬虫，本来就是为了搞清楚到底有多少场活动——那这时候你该给它多少钱？\n\n在 AI Engineer CODE 大会上，swyx 与 Apify 联合创始人兼 CEO Jan Čurn（@jancurn）坐下来聊了聊。仅十月份一个月，Apify 就向开发者支付了超过 200 万美元，是去年同期的四倍。我们想知道：这些开发者卖的是什么？当智能体来买单时，又会发生什么变化？\n\n如果条件允许，建议去 YouTube 看带注释的这期节目。在 11 分 21 秒处，你能看到智能体为 Luma 爬虫付费的过程。\n\n本期 Lightning Pod 内容\n\nJan 如何用 MCP 切入 AI Engineer 的 MCP 赛道\n\n为什么一个只有 20 个客户的爬虫也值得维护\n\n智能体明明有 API 密钥，为什么还需要一个钱包\n\nx402 和机器支付协议如何处理支付\n\n那个三位数的发票编号，如何把 Apify 卡在每天 1000 张发票的上限\n\nApify 是不是工具界的 OpenRouter？\n\n感谢 Atlassian 旗下 Jira 对本集的赞助。\n\n节目笔记\n\nApify Store——浏览开发者作为 Actor 出售的工具\n\nJan 在 Apify 的 Run 主题演讲——创作者付款与智能体演示\n\nJan 在 AI Engineer 关于为智能体构建工具的演讲\n\n章节\n\n00:00 每月向创作者支付 200 万美元\n00:21 智能体真的在买东西吗？\n01:28 Atlassian 旗下 Jira\n01:44 Jan Čurn 与 MCP 应用\n02:28 什么是 Apify Actor？\n04:12 如何启动一个双边市场\n04:32 Apify 如何向创作者付费\n05:30 为什么网页抓取卖得动\n06:49 线索生成与自动化工作流\n08:37 智能体如何为工具付费\n09:21 x402 与机器支付协议\n10:06 在 Claude 里用一个 API 密钥\n11:21 看智能体为 Luma 爬虫付费\n12:20 为成本未知的任务定价\n13:10 构建计费系统\n14:44 发票编号用完了\n15:25 OpenRouter 的类比\n17:46 重新思考安全\n20:22 用 MCP 和纯文本为智能体设计\n21:59 为什么小型工程活动值得办"
-  },
-  "overseas:https://latent.space/p/time-travel/": {
-    "zh_title": "网络时光机如何助力后训练模型进行预测",
-    "zh_body": "Wayback Machine 一直是网络生态系统中宝贵的一部分，因为它能让你查看网站的旧版本并与当前版本进行比较。如今，回顾网络历史正开始被用于模型后训练——尤其是在预测方面。\n\n在本文中，我们考察了四家公司——Parallel、Perplexity、Exa 和 Epochal——提供的网络时光旅行服务，以及它们的工具如何用于后训练。我们还采访了 Parallel 的 Ipshita Agarwal，她是新宣布的 Parallel for Model Labs 计划的产品负责人。\n\n这四家公司都已实现的基本思路是：让智能体通过搜索某个日期截止前的存档网页来回答受时间限制的问题。对于预测任务，可以另设一个评分器，根据实际发生的情况对答案进行评分。目标是在后训练期间利用这些评分来提高模型预测未来事件的能力。\n\nParallel 与新型实验室\n\n本月，专注于为 AI 构建搜索索引的 200 亿美元公司 Parallel 宣布了“Parallel for Model Labs”——其核心索引加上一个名为 Lookback 的新 API 产品，这是一种“时间点网络搜索”，可返回过去某个日期和时间的搜索与提取结果。该公司表示，这将网络“转变为一个可验证的强化学习环境”。\n\nAgarwal 告诉我们，研究人员通常希望他们的智能体在后训练中使用与生产环境中相同的工具——包括网络搜索。对于实时搜索，主要担忧是“奖励黑客”，即智能体偷偷上网找到任务的解决方案。但能够在特定时间切断网络有助于控制这一点。\n\nParallel Lookback 的使用；来自 Parallel\n\n新型实验室是 Lookback 的目标客户之一，该公司认为这将推动预测作为市场的需求。Agarwal 引用了消费者行为研究作为一个潜在的大规模用例。她补充说，就像 Cursor 和 Cognition 等公司涌现出来专注于 AI 编程一样，将会出现一个来自新型实验室研究的“预测领域的 Cursor”。\n\nPerplexity、Exa 和一个全新入局者\n\nParallel 并非这个市场上唯一的玩家。价值超过 200 亿美元的 Perplexity 最近在其搜索和上下文 API 上推出了 Time Machine，“让开发者和智能体能够展示所选日期的网络原貌”。创始人兼 CEO Aravind Srinivas 发推文称，Time Machine“允许你对能够预测未来的智能体进行后训练”。\n\n在从训练中留出的 Polymarket 问题上，使用 Time Machine 训练的模型得分高于使用实时搜索训练的模型；来自 Perplexity 发布帖\n\nExa 是一家由 a16z 支持的、价值 22 亿美元的公司，是本文所涵盖的四家公司中第一个推出其历史搜索功能的。"
-  },
-  "overseas:https://www.bensbites.com/p/i-dunno-why-i-make-some-things": {
-    "zh_title": "我为什么总做些“没用”的小玩意儿",
-    "zh_body": "我爱圣诞节。我参与的一个游戏叫“Whamageddon”。不熟悉的人听好了，规则很简单：你必须在大日子（圣诞节）之前避免听到威猛乐队的《Last Christmas》。\n\n这挺难的。\n\n附注：这篇文章的完整互动版在这里。\n\n我为什么跟你说这个？\n\n最近我关注了Jess，她是个“互联网小丑”——专门做各种好玩的东西。她刚做了一个GTA主题的地图，你可以在上面给你另一半加“任务”。\n\n然后我就想，要不我做个GTA风格的地图，显示人们在哪儿被“Wham”了（或者被Wham'd了）？我找到一个网站，能显示谁在听、在哪儿听、什么时候被Wham的。\n\n我就喜欢这种随机、古怪的东西。我经常做这类玩意儿。\n\n为了找更多古怪的东西，我最近做了个自己的StumbleUpon——你要是忘了，它就是个随机给你看网站的玩意儿。我做的这个会拿我喜欢的话题或网站，随机给你看气质相似的。我超爱它——以后会发布出来给大家用（或者你直接让AI给你做一个）。\n\n瞎逛的时候我发现了eelslap。\n\n把鼠标拖过图片，你一动，鳗鱼就扇那家伙一巴掌。好玩到我自己也做了一个……我要了个水滴鱼和AI创始人。\n\n做的时候，AI给角色生成了3种不同的材质——黏土、乳胶和毛毡。\n\n于是就有了“创始人材质”。选一个角色，再选他们是用什么材质做的。\n\n我不知道黄油是怎么来的……\n\n然后上周我老婆决定今年我们要玩“架子上的小精灵”，意思就是小精灵的恶作剧归我管。这比看起来难想多了，所以我给自己做了个小应用来帮忙。\n\n这些多多少少都是“玩具”。除了傻乎乎之外，它们没啥用处。但做这些事的时候，我跟着自己的好奇心走，思考新点子。\n\n我喜欢管这叫“拖延症创意练习”。\n\n快讯\n\nCohere的Transcribe 2.0——开源语音识别模型\n\nMeta发布了Muse Charm——一个Apple Watch大小的设备，用于你的个人智能体。\n\n智能的两大前沿。\n\n一个技能，帮你从任何视觉事物中提取“品味”并应用。\n\n“垃圾机器”是个很棒的编辑——用AI发现写作中的问题。\n\n互操作上下文——一封承诺在智能体之间扩展共享文档、指令和技能等标准的公开信。\n\nJuice——一个训练得像设计师一样工作的模型（来自我非常尊敬的人）\n\n2026年增长最快的公司\n\nsamdunn.org/yard"
-  },
-  "overseas:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
-    "zh_title": "Perplexity 用 Codex 与 Daybreak 打造并守护 AI 搜索",
-    "zh_body": "看看 Perplexity 的用户如何借助 GPT-6 Astra 和 GPT-6 Sol 完成复杂任务，同时它的工程师们则用 Codex 和 Daybreak 来开发软件。"
-  },
-  "overseas:https://openai.com/index/millennium-expands-openai-access": {
-    "zh_title": "千禧年扩大与OpenAI合作，让更多团队用上ChatGPT和Codex",
-    "zh_body": "千禧年（Millennium）正在扩大对ChatGPT和Codex的使用权限，这项合作基于一份为期多年的协议。OpenAI的工程师也将继续与这家投资公司的团队一起工作。"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html": {
-    "zh_title": "黄仁勋风头背后：中美科技竞赛的真正变局",
-    "zh_body": "据战略与国际研究中心（CSIS）数据，2019年至2024年间，中国在产业政策上的投入超过5万亿美元，是美国的五倍多。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/us-like-china-but-not-more-state-capitalist-by-ian-bremmer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "美国越来越像中国，但并非国家资本主义",
-    "zh_body": "在这个美国科技领袖日益强大的时代，可以说，是他们在指挥政府，而不是政府在指挥他们。因此，美国颠倒了中国的模式——在中国，国家与企业权力融合，但国家保持对经济的控制。"
-  },
-  "macro:https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html": {
-    "zh_title": "美联储调查：12月加息后通胀担忧不减，春季或再迎加息",
-    "zh_body": "大多数受访者都认为，凯文·沃什及其美联储同僚所面临通胀问题，远不止能源这一个方面。\n\n12月加息之后，通胀担忧依然挥之不去，市场普遍预期到明年春季可能还会有一次加息。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/woodford-nobel-prize-should-not-renew-interest-in-forward-guidance-by-otmar-issing-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "前瞻指引的幻觉",
-    "zh_body": "货币政策既面临风险，也面临根本性的不确定性。尽管央行用多种方式沟通风险——包括扇形图、区间，以及越来越多使用的情景分析——但没有一种方式能完全捕捉不确定性。如果这个问题有解，那也绝不是前瞻指引。"
-  },
   "macro:https://www.project-syndicate.org/commentary/trump-may-end-up-driving-britain-back-toward-europe-by-charles-tannock-and-wojciech-solak-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "特殊关系之后：英国何去何从",
     "zh_body": "长期以来，英国的战略身份一直建立在与美国的那层特殊关系之上。但如今，最亲密的盟友正在损害英国的安全利益，于是欧盟看起来不再像是对英国主权的束缚，反而更像是对过度依赖一个不可靠的美国的一种对冲。"
@@ -798,5 +734,69 @@
   "macro:https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html": {
     "zh_title": "中国经济11月持续疲软，关键指标不及预期",
     "zh_body": "中国经济11月投资低迷态势延续，这个全球第二大经济体的多项关键经济指标表现均不及预期。"
+  },
+  "overseas:https://openai.com/index/the-judgement-bubble": {
+    "zh_title": "判断力泡沫：AI 时代，人类判断为何仍不可替代",
+    "zh_body": "Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。"
+  },
+  "overseas:https://openai.com/index/dynamic-weird-machine-programming": {
+    "zh_title": "OpenAI用GPT-6 Cyber与动态怪机器编程评估NGINX漏洞",
+    "zh_body": "OpenAI 使用 GPT-6 Cyber 和动态怪机器编程（dynamic weird machine programming）对 NGINX HTTP/2 的一个漏洞进行了评估。结果显示，某些缺陷可能比此前认为的更容易被稳定利用。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/15/hn-50906511/": {
+    "zh_title": "如何让自己不越用越笨？保持好奇，往底层学",
+    "zh_body": "这是我在 Hacker News 上对「Ask HN：我该怎么让自己不越用越笨」这个问题的回答。\n\n保持好奇心。\n\n我听过最有用的编程建议之一，来自 Brad Fitzpatrick——他做出了 LiveJournal，还搞出了 memcached 等等一堆东西。\n\n在《Coders at Work》那本书的访谈里，他（大意）说：他不断发现，去学技术栈里更底层的东西，回报特别大。比如在 LiveJournal 的时候，弄明白数据在旋转硬盘盘片上是怎么排布的，就帮他找到了优化网站的新办法。\n\n另外也推荐 Joel Spolsky 的《抽象泄漏定律》：https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...\n\nAI 让这件事变容易了，因为你能加快自己学不同主题的速度——前提是你用得有心，并且想清楚怎么把它当成学习资源来用。比如我最近就玩得很开心，让它给我做一些能动手操作的讲解小工具。\n\n如果你现在正担心自己没在学东西，那说明你其实已经处在不错的位置上了，因为你正在主动思考自己的成长。顺着这个劲头走，给自己设点挑战，并且提醒自己：要学的新东西永远学不完。\n\n（职业生涯后期我还发现，去学那些远远超出自己舒适区的东西，能让我保持谦卑，也让我一直琢磨怎么成长。比如我一直在社区大学上踢踏舞课，而且我跳得很烂。）\n\n标签：joel-spolsky、brad-fitzpatrick、ai、hacker-news、careers"
+  },
+  "overseas:https://www.bensbites.com/p/computers-and-feet": {
+    "zh_title": "电脑与脚踏板：跟AI说话的新姿势",
+    "zh_body": "今天的研究由 Parallel 赞助：\n为 AI 规模打造的最快、最准的网页搜索。让你的智能体从实时网络中拿到最新鲜的答案，还带来源。Harvey、Notion 和 Rogo 都在生产环境里用它。今天注册，最高可领 80 美元免费额度。\n\n过去几天，我看到一个叫 xQc 的主播用脚踏板跟电脑说话，让 AI 帮他做游戏。\n然后昨天我读 Stratechery，发现 Ben Thompson 桌子底下有三个踏板。\n我听说过有创业公司爱脚爱到实行「进门脱鞋」的办公室政策，但这也太离谱了……\n这是 xQc 演示怎么让 AI 知道他想要角色怎么翻滚的。\n\n附：这篇文章的完整交互版在这里。\n\n他不是游戏开发者。但他知道自己玩的时候，游戏该长什么样、手感该是什么样。\n我也做类似的事（只不过不会在房间里滚来滚去）。我不懂技术，所以我就描述我想怎么体验我要做的东西。\n「我不知道你该怎么弄，你自己想办法。」\n如果我知道怎么搭，我大概会花一半的提示词去教智能体怎么做。但它可能知道更好的办法。\n昨天 OpenAI 发布了 Skydive。它能看见你的屏幕，你一边跟它说话，它一边操作你的电脑。\n英国还没上线，所以我用 Astra 给自己做了个 VPN 应用。\n现在我在芝加哥了。\n\n我想让这个应用好看点，就开始口述提示词，让 Astra 出几张效果图。结果 Skydive 开着，它替我把提示词写好并发出去了。\n效果图回来的时候，「我们俩」一起在看，我问它「你觉得怎么样？」\n它告诉我哪些地方说不通、它会怎么调整。\n「行，就这么办。」\n它就去了，给 Astra 写了一段比我写得强得多的提示词。\n我低估了 Skydive 的能力。这让我想起 Shopify CEO Tobi Lütke 说的「不够有野心的提示」。\n他告诉 AI，有个虚构的工程师朋友找到了让代码快 10 倍的办法；AI 道了歉，然后做到了 6 倍。\n我们对让 AI 做什么、对想象电脑能成为什么，都太没野心了。\n我的孩子已经在看着我对着电脑说话、把东西做出来。我在想，他们会不会比我更擅长回答这个问题：「你想让电脑做什么？」\n看 Skydive 发布会的时候我想，好吧，如果大家都要整天跟电脑说话，那我们得把格子间请回来了。\n我知道这想法挺大胆。\n但我为什么非得跟我的电脑待在一个房间？我直接给它打电话不就行了？或者它直接打给我。\n就算这样，我脑子里还是浮现出它坐在那儿、用我 MacBook 上所有应用的画面。而且我为什么还需要"
+  },
+  "overseas:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads": {
+    "zh_title": "Hugging Face下载量还能当成功指标吗？",
+    "zh_body": "这是我在研究开放模型经济与生态系列中的一篇。系列里的更多文章在这里（付费），数据在这里（免费）。这类以图表为主的文章没有语音讲解。\n\n长期以来，Hugging Face 上所谓的模型“下载量”一直是整个开放模型生态中最流行的采用指标。几年来，我们一直仔细追踪所有最热门大语言模型的下载量，以了解开放模型之间的增长和影响力平衡。最近几个月，我们看到了两个明显的新趋势：\n\n整体下载量放缓，这与 Hugging Face 团队对工具的调整有关。\n\n本地模型的采用量大幅激增，例如 GGML Universal File（GGUF）——这是本地模型最流行的格式。\n\n这让最近的分析变得相当混乱，但也讲出了一些关于人们如何使用开放模型的有趣故事。其他趋势，比如小模型的下载量远超大型模型，则更容易通过我们的“相对采用指标”（RAM）之类的方法来控制。\n\n分享\n\n首先，让我们回顾一下“下载”的定义。通俗地说，它可以被理解为任何从 Hugging Face 仓库中的文件获取信息的网络请求。具体定义见下载文档：\n\n统计模型的下载次数并不是一件简单的事，因为单个模型仓库可能包含多个文件，包括多个模型权重文件（例如分片模型）以及取决于库的不同格式（GGUF、PyTorch、TensorFlow 等）。为了避免重复计算下载（例如把一次模型下载算成多次下载），Hub 使用一组查询文件来进行下载计数。不会从用户那里发送任何信息，也不会为此发起额外调用。计数是在服务器端完成的，由 Hub 在提供文件下载时进行。\n\n对这些文件的每一次 HTTP 请求，包括 GET 和 HEAD，都会被计为一次下载。默认情况下，当没有指定库时，Hub 使用 config.json 作为默认查询文件。否则，查询文件取决于各个库，Hub 可能会检查 pytorch_model.bin 或 adapter_config.json 等文件。\n\n1. 是什么导致了下载量放缓？\n\n工具方面有一个核心变化导致了下载数字的变化。以前，每次用 Transformers 或 vLLM 加载模型，比如 model.from_pretrained(…)，都会被算作一次下载。现在，这些命令会传入一个 resolve_revision 标志，用于检查基础设施上是否有缓存的模型。如果模型已缓存，就不再算作下载。由于许多下载来自 CI/CD 等自动化系统，这导致了下载量的明显下降。"
+  },
+  "overseas:https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/": {
+    "zh_title": "湖人转播权交易与MLB停摆：免费分发改变一切",
+    "zh_body": "湖人队可能失去他们的区域体育网络（RSN）转播协议；这背后的原因也解释了另一桩体育大事：美国职业棒球大联盟（MLB）的停摆。免费分发改变了一切。"
+  },
+  "overseas:https://openai.com/index/enterprise-ai-in-2027": {
+    "zh_title": "AI应用加速，企业间的差距也在拉大",
+    "zh_body": "2026年，企业级AI的使用量增长了一倍多，智能体（Agent）也在各行业铺开。来看看前沿企业是怎么用AI的，以及如何为2027年的智能体企业做好准备。"
+  },
+  "x:https://x.com/danshipper/status/2132636143149887702": {
+    "zh_title": "我对 OpenAI 的 Skydive 的体感评测",
+    "zh_body": "我对 OpenAI 的 Skydive 的体感评测：https://t.co/Uq4E1YwkNx"
+  },
+  "x:https://x.com/nikunj/status/2132622765471719935": {
+    "zh_title": "魔法盒子终于来了，还是 AriX 和 Sky 团队交付的",
+    "zh_body": "魔法盒子终于来了……\n\n而且毫不意外，把它做出来的正是 @AriX 和 Sky 团队。\n\n迫不及待想上手试试！\n\n10 月 24 日的完整帖子：https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87"
+  },
+  "x:https://x.com/adityaag/status/2132617294014734762": {
+    "zh_title": "别急着解读科技，答案会自己浮现",
+    "zh_body": "太多科技评论都在追问“这一切到底意味着什么？”“什么时候会发生？”之类的问题。\n\n答案其实是：“没人知道，放轻松，更多真相会慢慢揭晓。”"
+  },
+  "macro:https://www.project-syndicate.org/commentary/world-economy-2050-brics-plus-potential-by-jim-o-neill-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "2050年的世界经济：增长潜力巨大，威胁可预见",
+    "zh_body": "在最初提出“金砖四国”（巴西、俄罗斯、印度、中国）这一缩略词的情景推演工作过去四分之一世纪后，新的研究既再次印证了长期预测的价值，也带来了一些让人抱有希望的理由。全球经济的增长潜力十分巨大，而许多最大的威胁是可以预见的。"
+  },
+  "macro:https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html": {
+    "zh_title": "企业赚翻了，普通人却没感觉：美国经济为何“冷热不均”",
+    "zh_body": "企业利润一路飙升，经济也在增长，可普通打工人和小企业主却觉得，自己压根没沾到多少光。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/remedy-mandates-would-hold-international-financial-institutions-accountable-for-harms-by-margaux-day-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "让国际金融机构为投资后果负责",
+    "zh_body": "如果国际金融机构（IFIs）知道，自己必须为投资造成的伤害买单，它们就会更加谨慎地防止这些伤害发生。关键在于落实补救授权——一旦伤害得到证实，就要求这些机构直接出资进行补救。"
+  },
+  "macro:https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html": {
+    "zh_title": "11月批发物价降0.1%，但核心物价涨0.4%",
+    "zh_body": "11月批发通胀略有放缓，这可能给消费者带来一些喘息空间，但潜在压力依然存在。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-likely-to-accelerate-fertility-decline-by-yi-fuxian-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI 正在制造“失落的一代”？",
+    "zh_body": "AI 驱动的自动化有望提升生产率，从而在人口和劳动力萎缩的情况下仍能维持生活水平。但这里有一个问题：同一项技术也很可能加速生育率下降，其影响甚至可能与工业化或避孕手段相当。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/david-lisnard-french-presidency-by-zaki-laidi-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "大卫·利斯纳尔能赢得法国总统大选吗？",
+    "zh_body": "直到11月初，民调还显示法国总统大选将迎来一场乏味的对决：极右翼的玛丽娜·勒庞对阵极左翼的让-吕克·梅朗雄。戛纳市长在民调中的支持率为何突然飙升？这股势头又能否把他送进爱丽舍宫？"
   }
 }

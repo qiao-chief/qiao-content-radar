@@ -6,6 +6,82 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</title>
+    <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
+    <guid isPermaLink="false">overseas-3d130829cffe16e6</guid>
+    <pubDate>Tue, 15 Dec 2026 07:52:55 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</p>
+<p>今天的演示是一个我刚合入、但还没在 alpha 版本里发布的功能——「提取列」（PR 在这里）。它给 Datasette 加了一个界面，用来重构一张非规范化的表：把一列或几列提取出去，单独建一张表，再用外键关联起来。</p>
+<p>我正在一步步给 Datasette 增加更多数据清洗方面的功能。这个功能其实就是把 sqlite-utils 的 extract 机制包了一层界面——这已经慢慢成了 Datasette 新功能的一个套路。</p>
+<p>标签：youtube、datasette、sqlite-utils</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Refactoring tables in Datasette with &amp;quot;extract columns&amp;quot; (Datasette Advent Day 14)
+Today&#x27;s demo is a feature that I just landed but have not yet released in an alpha - &quot;extract columns&quot; (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.</p>
+<p>I&#x27;m evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features.</p>
+<p>Tags: youtube, datasette, sqlite-utils</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] AI 正在改变 WebAssembly 的性价比</title>
+    <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
+    <guid isPermaLink="false">overseas-bd333cb29006a72d</guid>
+    <pubDate>Tue, 15 Dec 2026 07:01:10 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AI 改变了一些事情：它吸收了大量工具链以及 FFI/绑定层面的摩擦——这些摩擦过去让团队不愿以 WASM 为目标，同时它又催生了对快速、可移植沙箱的巨大新需求。[...]</p>
+<p>你不再需要一支谷歌规模的平台团队才会去关心这件事。如果你正在构建插件系统、边缘计算、多客户端共享逻辑，或者为 AI 生成的代码搭建沙箱，那么 WASM 的账已经变了。如果你几年前就把它划掉了，值得重新看一眼。</p>
+<p>—— Sarah Drasner，《重新计算我们如何使用 WebAssembly》</p>
+<p>标签：沙箱、WebAssembly</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p>
+<p>You don&#x27;t need a Google-sized platform team to care anymore. If you&#x27;re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.</p>
+<p>&amp;mdash; Sarah Drasner, Recalculating How We Use WebAssembly</p>
+<p>Tags: sandboxing, webassembly</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] sqlite-utils 4.4 发布</title>
+    <link>https://simonwillison.net/2026/Dec/14/sqlite-utils/</link>
+    <guid isPermaLink="false">overseas-b578db562ab91744</guid>
+    <pubDate>Tue, 15 Dec 2026 06:41:58 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/sqlite-utils/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：sqlite-utils 4.4</p>
+<p>table.transform() 和 table.extract() 现在接受 before_swap= 回调。你可以在数据行复制完成之后、替换表正式取代原表之前，用它来检查或修改替换表。（#1064）</p>
+<p>这个功能是 GPT-6.3 Astra 建议的，用来帮助解决 Datasette 中列提取实现的一个边缘情况。</p>
+<p>标签：sqlite-utils、annotated-release-notes</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: sqlite-utils 4.4</p>
+<p>table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. (#1064)</p>
+<p>That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette.
+    
+    
+        
+Tags: sqlite-utils, annotated-release-notes</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 携手 NORAD，为“NORAD 追踪圣诞老人”增添节日魔法</title>
+    <link>https://openai.com/index/norad-tracks-santa-2026</link>
+    <guid isPermaLink="false">overseas-974ad9b2839a5e5f</guid>
+    <pubDate>Tue, 15 Dec 2026 04:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/norad-tracks-santa-2026">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>在节日工坊里，探索 OpenAI 与 NORAD 带来的三项节日活动：给精灵换装、设计你自己的玩具，或者为经典节日故事添上你的创意。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 认识 Skydive：让 ChatGPT 实时看并操作你的 Mac</title>
+    <link>https://openai.com/index/meet-skydive</link>
+    <guid isPermaLink="false">overseas-db0dc8bb8f489155</guid>
+    <pubDate>Tue, 15 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/meet-skydive">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音给它下指令，并在它干活时随时引导它。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Interconnects] 最新开源成果（第26期）：DeepSeek新作、Thinking Machines登顶，Qwen 4在监管迷雾中终于现身</title>
     <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
     <guid isPermaLink="false">overseas-ff4daafcc383bc0f</guid>
@@ -29,6 +105,17 @@ Share
 The SAFE AI Act would be a much more direct attack on the open model economy, as open model makers have far less established DC presences and/or the option of higher safety standards for open-weight models. Both are frankly bad, early attempts at regulating open models. They don&amp;#8217;t attempt to understand the trade-offs inherent to open models.
 I take the most minuscule amount of solace in the fact that these bills are very unlikely to pass with the current administration. Still, controlling AI is a very bipartisan position, so federal action isn&amp;#8217;t impossible. Many states will likely follow in the footsteps of these federal proposals, making the open model regulatory debate much harder to follow (and faster, more time consuming, etc.).
 Despite all thi</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 超智能时代，如何守住人类的理解力</title>
+    <link>https://openai.com/index/preserving-human-understanding</link>
+    <guid isPermaLink="false">overseas-062ab09e0119b326</guid>
+    <pubDate>Mon, 14 Dec 2026 20:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/preserving-human-understanding">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 阐述了它打算如何让 AI 研究始终处于人类的掌控之下，以及为什么它不会追求完全递归式的自我改进。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] AI 电脑：从 MacBook 到 231 磅的工作台</title>
@@ -59,87 +146,6 @@ Despite all thi</p></blockquote>]]></description>
 <p>The new paradigm, however, is not a purchaser, but a partner. It’s the digital manifestation of Jim, working with me to solve a problem, and then constructing carts across the Internet that provide the pieces to enact a solution. And, in this framing, I couldn’t be less interested in Alexa for Shopping: I don’t iterate on my problem with a shopping bot, I do that with the agent I’m working with on the overall project; it follows that when it is time to buy, it is absurd to think that any agent can fill my carts. The agent that I want to help me buy is the agent who helped me understand and craft a solution to my problem.</p>
 <p>My new computer is for the part of the journey that happens after my orders are delivered; now I have to actually do something with them. And, it turns out, using AI at something like a workbench is a big pain: if you use your phone, you have to find it, unlock it, navigate to the app, take a picture (which entails five taps), and try and follow along to a chat interface that isn&amp;#8217;t necessarily suited to the problem at hand (and which may be busy on a host of other jobs).</p>
 <p>One solution is to actually have a real computer on hand, and I do! There is a Mac mini mounted behind the pegboard with a monitor, keyboard and mouse, and, critically, a microphone, because that really is the best way to interact with AI. Still, this is pretty annoying too: imagine you are measuring someth</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] shot-scraper video：让 AI 代理给自己的操作录视频</title>
-    <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
-    <guid isPermaLink="false">overseas-c7705fb4ece042b3</guid>
-    <pubDate>Mon, 14 Dec 2026 07:45:15 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今年早些时候，我在 shot-scraper 这个命令行工具里加了个 video 命令。shot-scraper 本来就是用来在终端里截图、跟网页打交道的，现在它能录视频了。</p>
-<p>shot-scraper video 用 YAML 格式来描述一串操作：对着某个网站按顺序执行这些动作，同时把整个过程录成视频。这个格式是特意设计成方便 AI 代理来写的——代理先读一遍 shot-scraper video --help 的输出，学会语法，然后就能自己写脚本了。</p>
-<p>标签：youtube、shot-scraper、coding-agents</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
-Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.</p>
-<p>shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax.</p>
-<p>Tags: youtube, shot-scraper, coding-agents</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] GPT-6.3 Astra 在视频创作与3D建模上堪称猛兽</title>
-    <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
-    <guid isPermaLink="false">overseas-e778e8e8502a35e8</guid>
-    <pubDate>Mon, 14 Dec 2026 06:16:51 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>它才正式开放大约48小时，但已经很快让人看明白：OpenAI 新模型 GPT-6.3 Astra 最令人印象深刻的能力之一，就是它在2D和3D动画与建模上的天赋。</p>
-<p>我会分享一些我自己的实验，并深入聊聊它是怎么做出这些结果的。</p>
-<p>2D动画AI大杂烩</p>
-<p>Matthew Berman 分享了他用提示词“制作你能做出来的最像AI大杂烩的视频”得到的结果。我忍不住自己也试了完全一样的提示词。</p>
-<p>我是在 ChatGPT iOS 应用里跑的，开了一个全新的“工作”会话，用的是 GPT-6.3 Astra Ultra。下面就是产出的那个怪东西：</p>
-<p>Astra 显然对“大杂烩美学”有着大师级的理解。从推理轨迹里能看到：</p>
-<p>小猫过生日零点赞，哭得把迪拜都淹了。我已经有了开场镜头，现在要拉一只骑自行车的鹈鹕来救援。</p>
-<p>OpenAI 今年早些时候已经让他们的视频生成模型 Sora 退役了。那 Astra 是怎么做出这个动画视频的？</p>
-<p>不出所料，答案是代码，再加上他们的静态图像生成模型。</p>
-<p>Astra 一开始先用 image_gen 工具生成了几张参考图。烦人的是，这个工具不暴露底层图像模型的具体版本，但我猜是 ChatGPT Images 2.6，11月4日发布的。</p>
-<p>这是其中一张参考图：</p>
-<p>我把它发给图像生成器的提示词提取到了这个 markdown 文件里。几个亮点：</p>
-<p>几乎冒犯人的煽情超写实 CGI，细节丰富，过饱和的橙青色调，过曝的金色轮廓光，巨大圆润湿漉漉玻璃般无辜的眼睛带着多重高光。纯媚俗，虚幻引擎式的极繁主义，获奖级病毒式社交媒体大杂烩。[...]</p>
-<p>救援者是一只拟人化的白鹈鹕，长着橙色喉囊和喙，身体是职业健美运动员那种夸张的肌肉身材，覆盖白色羽毛，穿着亮红色背心和金链子。滑稽地肌肉发达，极其英雄气概。</p>
-<p>为什么是骑自行车的鹈鹕？有一瞬间我以为它从模型权重里学到了我的基准测试，但结果是 ChatGPT 的记忆功能在我没要求的情况下，悄悄把关于“骑自行车的鹈鹕”（以及一长串吓人的其他个人上下文）的笔记注入了对话。我继续不喜欢这个功能。</p>
-<p>当我问它为什么选鹈鹕时，它说：</p>
-<p>这是给你故意埋的彩蛋。我从之前的对话里知道，骑自行车的鹈鹕是你标志性的AI图像生成基准测试。</p>
-<p>把它变成一个荒谬地肌肉发达的47岁单亲爸爸，骑车穿越被淹的迪拜，看起来是这个基准测试的自然进化。</p>
-<p>Astra 有一种冷幽默，我还挺享受的。</p>
-<p>但咱们聊聊代码</p>
-<p>在 Astra 自己的……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>It&#x27;s only been generally available for about 48 hours, but it&#x27;s quickly becoming apparent that one of the most impressive capabilities of OpenAI&#x27;s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.</p>
-<p>I&#x27;ll share some of my own experiments and dig into how it achieved these results.</p>
-<p>2D animated AI mega-slop</p>
-<p>Matthew Berman shared his result for the prompt &quot;Make the most AI-slop video you possibly can&quot;. I couldn&#x27;t resist trying that exact prompt myself.</p>
-<p>I ran it using the ChatGPT iOS app, in a fresh &quot;Work&quot; session using GPT-6.3 Astra Ultra. Here&#x27;s the resulting abomination:</p>
-<p>Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:</p>
-<p>The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.</p>
-<p>OpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video?</p>
-<p>Unsurprisingly, the answer is code, combined with their static image generation model.</p>
-<p>Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn&#x27;t expose the exact version of the underlying image model, but I expect it&#x27;s ChatGPT Images 2.6, which was released on November 4th.</p>
-<p>Here&#x27;s one of those reference images:</p>
-<p>I extracted the prompts it sent to the image generator into this markdown file. Some highlights:</p>
-<p>Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]</p>
-<p>Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder&#x27;s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.</p>
-<p>Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature.</p>
-<p>When I asked why it had picked a pelican, it said:</p>
-<p>It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicyc</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette 支持 Bluesky 登录，并介绍 Datasette 权限系统（降临节日第12天）</title>
-    <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
-    <guid isPermaLink="false">overseas-809d5ea15c65ed5e</guid>
-    <pubDate>Sun, 13 Dec 2026 07:54:53 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>这个视频介绍了全新的 datasette-auth-atproto 插件，它为 Datasette 实例添加了“用 Bluesky 登录”的功能，或者任何其他 AT Protocol 身份。</p>
-<p>与 datasette-auth-github 不同，这个插件不需要你先在第三方服务上配置 OAuth 提供方。安装插件后，它就会立即开始工作。</p>
-<p>这里是关于 Datasette 认证和权限方法的完整文档。</p>
-<p>标签：youtube, datasette, bluesky</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to &quot;Sign in with Bluesky&quot;, or any other AT Protocol identity, to your Datasette instance.</p>
-<p>Unlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.</p>
-<p>Here&#x27;s full documentation on Datasette&#x27;s approach to authentication and permissions.</p>
-<p>Tags: youtube, datasette, bluesky</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] GPT-6.3 Astra：OpenAI 11岁生日礼物，更聪明、成本降3倍、原生音视频、3D渲染惊艳、持久模式</title>
@@ -233,17 +239,6 @@ This video introduces the brand new datasette-auth-atproto plugin for Datasette,
 <p>SAFE AI Act: A widely shared thread describes a second House bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer (thread).</p>
 <p>Release ban: US weight release would be barred once CAISI issues a findings letter, with fines of $1M–$10M per day.</p>
 <p>Derivatives and liability: Quantization, distillation, fine-tuning and merging would count as frontier models above a $10M threshold, and creators would face</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 发布 GPT‑6.3 Astra：新一代旗舰模型登场</title>
-    <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-    <guid isPermaLink="false">overseas-c530ccf1893932c2</guid>
-    <pubDate>Sat, 12 Dec 2026 03:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我们正式推出 GPT‑6.3 Astra，这是我们的全新旗舰模型，专为应对你最棘手的工作而生。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.50：苹果、应用与AI</title>
@@ -376,17 +371,6 @@ Bills are kinda right though. On the east coast, bills did go up, because everyo
 <p>Have a great weekend!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] Mozilla用GPT-6 Cyber三周揪出146个Firefox漏洞</title>
-    <link>https://openai.com/business/customer-stories/mozilla-firefox-security</link>
-    <guid isPermaLink="false">overseas-e81222d1930030d5</guid>
-    <pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/mozilla-firefox-security">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Mozilla报告称，他们用GPT-6 Cyber测试了大约三周，在Firefox中发现了146个漏洞。这些发现会先由浏览器工程师评估，并审核修复方案，之后才会推送给用户。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Latent Space] 探秘Lovable：打造130亿美元氛围编程机器的工程内幕</title>
     <link>https://latent.space/p/lovable/</link>
     <guid isPermaLink="false">overseas-a7a2448a125d9c40</guid>
@@ -419,17 +403,6 @@ In the episode</p>
 <p>What it would take for an agent to incorporate a company
     
 Thanks to Deepgram for sponsoring this episode.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI斥资1亿美元，助力旧金山住房项目破土动工</title>
-    <link>https://openai.com/index/investing-in-san-francisco-housing</link>
-    <guid isPermaLink="false">overseas-41662e5aecd5b067</guid>
-    <pubDate>Thu, 10 Dec 2026 23:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/investing-in-san-francisco-housing">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI承诺向住房加速基金提供最高1亿美元的贷款。此举旨在帮助旧金山那些停滞不前的住房项目得以破土动工。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

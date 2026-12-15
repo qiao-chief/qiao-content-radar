@@ -1,44 +1,4 @@
 {
-  "overseas:https://latent.space/p/multiply/": {
-    "zh_title": "批量为一的个性化细胞疗法，机器人如何破局？",
-    "zh_body": "“法拉利应该稀有，细胞疗法不应该稀有。”——弗雷德·帕里埃蒂\n\n一个批次可以生产出五百万片相同的药片。但对于个性化细胞疗法来说，整个批次只为一个患者服务。当批量始终为一，如何实现大规模生产的经济性？\n\n我们拜访了Multiply Labs的联合创始人兼CEO弗雷德·帕里埃蒂，看看他正在建造的机器人如何回答这个问题。弗雷德在麻省理工学院获得了机器人学博士学位，最初与药物科学家爱丽丝·梅洛基一起为个性化胶囊制造机器人。麻省理工学院在这里讲述了他们的创业故事。\n\n如果可能的话，请在YouTube上观看工厂参观视频。一旦你看到机器人需要触及的设备，弗雷德坚持使用两条手臂、轮子和零条腿的设计就非常合理了。\n\n一家机器人公司到底需要多少AI？\n\n弗雷德说，团队可以手工编写大部分工作。最后5-10%的不寻常任务才是从演示中学习的价值所在。但给专家一个操纵杆，你就会改变你想要机器人学习的行为本身。摄像头捕捉的信息更少，让专家照常工作。弗雷德为这种取舍提出了理由。\n\n谁获得节省的成本？\n\nMultiply按使用量收费，因此它与客户能服务多少患者利益相关。弗雷德希望一种与房子价格相当的疗法能降到与汽车价格相当。他提出的5万美元是一个目标。我们询问了降低制造成本需要什么才能惠及患者。\n\n本期内容\n\n00:00 一个机器人需要多少次演示？\n\n01:29 走进Multiply Labs的机器人工厂\n\n09:00 为什么在制造业按使用量收费？\n\n12:30 “我们的座右铭是永远不要干扰生物学”\n\n16:20 为什么把人形机器人放在轮子上？\n\n19:45 最后5-10%的任务证明物理AI的价值\n\n39:55 批量为一的经济学\n\n44:22 远程操作如何改变专家的行为\n\n47:10 弗雷德认为5-10次演示何时足够\n\n58:30 一级方程式工程师给机器人技术带来什么\n\n1:00:02 美国制造业能否在没有工作岗位的情况下回归？\n\n1:10:02 制造成本降低后谁获得节省？\n\n1:12:20 Model Y、Roadster与药品定价\n\n1:19:44 法拉利、细胞疗法与工厂产能\n\n1:27:30 激励机制如何减缓自动化"
-  },
-  "overseas:https://www.interconnects.ai/p/rsis-human-factors": {
-    "zh_title": "AI模型背后的人事难题：组织比明星研究员更重要",
-    "zh_body": "这个假期，送一份Interconnects订阅（可以在圣诞节当天送达！）、我的后训练书（付费订阅者通过我们的优惠页面可享40%折扣），或者我们新推出的周边商品——我花了不少时间打磨，只做高质量、耐用的东西。感谢大家，忙碌的秋天过后，我回来写更多内容了。\n\nAI行业有一个盲点：人类对于构建领先模型至关重要。还有一个更大的盲点：把一大群人组织成能高效运转、构建模型的组织有多难。多年来我一直对此很感兴趣，试图从有限的信息中理清前沿模型公司的组织架构是怎样的。\n\n为了重获在前沿竞争的机会， drastic的组织变革是必要的。Meta烧掉原有的Llama组织是正确的，那个组织以政治内斗闻名，然后重启，走上今天与Muse一起更有成果的道路。成功需要微妙的平衡，并不总能如愿。xAI是个反例：一批又一批人才流失却没有计划，会让组织窒息。更好的组织结构以充分利用人才和算力，一直是我的一个假设，用来解释为什么中国顶尖实验室能在资源少得多的情况下跟上步伐。\n\n分享\n\n构建模型的人力因素中一个关键方面是：组织可能比最优秀的个体更重要。曾经有一种共识——我也曾附和过——认为谷歌在Jeff Dean、Noam Shazeer和其他关键员工离职后就完了。在这些离职发生时，大家都知道谷歌有足够的资源和人才来构建有竞争力的前沿模型，但无法在行业预测中内化这一点。\n\n如今，太多AI预测者关注明星研究员的角色以及内部模型本身执行RSI来预测前沿实验室的未来命运。但循环中的人类仍然是关键瓶颈。各部分如何组合甚至更有影响力。如果Anthropic继续获胜，我会更看重他们在Dario对扩展编码模型的信念和激烈竞争精神下游的卓越、稳定的组织结构，而不是早期访问Claude Opus 6。\n\n整合自主AI代理以实现RSI式改进，在规模化时可能比设计一个高效的人类模型构建组织更难。这看起来像是token支出快速增长，而模型质量却呈线性或递减回报。我认为我们不会遇到这种情况的唯一原因是，模型将变得极其便宜。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/7/transcribe-2/": {
-    "zh_title": "Cohere Transcribe 2 实时转写 Web 应用实战",
-    "zh_body": "Cohere 今天上午发布了全新的 Transcribe 2 系列语音转文字模型——一共两个模型，一个完整版，一个“nano”轻量版，都采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮忙搭了一个 Web 应用来测试这两个模型，并且给它们加上了实时转写功能。\n\n新模型在 Hugging Face 的 OpenASR 排行榜上成绩不错。完整版模型大小为 4.32GB，而 Nano 版只有 933MB。Cohere 在这里提供了一个在线演示。\n\n今天早上我在手机上看到了新模型的消息，因为我配置了 Claude Code 远程控制，所以我直接在 MacBook Pro 上启动了一个远程会话，让 Claude 安装模型并搞清楚怎么运行它。\n\n经过几轮迭代——几乎全程都在手机上操作，通过 Tailscale 预览应用——我搞出了一个运行效果非常好的东西。\n\n代码放在 simonw/cohere-transcribe-ui。这个应用可以让你上传音频，或者直接用麦克风录音，然后选择两个模型中的任意一个（或者同时用两个）进行转写。\n\n最棒的功能是实时转写模式，你一边说话，它一边直接显示结果。\n\n模型本身并不直接支持实时转写，但 Claude Opus 5.5 想出了一个办法：我们可以检测音频中的短暂停顿，然后处理从起点到该停顿之间的所有内容，接着随着片段变长不断重新处理，最长不超过 20 秒。\n\n下面是一个演示视频，展示了实际效果。当扩展后的音频片段表明最初的猜测不正确时，界面偶尔需要替换某个词——比如“ocean”变成了“oceonography”。\n\n标签：projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text"
-  },
-  "overseas:https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/": {
-    "zh_title": "加密与AI：椭圆曲线密码学及NSA角色之变",
-    "zh_body": "一份密码学入门指南，涵盖我们对近期突破的已知与未知，以及美国国家安全局的特权地位正在发生的根本性变化。\n\n密码学入门：从基础概念讲起，包括对称加密与非对称加密的区别、公钥基础设施的运作方式，以及为什么椭圆曲线密码学（ECC）在当今安全体系中如此重要。\n\n近期突破：我们梳理了公开领域关于量子计算对加密威胁的最新进展，区分哪些是已被验证的事实、哪些仍是推测，以及这对普通用户和企业意味着什么。\n\nNSA的特权地位：美国国家安全局长期以来在加密标准制定和漏洞利用方面拥有独特优势，但随着商业加密技术的普及和AI驱动的攻击手段演变，这种优势正在被根本性地重塑。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/un-water-conference-must-advance-bioregional-governance-by-namrata-kabra-and-mirza-zulfiqur-rahman-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "跨境水资源治理：从冲突思维转向流域外交",
-    "zh_body": "河流、湖泊、含水层和冰川滋养着跨越国界的社区与生态系统，但各国政策制定者往往把它们视为冲突的舞台。2026年联合国水会议提供了一个契机，让我们改变思路，开始把水当作一个相互关联、我们所有人都依赖的系统来治理。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/us-leads-in-the-ai-race-because-of-hard-power-not-tech-superiority-by-daniel-gros-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "美国的AI优势靠硬实力，而非技术更先进",
-    "zh_body": "凭借欧洲最精密的机械设备，中国可以造出自己的高端芯片，从而不再需要英伟达的GPU。这本应赋予欧洲国家相当大的地缘政治和经济筹码，但它们对美国的长期安全依赖，让它们无法动用这张牌。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/what-does-nvidia-episode-mean-for-ai-and-global-growth-by-mohamed-a-el-erian-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "英伟达大戏，远未落幕",
-    "zh_body": "黄仁勋重新出任英伟达CEO之后的余波，够写一整本书了，涉及AI行业的循环融资、中美竞争，还有特朗普对市场的干预。事实上，这场起初只是公司层面的戏码，已经演变成对市场和全球经济的一次宏观压力测试。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/how-europe-can-unleash-creative-disruption-and-maintain-social-welfare-by-philippe-aghion-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "欧洲的创造性破坏，关键在劳动力市场",
-    "zh_body": "欧洲面临的根本挑战，是把资本和劳动力重新配置到生产率更高的行业和活动中去，因为这是应对日益逼近的人口、地缘政治和环境压力的唯一出路。丹麦的“灵活保障”模式，为如何在不让经济安全感打折扣的前提下做到这一点，提供了重要借鉴。"
-  },
-  "overseas:https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/": {
-    "zh_title": "2026年百大论文与NeurIPS现场报道：AI研究风向回归模型构建",
-    "zh_body": "全球最大的人工智能会议正在悉尼如火如荼地进行，主赛道投稿量达到30,709篇，比去年增长了42%。\n\n在我们与alphaXiv合作的最佳论文播客中，我们问每个人：今年读到的最想推荐给朋友的一篇论文是什么？五个人，给出了四个选择。\n\nRehaan Ahmad选了《Finetuning with Sampling》。作者们将专家示例调整得更像模型自己会产出的内容，然后用这些示例进行监督微调。\n\nLino Le Van选了《LeJEPA》。它通过在嵌入空间中从一个视图预测输入的另一个视图来学习表示，并给这些嵌入一个简单的高斯目标分布。\n\nDaniel Kim和我都选了《Recursive Language Models》。给模型一个REPL，它就能编写代码来检查长输入，并在更小的片段上调用自身。\n\nVibhu Sapra选了小米的《MiMo-V2.6》，因为有机会看到大规模强化学习运行的训练曲线。\n\n播客笔记按主题整理了这些论文。如果你在悉尼，alphaXiv的会议索引对找海报很方便。\n\n至于NeurIPS的其他论文，Han Xiao从ICC的Vista Point拍的照片能让你感受海报环节的规模。\n\n在X上查看帖子 ↗\n\n我们从AIE和NeurIPS悉尼现场的解读是：研究讨论的风向已摆回模型如何构建和训练。扩散架构、预训练与中期训练、可解释性不断被提及。持续学习、循环Transformer、递归智能体以及柏拉图表示假说也是如此。\n\n在X上查看帖子 ↗\n\n虽然有很多预训练/中期训练的讨论，但也有大量量化交易、后训练和强化学习环境供应商。\n\n&nbsp;Nemotron-Cascade因逐域分阶段强化学习而获得最佳论文奖。Sejnowski–Hinton奖颁给了2017年的弹性权重巩固论文，这是一种在学习新任务的同时保留网络先前所学的方法。\n\n2026年12月6日至12月7日AI新闻。我们检查了12个子版块、544个Twitter账号，没有进一步检查Discord。AINews网站可搜索所有过往期刊。提醒一下，AINews现在是Latent Space的一个栏目。你可以选择订阅或退订邮件频率！\n\nAI Twitter回顾\n\nAI密码分析与Web PKI碰撞，节奏提案与监管\n\n实验室确认的密码学弱点：根据Turing Post的摘要，Anthropic和OpenAI确认，未发布的模型独立发现了现有密码系统数学基础中的弱点，而不仅仅是实现漏洞。\n\n范围：两家实验室均未点名算法。双方都表示NIST的后量子标准不受影响，且没有立即的公共威胁。\n\n浏览器回应：Chrome和Edge计划于2027年3月15日停止信任ECDSA P-256 CA链，Windows计划……"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/7/llm/": {
-    "zh_title": "LLM CLI 工具：推理、OpenAI 端点与 Datasette 集成（Datasette Advent 第 7 天）",
-    "zh_body": "我把自己的 Advent 日历系列范围扩大了，纳入了更广泛的 Datasette 生态中的其他项目，所以今天的视频是关于 LLM 的。\n\n我演示了 LLM 今年落地的两个最大功能，都来自 8 月的 LLM 0.32。\n\n第一个是推理支持：LLM 现在可以把模型的推理 token 以灰色文字显示在标准错误上，这些内容也会被记录下来，并通过 Python API 提供。\n\n第二个是 llm openai endpoint 命令，可以用一条命令针对任何 OpenAI 兼容的 API 端点运行提示词。多亏了 uvx，你甚至不需要先安装 LLM。下面是我在视频里用的命令，让通过 llama-server 在本地运行的 Qwen 4 35B-A3B 描述我拍的一张鹈鹕照片：\n\nuvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses\n\n视频还演示了我今天给 datasette-llm 加的一个功能：一个用于管理 LLM 中哪些模型可用于哪些用途的界面。"
-  },
   "overseas:https://simonwillison.net/2026/Dec/7/datasette-llm-2/": {
     "zh_title": "datasette-llm 0.3a0 版本发布",
     "zh_body": "发布：datasette-llm 0.3a0\n\n拥有新的 manage-llm-models 权限的用户，可以在 /-/llm 页面上为每个用途选择默认模型，并设置允许或禁止使用哪些模型。datasette.yaml 中的设置优先级更高。更改会存储在 Datasette 的内部数据库中，页面会显示谁更改了什么的历史记录。#14\n\n今天的降临节日历视频在 4 分 26 秒处演示了这个功能。它看起来是这样的：\n\n标签：llm, datasette"
@@ -798,5 +758,45 @@
   "macro:https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html": {
     "zh_title": "印度11月零售通胀升至6.17%，低于预期",
     "zh_body": "印度11月零售通胀率升至6.17%，低于市场预期。\n\n预计印度零售通胀将连续三个季度高于央行6%的警戒线，这可能促使央行再加息两次。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/14/refactoring-tables/": {
+    "zh_title": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）",
+    "zh_body": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）\n\n今天的演示是一个我刚合入、但还没在 alpha 版本里发布的功能——「提取列」（PR 在这里）。它给 Datasette 加了一个界面，用来重构一张非规范化的表：把一列或几列提取出去，单独建一张表，再用外键关联起来。\n\n我正在一步步给 Datasette 增加更多数据清洗方面的功能。这个功能其实就是把 sqlite-utils 的 extract 机制包了一层界面——这已经慢慢成了 Datasette 新功能的一个套路。\n\n\n\n标签：youtube、datasette、sqlite-utils"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/14/sarah-drasner/": {
+    "zh_title": "AI 正在改变 WebAssembly 的性价比",
+    "zh_body": "AI 改变了一些事情：它吸收了大量工具链以及 FFI/绑定层面的摩擦——这些摩擦过去让团队不愿以 WASM 为目标，同时它又催生了对快速、可移植沙箱的巨大新需求。[...]\n\n你不再需要一支谷歌规模的平台团队才会去关心这件事。如果你正在构建插件系统、边缘计算、多客户端共享逻辑，或者为 AI 生成的代码搭建沙箱，那么 WASM 的账已经变了。如果你几年前就把它划掉了，值得重新看一眼。\n\n—— Sarah Drasner，《重新计算我们如何使用 WebAssembly》\n\n标签：沙箱、WebAssembly"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/14/sqlite-utils/": {
+    "zh_title": "sqlite-utils 4.4 发布",
+    "zh_body": "发布：sqlite-utils 4.4\n\n\ntable.transform() 和 table.extract() 现在接受 before_swap= 回调。你可以在数据行复制完成之后、替换表正式取代原表之前，用它来检查或修改替换表。（#1064）\n\n这个功能是 GPT-6.3 Astra 建议的，用来帮助解决 Datasette 中列提取实现的一个边缘情况。\n\n\n\n标签：sqlite-utils、annotated-release-notes"
+  },
+  "overseas:https://openai.com/index/norad-tracks-santa-2026": {
+    "zh_title": "OpenAI 携手 NORAD，为“NORAD 追踪圣诞老人”增添节日魔法",
+    "zh_body": "在节日工坊里，探索 OpenAI 与 NORAD 带来的三项节日活动：给精灵换装、设计你自己的玩具，或者为经典节日故事添上你的创意。"
+  },
+  "overseas:https://openai.com/index/meet-skydive": {
+    "zh_title": "认识 Skydive：让 ChatGPT 实时看并操作你的 Mac",
+    "zh_body": "Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音给它下指令，并在它干活时随时引导它。"
+  },
+  "overseas:https://openai.com/index/preserving-human-understanding": {
+    "zh_title": "超智能时代，如何守住人类的理解力",
+    "zh_body": "OpenAI 阐述了它打算如何让 AI 研究始终处于人类的掌控之下，以及为什么它不会追求完全递归式的自我改进。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/narrative-about-right-wing-wave-europe-latin-america-facile-by-jorge-g-castaneda-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "右翼浪潮真的来了吗？",
+    "zh_body": "不少评论人士把拉美和欧洲最近的选举结果解读为右翼浪潮的铁证。可这种说法不光把左翼的胜选给盖住了，还忽略了一个关键问题：右翼议程里那些重头戏，真要落地，障碍可不小。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/private-credit-fears-are-overblown-by-dambisa-moyo-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "私人信贷危机？目前还谈不上",
+    "zh_body": "债券收益率上升，加上更广泛的金融市场波动，正让私人信贷头寸承受越来越大的压力。不过，从赎回压力减弱到机构资本持续流入，我们有充分理由相信，私人信贷的根基依然相当稳固。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/warren-buffett-fortune-was-subsidized-by-american-taxpayers-and-consumers-by-christopher-marquis-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "沃伦·巴菲特并非资本主义圣人",
+    "zh_body": "“奥马哈先知”在个人生活中或许是个体面人，但他真的是资本主义最佳典范吗？从含糖饮料、廉价汉堡到化石燃料，他最著名的许多投资都投向了那些利润以消费者和纳税人为代价的企业。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/israel-likely-trajectory-under-new-eisenkot-government-by-shlomo-ben-ami-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "内塔尼亚胡之后的以色列",
+    "zh_body": "总理加迪·艾森科特为组建政府做出了经过盘算的让步，他很可能会推动以色列在关键问题上的处理方式有所改善。但他并不支持两国方案——不是因为他拒绝巴勒斯坦自决，而是因为他知道，过去的和平愿景与当前的现实并不相符。"
   }
 }

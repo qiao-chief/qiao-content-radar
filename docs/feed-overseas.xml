@@ -6,6 +6,98 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] Harbor如何成为AI智能体评测的标准</title>
+    <link>https://latent.space/p/harbor/</link>
+    <guid isPermaLink="false">overseas-183c8ed2f26b6260</guid>
+    <pubDate>Wed, 16 Dec 2026 05:51:03 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/harbor/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Terminal-Bench背后的团队，是怎么一步步做出AI智能体评测标准的？</p>
+<p>今年2月我们去参加Harbor的一场线下活动，现场挤得连站的地方都没有。在NeurIPS上，Harbor Index的贡献者Xiangning Lin指出，大学实验室现在用的工具，和前沿实验室用来搭建自己基准测试的工具是同一套。</p>
+<p>Alex Shaw（@alexgshaw）是Manifest的联合创始人，Harbor就是这家公司的产品。他再次做客播客，带我们完整走一遍一个Harbor任务：从智能体干活的沙箱，到判定它是否通过的验证器。我们最喜欢的一个失败案例，是团队让智能体去作弊。结果它老老实实把题做对了，然后又假装作弊，就为了满足指令要求。</p>
+<p>如果条件允许，建议去YouTube看带注解的那期节目，可以跟着Harbor Hub的现场演示，看Alex一步步拆解任务。</p>
+<p>在我们录制之后，Alex和联合创始人Ryan Marten、Andy Konwinski宣布Manifest完成6000万美元种子轮融资，Harbor Hub也向所有人开放。采访中Alex说Harbor每周处理500万亿token，到发布时他估计已经超过600万亿。</p>
+<p>本期内容</p>
+<p>从SWE-bench上的一次模型调用加一个diff，到Terminal-Bench上的一整台电脑</p>
+<p>如何并行跑几百个隔离试验</p>
+<p>当评测里的“用户”变成另一个模型，会发生什么变化</p>
+<p>在Harbor Hub里现场走一遍数学任务</p>
+<p>如何抓住智能体在“反作弊检查”上作弊</p>
+<p>把“这玩意儿太烂了”变成下一个智能体能用的评分标准</p>
+<p>Xiangning Lin估算：一个高质量评测任务要花3000到1万美元</p>
+<p>模型快输的时候，怎么提前叫停一场昂贵的评测</p>
+<p>每周4亿美元的token开销衡量的是什么，以及什么时候该开始后训练</p>
+<p>感谢Atlassian赞助本期节目。在Jira里追踪你的编程智能体做了什么、为什么这么做。</p>
+<p>披露：swyx是Manifest的天使投资人。</p>
+<p>节目笔记</p>
+<p>Alex Shaw（@alexgshaw）</p>
+<p>Manifest与Harbor Hub发布</p>
+<p>Xiangning Lin的NeurIPS心得</p>
+<p>Harbor文档</p>
+<p>Harbor Hub</p>
+<p>我们之前那期Terminal-Bench节目</p>
+<p>章节</p>
+<p>00:00 Harbor如何成为智能体评测的标准
+00:37 Manifest
+01:20 评测进阶课
+01:40 Jira by Atlassian
+02:33 Alex Shaw介绍Manifest
+03:43 Harbor起飞
+04:24 从SWE-bench补丁到终端智能体
+06:46 走进一个Harbor任务
+11:08 为什么Terminal-Bench越来越难
+16:30 Harbor Hub里的一个数学任务
+20:30 让智能体作弊来测试评分器
+26:00 把品味变成写作评分标准
+31:00 团队如何用评测来开发软件
+34:36 在Harbor Hub里分享任务、对比运行结果
+39:39 什么样的评测任务才算好？
+42:59 不用跑遍所有组合也能选模型
+45:30 Manifest在招什么人
+49:00 创始人们是怎么认识的
+53:22 披露</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>How did the team behind Terminal-Bench end up building the standard for AI agent evals?    
+When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.    
+Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.    
+If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through.    
+Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.    
+In this episode</p>
+<p>From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench</p>
+<p>How to run hundreds of isolated trials in parallel</p>
+<p>What changes when the user in your eval is another model?</p>
+<p>A live walkthrough of a math task in Harbor Hub</p>
+<p>How to catch an agent reward hacking the reward hacking check</p>
+<p>Turning “this sucks” into a rubric the next agent can use</p>
+<p>Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task</p>
+<p>How to stop an expensive eval early when a model is losing</p>
+<p>What $400M a week in token spend measures and when to start post-training
+    
+Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira.    
+Disclosure — swyx is an angel investor in Manifest.    
+Show notes</p>
+<p>Alex Shaw (@alexgshaw)</p>
+<p>Manifest and Harbor Hub launch</p>
+<p>Xiangning Lin’s NeurIPS takeaways</p>
+<p>Harbor documentation</p>
+<p>Harbor Hub</p>
+<p>Our earlier Terminal-Bench episode
+    
+Chapters    
+00:00 How Harbor became the standard for agent evals    
+00:37 Manifest    
+01:20 Evals 301    
+01:40 Jira by Atlassian    
+02:33 Alex Shaw introduces Manifest    
+03:43 Harbor takes off    
+04:24 From SWE-bench patches to terminal agents    
+06:46 Inside a Harbor task    
+11:08 Why Terminal-Bench keeps getting harder    
+16:30 A math task in Harbor Hub    
+20:30 Testing the grader by asking agents to cheat    
+26:00 Turning taste into a</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[OpenAI News] 判断力泡沫：AI 时代，人类判断为何仍不可替代</title>
     <link>https://openai.com/index/the-judgement-bubble</link>
     <guid isPermaLink="false">overseas-4e15380ee7ce05b5</guid>
@@ -364,45 +456,6 @@ Despite all thi</p></blockquote>]]></description>
 <p>Usage and pricing:</p>
 <p>3x Astra usage on Plus, Pro and Business versus 6.2 on the same plan (@sama).</p>
 <p>API is 25% faster with unchanged prici</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] TRACE法案盯上开源模型下载：谁下谁登记</title>
-    <link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
-    <guid isPermaLink="false">overseas-8472a1b2c22e2aae</guid>
-    <pubDate>Sat, 12 Dec 2026 09:57:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-template-substack-style-02ee96225573512b/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>昨天我们提到，有报道称国会想知道谁在下载开源模型权重。我们翻查了周三提出的《TRACE法案》，想找到政府身份证件要求的具体条款。它在第2页，写在“上传者”那一栏下面。</p>
-<p>个人如果上传受监管的模型，必须出示政府身份证件。要下载的话，你得向平台提供姓名、国家、所属机构、经过验证的邮箱和电话号码，如果涉及付费还要提供支付信息。从命令行拉取权重也算下载。</p>
-<p>第8页最关键的一个词是“并且”。基础模型必须来自受关注的外国实体，或者衍生自这类实体的模型，并且满足参数门槛、被商务部点名指定，或者上传者声明了受监管用途——三个条件得同时满足。</p>
-<p>参数门槛由商务部来定，依据是总参数量。量化到4位能让文件变小，MoE路由每个token只激活30亿参数，但这两者都不减少参数总数。就连名字里的350亿也漏算了一些：Qwen还列了另外200亿的n-gram嵌入参数和20亿的多token预测参数。</p>
-<p>另一份《SAFE AI讨论草案》同样要求把权重追溯回原始检查点。前沿模型的量化版本也会被推定为前沿模型，不过开发者可以提出反驳。下一页那个1000万美元的测试，针对的是开发者在这个衍生模型上的投入。两份提案都还没成为法律，但已经有不少人当真了。</p>
-<p>AI推特回顾</p>
-<p>国会出手针对开源权重模型</p>
-<p>TRACE法案：据Semafor报道，众议员Josh Gottheimer和John Moolenaar提出了一项两党法案，要求Hugging Face和GitHub核实任何上传或下载来自外国对手的强大AI模型的人的身份（摘要）。</p>
-<p>适用范围：中国模型是主要目标。法案还会覆盖任何超过商务部设定的规模或能力门槛的模型（摘要）。</p>
-<p>处罚：平台罚款最高5万美元，用户最高1万美元。</p>
-<p>时机：这项法案出台不到24小时前，微软刚公开提出对开源权重实行用户实名认证（@Conner_Brown）。</p>
-<p>SAFE AI法案：一个被广泛转发的帖子介绍了众议员Sara Jacobs、Celeste Maloy和Don Beyer提出的第二份众议院法案（帖子）。</p>
-<p>发布禁令：一旦CAISI发出调查结论函，美国将禁止发布权重，每天罚款100万到1000万美元。</p>
-<p>衍生模型与责任：量化、蒸馏、微调和模型合并，只要超过1000万美元门槛，都会被算作前沿模型，创作者将承担严格责任。</p>
-<p>有出处的说法：同一个帖子还提到Anthropic员工向TRACE法案提案人提供政治捐款的联邦选举委员会记录。这个说法来自发帖人，尚未经过独立核实。</p>
-<p>参议院委员会：即将上任的参议院民主党党团投票决定成立一个两党、两院的联合……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday. It’s on page 2, under uploader.</p>
-<p>An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts.</p>
-<p>The most consequential word on page 8 is and. The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use.</p>
-<p>Commerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction.</p>
-<p>The separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously.</p>
-<p>AI Twitter Recap</p>
-<p>Congress Moves Against Open-Weight Models</p>
-<p>TRACE Act: Reps. Josh Gottheimer and John Moolenaar introduced a bipartisan bill that, per Semafor, would require Hugging Face and GitHub to verify the identity of anyone who uploads or downloads powerful AI models from foreign adversaries (summary).</p>
-<p>Scope: Chinese models are the main target. The bill would also cover any model above a size or capability bar that Commerce sets (summary).</p>
-<p>Penalties: Fines reach $50,000 for platforms and $10,000 for users.</p>
-<p>Timing: The bill landed less than 24 hours after Microsoft publicly floated user KYC for open weights (@Conner_Brown).</p>
-<p>SAFE AI Act: A widely shared thread describes a second House bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer (thread).</p>
-<p>Release ban: US weight release would be barred once CAISI issues a findings letter, with fines of $1M–$10M per day.</p>
-<p>Derivatives and liability: Quantization, distillation, fine-tuning and merging would count as frontier models above a $10M threshold, and creators would face</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.50：苹果、应用与AI</title>

@@ -1,12 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/trump-may-end-up-driving-britain-back-toward-europe-by-charles-tannock-and-wojciech-solak-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "特殊关系之后：英国何去何从",
-    "zh_body": "长期以来，英国的战略身份一直建立在与美国的那层特殊关系之上。但如今，最亲密的盟友正在损害英国的安全利益，于是欧盟看起来不再像是对英国主权的束缚，反而更像是对过度依赖一个不可靠的美国的一种对冲。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-brain-rot-preserving-place-for-human-thought-by-dani-rodrik-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "如何阻止AI侵蚀人类思维",
-    "zh_body": "关于AI对人类工作的挑战，已有大量讨论，但AI对人类思维的威胁其实要大得多。当人性的本质面临危机，我们必须在还有能力的时候，规范我们与AI的互动方式。"
-  },
   "overseas:https://simonwillison.net/2026/Dec/9/datasette/": {
     "zh_title": "Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新",
     "zh_body": "Datasette 1.0a48 发布\n\nDatasette alpha 系列又迎来一个功能丰富的版本：\n\n全新的表格筛选表单，现在支持针对外键和常见值的自动补全搜索。PR 中有视频演示。\n\n创建受限 API 令牌的界面大幅改进。我在昨天的 advent calendar 视频中演示了这一点。\n\n拥有 trust-query 权限的用户现在可以通过 Web UI 创建可信存储查询。以前这些查询只能在静态配置文件中创建。可信查询是指任何人都可以执行的查询，即使他们没有权限操作底层表。\n\n用户现在可以将一个或多个 CSV/TSV/JSON 文件直接拖放到数据库页面上来启动数据导入，或者将单个文件拖放到表上以插入更多数据。PR 中有视频。\n\n你现在可以配置 Datasette，允许来自特定域名列表的 CORS 请求。\n\n标签：cors, datasette, annotated-release-notes"
@@ -798,5 +790,13 @@
   "macro:https://www.project-syndicate.org/commentary/david-lisnard-french-presidency-by-zaki-laidi-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "大卫·利斯纳尔能赢得法国总统大选吗？",
     "zh_body": "直到11月初，民调还显示法国总统大选将迎来一场乏味的对决：极右翼的玛丽娜·勒庞对阵极左翼的让-吕克·梅朗雄。戛纳市长在民调中的支持率为何突然飙升？这股势头又能否把他送进爱丽舍宫？"
+  },
+  "overseas:https://latent.space/p/harbor/": {
+    "zh_title": "Harbor如何成为AI智能体评测的标准",
+    "zh_body": "Terminal-Bench背后的团队，是怎么一步步做出AI智能体评测标准的？\n\n今年2月我们去参加Harbor的一场线下活动，现场挤得连站的地方都没有。在NeurIPS上，Harbor Index的贡献者Xiangning Lin指出，大学实验室现在用的工具，和前沿实验室用来搭建自己基准测试的工具是同一套。\n\nAlex Shaw（@alexgshaw）是Manifest的联合创始人，Harbor就是这家公司的产品。他再次做客播客，带我们完整走一遍一个Harbor任务：从智能体干活的沙箱，到判定它是否通过的验证器。我们最喜欢的一个失败案例，是团队让智能体去作弊。结果它老老实实把题做对了，然后又假装作弊，就为了满足指令要求。\n\n如果条件允许，建议去YouTube看带注解的那期节目，可以跟着Harbor Hub的现场演示，看Alex一步步拆解任务。\n\n在我们录制之后，Alex和联合创始人Ryan Marten、Andy Konwinski宣布Manifest完成6000万美元种子轮融资，Harbor Hub也向所有人开放。采访中Alex说Harbor每周处理500万亿token，到发布时他估计已经超过600万亿。\n\n本期内容\n\n从SWE-bench上的一次模型调用加一个diff，到Terminal-Bench上的一整台电脑\n\n如何并行跑几百个隔离试验\n\n当评测里的“用户”变成另一个模型，会发生什么变化\n\n在Harbor Hub里现场走一遍数学任务\n\n如何抓住智能体在“反作弊检查”上作弊\n\n把“这玩意儿太烂了”变成下一个智能体能用的评分标准\n\nXiangning Lin估算：一个高质量评测任务要花3000到1万美元\n\n模型快输的时候，怎么提前叫停一场昂贵的评测\n\n每周4亿美元的token开销衡量的是什么，以及什么时候该开始后训练\n\n感谢Atlassian赞助本期节目。在Jira里追踪你的编程智能体做了什么、为什么这么做。\n\n披露：swyx是Manifest的天使投资人。\n\n节目笔记\n\nAlex Shaw（@alexgshaw）\n\nManifest与Harbor Hub发布\n\nXiangning Lin的NeurIPS心得\n\nHarbor文档\n\nHarbor Hub\n\n我们之前那期Terminal-Bench节目\n\n章节\n\n00:00 Harbor如何成为智能体评测的标准\n00:37 Manifest\n01:20 评测进阶课\n01:40 Jira by Atlassian\n02:33 Alex Shaw介绍Manifest\n03:43 Harbor起飞\n04:24 从SWE-bench补丁到终端智能体\n06:46 走进一个Harbor任务\n11:08 为什么Terminal-Bench越来越难\n16:30 Harbor Hub里的一个数学任务\n20:30 让智能体作弊来测试评分器\n26:00 把品味变成写作评分标准\n31:00 团队如何用评测来开发软件\n34:36 在Harbor Hub里分享任务、对比运行结果\n39:39 什么样的评测任务才算好？\n42:59 不用跑遍所有组合也能选模型\n45:30 Manifest在招什么人\n49:00 创始人们是怎么认识的\n53:22 披露"
+  },
+  "macro:https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html": {
+    "zh_title": "日本11月出口增速11.5%远低于预期，进口超预期",
+    "zh_body": "日本11月出口增速为11.5%，创下自2月以来的最慢增速，低于市场预期。"
   }
 }

@@ -6,6 +6,162 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette 1.0a49 发布：列提取、API 浏览器与权限调试</title>
+    <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
+    <guid isPermaLink="false">overseas-b84ea4c7f761c909</guid>
+    <pubDate>Wed, 16 Dec 2026 13:30:37 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/16/datasette/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette 1.0a49</p>
+<p>几天前我在一个 advent 视频里讲过这个版本最大的功能：列提取。它让你可以选中表里的一列或多列，把它们提取到另一张表里，并通过外键关联起来。</p>
+<p>这个版本还带来了一个新的 API 浏览器——可以在这里试试——以及一套改进过的系统，用来追踪和调试权限检查。</p>
+<p>Datasette 会记录最近执行的 200 次权限检查，因此拥有 permissions-debug 权限的用户可以调试权限策略。</p>
+<p>这个界面之前相当嘈杂，因为一个页面可能仅仅为了判断用户是否该看到一个“编辑”按钮，就会跑几十次权限检查。</p>
+<p>Datasette 核心现在会在权限检查真正拦住用户执行的操作（比如更新或删除一行）时，把这些检查标记为“已使用”。插件随后可以用新的 request_permission_checks() 钩子，针对一次请求期间用到的检查列表执行自定义操作。</p>
+<p>标签：datasette、annotated-release-notes</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette 1.0a49
+        
+I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.</p>
+<p>The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks.</p>
+<p>Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies.</p>
+<p>This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible &quot;edit&quot; button or not.</p>
+<p>Datasette core now marks permission checks as &quot;used&quot; when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request.
+    
+    
+        
+Tags: datasette, annotated-release-notes</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] GPT-6.3 拼回碎纸，也拼碎认知</title>
+    <link>https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</link>
+    <guid isPermaLink="false">overseas-009755f34b6e4904</guid>
+    <pubDate>Wed, 16 Dec 2026 13:10:37 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2011年10月，DARPA 悬赏5万美元，谁能回答关于五份被碎纸机切碎的手写文件的几个问题，钱就归谁。近9000支队伍报名参加了这场“碎纸机挑战赛”。他们拿到的是超过1万片碎纸的扫描件。最终有一支队伍用了33天，解开了全部五道谜题。</p>
+<p>获胜队伍的名字妙得很，叫“All Your Shreds Are Belong to U.S.”。他们的软件负责提出碎片匹配建议，人来做核验。写代码加上把碎片拼起来，前后花了将近600个人时。</p>
+<p>十五年之后，Thijs Simonian 在 GPT-6.3 Astra 上试了同一招。他把一张 W-9 表格、一张社保卡样本、一张发票，还有自家狗 Albert 的照片，一起塞进一台 P-4 交叉切碎式碎纸机。他说 Astra 只凭一张俯拍扫描图，20分钟就把四样东西全拼了回去——而且事先并不知道他碎了什么，也不知道该找几页。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>这件事能接上计算机视觉和算法的一条更长的历史脉络：</p>
+<p>计算机科学史</p>
+<p>还有一条相当直接的传承线，穿过计算机视觉研究。</p>
+<p>年份 | 里程碑 | 改变了什么
+1766 | John Spilsbury 的切割地图 | 地理教育让拼图游戏流行起来。
+1964 | Freeman &amp; Garder | 计算机仅靠几何信息，就解出了一幅纯灰色拼图。
+1965 | Michael Levison 的《碎片定位》 | 早期对残破古代手稿的计算重建。
+2010 | MIT 的概率拼图求解器 | 利用视觉兼容性和概率推断，从打乱的方形图块重建图像。
+2011 | DARPA 碎纸机挑战赛 | 人机协作的计算机视觉重建了1万多片碎片。
+2011–12 | Instagram 的 Unshredder 挑战 | Instagram 把图像重建变成了一道工程招聘题。
+2013 | 遗传算法拼图求解器 | 研究者演示了重建一幅22,834片的图像拼图。
+2016 | Noroozi &amp; Favaro | 解拼图成了一种方法，用来在没有人标注的情况下教神经网络学习视觉表征。
+2020 | 自监督深度重建 | 在100份混合条状碎纸文件、共2292片碎片上，相邻准确率超过90%。
+2026年7月 | ShredBench，ACL 2026 | 多模态大模型在756份文件上接受评测，碎片化程度越高，性能下降越明显。
+2026年12月 | GPT-6.3 Astra | Thijs 报告称，仅凭一张俯拍扫描图，20分钟完美复原了四份交叉切碎的文件。</p>
+<p>AI 推特回顾</p>
+<p>模型发布：多模态决策模型、Lyria 4、机器人与编排</p>
+<p>Google Gemini Decision 2：谷歌发布了第二代单次决策模型，原生支持文本、图像、音频、视频和 PDF 输入，上下文窗口为256K，可用于快速路由、评分和排序，无需生成文本（@OfficialLoganK，@Google）。</p>
+<p>定价与可用性：每100万输入 token 0.10美元，每100万……0美元</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>In October 2011, DARPA offered $50,000 to anyone who could answer a few questions about five shredded handwritten documents. Nearly 9,000 teams signed up for the Shredder Challenge. They got scans of over 10,000 pieces. It took 33 days for one team to solve all five puzzles.</p>
+<p>The winning team was, wonderfully, All Your Shreds Are Belong to U.S. Their software proposed matches and humans verified them. Writing the code and putting the pieces together took nearly 600 person-hours.</p>
+<p>Fifteen years later, Thijs Simonian tried the same trick on GPT-6.3 Astra. He fed a W-9, a sample Social Security card, an invoice and a photo of his dog Albert through a P-4 cross-cut shredder. He says Astra put all four back together from an overhead scan in 20 minutes, without knowing what he’d shredded or how many pages to look for.</p>
+<p>View post on X ↗</p>
+<p>This ties in to a longer history in computer vision and algorithms:</p>
+<p>The computer science history</p>
+<p>There&#x27;s also a remarkably direct lineage through computer vision research.</p>
+<p>Year 
+ Milestone 
+ What changed 
+1766
+John Spilsbury&#x27;s dissected maps
+ Geography education popularizes the jigsaw puzzle. 
+1964
+Freeman &amp;amp; Garder
+ Computer solves a uniformly gray jigsaw using geometry alone. 
+1965
+Michael Levison&#x27;s The Siting of Fragments
+ Early computational reconstruction of fragmented ancient manuscripts. 
+2010
+MIT&#x27;s probabilistic jigsaw solver
+ Reconstruct images from shuffled square patches using visual compatibility and probabilistic inference. 
+2011
+DARPA Shredder Challenge
+ Human-assisted computer vision reconstructs more than 10,000 fragments. 
+2011–12
+Instagram&#x27;s Unshredder challenge
+ Instagram turns image reconstruction into an engineering recruitment puzzle. 
+2013
+Genetic algorithm jigsaw solver
+ Researchers demonstrate reconstruction of a 22,834-piece image puzzle. 
+2016
+Noroozi &amp;amp; Favaro
+ Solving jigsaws becomes a way to teach neural networks visual representations without human labels. 
+2020
+Self-supervised deep reconstruction
+ Over 90% adjacency accuracy on 100 mixed strip-shredded documents containing 2,292 fragments. 
+July 2026
+ShredBench, ACL 2026
+ Multimodal LLMs evaluated on 756 documents, with substantial degradation as fragmentation increases. 
+December 2026
+GPT-6.3 Astra
+ Thijs reports perfectly recovering four cross-cut documents from one overhead scan in 20 minutes.</p>
+<p>AI Twitter Recap</p>
+<p>Model Launches: Multimodal Decision Models, Lyria 4, Robotics and Orchestration</p>
+<p>Google Gemini Decision 2: Google r</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 德国电信如何用AI把对话变成连接</title>
+    <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+    <guid isPermaLink="false">overseas-b9e09e746230010f</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>来看看德国电信是怎么用 OpenAI 的模型和 Codex，把实时 AI 翻译做进电话通话里的——打破语言障碍，也让创新跑得更快。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境</title>
+    <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
+    <guid isPermaLink="false">overseas-9ffe27ef094a6aa3</guid>
+    <pubDate>Wed, 16 Dec 2026 07:54:07 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境（Advent 第 15 天）</p>
+<p>Fly.io 今天发布了 Sprites 2.0——这是他们沙箱产品的升级版，我早在今年 1 月就写过关于它的文章。</p>
+<p>我一直在寻找给 Datasette Agent 加上沙箱代码执行能力的办法，用来支持诸如导入任意数据、执行那些光靠 SQL 查询表达不了的数据清理操作等场景。</p>
+<p>今天的视频演示了全新的 datasette-agent-sandbox-sprites 插件，它是我计划中的通用 datasette-agent-sandbox 抽象层的第一个后端。</p>
+<p>免责声明：Fly.io 过去曾赞助过我的工作，但我对 Sprites 的兴奋是独立的，这个视频没有收取任何报酬。我不做赞助内容。</p>
+<p>标签：sandboxing、datasette、fly、datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.</p>
+<p>I&#x27;ve been looking for ways to add sandboxed code execution to Datasette Agent, to support things like importing arbitrary data and running data cleanup operations that can&#x27;t be expressed using just SQL queries.</p>
+<p>Today&#x27;s video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction.</p>
+<p>Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don&#x27;t do sponsored content.</p>
+<p>Tags: sandboxing, datasette, fly, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette Agent 沙箱插件 Sprites 0.1a0 发布</title>
+    <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
+    <guid isPermaLink="false">overseas-4f2db7d58c6615c9</guid>
+    <pubDate>Wed, 16 Dec 2026 06:58:14 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette-agent-sandbox-sprites 0.1a0</p>
+<p>这是 Datasette Agent 的一个新插件，能让你的 agent 会话在由 Fly 新推出的 Sprites 2.0 驱动的沙箱里执行代码。详情请看今天的视频演示。</p>
+<p>标签：datasette-agent、datasette、fly、sandboxing</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-agent-sandbox-sprites 0.1a0
+        
+A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly&#x27;s new Sprites 2.0. See today&#x27;s video demo for details.
+    
+    
+        
+Tags: datasette-agent, datasette, fly, sandboxing</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] Harbor如何成为AI智能体评测的标准</title>
     <link>https://latent.space/p/harbor/</link>
     <guid isPermaLink="false">overseas-183c8ed2f26b6260</guid>
@@ -98,17 +254,6 @@ Chapters
 26:00 Turning taste into a</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] 判断力泡沫：AI 时代，人类判断为何仍不可替代</title>
-    <link>https://openai.com/index/the-judgement-bubble</link>
-    <guid isPermaLink="false">overseas-4e15380ee7ce05b5</guid>
-    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-judgement-bubble">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[OpenAI News] OpenAI用GPT-6 Cyber与动态怪机器编程评估NGINX漏洞</title>
     <link>https://openai.com/index/dynamic-weird-machine-programming</link>
     <guid isPermaLink="false">overseas-e86aae62215a24bc</guid>
@@ -120,34 +265,15 @@ Chapters
 <blockquote><p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] 如何让自己不越用越笨？保持好奇，往底层学</title>
-    <link>https://simonwillison.net/2026/Dec/15/hn-50906511/</link>
-    <guid isPermaLink="false">overseas-74d255a1c32cdbed</guid>
-    <pubDate>Tue, 15 Dec 2026 23:58:40 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/hn-50906511/">查看网页原文 ↗</a></p>
+    <title>[OpenAI News] 判断力泡沫：AI 时代，人类判断为何仍不可替代</title>
+    <link>https://openai.com/index/the-judgement-bubble</link>
+    <guid isPermaLink="false">overseas-4e15380ee7ce05b5</guid>
+    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-judgement-bubble">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>这是我在 Hacker News 上对「Ask HN：我该怎么让自己不越用越笨」这个问题的回答。</p>
-<p>保持好奇心。</p>
-<p>我听过最有用的编程建议之一，来自 Brad Fitzpatrick——他做出了 LiveJournal，还搞出了 memcached 等等一堆东西。</p>
-<p>在《Coders at Work》那本书的访谈里，他（大意）说：他不断发现，去学技术栈里更底层的东西，回报特别大。比如在 LiveJournal 的时候，弄明白数据在旋转硬盘盘片上是怎么排布的，就帮他找到了优化网站的新办法。</p>
-<p>另外也推荐 Joel Spolsky 的《抽象泄漏定律》：https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</p>
-<p>AI 让这件事变容易了，因为你能加快自己学不同主题的速度——前提是你用得有心，并且想清楚怎么把它当成学习资源来用。比如我最近就玩得很开心，让它给我做一些能动手操作的讲解小工具。</p>
-<p>如果你现在正担心自己没在学东西，那说明你其实已经处在不错的位置上了，因为你正在主动思考自己的成长。顺着这个劲头走，给自己设点挑战，并且提醒自己：要学的新东西永远学不完。</p>
-<p>（职业生涯后期我还发现，去学那些远远超出自己舒适区的东西，能让我保持谦卑，也让我一直琢磨怎么成长。比如我一直在社区大学上踢踏舞课，而且我跳得很烂。）</p>
-<p>标签：joel-spolsky、brad-fitzpatrick、ai、hacker-news、careers</p>
+<p>Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>My comment on Ask HN: How do I stop getting dumber &amp;mdash; Hacker News.
-Stay curious.</p>
-<p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p>
-<p>In an interview in the &quot;Coders at Work&quot; book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example.</p>
-<p>See also &quot;The Law of Leaky Abstractions&quot; by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...</p>
-<p>AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I&#x27;m having a ton of fun getting it to build me interactive explainers for things at the moment, for example.</p>
-<p>If you&#x27;re worried about not learning right now that means you&#x27;re already in a good position, because you&#x27;re actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn.</p>
-<p>(Later in my career I&#x27;ve also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I&#x27;ve been taking tap dancing classes at community college for example, and I suck at that.)
-    
-    
-        
-Tags: joel-spolsky, brad-fitzpatrick, ai, hacker-news, careers</p></blockquote>]]></description>
+<blockquote><p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 电脑与脚踏板：跟AI说话的新姿势</title>
@@ -304,51 +430,6 @@ There has been one core change in tooling that caused the download numbers to ch
 <p>Press framing. Bloomberg&#x27;s @markgurman: Altman likens Skydive</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] AI应用加速，企业间的差距也在拉大</title>
-    <link>https://openai.com/index/enterprise-ai-in-2027</link>
-    <guid isPermaLink="false">overseas-297804c941d40c1c</guid>
-    <pubDate>Tue, 15 Dec 2026 14:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/enterprise-ai-in-2027">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>2026年，企业级AI的使用量增长了一倍多，智能体（Agent）也在各行业铺开。来看看前沿企业是怎么用AI的，以及如何为2027年的智能体企业做好准备。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</title>
-    <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
-    <guid isPermaLink="false">overseas-3d130829cffe16e6</guid>
-    <pubDate>Tue, 15 Dec 2026 07:52:55 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/refactoring-tables/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）</p>
-<p>今天的演示是一个我刚合入、但还没在 alpha 版本里发布的功能——「提取列」（PR 在这里）。它给 Datasette 加了一个界面，用来重构一张非规范化的表：把一列或几列提取出去，单独建一张表，再用外键关联起来。</p>
-<p>我正在一步步给 Datasette 增加更多数据清洗方面的功能。这个功能其实就是把 sqlite-utils 的 extract 机制包了一层界面——这已经慢慢成了 Datasette 新功能的一个套路。</p>
-<p>标签：youtube、datasette、sqlite-utils</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Refactoring tables in Datasette with &amp;quot;extract columns&amp;quot; (Datasette Advent Day 14)
-Today&#x27;s demo is a feature that I just landed but have not yet released in an alpha - &quot;extract columns&quot; (PR here), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table.</p>
-<p>I&#x27;m evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features.</p>
-<p>Tags: youtube, datasette, sqlite-utils</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] AI 正在改变 WebAssembly 的性价比</title>
-    <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-    <guid isPermaLink="false">overseas-bd333cb29006a72d</guid>
-    <pubDate>Tue, 15 Dec 2026 07:01:10 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AI 改变了一些事情：它吸收了大量工具链以及 FFI/绑定层面的摩擦——这些摩擦过去让团队不愿以 WASM 为目标，同时它又催生了对快速、可移植沙箱的巨大新需求。[...]</p>
-<p>你不再需要一支谷歌规模的平台团队才会去关心这件事。如果你正在构建插件系统、边缘计算、多客户端共享逻辑，或者为 AI 生成的代码搭建沙箱，那么 WASM 的账已经变了。如果你几年前就把它划掉了，值得重新看一眼。</p>
-<p>—— Sarah Drasner，《重新计算我们如何使用 WebAssembly》</p>
-<p>标签：沙箱、WebAssembly</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>AI has changed things: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p>
-<p>You don&#x27;t need a Google-sized platform team to care anymore. If you&#x27;re building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago.</p>
-<p>&amp;mdash; Sarah Drasner, Recalculating How We Use WebAssembly</p>
-<p>Tags: sandboxing, webassembly</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Interconnects] 最新开源成果（第26期）：DeepSeek新作、Thinking Machines登顶，Qwen 4在监管迷雾中终于现身</title>
     <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
     <guid isPermaLink="false">overseas-ff4daafcc383bc0f</guid>
@@ -402,60 +483,6 @@ Despite all thi</p></blockquote>]]></description>
 <p>The new paradigm, however, is not a purchaser, but a partner. It’s the digital manifestation of Jim, working with me to solve a problem, and then constructing carts across the Internet that provide the pieces to enact a solution. And, in this framing, I couldn’t be less interested in Alexa for Shopping: I don’t iterate on my problem with a shopping bot, I do that with the agent I’m working with on the overall project; it follows that when it is time to buy, it is absurd to think that any agent can fill my carts. The agent that I want to help me buy is the agent who helped me understand and craft a solution to my problem.</p>
 <p>My new computer is for the part of the journey that happens after my orders are delivered; now I have to actually do something with them. And, it turns out, using AI at something like a workbench is a big pain: if you use your phone, you have to find it, unlock it, navigate to the app, take a picture (which entails five taps), and try and follow along to a chat interface that isn&amp;#8217;t necessarily suited to the problem at hand (and which may be busy on a host of other jobs).</p>
 <p>One solution is to actually have a real computer on hand, and I do! There is a Mac mini mounted behind the pegboard with a monitor, keyboard and mouse, and, critically, a microphone, because that really is the best way to interact with AI. Still, this is pretty annoying too: imagine you are measuring someth</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] GPT-6.3 Astra：OpenAI 11岁生日礼物，更聪明、成本降3倍、原生音视频、3D渲染惊艳、持久模式</title>
-    <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
-    <guid isPermaLink="false">overseas-319eda35164f606a</guid>
-    <pubDate>Sat, 12 Dec 2026 12:30:34 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今天的模型发布来得有点晚，但时机恰到好处：</p>
-<p>上个月 GPT 6.2 的评价非常两极分化，而 Neon 抢走了不少市场份额，OpenAI 早该来一次大调整了，而且从各方面来看，它做到了：</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>完整细节如下——不像某些“颜值至上”的评论者，我们不会说它已经完全追平了 Gemini 和 Claude，但它已经走了很长很长的路，而且即便基准测试大多只是打平，新功能也足够亮眼，从 10 倍的成本效率（这里可视化）：</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>到原生音频：</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>以及原生视频理解：</p>
-<p>在 X 上查看帖子 ↗</p>
-<p>虽然对新“持久模式”的评价褒贬不一，但它需要一些重新学习，和旧的 /goal 不一样：新的《长时运行工作指南》值得一读——在 OpenAI 的 KernelGen 1P 上，该任务要求 Astra 为定制 AI 硬件编写快速、正确的内核，从最大努力模式切换到持久模式后，成绩从 60.8% 提升到了 76.5%。</p>
-<p>干得漂亮，OpenAI 生日快乐。</p>
-<p>AI 推特回顾</p>
-<p>头条：GPT-6.3 Astra 发布与评测</p>
-<p>OpenAI 在其 11 周年纪念日发布了 GPT-6.3 Astra，几周前 GPT-6.2 Astra 反响不佳。此次发布结合了接近前沿的基准测试成绩、大幅降低的每任务成本、原生音频/视频输入、24 小时“持久推理”模式，以及 3 倍的订阅额度。</p>
-<p>发布时间：一位过往记录良好的爆料者当天早上称，发布的就是“仅仅”Astra，而不是 6.3 Sol（@kimmonismus）。持久推理功能先是在应用中现身（@kimmonismus）。随后该模型出现在 Azure（@synthwavedd, @kimmonismus）和 API（@synthwavedd, @testingcatalog）上，之后才是官方帖子（@OpenAI）。它在 12 月 11 日 11:11 发布，正好是 OpenAI 的 11 岁生日（@stevenheidel）。</p>
-<p>定位：OpenAI 称其为“面向编程、专业工作和设计的新旗舰模型”，以及“迄今为止最快的前沿模型”（@OpenAIDevs）。</p>
-<p>可用性：正在向 ChatGPT 和 Codex 中的 Plus、Pro、Business、Enterprise 和 Edu 用户推出，API 价格与 6.2 相同（@OpenAIDevs）。</p>
-<p>被定位为一次修正：Altman 表示“显然人们对 6.2 有些不喜欢的地方”（The Information  via @jemimacmcevoy），并说“请原谅我们上一个模型”（@sama）。Mark Chen 表示下一个版本还有“很多容易摘到的果子”（@markchen90）。</p>
-<p>使用量与定价：</p>
-<p>在 Plus、Pro 和 Business 套餐中，Astra 的使用量是 6.2 的 3 倍（@sama）。</p>
-<p>API 速度提升 25%，价格不变（@reach_vb）。</p>
-<p>使用限制在太平洋时间晚上 8 点重置（@thsottiaux）。</p>
-<p>新的持久模式：它取代了努力等级，让模型可以在一项任务上持续工作长达 24 小时（@ArtificialAnlys）。Noam Brown 表示它运行时间更长，“但能带来更好的输出”（@polynoamial）。</p>
-<p>原生音频/视频……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Today’s model launch came a bit late, but the timing was perfect:</p>
-<p>With the very mixed reviews of GPT 6.2 last month, and Neon taking significant market share, OpenAI was due for a major correction, and by all accounts it has delivered:</p>
-<p>View post on X ↗</p>
-<p>The full details are below — unlike some looksmaxxers, we would not go so far as to say that it has fully closed the gap with Gemini and Claude, but it has come a long long way, and even if the benchmarks are mostly just equalizing, the new features, from the 10x cost efficiency (visualized here):</p>
-<p>View post on X ↗</p>
-<p>to the native audio:</p>
-<p>View post on X ↗</p>
-<p>and native video understanding:</p>
-<p>View post on X ↗</p>
-<p>While reviews are mixed on the new Persistent Mode, it takes a bit of relearning vs the old /goal: the new Long-running work guide is worth a read - On OpenAI’s KernelGen 1P, which asks Astra to write fast, correct kernels for custom AI hardware, going from max effort to persistent took it from 60.8% to 76.5%.</p>
-<p>Well done, and happy birthday OpenAI.</p>
-<p>AI Twitter Recap</p>
-<p>Top Story: GPT-6.3 Astra Launch and Reviews</p>
-<p>OpenAI shipped GPT-6.3 Astra on its 11th anniversary, a few weeks after a poorly received GPT-6.2 Astra. The release combines near-frontier benchmarks, much lower cost per task, native audio/video input, a 24-hour &quot;persistent reasoning&quot; mode, and 3x subscription limits.</p>
-<p>Launch timing: A leaker with a strong track record called the release that morning and said it would be &quot;just&quot; Astra, not 6.3 Sol (@kimmonismus). Persistent reasoning surfaced in the app first (@kimmonismus). The model then appeared on Azure (@synthwavedd, @kimmonismus) and the API (@synthwavedd, @testingcatalog) before the official post (@OpenAI). It went out at 11:11 on Dec 11, OpenAI&#x27;s 11th birthday (@stevenheidel).</p>
-<p>Positioning: OpenAI calls it its &quot;new flagship model for coding, professional work, and design&quot; and its &quot;fastest frontier model to date&quot; (@OpenAIDevs).</p>
-<p>Availability: Rolling out to Plus, Pro, Business, Enterprise and Edu in ChatGPT and Codex, and in the API at 6.2 pricing (@OpenAIDevs).</p>
-<p>Framed as a correction: Altman said &quot;clearly there was stuff people didn&#x27;t like about 6.2&quot; (The Information via @jemimacmcevoy) and &quot;Please forgive us for the last model&quot; (@sama). Mark Chen said there is &quot;a lot more low hanging fruit&quot; left for the next release (@markchen90).</p>
-<p>Usage and pricing:</p>
-<p>3x Astra usage on Plus, Pro and Business versus 6.2 on the same plan (@sama).</p>
-<p>API is 25% faster with unchanged prici</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.50：苹果、应用与AI</title>

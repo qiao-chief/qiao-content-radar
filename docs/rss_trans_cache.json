@@ -1,72 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/9/datasette/": {
-    "zh_title": "Datasette 1.0a48 发布：表格筛选、API 令牌、可信查询等多项更新",
-    "zh_body": "Datasette 1.0a48 发布\n\nDatasette alpha 系列又迎来一个功能丰富的版本：\n\n全新的表格筛选表单，现在支持针对外键和常见值的自动补全搜索。PR 中有视频演示。\n\n创建受限 API 令牌的界面大幅改进。我在昨天的 advent calendar 视频中演示了这一点。\n\n拥有 trust-query 权限的用户现在可以通过 Web UI 创建可信存储查询。以前这些查询只能在静态配置文件中创建。可信查询是指任何人都可以执行的查询，即使他们没有权限操作底层表。\n\n用户现在可以将一个或多个 CSV/TSV/JSON 文件直接拖放到数据库页面上来启动数据导入，或者将单个文件拖放到表上以插入更多数据。PR 中有视频。\n\n你现在可以配置 Datasette，允许来自特定域名列表的 CORS 请求。\n\n标签：cors, datasette, annotated-release-notes"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/9/dbshare-town/": {
-    "zh_title": "dbshare.town：用AT协议和Bluesky分享SQLite数据库",
-    "zh_body": "Alex Garcia开发的dbshare.town是一个很妙的新平台，它基于Bluesky的AT协议分布式社交网络来分享SQLite数据库。AT协议主要用于社交媒体帖子、图片和视频，但其底层的PDS（个人数据服务器）机制也能托管其他类型的文件，而且协议积极支持不同格式的实验。dbshare.town利用这一点，将公开的SQLite数据库文件直接存储在你的PDS上，并且得益于12月1日进入公开测试的新Spaces机制，还支持私有数据库。\n\n这是我登录后看到的样子：\n\n我分享了一份纽约市松鼠普查数据，已编译成SQLite数据库。你可以在这里看到dbshare.town的页面，但请注意实际数据存储在我的PDS中。如果你点击“在Datasette Lite中打开”链接，你会得到一个这样的URL：\n\nhttps://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db\n\n解码后是：\n\n...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&amp;cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&amp;name=/3n46v7zz7ud2d.db\n\n从我的PDS检索SQLite数据库文件的这个URL是稳定的——?did=是我的身份标识，&amp;cid=是内容哈希。我不确定&amp;name=是做什么的，getBlob文档中没有列出——也许只是为了确保URL以.db结尾？\n\nBluesky的PDS提供开放的CORS头（由我的CORS获取测试工具确认），这意味着像Datasette Lite这样的客户端Web应用可以直接访问托管在那里的文件。\n\n将文件托管外包给他人\n\n为他人托管文件是一项有风险的业务，尤其是作为免费的志愿者运营服务。一份关于运行Mastodon实例可能面临的责任陷阱的指南，很好地描述了其中涉及的一些挑战。\n\n在PDS中托管文件的一个巧妙之处在于，处理内容审核和DMCA下架通知的复杂性和责任被外包给了用户自己选择的提供商。\n\n像dbshare.town这样的应用作为工具和聚合器运作，但并不负责托管内容本身。这使得更多人能够构建有趣的文件存储和分享应用，而无需在推出服务前咨询律师！\n\n更多关于工作原理\n\n你使用AT协议句柄（我的是simonwillison.net）登录dbshare.town——它会将你重定向到你的主机（很可能是Bluesky本身），并显示以下授权对话框"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/8/the-datasette-json-api/": {
-    "zh_title": "Datasette 的 JSON API（Datasette 降临节第 8 天）",
-    "zh_body": "Datasette 的 JSON API（Datasette 降临节第 8 天）\n\n这是一段视频介绍，讲的是 Datasette 1.0 alpha 版的 JSON API，既能用来读取数据，也能用来修改数据。修改数据需要 API 密钥，所以我演示了新的界面：你可以创建一个 API 密钥，让它代表你行事，权限范围可以是账号的全部权限，也可以只是其中一部分。"
-  },
-  "x:https://x.com/amasad/status/2130539216480391326": {
-    "zh_title": "来自奇点的档案",
-    "zh_body": "来自奇点的档案：https://t.co/9hW0Sx0VPS"
-  },
-  "x:https://x.com/zarazhangrui/status/2130522797474779252": {
-    "zh_title": "灵感存了一堆，用的时候一个都找不到？",
-    "zh_body": "还有谁是这样：你在 Pinterest、推特书签、截图文件夹、相册、随手存进各种苹果备忘录的链接里，攒了一大堆灵感……\n\n可真到要动手做点什么的时候，却一个都翻不出来，也对不上该用在哪件事上！"
-  },
-  "x:https://x.com/swyx/status/2130510737986703470": {
-    "zh_title": "链接分享：两条推文",
-    "zh_body": "https://t.co/BOSTXXAXTP https://t.co/a4UFNAvYbC"
-  },
-  "x:https://x.com/swyx/status/2130506787489186256": {
-    "zh_title": "欢迎来到模拟第五阶段：从虚拟现实到后现实",
-    "zh_body": "欢迎来到模拟的第五阶段：从虚拟化的现实，走向后现实。\n\nhttps://t.co/RApDKK7LoK https://t.co/98iPCwDr8B"
-  },
-  "x:https://x.com/petergyang/status/2130494815628644565": {
-    "zh_title": "只想转发说一句：Jim 太棒了，在 Roblox 和他共事很愉快",
-    "zh_body": "就想转发一下，说一句 Jim 真的很棒，我在 Roblox 和他一起工作的时候特别开心。https://t.co/g4YGcn38B2"
-  },
-  "x:https://x.com/petergyang/status/2130488033212596679": {
-    "zh_title": "纽约议员悼念华裔厨师梁家财：美国梦碎于无谓暴力",
-    "zh_body": "“今天我站在这里，缅怀梁家财（Jacky Liang）的一生。Jacky来到这个国家，是为了追寻美国梦。\n\n作为一名厨师，他每周工作六天，每天超过11个小时，只为养活妻子、儿子，还有至今仍不知道他已离世消息的母亲。\n\n但Jacky也有自己的梦想。他正准备开一辆餐车，学英语希望有朝一日成为美国公民，还盼着今年12月回中国探亲。\n\n这些梦想被一场无谓的暴力击碎了。感受到这份痛的不只是他的亲人、纽约的亚裔群体，还有全国各个多元社区里那些在Jacky身上看到自己影子的人们。”\n\n令人心碎。愿Jacky安息 💔\nhttps://t.co/07KTK8xg0G"
-  },
-  "x:https://x.com/thenanyu/status/2130479161462673828": {
-    "zh_title": "AI代理越聪明，软件就该越「笨」",
-    "zh_body": "AI代理越来越聪明，软件反而应该越做越「笨」。对现有玩家来说，最大的考验在于：他们是否愿意砍掉那些老用户钟爱、但已经不合时宜的功能。"
-  },
-  "x:https://x.com/danshipper/status/2130465841376604569": {
-    "zh_title": "冲了！",
-    "zh_body": "冲了！https://t.co/GWVqobJ5SX"
-  },
-  "x:https://x.com/zarazhangrui/status/2130449822192992365": {
-    "zh_title": "寻找重度Pinterest用户聊AI创作",
-    "zh_body": "想找一些朋友聊聊：\n\n- 是Pinterest的重度用户，喜欢在Pinterest或Twitter书签里收集视觉灵感；\n- 不是专业设计师；\n- 想让自己用AI做出来的东西更好看。\n\n有兴趣的请私信我，谢谢！（我可以分享一些把Pinterest和AI创作流程结合起来的小技巧）"
-  },
-  "x:https://x.com/joshwoodward/status/2130430619574542407": {
-    "zh_title": "由做图像的人打造的图像体验",
-    "zh_body": "由做图像的人打造的图像体验 https://t.co/IafxnBqkKV"
-  },
-  "x:https://x.com/petergyang/status/2130426069107019928": {
-    "zh_title": "AI前后对比：会议文档泛滥，交付却跟不上",
-    "zh_body": "用AI之前：会议太多，文档太多，真正交付的东西太少。\n\n用AI之后：智能体和团队不停地在交付，而很多管理者根本不知道到底有什么东西被推出去了。"
-  },
-  "x:https://x.com/rauchg/status/2130417230668325326": {
-    "zh_title": "最好的还在后头：这次为何不同",
-    "zh_body": "最好的还在后头。这话你以前就听过，因为过去一百多年里，我们共同取得了了不起的进步。但这次不一样的地方在于：最好的东西来得会快得多。"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html": {
-    "zh_title": "特朗普施压美联储：要求利率全球最低，政策决议前放话",
-    "zh_body": "美联储预计将加息25个基点，把利率区间上调至4%-4.25%，以遏制高于目标的通胀水平。\n\n就在美联储即将公布政策决议之际，特朗普提出要求，称美国应当享有“所有国家中最低的”利率。"
-  },
-  "overseas:https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/": {
-    "zh_title": "iOS 与 AI：应用倒置与 AI 抽象化",
-    "zh_body": "Mark Gurman 认为 iOS 需要为 AI 重新设计；我认为他说得对，而且我认为苹果在软件上的处境比任何人——包括苹果自己——所理解的都更加严峻。"
-  },
   "x:https://x.com/joshwoodward/status/2130413862252097937": {
     "zh_title": "能和大家一起合作真是太棒了！",
     "zh_body": "能和大家一起合作真是太棒了！https://t.co/tq9iMTsdrl"
@@ -798,5 +730,73 @@
   "macro:https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html": {
     "zh_title": "日本11月出口增速11.5%远低于预期，进口超预期",
     "zh_body": "日本11月出口增速为11.5%，创下自2月以来的最慢增速，低于市场预期。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/16/datasette/": {
+    "zh_title": "Datasette 1.0a49 发布：列提取、API 浏览器与权限调试",
+    "zh_body": "发布：datasette 1.0a49\n\n几天前我在一个 advent 视频里讲过这个版本最大的功能：列提取。它让你可以选中表里的一列或多列，把它们提取到另一张表里，并通过外键关联起来。\n\n这个版本还带来了一个新的 API 浏览器——可以在这里试试——以及一套改进过的系统，用来追踪和调试权限检查。\n\nDatasette 会记录最近执行的 200 次权限检查，因此拥有 permissions-debug 权限的用户可以调试权限策略。\n\n这个界面之前相当嘈杂，因为一个页面可能仅仅为了判断用户是否该看到一个“编辑”按钮，就会跑几十次权限检查。\n\nDatasette 核心现在会在权限检查真正拦住用户执行的操作（比如更新或删除一行）时，把这些检查标记为“已使用”。插件随后可以用新的 request_permission_checks() 钩子，针对一次请求期间用到的检查列表执行自定义操作。\n\n标签：datasette、annotated-release-notes"
+  },
+  "overseas:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/": {
+    "zh_title": "GPT-6.3 拼回碎纸，也拼碎认知",
+    "zh_body": "2011年10月，DARPA 悬赏5万美元，谁能回答关于五份被碎纸机切碎的手写文件的几个问题，钱就归谁。近9000支队伍报名参加了这场“碎纸机挑战赛”。他们拿到的是超过1万片碎纸的扫描件。最终有一支队伍用了33天，解开了全部五道谜题。\n\n获胜队伍的名字妙得很，叫“All Your Shreds Are Belong to U.S.”。他们的软件负责提出碎片匹配建议，人来做核验。写代码加上把碎片拼起来，前后花了将近600个人时。\n\n十五年之后，Thijs Simonian 在 GPT-6.3 Astra 上试了同一招。他把一张 W-9 表格、一张社保卡样本、一张发票，还有自家狗 Albert 的照片，一起塞进一台 P-4 交叉切碎式碎纸机。他说 Astra 只凭一张俯拍扫描图，20分钟就把四样东西全拼了回去——而且事先并不知道他碎了什么，也不知道该找几页。\n\n在 X 上查看帖子 ↗\n\n这件事能接上计算机视觉和算法的一条更长的历史脉络：\n\n计算机科学史\n\n还有一条相当直接的传承线，穿过计算机视觉研究。\n\n年份 | 里程碑 | 改变了什么\n1766 | John Spilsbury 的切割地图 | 地理教育让拼图游戏流行起来。\n1964 | Freeman & Garder | 计算机仅靠几何信息，就解出了一幅纯灰色拼图。\n1965 | Michael Levison 的《碎片定位》 | 早期对残破古代手稿的计算重建。\n2010 | MIT 的概率拼图求解器 | 利用视觉兼容性和概率推断，从打乱的方形图块重建图像。\n2011 | DARPA 碎纸机挑战赛 | 人机协作的计算机视觉重建了1万多片碎片。\n2011–12 | Instagram 的 Unshredder 挑战 | Instagram 把图像重建变成了一道工程招聘题。\n2013 | 遗传算法拼图求解器 | 研究者演示了重建一幅22,834片的图像拼图。\n2016 | Noroozi & Favaro | 解拼图成了一种方法，用来在没有人标注的情况下教神经网络学习视觉表征。\n2020 | 自监督深度重建 | 在100份混合条状碎纸文件、共2292片碎片上，相邻准确率超过90%。\n2026年7月 | ShredBench，ACL 2026 | 多模态大模型在756份文件上接受评测，碎片化程度越高，性能下降越明显。\n2026年12月 | GPT-6.3 Astra | Thijs 报告称，仅凭一张俯拍扫描图，20分钟完美复原了四份交叉切碎的文件。\n\nAI 推特回顾\n\n模型发布：多模态决策模型、Lyria 4、机器人与编排\n\nGoogle Gemini Decision 2：谷歌发布了第二代单次决策模型，原生支持文本、图像、音频、视频和 PDF 输入，上下文窗口为256K，可用于快速路由、评分和排序，无需生成文本（@OfficialLoganK，@Google）。\n\n定价与可用性：每100万输入 token 0.10美元，每100万……0美元"
+  },
+  "overseas:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+    "zh_title": "德国电信如何用AI把对话变成连接",
+    "zh_body": "来看看德国电信是怎么用 OpenAI 的模型和 Codex，把实时 AI 翻译做进电话通话里的——打破语言障碍，也让创新跑得更快。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
+    "zh_title": "用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境",
+    "zh_body": "用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境（Advent 第 15 天）\n\nFly.io 今天发布了 Sprites 2.0——这是他们沙箱产品的升级版，我早在今年 1 月就写过关于它的文章。\n\n我一直在寻找给 Datasette Agent 加上沙箱代码执行能力的办法，用来支持诸如导入任意数据、执行那些光靠 SQL 查询表达不了的数据清理操作等场景。\n\n今天的视频演示了全新的 datasette-agent-sandbox-sprites 插件，它是我计划中的通用 datasette-agent-sandbox 抽象层的第一个后端。\n\n免责声明：Fly.io 过去曾赞助过我的工作，但我对 Sprites 的兴奋是独立的，这个视频没有收取任何报酬。我不做赞助内容。\n\n标签：sandboxing、datasette、fly、datasette-agent"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": {
+    "zh_title": "Datasette Agent 沙箱插件 Sprites 0.1a0 发布",
+    "zh_body": "发布：datasette-agent-sandbox-sprites 0.1a0\n\n这是 Datasette Agent 的一个新插件，能让你的 agent 会话在由 Fly 新推出的 Sprites 2.0 驱动的沙箱里执行代码。详情请看今天的视频演示。\n\n标签：datasette-agent、datasette、fly、sandboxing"
+  },
+  "x:https://x.com/levie/status/2133084083085312409": {
+    "zh_title": "AI 的下一个拐点：为智能体而生的工具",
+    "zh_body": "关键点在这里。眼下我们看到的几乎所有 AI 应用，本质上还是智能体在调用我们已经在用的那些工具。而且它们的生产力已经高得离谱。但卡顿、低效、变慢的问题依然存在，因为人只能一件一件地串行做事，而智能体在很大程度上不得不继承这些缺陷。\n\n真正会变得疯狂的时刻，是新一代工具开始为这样一个世界而建：在这个世界里，智能体是某项服务的主要用户，甚至是唯一的用户。当一大群智能体使用工具的速度比人快 100 倍（或者并行使用）时，一切都需要改变。\n\n我们已经在搜索、金融、基础设施、编程、3D 建模等类别里看到了这种迹象，但这份清单最终会长得多。网络安全、制造业、生命科学、商业、知识工作者工具，等等等等。\n\n基本上，凡是智能体能够有效地把工作并行化、而这种并行吞吐量又因为人类所需的工具摩擦而被拖慢的领域，都会被为智能体重新打造一遍。这个过程可能缓慢而隐蔽，但智能体最终会偏好那些为它们而建的工具，而这些工具会越来越好，直到把历史上的老工具掀翻。\n\n随着时间推移，互联网和软件将主要围绕让智能体高效运转来构建。"
+  },
+  "x:https://x.com/garrytan/status/2133080111771713882": {
+    "zh_title": "用这个分析视频，效果相当惊艳",
+    "zh_body": "用这个来分析视频，效果相当惊艳 https://t.co/z0aLZrEGZj"
+  },
+  "x:https://x.com/petergyang/status/2133052013672091845": {
+    "zh_title": "可疑的 Gmail，可疑的链接",
+    "zh_body": "可疑的 Gmail，可疑的链接 https://t.co/UQfpl5xwPy"
+  },
+  "x:https://x.com/nikunj/status/2133047400021565891": {
+    "zh_title": "拒绝当扩音器：玩无限游戏，守住声誉",
+    "zh_body": "说实话，只要我接下收件箱里每一条引用推文的报价，我今年的收入就能超过年薪。\n\n可如果只是当个扩音器、替人打打嘴仗，那又有什么乐趣可言？\n\n太多人都在玩短期游戏，尤其是在这个平台上。到最后，你唯一能留下的就是自己的声誉。去玩无限游戏吧！"
+  },
+  "x:https://x.com/garrytan/status/2133040192802226534": {
+    "zh_title": "这已经成了一种模式 😞",
+    "zh_body": "这已经成了一种模式 😞 https://t.co/iuTmSIpIOs"
+  },
+  "x:https://x.com/joshwoodward/status/2133035614996185445": {
+    "zh_title": "夜间修复两个 bug，目前仍在 50% 以下灰度发布",
+    "zh_body": "昨晚在保持灰度发布比例低于 50% 的情况下修好了两个 bug，现在正全速推进，感谢大家的耐心！https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08"
+  },
+  "x:https://x.com/ryolu_/status/2133033327535984686": {
+    "zh_title": "新增渡轮、城镇与更佳光影，还能当 Mac 屏保",
+    "zh_body": "新增了渡轮、城镇，光影效果也更好了。\n\n另外还能把它设成 Mac 屏保。\n\n下载地址：https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI"
+  },
+  "x:https://x.com/petergyang/status/2133026644139106697": {
+    "zh_title": "超级英雄电影时代该结束了，我想念《角斗士》那样的经典",
+    "zh_body": "我真希望这个超级英雄电影的时代能赶紧结束，让我们回到《角斗士》《最后的武士》《墓碑镇》那种经典片的年代。\n\n超级英雄加 AI 特效堆出来的大杂烩，看多了真的很快就腻——我上一部觉得好看的超级英雄电影还是《金刚狼3》。"
+  },
+  "x:https://x.com/danshipper/status/2133013637082304718": {
+    "zh_title": "一场超棒的对话！",
+    "zh_body": "一场超棒的对话！！https://t.co/vGsS7OU744"
+  },
+  "x:https://x.com/garrytan/status/2133009425653010533": {
+    "zh_title": "与其给非营利组织加钱，不如把钱花在戒毒和康复上",
+    "zh_body": "我们需要把钱投到戒毒康复和治疗上，而不是继续给 Jackie Fielder 那些非营利组织的亲信们加钱——他们只会让“吸毒—流落街头—死去”这个循环越转越快。https://t.co/TLswlW8khf"
+  },
+  "x:https://x.com/danshipper/status/2133008825062162606": {
+    "zh_title": "做客 Greg Isenberg 播客，聊 Skydive",
+    "zh_body": "上了 @gregisenberg 的播客，聊了聊 Skydive https://t.co/vypfom2D9y"
+  },
+  "x:https://x.com/trq212/status/2133000468104413515": {
+    "zh_title": "Twitch 最火的两个直播间都在「氛围编程」",
+    "zh_body": "Twitch 上最火的两个直播间，都在搞「氛围编程」（vibe coding）。"
   }
 }

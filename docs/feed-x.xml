@@ -6,193 +6,195 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Zara Zhang] 去 YouTube 看视频：https://t.co/Tzc6TiPE6S</title>
-    <link>https://x.com/zarazhangrui/status/2132711133861847322</link>
-    <guid isPermaLink="false">x-b1eb47eae2f2413b</guid>
-    <pubDate>Tue, 15 Dec 2026 13:35:32 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2132711133861847322">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] AI 的下一个拐点：为智能体而生的工具</title>
+    <link>https://x.com/levie/status/2133084083085312409</link>
+    <guid isPermaLink="false">x-41410b47eddfbb79</guid>
+    <pubDate>Wed, 16 Dec 2026 14:17:30 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2133084083085312409">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>去 YouTube 看视频：https://t.co/Tzc6TiPE6S</p>
+<p>关键点在这里。眼下我们看到的几乎所有 AI 应用，本质上还是智能体在调用我们已经在用的那些工具。而且它们的生产力已经高得离谱。但卡顿、低效、变慢的问题依然存在，因为人只能一件一件地串行做事，而智能体在很大程度上不得不继承这些缺陷。</p>
+<p>真正会变得疯狂的时刻，是新一代工具开始为这样一个世界而建：在这个世界里，智能体是某项服务的主要用户，甚至是唯一的用户。当一大群智能体使用工具的速度比人快 100 倍（或者并行使用）时，一切都需要改变。</p>
+<p>我们已经在搜索、金融、基础设施、编程、3D 建模等类别里看到了这种迹象，但这份清单最终会长得多。网络安全、制造业、生命科学、商业、知识工作者工具，等等等等。</p>
+<p>基本上，凡是智能体能够有效地把工作并行化、而这种并行吞吐量又因为人类所需的工具摩擦而被拖慢的领域，都会被为智能体重新打造一遍。这个过程可能缓慢而隐蔽，但智能体最终会偏好那些为它们而建的工具，而这些工具会越来越好，直到把历史上的老工具掀翻。</p>
+<p>随着时间推移，互联网和软件将主要围绕让智能体高效运转来构建。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Watch on YouTube: https://t.co/Tzc6TiPE6S</p></blockquote>]]></description>
+<blockquote><p>Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.</p>
+<p>Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.</p>
+<p>We’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on.</p>
+<p>Essentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.</p>
+<p>The internet and software will largely be built primarily for agents to be productive over time.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 手把手教程：我是怎么做出来的</title>
-    <link>https://x.com/zarazhangrui/status/2132711008917688417</link>
-    <guid isPermaLink="false">x-90c4ebe3e99d0642</guid>
-    <pubDate>Tue, 15 Dec 2026 13:35:03 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2132711008917688417">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 用这个分析视频，效果相当惊艳</title>
+    <link>https://x.com/garrytan/status/2133080111771713882</link>
+    <guid isPermaLink="false">x-88acd0015cc4ba64</guid>
+    <pubDate>Wed, 16 Dec 2026 14:01:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2133080111771713882">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>手把手教程：我是怎么做出来的：https://t.co/7mncnXmnJt</p>
+<p>用这个来分析视频，效果相当惊艳 https://t.co/z0aLZrEGZj</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Step-by-step tutorial on how I made this: https://t.co/7mncnXmnJt</p></blockquote>]]></description>
+<blockquote><p>This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] Skydive 打星际2：能赢简单电脑，打不过困难</title>
-    <link>https://x.com/petergyang/status/2132709803478905193</link>
-    <guid isPermaLink="false">x-9c86f32c4556c89f</guid>
-    <pubDate>Tue, 15 Dec 2026 13:30:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2132709803478905193">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 可疑的 Gmail，可疑的链接</title>
+    <link>https://x.com/petergyang/status/2133052013672091845</link>
+    <guid isPermaLink="false">x-14b5dd82e506a85c</guid>
+    <pubDate>Wed, 16 Dec 2026 12:10:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2133052013672091845">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>又打了几局《星际争霸2》，Skydive 能打赢简单电脑，中等难度可能也行，但遇到困难难度就挂了。</p>
-<p>它大局观（宏观运营）不错，但单位微操很差。也许我得买那个 500 的套餐，才能用上 Skydive 的快速模式。</p>
+<p>可疑的 Gmail，可疑的链接 https://t.co/UQfpl5xwPy</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Medium computer but dies to Hard.</p>
-<p>It&#x27;s good at macro but poor at microing units. Maybe I need to get the 500 plan to get Skydive fast mode.</p></blockquote>]]></description>
+<blockquote><p>Sus gmail sus https://t.co/UQfpl5xwPy</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] AI时代，真正的护城河是什么？</title>
-    <link>https://x.com/levie/status/2132709049334734938</link>
-    <guid isPermaLink="false">x-8c0479c00de31d4f</guid>
-    <pubDate>Tue, 15 Dec 2026 13:27:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2132709049334734938">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 拒绝当扩音器：玩无限游戏，守住声誉</title>
+    <link>https://x.com/nikunj/status/2133047400021565891</link>
+    <guid isPermaLink="false">x-9bd9b52a40c09040</guid>
+    <pubDate>Wed, 16 Dec 2026 11:51:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2133047400021565891">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这条推文抓住了未来护城河的一大块核心。</p>
-<p>你得先接受一个前提：处理或产出任何数字内容所需的时间和精力，至少被加速了100倍。软件、研究、洞察、网络安全决策、娱乐内容、制造设计，等等，都是如此。</p>
-<p>这些东西的产出速度会比以前快上好几个数量级。这意味着，你的护城河不能再像过去某些领域那样，仅仅靠组织产出的数字成果来撑着了。</p>
-<p>既然如此，那从长远看，护城河就得是那些因为别的原因而没法以同样速度被加速的东西——比如物理规律的限制、用户或客户之间的网络效应、跟客户建立信任、积累或获取海量数据、深度应对监管或知识产权、基于客户反馈闭环打磨出独特专长或洞察（这些反馈因为某些原因没法被模型捕捉到），等等。</p>
-<p>就目前而言，AI还远不能以处理数字内容那样的速度去加速这些领域。随着时间推移，这些护城河的部分强度会减弱，但总体来看，押注它们还是比押注其他选项更稳妥。关键在于搞清楚该重点打磨哪几条。</p>
+<p>说实话，只要我接下收件箱里每一条引用推文的报价，我今年的收入就能超过年薪。</p>
+<p>可如果只是当个扩音器、替人打打嘴仗，那又有什么乐趣可言？</p>
+<p>太多人都在玩短期游戏，尤其是在这个平台上。到最后，你唯一能留下的就是自己的声誉。去玩无限游戏吧！</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This post captures a big chunk of what moats will look like in the future.</p>
-<p>You have to assume that the amount of time and effort it takes to process or produce anything digital is accelerated by at least 100X. Software, research, insights, cyber decisions, entertainment, manufacturing designs, and so on.</p>
-<p>All of this will come out orders of magnitude faster than before, which means your moat can’t precisely just be the digital output of your organization as it often could have been in some areas in the past.</p>
-<p>If that’s the case, then moats over the long run are things that can’t be accelerated at that rate for some other reason, like laws of physics issues, network efforts amongst users or customers, building trust with customers, amassing or acquiring large amounts of data, dealing with regulations or IP deeply, building unique expertise or insights based on customer feedback loops that can’t be captured in the models for some reason, and so on.</p>
-<p>For now, AI can’t accelerate these areas nearly at the rate of anything digital. Over time, some of the strength of these moats will reduce, but in general it’s a safer bet than the alternatives. The key is to figure out which ones to hone.</p></blockquote>]]></description>
+<blockquote><p>I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets..</p>
+<p>But what’s the joy of simply being a hit job for a megaphone?</p>
+<p>Too many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 推文链接：https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU</title>
-    <link>https://x.com/zarazhangrui/status/2132707199801819352</link>
-    <guid isPermaLink="false">x-ebe6ab66956e1d7c</guid>
-    <pubDate>Tue, 15 Dec 2026 13:19:54 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2132707199801819352">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 这已经成了一种模式 😞</title>
+    <link>https://x.com/garrytan/status/2133040192802226534</link>
+    <guid isPermaLink="false">x-533f569408c29a64</guid>
+    <pubDate>Wed, 16 Dec 2026 11:23:06 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2133040192802226534">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU</p>
+<p>这已经成了一种模式 😞 https://t.co/iuTmSIpIOs</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>https://t.co/8UwBYBxLHn https://t.co/mEG5Z28kyU</p></blockquote>]]></description>
+<blockquote><p>It’s a pattern 😞 https://t.co/iuTmSIpIOs</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] Skydive 电脑操作提速的关键：能看懂视频和音频的模型</title>
-    <link>https://x.com/petergyang/status/2132699950538805428</link>
-    <guid isPermaLink="false">x-2f8ec64cdc0e2028</guid>
-    <pubDate>Tue, 15 Dec 2026 12:51:06 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2132699950538805428">查看 X 原推文 ↗</a></p>
+    <title>[Josh Woodward] 夜间修复两个 bug，目前仍在 50% 以下灰度发布</title>
+    <link>https://x.com/joshwoodward/status/2133035614996185445</link>
+    <guid isPermaLink="false">x-230d5d5e4f10c976</guid>
+    <pubDate>Wed, 16 Dec 2026 11:04:55 +0800</pubDate>
+    <description><![CDATA[<p><code>@joshwoodward</code> · <a href="https://x.com/joshwoodward/status/2133035614996185445">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>好，Skydive 的电脑操作之所以能提速，关键在于用上了能理解视频和音频的模型。据我所知，OpenAI 和 Gemini 现在都具备这种能力。https://t.co/e09RCsbprJ</p>
+<p>昨晚在保持灰度发布比例低于 50% 的情况下修好了两个 bug，现在正全速推进，感谢大家的耐心！https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Ok so what unlocked Skydive&#x27;s faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ</p></blockquote>]]></description>
+<blockquote><p>Fixed two bugs overnight while holding at &amp;lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] 苹果可能还没意识到，自家软件生态正被颠覆</title>
-    <link>https://x.com/adityaag/status/2132698868924170478</link>
-    <guid isPermaLink="false">x-cbc93d69e51bd774</guid>
-    <pubDate>Tue, 15 Dec 2026 12:46:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2132698868924170478">查看 X 原推文 ↗</a></p>
+    <title>[Ryo Lu] 新增渡轮、城镇与更佳光影，还能当 Mac 屏保</title>
+    <link>https://x.com/ryolu_/status/2133033327535984686</link>
+    <guid isPermaLink="false">x-f8509cae0b37bf89</guid>
+    <pubDate>Wed, 16 Dec 2026 10:55:49 +0800</pubDate>
+    <description><![CDATA[<p><code>@ryolu_</code> · <a href="https://x.com/ryolu_/status/2133033327535984686">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我觉得苹果压根没意识到，他们的软件、操作系统和应用生态现在正被颠覆到什么程度。</p>
-<p>而且没错，咱们还是继续聊那个连语音转文字都做不好的 SiriAI 吧。</p>
+<p>新增了渡轮、城镇，光影效果也更好了。</p>
+<p>另外还能把它设成 Mac 屏保。</p>
+<p>下载地址：https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I don&#x27;t think Apple has any clue about how much their software/OS/app stack is getting disrupted right now.</p>
-<p>And yes sure, let&#x27;s keep on talking about SiriAI which can&#x27;t even do speech-to-text.</p></blockquote>]]></description>
+<blockquote><p>added ferries, towns, better lighting
+also as a mac screensaver</p>
+<p>download here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] FarzaTV 与 heyclicky 半年前就开创了这条路</title>
-    <link>https://x.com/petergyang/status/2132694300727406712</link>
-    <guid isPermaLink="false">x-e1f7b270ab499562</guid>
-    <pubDate>Tue, 15 Dec 2026 12:28:39 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2132694300727406712">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 超级英雄电影时代该结束了，我想念《角斗士》那样的经典</title>
+    <link>https://x.com/petergyang/status/2133026644139106697</link>
+    <guid isPermaLink="false">x-53531fc9541f8ed6</guid>
+    <pubDate>Wed, 16 Dec 2026 10:29:16 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2133026644139106697">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>得给 @FarzaTV 和 @heyclicky 记一功，他们半年前就开创了这条路 https://t.co/jZHNJTwzvL</p>
+<p>我真希望这个超级英雄电影的时代能赶紧结束，让我们回到《角斗士》《最后的武士》《墓碑镇》那种经典片的年代。</p>
+<p>超级英雄加 AI 特效堆出来的大杂烩，看多了真的很快就腻——我上一部觉得好看的超级英雄电影还是《金刚狼3》。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>You have to give credit to @FarzaTV and @heyclicky for pioneering this 6 months ago https://t.co/jZHNJTwzvL</p></blockquote>]]></description>
+<blockquote><p>I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.</p>
+<p>Superhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 的正确读法：ver·cél，不是 vér·cel</title>
-    <link>https://x.com/rauchg/status/2132663978543534086</link>
-    <guid isPermaLink="false">x-335489b2e7745ef8</guid>
-    <pubDate>Tue, 15 Dec 2026 10:28:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2132663978543534086">查看 X 原推文 ↗</a></p>
+    <title>[Dan Shipper] 一场超棒的对话！</title>
+    <link>https://x.com/danshipper/status/2133013637082304718</link>
+    <guid isPermaLink="false">x-6fbfb0877a564325</guid>
+    <pubDate>Wed, 16 Dec 2026 09:37:35 +0800</pubDate>
+    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2133013637082304718">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>✅ ver · cél
-❌ vér · cel https://t.co/7zVqOQ0UhM</p>
+<p>一场超棒的对话！！https://t.co/vGsS7OU744</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>✅ ver · cél
-❌ vér · cel https://t.co/7zVqOQ0UhM</p></blockquote>]]></description>
+<blockquote><p>awesome conversation!! https://t.co/vGsS7OU744</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Dan Shipper] 看看我们对 @every 的完整解读</title>
-    <link>https://x.com/danshipper/status/2132646244057034927</link>
-    <guid isPermaLink="false">x-e9a6146540ecb1de</guid>
-    <pubDate>Tue, 15 Dec 2026 09:17:41 +0800</pubDate>
-    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2132646244057034927">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 与其给非营利组织加钱，不如把钱花在戒毒和康复上</title>
+    <link>https://x.com/garrytan/status/2133009425653010533</link>
+    <guid isPermaLink="false">x-53a3ae462e4651e9</guid>
+    <pubDate>Wed, 16 Dec 2026 09:20:51 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2133009425653010533">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>看看我们对 @every 的完整解读：https://t.co/xjbqR3dBHL</p>
+<p>我们需要把钱投到戒毒康复和治疗上，而不是继续给 Jackie Fielder 那些非营利组织的亲信们加钱——他们只会让“吸毒—流落街头—死去”这个循环越转越快。https://t.co/TLswlW8khf</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>read our full take on @every: https://t.co/xjbqR3dBHL</p></blockquote>]]></description>
+<blockquote><p>We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 6个月前，电脑操作还被嫌太慢</title>
-    <link>https://x.com/swyx/status/2132643502832169199</link>
-    <guid isPermaLink="false">x-6f3fc3110a46c35f</guid>
-    <pubDate>Tue, 15 Dec 2026 09:06:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2132643502832169199">查看 X 原推文 ↗</a></p>
+    <title>[Dan Shipper] 做客 Greg Isenberg 播客，聊 Skydive</title>
+    <link>https://x.com/danshipper/status/2133008825062162606</link>
+    <guid isPermaLink="false">x-3e632a6d79ac6408</guid>
+    <pubDate>Wed, 16 Dec 2026 09:18:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2133008825062162606">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>6个月前，电脑操作还被认为“太慢”，以至于需要一套全新的训练范式 https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N</p>
+<p>上了 @gregisenberg 的播客，聊了聊 Skydive https://t.co/vypfom2D9y</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>6 months ago computer use was regarded as &quot;so slow&quot; that a new training paradigm was needed https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N</p></blockquote>]]></description>
+<blockquote><p>went on @gregisenberg&#x27;s pod to talk about Skydive https://t.co/vypfom2D9y</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Alex Albert] 小时候的梦想成真了：AI 实时看着你干活，像托尼·斯塔克一样手把手教你</title>
-    <link>https://x.com/alexalbert__/status/2132636504531046574</link>
-    <guid isPermaLink="false">x-be5e59e56d3d398d</guid>
-    <pubDate>Tue, 15 Dec 2026 08:38:59 +0800</pubDate>
-    <description><![CDATA[<p><code>@alexalbert__</code> · <a href="https://x.com/alexalbert__/status/2132636504531046574">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] Twitch 最火的两个直播间都在「氛围编程」</title>
+    <link>https://x.com/trq212/status/2133000468104413515</link>
+    <guid isPermaLink="false">x-520086ce501ccdf5</guid>
+    <pubDate>Wed, 16 Dec 2026 08:45:15 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2133000468104413515">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这要是我小时候，简直是做梦都想有的东西。一个 AI 看着你干活，一边跟你聊，一边带你把你想要的东西做出来，就跟你是托尼·斯塔克似的。</p>
-<p>用不了多久，架个摄像头、实时接受指导就会变成稀松平常的事——从焊接手艺到高尔夫挥杆，什么都能教。https://t.co/9F1J692Ohj</p>
+<p>Twitch 上最火的两个直播间，都在搞「氛围编程」（vibe coding）。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you&#x27;re tony stark</p>
-<p>Soon it&#x27;ll be normal to prop up a camera and get coached in realtime on anything from soldering to your golf swing https://t.co/9F1J692Ohj</p></blockquote>]]></description>
+<blockquote><p>The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Dan Shipper] 我对 OpenAI 的 Skydive 的体感评测</title>
-    <link>https://x.com/danshipper/status/2132636143149887702</link>
-    <guid isPermaLink="false">x-12366ad00796c0de</guid>
-    <pubDate>Tue, 15 Dec 2026 08:37:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2132636143149887702">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] I spent 3 years working on ana</title>
+    <link>https://x.com/petergyang/status/2132996647269605812</link>
+    <guid isPermaLink="false">x-980df83fccfd9419</guid>
+    <pubDate>Wed, 16 Dec 2026 08:30:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2132996647269605812">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我对 OpenAI 的 Skydive 的体感评测：https://t.co/Uq4E1YwkNx</p>
+<p>I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:</p>
+<p>1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it&#x27;s explore -&gt; fight -&gt; upgrade. Without a fun core loop, you don&#x27;t have a game.</p>
+<p>2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.</p>
+<p>If you&#x27;re vibe coding a game you shouldn&#x27;t run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.</p>
+<p>I haven&#x27;t played either xQc or poteto&#x27;s games but 99% of the AI game slop I see on here don&#x27;t have either of the above and are just optimized for graphics and engagement on X.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx</p></blockquote>]]></description>
+<blockquote><p>I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:</p>
+<p>1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it&#x27;s explore -&gt; fight -&gt; upgrade. Without a fun core loop, you don&#x27;t have a game.</p>
+<p>2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.</p>
+<p>If you&#x27;re vibe coding a game you shouldn&#x27;t run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.</p>
+<p>I haven&#x27;t played either xQc or poteto&#x27;s games but 99% of the AI game slop I see on here don&#x27;t have either of the above and are just optimized for graphics and engagement on X.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 魔法盒子终于来了，还是 AriX 和 Sky 团队交付的</title>
-    <link>https://x.com/nikunj/status/2132622765471719935</link>
-    <guid isPermaLink="false">x-362b670c0d10ca51</guid>
-    <pubDate>Tue, 15 Dec 2026 07:44:24 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2132622765471719935">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] slick. https://t.co/QPFxEKaaGJ</title>
+    <link>https://x.com/steipete/status/2132972106111762749</link>
+    <guid isPermaLink="false">x-d29132e4e534e884</guid>
+    <pubDate>Wed, 16 Dec 2026 06:52:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2132972106111762749">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>魔法盒子终于来了……</p>
-<p>而且毫不意外，把它做出来的正是 @AriX 和 Sky 团队。</p>
-<p>迫不及待想上手试试！</p>
-<p>10 月 24 日的完整帖子：https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87</p>
+<p>slick. https://t.co/QPFxEKaaGJ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The magic box has finally arrived..</p>
-<p>And its no surprise its @AriX and the Sky team that have delivered it.</p>
-<p>Can’t wait to try this out!</p>
-<p>Full post from Oct 24: https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87</p></blockquote>]]></description>
+<blockquote><p>slick. https://t.co/QPFxEKaaGJ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] 别急着解读科技，答案会自己浮现</title>
-    <link>https://x.com/adityaag/status/2132617294014734762</link>
-    <guid isPermaLink="false">x-2d26d8b37c349a5f</guid>
-    <pubDate>Tue, 15 Dec 2026 07:22:39 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2132617294014734762">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] excited to cover the rise of T</title>
+    <link>https://x.com/swyx/status/2132969891343090109</link>
+    <guid isPermaLink="false">x-98bfabe59ce7b152</guid>
+    <pubDate>Wed, 16 Dec 2026 06:43:45 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2132969891343090109">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>太多科技评论都在追问“这一切到底意味着什么？”“什么时候会发生？”之类的问题。</p>
-<p>答案其实是：“没人知道，放轻松，更多真相会慢慢揭晓。”</p>
+<p>excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>So much tech commentary is focused on &quot;What does it all mean?&quot;, &quot;When will it happen?&quot; etc etc</p>
-<p>The answer is &quot;No one knows, just chill, more will be revealed&quot;.</p></blockquote>]]></description>
+<blockquote><p>excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

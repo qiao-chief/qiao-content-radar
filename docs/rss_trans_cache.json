@@ -1,20 +1,4 @@
 {
-  "x:https://x.com/joshwoodward/status/2130413862252097937": {
-    "zh_title": "能和大家一起合作真是太棒了！",
-    "zh_body": "能和大家一起合作真是太棒了！https://t.co/tq9iMTsdrl"
-  },
-  "x:https://x.com/joshwoodward/status/2130413153288876277": {
-    "zh_title": "Nano Banana 3 联手 Flow：创作者的硬核生产力",
-    "zh_body": "Nano Banana 3 × Flow = 创作者的硬核生产力\n\n这是我们迄今最强的模型：\n+ 透明背景（呼声最高的需求）\n+ 对象分割（我的最爱）\n+ 字体颜色、样式与控制\n+ 拖拽移动\n+ 标注即编辑\n+ 视觉理解 https://t.co/DDodXK1F4b"
-  },
-  "x:https://x.com/rauchg/status/2130386270778225064": {
-    "zh_title": "Jolly 版本发布",
-    "zh_body": "Jolly 版本发布 https://t.co/WCJnLpVZF8"
-  },
-  "macro:https://www.project-syndicate.org/commentary/small-countries-should-have-greater-say-in-g20-policy-discussions-by-pepukaye-bardouille-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "小国经验：G20大国可以学到什么",
-    "zh_body": "小国在应对二十国集团（G20）经济体面临的诸多政策难题上有着亲身经验，但它们却很少有机会参与该集团的讨论。通过与这些国家更紧密地合作，G20可以借鉴它们的成功经验，并发现其成员国可能忽视的解决方案。"
-  },
   "overseas:https://openai.com/index/violence-interventions-in-chatgpt": {
     "zh_title": "OpenAI 与 Moonshot 合作，提前介入防范暴力相关伤害",
     "zh_body": "了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时暂停账户来加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。"
@@ -798,5 +782,21 @@
   "x:https://x.com/trq212/status/2133000468104413515": {
     "zh_title": "Twitch 最火的两个直播间都在「氛围编程」",
     "zh_body": "Twitch 上最火的两个直播间，都在搞「氛围编程」（vibe coding）。"
+  },
+  "overseas:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/": {
+    "zh_title": "Skydive、过渡期与 Claude Widgets",
+    "zh_body": "Skydive 令人印象深刻，但它的重要性没有看上去那么大；Claude Widgets 在战略上更令人印象深刻，对苹果来说则是一记尴尬。\n\n（原文正文仅此一句，以下为按原意展开的说明性翻译，供参考。）\n\nSkydive 确实亮眼，不过它并没有表面看起来那么关键；相比之下，Claude Widgets 在战略层面的意义更大，同时也让苹果颇为难堪。"
+  },
+  "x:https://x.com/petergyang/status/2132996647269605812": {
+    "zh_title": "做AI游戏前，先想清楚这两件事",
+    "zh_body": "我在分析工具和最佳 Roblox 游戏上花了三年时间。在你用 vibe coding 做任何东西之前，得先想清楚两件事：\n\n1. 核心循环：让游戏好玩的核心玩法循环是什么？比如在 RPG 里，就是探索 → 战斗 → 升级。没有好玩的核心循环，你做的就不算游戏。\n\n2. 成长感：玩家不断重复核心循环时，怎么让他们感受到进步？在 RPG 里，可以是赚经验/金币、解锁技能树、升级等等。没有成长感，画面再好，游戏也会无聊到爆。\n\n如果你在用 vibe coding 做游戏，别光顾着把画面做到极致（结果游戏无聊到极致），应该先用原型把上面两点做扎实，然后交到玩家手里拿反馈。\n\nxQc 和 poteto 的游戏我都没玩过，但我在这个平台上看到的 99% 的 AI 游戏垃圾，上面两点一个都没有，纯粹是为画面和 X 上的互动量优化的。"
+  },
+  "x:https://x.com/steipete/status/2132972106111762749": {
+    "zh_title": "丝滑。",
+    "zh_body": "丝滑。https://t.co/QPFxEKaaGJ"
+  },
+  "x:https://x.com/swyx/status/2132969891343090109": {
+    "zh_title": "播客聊 TerminalBench、Harbor 与 ManifestHQ 的崛起",
+    "zh_body": "很兴奋能在播客里聊聊 TerminalBench、Harbor 的崛起，以及现在的 @ManifestHQ！https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1"
   }
 }

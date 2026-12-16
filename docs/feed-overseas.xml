@@ -6,6 +6,19 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Stratechery] Skydive、过渡期与 Claude Widgets</title>
+    <link>https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/</link>
+    <guid isPermaLink="false">overseas-459a53a4fce23d6e</guid>
+    <pubDate>Wed, 16 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Skydive 令人印象深刻，但它的重要性没有看上去那么大；Claude Widgets 在战略上更令人印象深刻，对苹果来说则是一记尴尬。</p>
+<p>（原文正文仅此一句，以下为按原意展开的说明性翻译，供参考。）</p>
+<p>Skydive 确实亮眼，不过它并没有表面看起来那么关键；相比之下，Claude Widgets 在战略层面的意义更大，同时也让苹果颇为难堪。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Datasette 1.0a49 发布：列提取、API 浏览器与权限调试</title>
     <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
     <guid isPermaLink="false">overseas-b84ea4c7f761c909</guid>
@@ -483,35 +496,6 @@ Despite all thi</p></blockquote>]]></description>
 <p>The new paradigm, however, is not a purchaser, but a partner. It’s the digital manifestation of Jim, working with me to solve a problem, and then constructing carts across the Internet that provide the pieces to enact a solution. And, in this framing, I couldn’t be less interested in Alexa for Shopping: I don’t iterate on my problem with a shopping bot, I do that with the agent I’m working with on the overall project; it follows that when it is time to buy, it is absurd to think that any agent can fill my carts. The agent that I want to help me buy is the agent who helped me understand and craft a solution to my problem.</p>
 <p>My new computer is for the part of the journey that happens after my orders are delivered; now I have to actually do something with them. And, it turns out, using AI at something like a workbench is a big pain: if you use your phone, you have to find it, unlock it, navigate to the app, take a picture (which entails five taps), and try and follow along to a chat interface that isn&amp;#8217;t necessarily suited to the problem at hand (and which may be busy on a host of other jobs).</p>
 <p>One solution is to actually have a real computer on hand, and I do! There is a Mac mini mounted behind the pegboard with a monitor, keyboard and mouse, and, critically, a microphone, because that really is the best way to interact with AI. Still, this is pretty annoying too: imagine you are measuring someth</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 2026.50：苹果、应用与AI</title>
-    <link>https://stratechery.com/2026/apple-apps-and-ai/</link>
-    <guid isPermaLink="false">overseas-685f1ed1adabf83f</guid>
-    <pubDate>Sat, 12 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/apple-apps-and-ai/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>（图片：Justin Sullivan/Getty Images）</p>
-<p>欢迎回到本周的 Stratechery！</p>
-<p>提醒一下：每周五我们都会发送这份 Stratechery 内容包概览；高亮链接对所有人免费。另外，你完全可以控制我们发给你的内容。如果你不想收到 This Week in Stratechery 邮件（没有播客），请在投递设置里取消勾选。</p>
-<p>话说回来，以下是本周我们最喜欢的几篇。</p>
-<p>和苹果一起玩的一周。如果你曾经好奇，在智能体计算时代，应用和 iOS 的未来会怎样，那你走运了！iPhone 的未来整整一周都是反复出现的话题，包括周二和周五两期精彩的 Dithering；Sharp Tech 的第一小时解释了为什么 AI 会颠覆移动计算；以及周三的更新，综合了 Ben 关于苹果战略和短视（至少到目前为止）的各种想法。最重要的是，一定要看看 Ben 和 Mark Gurman 的那场生动对话——Gurman 本周在彭博的专栏，正是这场计划外的观点盛宴的灵感来源。那是 Gurman 第一次上 Stratechery，聊到最后，我完全还能再和他们俩聊一个小时。—— Andrew Sharp</p>
-<p>完美的芯片执法可能要付出什么代价？黄仁勋在华盛顿一个月的愤怒，看起来会带来戏剧性的政策升级：对中国的芯片获取、芯片制造设备的出口管制，以及对模型蒸馏的打击。本周的 Sharp Text 里，我解释了自己对这种多维度转变的不安。简而言之，美国正在采取的这些步骤，对中国科技雄心造成的短期和中期损害，比大多数议员意识到的更大；而一旦北京消化了这些影响，由此产生的回应可能造成的不稳定，会比中国实验室还能远程访问东南亚数据中心里的英伟达芯片时我们所见的任何情况都更严重。—— AS</p>
-<p>密码学的问题与担忧。在 ominous 的密码学警告和比特币市场全面崩盘之后，周一的 Update 是一篇极好的解释文章，讲清了科技领袖们警觉的可能原因，同时也指出了许多信息仍不公开、因而悬而未决的问题。这篇文章是对一周来推特上歇斯底里长帖的一次愉快告别；对于那些不了解情况的人来说，这些细节（或者说细节的缺失）是有用（且令人不安）的背景。—— AS</p>
-<p>由以下赞助商呈现</p>
-<p>做一家公司需要多少人？越来越可能只需要一个人。</p>
-<p>Stripe Economics 最近结合 Stripe 和外部数据，研究了 solo 创业者（solopreneur）的崛起。2025 年收入超过 100 万美元的 solo 创业者人数是 2023 年的两倍多，收入跨过 500 万美元和 1000 万美元门槛的人数则是三倍。</p>
-<p>对于 mo</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>(Photo by Justin Sullivan/Getty Images)</p>
-<p>Welcome back to This Week in Stratechery!</p>
-<p>As a reminder, each week, every Friday, we&amp;#8217;re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over what we send to you. If you don&amp;#8217;t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings.</p>
-<p>On that note, here were a few of our favorites this week.</p>
-<p>A Week of Fun with Apple. If you’ve ever found yourself wondering about the future of apps and iOS in the era of agentic computing, you are in luck! The future of the iPhone was a recurring topic all week, including two excellent episodes of Dithering on Tuesday and Friday; the first hour of Sharp Tech explaining why AI will disrupt mobile computing; and Wednesday’s update, which synthesizes a variety of Ben’s thoughts on Apple strategy and myopia (at least so far). Above all, be sure to check out Ben’s lively conversation with Mark Gurman, whose Bloomberg column this week inspired this unplanned festival of takes. That was Gurman’s first appearance on Stratechery, and by the end, I easily could have gone another hour with both of them.— Andrew Sharp</p>
-<p>What Might Perfect Chip Enforcement Cost? A month of Jensen Huang outrage in Washington looks like it will yield dramatic policy escalations on Chinese chip access, export controls on chipmaking equipment, and crackdowns on model distillation. For Sharp Text this week, I explained my uneasiness with this multi-dimensional shift. In short, the steps the U.S. is taking will do more short- and medium-term damage to Chinese tech ambitions than most lawmakers realize, and once Beijing internalizes those implications, the resulting response could create more instability than we ever saw when Chinese labs had remote access to Nvidia chips in Southeast Asian data centers. — AS</p>
-<p>Cryptography Questions and Concerns. In the wake of ominous cryptography warnings and a full blown meltdown in bitcoin markets, Monday’s Update was an excellent explainer on what may have been driving the alarm among tech leaders, while also highlighting questions that remain unanswered as much of the info remains hidden from the public. The post was a welcome departure from a week of hysterical Twitter threads, and the details (or lack thereof) are useful (and unsettling) context for anyone who’s uninitiated. — AS</p>
-<p>Presented by</p>
-<p>How many people</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

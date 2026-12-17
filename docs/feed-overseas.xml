@@ -6,6 +6,61 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette Enrichments：给表格数据逐行加工的新工具</title>
+    <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
+    <guid isPermaLink="false">overseas-3c7778c1c260bd4c</guid>
+    <pubDate>Thu, 17 Dec 2026 07:54:15 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Enrichments 提供了一种对表格逐行做转换的办法，比如地理编码，或者用正则表达式提取数据。</p>
+<p>最新版本加入了对 Datasette Agent 的支持，现在你的智能体可以帮你建议并配置 enrichments，然后让你拿它去跑自己的数据。</p>
+<p>标签：youtube、datasette、enrichments、datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Datasette Enrichments (Datasette Advent Day 16)
+Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p>
+<p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p>
+<p>Tags: youtube, datasette, enrichments, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Datasette Enrichments：给表格数据逐行加工的新工具</title>
+    <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
+    <guid isPermaLink="false">overseas-3c7778c1c260bd4c</guid>
+    <pubDate>Thu, 17 Dec 2026 06:37:40 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Enrichments 提供了一种对表格逐行做转换的办法，比如地理编码，或者用正则表达式提取数据。</p>
+<p>最新版本加入了对 Datasette Agent 的支持，现在你的智能体可以帮你建议并配置 enrichments，然后让你拿它去跑自己的数据。</p>
+<p>标签：youtube、datasette、enrichments、datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-enrichments 0.7a0
+        
+Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p>
+<p>This new release of the base plugin upgrades enrichments for Datasette&#x27;s new design, in particular by moving the enrichments interface into a modal dialog similar to how insert/update and alter table work in Datasette core.</p>
+<p>Enrichments also now integrate with Datasette Agent. You can ask your agent to help modify a table and, if there&#x27;s an appropriate enrichment, it will pre-populate the form for you so you can hit &quot;Enrich data&quot; to apply the transformation yourself.</p>
+<p>See today&#x27;s advent calendar video for a demo of enrichments in action.
+    
+    
+        
+Tags: datasette, enrichments</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] xkcd 3338：网友</title>
+    <link>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</link>
+    <guid isPermaLink="false">overseas-97b54fc9f57a3373</guid>
+    <pubDate>Thu, 17 Dec 2026 06:17:40 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>xkcd 3338：网友</p>
+<p>今天的 xkcd 很美，值得花点时间好好看看（这篇挺长的）。</p>
+<p>来自 Lobste.rs</p>
+<p>标签：互联网历史、xkcd、人工智能、生成式人工智能、大语言模型</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>xkcd 3338: Internet Friends
+Today&#x27;s xkcd is beautiful, and worth spending some time with (it&#x27;s a long one).</p>
+<p>Via Lobste.rs</p>
+<p>Tags: internet-history, xkcd, ai, generative-ai, llms</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Stratechery] Skydive、过渡期与 Claude Widgets</title>
     <link>https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/</link>
     <guid isPermaLink="false">overseas-459a53a4fce23d6e</guid>
@@ -17,33 +72,6 @@
 <p>Skydive 确实亮眼，不过它并没有表面看起来那么关键；相比之下，Claude Widgets 在战略层面的意义更大，同时也让苹果颇为难堪。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette 1.0a49 发布：列提取、API 浏览器与权限调试</title>
-    <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
-    <guid isPermaLink="false">overseas-b84ea4c7f761c909</guid>
-    <pubDate>Wed, 16 Dec 2026 13:30:37 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/16/datasette/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette 1.0a49</p>
-<p>几天前我在一个 advent 视频里讲过这个版本最大的功能：列提取。它让你可以选中表里的一列或多列，把它们提取到另一张表里，并通过外键关联起来。</p>
-<p>这个版本还带来了一个新的 API 浏览器——可以在这里试试——以及一套改进过的系统，用来追踪和调试权限检查。</p>
-<p>Datasette 会记录最近执行的 200 次权限检查，因此拥有 permissions-debug 权限的用户可以调试权限策略。</p>
-<p>这个界面之前相当嘈杂，因为一个页面可能仅仅为了判断用户是否该看到一个“编辑”按钮，就会跑几十次权限检查。</p>
-<p>Datasette 核心现在会在权限检查真正拦住用户执行的操作（比如更新或删除一行）时，把这些检查标记为“已使用”。插件随后可以用新的 request_permission_checks() 钩子，针对一次请求期间用到的检查列表执行自定义操作。</p>
-<p>标签：datasette、annotated-release-notes</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette 1.0a49
-        
-I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.</p>
-<p>The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks.</p>
-<p>Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies.</p>
-<p>This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible &quot;edit&quot; button or not.</p>
-<p>Datasette core now marks permission checks as &quot;used&quot; when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request.
-    
-    
-        
-Tags: datasette, annotated-release-notes</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] GPT-6.3 拼回碎纸，也拼碎认知</title>
@@ -135,44 +163,15 @@ GPT-6.3 Astra
 <blockquote><p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] 用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境</title>
-    <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
-    <guid isPermaLink="false">overseas-9ffe27ef094a6aa3</guid>
-    <pubDate>Wed, 16 Dec 2026 07:54:07 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/">查看网页原文 ↗</a></p>
+    <title>[OpenAI News] Brex 如何用 Daybreak 加速安全审查</title>
+    <link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+    <guid isPermaLink="false">overseas-620dd4cd8a62a45f</guid>
+    <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境（Advent 第 15 天）</p>
-<p>Fly.io 今天发布了 Sprites 2.0——这是他们沙箱产品的升级版，我早在今年 1 月就写过关于它的文章。</p>
-<p>我一直在寻找给 Datasette Agent 加上沙箱代码执行能力的办法，用来支持诸如导入任意数据、执行那些光靠 SQL 查询表达不了的数据清理操作等场景。</p>
-<p>今天的视频演示了全新的 datasette-agent-sandbox-sprites 插件，它是我计划中的通用 datasette-agent-sandbox 抽象层的第一个后端。</p>
-<p>免责声明：Fly.io 过去曾赞助过我的工作，但我对 Sprites 的兴奋是独立的，这个视频没有收取任何报酬。我不做赞助内容。</p>
-<p>标签：sandboxing、datasette、fly、datasette-agent</p>
+<p>Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查阶段如何对告警进行优先级排序的经验。</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
-Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January.</p>
-<p>I&#x27;ve been looking for ways to add sandboxed code execution to Datasette Agent, to support things like importing arbitrary data and running data cleanup operations that can&#x27;t be expressed using just SQL queries.</p>
-<p>Today&#x27;s video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction.</p>
-<p>Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don&#x27;t do sponsored content.</p>
-<p>Tags: sandboxing, datasette, fly, datasette-agent</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette Agent 沙箱插件 Sprites 0.1a0 发布</title>
-    <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
-    <guid isPermaLink="false">overseas-4f2db7d58c6615c9</guid>
-    <pubDate>Wed, 16 Dec 2026 06:58:14 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-agent-sandbox-sprites 0.1a0</p>
-<p>这是 Datasette Agent 的一个新插件，能让你的 agent 会话在由 Fly 新推出的 Sprites 2.0 驱动的沙箱里执行代码。详情请看今天的视频演示。</p>
-<p>标签：datasette-agent、datasette、fly、sandboxing</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-agent-sandbox-sprites 0.1a0
-        
-A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly&#x27;s new Sprites 2.0. See today&#x27;s video demo for details.
-    
-    
-        
-Tags: datasette-agent, datasette, fly, sandboxing</p></blockquote>]]></description>
+<blockquote><p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Harbor如何成为AI智能体评测的标准</title>
@@ -276,17 +275,6 @@ Chapters
 <p>OpenAI 使用 GPT-6 Cyber 和动态怪机器编程（dynamic weird machine programming）对 NGINX HTTP/2 的一个漏洞进行了评估。结果显示，某些缺陷可能比此前认为的更容易被稳定利用。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 判断力泡沫：AI 时代，人类判断为何仍不可替代</title>
-    <link>https://openai.com/index/the-judgement-bubble</link>
-    <guid isPermaLink="false">overseas-4e15380ee7ce05b5</guid>
-    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/the-judgement-bubble">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 电脑与脚踏板：跟AI说话的新姿势</title>

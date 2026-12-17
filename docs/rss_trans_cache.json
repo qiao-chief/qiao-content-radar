@@ -1,36 +1,4 @@
 {
-  "overseas:https://openai.com/index/violence-interventions-in-chatgpt": {
-    "zh_title": "OpenAI 与 Moonshot 合作，提前介入防范暴力相关伤害",
-    "zh_body": "了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时暂停账户来加强 ChatGPT 的安全防护，帮助预防与暴力相关的伤害。"
-  },
-  "overseas:https://openai.com/index/mazda-openai-automotive-design-astra": {
-    "zh_title": "马自达与OpenAI用Astra重新构想汽车设计",
-    "zh_body": "马自达和OpenAI正在探索把AI智能体用到汽车设计里。他们通过模拟来测试碰撞部件、改进空气动力学表现，并为未来的研究提供参考。"
-  },
-  "overseas:https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/": {
-    "zh_title": "Nano Banana 3：可编辑性才是王道",
-    "zh_body": "现在对 Adobe 来说是个艰难时期。先是数百万人为一个粗糙的 Photoshop 克隆版欢呼，如今图像生成模型纷纷推出可编辑图层，所需技能和界面操作不过就是简单聊天：Google DeepMind 今天发布的 Nano Banana 3，上线不到一天，就已经成为其有史以来第二受欢迎的发布，仅次于 Argon：\n\n在 X 上查看帖子 ↗\n\n当然，在模型领域，每个好的竞争对手也是好的合作者——Adobe 也是 Google 的发布合作伙伴之一，还有 Figma Weave。我们最近采访 Canva 的 AI 研究负责人 Stef Corazza 时，她上周也描述了模型层和应用层之间类似的分工：Canva 有 Craft 来生成图片，有 Brush 来编辑图片周围的文字和布局。\n\n我们去年首次用 Qwen-Image 报道了图像/图层编辑，但看到这一功能更新并整合到 Nano-Banana Pro 级别的模型中，感觉完全不同：\n\n在 Arena 上，Nano Banana 在多图编辑方面从第 10 名跃升至第 2 名，仅次于 GPT Image 2.5 Sunburst，在文生图整体排名第 7，但在可编辑 SVG 方面排名第一。\n\nAI 推特回顾\n\n焦点故事：Nano Banana 3\n\nGoogle DeepMind 发布了 Nano Banana 3（NB3），定位为编辑和精度模型，而非原始生成升级，并在同一天在 Google 的消费者、开发者和企业产品中全面推出。\n\n发布：DeepMind 称其为“我们迄今为止最精确的图像模型”，专为逐步编辑而构建：隔离对象、将场景拆分为图层以及创建透明背景（@GoogleDeepMind）。列出的功能包括一致的角色、可靠的多轮编辑、HEX 颜色控制、真实世界知识以及高达 8K 的导出（@GoogleDeepMind）。该发布在几小时前已有预告（@GeminiApp, @kimmonismus）。\n\n高管信息：@sundarpichai 将问题描述为“改变一个小东西而不失去你喜欢的东西”。@demishassabis 表示团队与艺术家和开发者合作，致力于一致性和精确性。@OfficialLoganK 补充了“自适应场景效果”。@joshwoodward 强调模型和新界面是“一起构建的”。\n\n开发者界面：NB3 已在 Gemini API（付费层）和 AI Studio 中提供，价格与 Nano Banana 2.1 相同，每 1K 图像起价 0.034 美元。它增加了一个 SVG API 参数（@GoogleAIStudio, @GoogleAIStudio）。\n\nGemini 应用重新设计：NB3 对全球所有用户免费（@GeminiApp）。重新设计的应用增加了：\n\n 模板和风格画廊；\n\n 每次生成最多 4 张图像（Pro/Ultra 上为 10 张）；\n\n 基于参考图像、颜色和字体构建的自定义可共享风格；\n\n 对象级编辑器，可选择、重新设计风格、调整大小或擦除（@Google, @GeminiApp, @GeminiApp）。\n\n应用中的分辨率对 Pro/Ultra 订阅者限制为 2K，且访问年龄限制为 18 岁以上（@GeminiApp, @GeminiApp）。"
-  },
-  "overseas:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
-    "zh_title": "AI到底多费水和电？新研究给出估算",
-    "zh_body": "新研究估算出回答ChatGPT和Codex查询所消耗的能源、水和排放量。本文带你了解研究结论、测算方法及其局限。\n\n这项研究试图回答一个越来越受关注的问题：每次向AI提问，背后到底用掉多少电、多少水，又产生多少碳排放？研究者以ChatGPT和Codex的查询为对象，给出了量化估算。\n\n文章介绍了具体的测算方法，说明数据从何而来、如何换算成能源与水资源消耗。同时也提醒读者注意结论的边界：估算基于特定假设，实际用量会因模型、数据中心和地区电网而异，不宜简单外推。\n\n对非技术读者来说，这项研究的意义不在于记住某个精确数字，而在于理解AI使用与资源消耗之间的关系，以及为什么不同估算之间会存在差异。"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html": {
-    "zh_title": "彼得森：沃什不会救华尔街，也不会帮特朗普的忙",
-    "zh_body": "美联储主席为再次加息辩护，尽管股市动荡不安，且总统唐纳德·特朗普要求降低利率。"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html": {
-    "zh_title": "备受关注的CPI通胀报告周四出炉，市场预期如何？",
-    "zh_body": "备受关注的消费者价格指数（CPI）月度报告将于周四发布。市场普遍预计，整体CPI将环比下降0.1%。"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/fed-decision-redline.html": {
-    "zh_title": "美联储新声明有何变化？一文看懂",
-    "zh_body": "本文对比了周三联邦公开市场委员会（FOMC）的声明与美联储上一次在10月政策会议后发布的声明。\n\n（注：原文仅提供对比说明的导语，未附声明具体内容，故此处按原文信息完整译出。）"
-  },
-  "macro:https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html": {
-    "zh_title": "莱斯曼：压力重来，沃什又要跟特朗普在利率上对着干",
-    "zh_body": "最新一期CNBC美联储调查的受访者给美联储主席凯文·沃什的整体货币政策打了个C+。但越来越难质疑他的独立性了。"
-  },
   "macro:https://www.project-syndicate.org/commentary/german-afd-can-traditional-parties-anticipate-stop-its-rise-by-mark-leonard-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "德国选择党下一步走向何方？",
     "zh_body": "德国主流政党不该以为能照搬布莱希特那句反讽的指令——解散人民、另选一批——就能解决问题。他们真正需要弄明白的是：为什么这么多选民宁愿跳过建制派设下的“防火墙”，也要把票投给极右翼的德国选择党（AfD）。一味否认问题，只会让问题变得更糟。"
@@ -798,5 +766,37 @@
   "x:https://x.com/swyx/status/2132969891343090109": {
     "zh_title": "播客聊 TerminalBench、Harbor 与 ManifestHQ 的崛起",
     "zh_body": "很兴奋能在播客里聊聊 TerminalBench、Harbor 的崛起，以及现在的 @ManifestHQ！https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/16/datasette-enrichments/": {
+    "zh_title": "Datasette Enrichments：给表格数据逐行加工的新工具",
+    "zh_body": "Datasette Enrichments 提供了一种对表格逐行做转换的办法，比如地理编码，或者用正则表达式提取数据。\n\n最新版本加入了对 Datasette Agent 的支持，现在你的智能体可以帮你建议并配置 enrichments，然后让你拿它去跑自己的数据。\n\n标签：youtube、datasette、enrichments、datasette-agent"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
+    "zh_title": "xkcd 3338：网友",
+    "zh_body": "xkcd 3338：网友\n\n今天的 xkcd 很美，值得花点时间好好看看（这篇挺长的）。\n\n\n\n来自 Lobste.rs\n\n\n\n标签：互联网历史、xkcd、人工智能、生成式人工智能、大语言模型"
+  },
+  "overseas:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "zh_title": "Brex 如何用 Daybreak 加速安全审查",
+    "zh_body": "Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查阶段如何对告警进行优先级排序的经验。"
+  },
+  "macro:https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html": {
+    "zh_title": "欧洲主要央行料将跟随美联储在年底加息",
+    "zh_body": "市场预计，英国央行和欧洲央行将于周四各自加息25个基点，将关键利率分别提高至4.25%和2.75%。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-bust-would-it-cause-severe-recession-by-kenneth-rogoff-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI泡沫破裂会引发严重全球衰退吗？",
+    "zh_body": "大多数市场观察人士和金融评论员似乎认为，如果AI及AI相关股票明天崩盘，随之而来的衰退会比2001年更糟，但不会像2008年那么痛苦。不过，有充分理由担心，他们漏掉了一些最大的风险来源。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/eu-should-expand-clean-trade-investment-partnership-beyond-south-africa-by-pierre-leturcq-and-mahendra-shunmoogam-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "欧盟与南非：清洁贸易伙伴关系能否落地",
+    "zh_body": "欧盟与南非签署清洁贸易与投资伙伴关系已满一年，双方开始讨论如何降低贸易商品中的排放。如果它们能把合作转化为实实在在的投资，这一新工具或许会从例外变成常态。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/russian-victory-in-ukraine-would-harm-global-south-by-tatyana-deryugina-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "全球南方承受不起俄罗斯获胜的代价",
+    "zh_body": "对这些国家而言，最好的结果是俄罗斯对乌克兰的侵略战争以失败告终。瓦解在它们境内运作的俄罗斯征兵网络、拒绝为俄罗斯的“影子船队”提供船旗、港口和保险、拒绝与克里姆林宫建立所谓“安全伙伴关系”，这些都符合它们自身的利益。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/how-to-keep-humanity-safe-from-ai-by-peter-singer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "如何防止AI末日降临",
+    "zh_body": "人工智能行业里的人会互相打听对方的“p(doom)”——也就是自己估计，AI在某个时间段内导致人类灭绝或永久丧失自主权的概率有多大。这个问题之所以存在，是因为这个行业面临着一个巨大的集体行动难题。"
   }
 }

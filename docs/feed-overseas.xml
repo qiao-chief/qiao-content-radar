@@ -6,6 +6,49 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] Gemini Titanium：谷歌联手Wiz推出前沿网络安全模型</title>
+    <link>https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/</link>
+    <guid isPermaLink="false">overseas-33fc79bcfaded0d3</guid>
+    <pubDate>Thu, 17 Dec 2026 16:45:17 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>谷歌最近势头正猛，继 Neon 和 Nano Banana 3 之后，虽然 Live 1、Duplex 1、Transcribe 1 和 Lyria 4 也都在近期发布，但今天这款产品在受欢迎程度、商业潜力和关键重要性上都盖过了它们。</p>
+<p>先交代一下背景：</p>
+<p>去年，谷歌以 320 亿美元收购了成立仅 5 年的云安全初创公司 Wiz，震惊了整个创业圈。考虑到今年网络安全压力这么大，这笔收购现在看起来极具先见之明。</p>
+<p>今年 4 月，我们报道过 Claude Mythos Preview 和 Project Glasswing，以及 OpenAI 的 Patch the Planet 和 Daybreak。谷歌这边的对应项目叫 Fairwind，让防御方提前用上了 Gemini 4 Argon 和 Carbon。</p>
+<p>继上个月 Neon 大获成功之后，谷歌这次又上了一个台阶，推出 Gemini Titanium——一款与 Wiz 联合开发的网络安全模型，能发现软件漏洞、评估漏洞是否可被利用、执行授权渗透测试，还能提出修复补丁。谷歌称，这是首个专门针对恶意软件分析、安全事件调查和 AI 系统防御测试训练的 Gemini 模型，而且特意没有把它归入 Gemini 4 系列。</p>
+<p>谷歌的评估报告从七个方面拆解了 Titanium 的表现。</p>
+<p>发现和修复软件漏洞</p>
+<p>1. 漏洞发现。Chrome 团队用 CodeMender 配合 Titanium，在 Chromium 中发现了 140 个此前未知的漏洞，其中包括横跨多个组件的 bug。</p>
+<p>2. 可利用性。在 ExploitBench PLUS 上，Titanium 证明 Chrome JavaScript 引擎中 52 个已知 bug 里有 33 个可导致代码执行，占比 63.5%，而 Gemini 4 Neon 只有 7.7%。</p>
+<p>3. 渗透测试。在 WebExploitBench v1.2 的 15 个 Web 应用测试中，Titanium 平均发现 65.9% 的漏洞，Neon 为 51.3%。</p>
+<p>4. 打补丁。Titanium 在 CWE-Bench v2 上拿到 77.1% 的 pass@1。补丁不仅要修好漏洞，还得让项目原有测试全部通过。</p>
+<p>Gemini 新增的三个训练领域</p>
+<p>5. 逆向工程。Titanium 在 SRE-Bench 上得分 99.2%，这项测试考察模型在不看源码的情况下判断编译后程序行为的能力。</p>
+<p>6. 安全运营。谷歌报告称，Titanium 在真实客户告警上的准确率为 85.2%，在模拟事件根因定位上为 79.9%。</p>
+<p>7. AI 红队测试。在谷歌内部测试中，Titanium 有 65.3% 的尝试成功让其他 AI 系统执行藏在不可信内容里的指令。</p>
+<p>获取方式与推广</p>
+<p>谷歌通过 Fairwind Beacon 向获批的关键基础设施运营商、盟国政府和安全测试机构提供 Titanium，这是一个准入门槛更严格的新层级。API 定价为每百万输入 token 6 美元、每百万输出 token 30 美元。面向合作伙伴的 CodeMender 访问权限将在未来几周内跟进。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1, Transcribe 1, and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance.</p>
+<p>Some context:</p>
+<p>Last year, Google shocked the startup world by buying Wiz, a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient.</p>
+<p>In April we covered Claude Mythos Preview and Project Glasswing, as well as OpenAI’s Patch the Planet and Daybreak. Google’s equivalent is Fairwind, which gave defenders early access to Gemini 4 Argon and Carbon.</p>
+<p>Following the success of Neon last month, Google now steps it up a notch with&amp;nbsp;Gemini Titanium, a cybersecurity model developed with Wiz that can find software vulnerabilities, assess whether they’re exploitable, run authorized penetration tests and propose patches. Google says it’s the first Gemini model trained specifically to analyze malware, investigate security incidents and test the defenses of AI systems, notably presented NOT as part of the Gemini 4 family…</p>
+<p>Google’s evaluation report breaks down Titanium’s performance across seven areas.</p>
+<p>Finding and fixing software vulnerabilities</p>
+<p>1. Vulnerability discovery. The Chrome team used CodeMender with Titanium to find 140 previously unknown vulnerabilities in Chromium, including bugs that spanned several components.</p>
+<p>2. Exploitability. On ExploitBench PLUS, Titanium demonstrated that 33 of 52 known bugs in Chrome’s JavaScript engine could lead to code execution. That’s 63.5%, up from 7.7% for Gemini 4 Neon.</p>
+<p>3. Penetration testing. Across 15 web apps in WebExploitBench v1.2, Titanium found 65.9% of vulnerabilities on average, up from 51.3% for Neon.</p>
+<p>4. Patching. Titanium scored 77.1% pass@1 on CWE-Bench v2. A patch has to fix the vulnerability and keep the project’s existing tests passing.</p>
+<p>Three new areas of training for Gemini</p>
+<p>5. Reverse engineering. Titanium scored 99.2% on SRE-Bench, which tests how well a model can determine what compiled programs do without seeing the source code.</p>
+<p>6. Security operations. Google reports 85.2% accuracy on real customer alerts and 79.9% in identifying the root cause of simulated incidents.</p>
+<p>7. AI red teaming. In Google’s internal tests, Titanium got other AI systems to follow instructions hidden in untrusted content in 65.3% of attempts.</p>
+<p>Access and rollout</p>
+<p>Google is offering Titanium</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 给生物学造一块GPU：Dyno如何用AI加速基因药物</title>
     <link>https://latent.space/p/dyno/</link>
     <guid isPermaLink="false">overseas-e23e0c553f0ff327</guid>
@@ -93,6 +136,17 @@ Chapters</p>
 <p>1:36:04 Benchmarking with Anthropic</p>
 <p>1:45:41 What the field gets wrong about genetic medicine</p>
 <p>1:50:53 What Sam means by genetic agency</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] PerfectTed：让AI成为每个人的优势</title>
+    <link>https://openai.com/business/customer-stories/perfectted</link>
+    <guid isPermaLink="false">overseas-a9e79e8ade0e8634</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/business/customer-stories/perfectted">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>了解PerfectTed如何借助ChatGPT、Codex和OpenAI API释放创造力、自动化工作流程，并赋能团队，推动一个全球抹茶品牌的规模化发展。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] Datasette Enrichments：给表格数据逐行加工的新工具</title>
@@ -261,109 +315,6 @@ GPT-6.3 Astra
 <p>Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查阶段如何对告警进行优先级排序的经验。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Harbor如何成为AI智能体评测的标准</title>
-    <link>https://latent.space/p/harbor/</link>
-    <guid isPermaLink="false">overseas-183c8ed2f26b6260</guid>
-    <pubDate>Wed, 16 Dec 2026 05:51:03 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/harbor/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Terminal-Bench背后的团队，是怎么一步步做出AI智能体评测标准的？</p>
-<p>今年2月我们去参加Harbor的一场线下活动，现场挤得连站的地方都没有。在NeurIPS上，Harbor Index的贡献者Xiangning Lin指出，大学实验室现在用的工具，和前沿实验室用来搭建自己基准测试的工具是同一套。</p>
-<p>Alex Shaw（@alexgshaw）是Manifest的联合创始人，Harbor就是这家公司的产品。他再次做客播客，带我们完整走一遍一个Harbor任务：从智能体干活的沙箱，到判定它是否通过的验证器。我们最喜欢的一个失败案例，是团队让智能体去作弊。结果它老老实实把题做对了，然后又假装作弊，就为了满足指令要求。</p>
-<p>如果条件允许，建议去YouTube看带注解的那期节目，可以跟着Harbor Hub的现场演示，看Alex一步步拆解任务。</p>
-<p>在我们录制之后，Alex和联合创始人Ryan Marten、Andy Konwinski宣布Manifest完成6000万美元种子轮融资，Harbor Hub也向所有人开放。采访中Alex说Harbor每周处理500万亿token，到发布时他估计已经超过600万亿。</p>
-<p>本期内容</p>
-<p>从SWE-bench上的一次模型调用加一个diff，到Terminal-Bench上的一整台电脑</p>
-<p>如何并行跑几百个隔离试验</p>
-<p>当评测里的“用户”变成另一个模型，会发生什么变化</p>
-<p>在Harbor Hub里现场走一遍数学任务</p>
-<p>如何抓住智能体在“反作弊检查”上作弊</p>
-<p>把“这玩意儿太烂了”变成下一个智能体能用的评分标准</p>
-<p>Xiangning Lin估算：一个高质量评测任务要花3000到1万美元</p>
-<p>模型快输的时候，怎么提前叫停一场昂贵的评测</p>
-<p>每周4亿美元的token开销衡量的是什么，以及什么时候该开始后训练</p>
-<p>感谢Atlassian赞助本期节目。在Jira里追踪你的编程智能体做了什么、为什么这么做。</p>
-<p>披露：swyx是Manifest的天使投资人。</p>
-<p>节目笔记</p>
-<p>Alex Shaw（@alexgshaw）</p>
-<p>Manifest与Harbor Hub发布</p>
-<p>Xiangning Lin的NeurIPS心得</p>
-<p>Harbor文档</p>
-<p>Harbor Hub</p>
-<p>我们之前那期Terminal-Bench节目</p>
-<p>章节</p>
-<p>00:00 Harbor如何成为智能体评测的标准
-00:37 Manifest
-01:20 评测进阶课
-01:40 Jira by Atlassian
-02:33 Alex Shaw介绍Manifest
-03:43 Harbor起飞
-04:24 从SWE-bench补丁到终端智能体
-06:46 走进一个Harbor任务
-11:08 为什么Terminal-Bench越来越难
-16:30 Harbor Hub里的一个数学任务
-20:30 让智能体作弊来测试评分器
-26:00 把品味变成写作评分标准
-31:00 团队如何用评测来开发软件
-34:36 在Harbor Hub里分享任务、对比运行结果
-39:39 什么样的评测任务才算好？
-42:59 不用跑遍所有组合也能选模型
-45:30 Manifest在招什么人
-49:00 创始人们是怎么认识的
-53:22 披露</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>How did the team behind Terminal-Bench end up building the standard for AI agent evals?    
-When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Harbor Index contributor, pointed out that university labs were using the same tools as the frontier labs to build their own benchmarks.    
-Alex Shaw (@alexgshaw), cofounder of Manifest, the company behind Harbor, is back on the pod. He walks us through a Harbor task, from the sandbox where an agent does the work to the verifier that decides whether it passes. Our favorite failure mode came when the team asked an agent to cheat. It solved the task honestly, then pretended to cheat to satisfy the instruction.    
-If you can, watch the annotated episode on YouTube to follow the live Harbor Hub demo and see the task Alex walks through.    
-Since we recorded, Alex and his cofounders Ryan Marten and Andy Konwinski have announced Manifest’s $60M seed round and opened Harbor Hub to everyone. Alex put Harbor at 500 trillion tokens a week during the interview. By launch, his estimate had passed 600 trillion.    
-In this episode</p>
-<p>From one model call and a diff on SWE-bench to a whole computer on Terminal-Bench</p>
-<p>How to run hundreds of isolated trials in parallel</p>
-<p>What changes when the user in your eval is another model?</p>
-<p>A live walkthrough of a math task in Harbor Hub</p>
-<p>How to catch an agent reward hacking the reward hacking check</p>
-<p>Turning “this sucks” into a rubric the next agent can use</p>
-<p>Xiangning Lin’s $3K–$10K estimate for a single high-quality eval task</p>
-<p>How to stop an expensive eval early when a model is losing</p>
-<p>What $400M a week in token spend measures and when to start post-training
-    
-Thanks to Atlassian for sponsoring this episode. Track what your coding agents did and why in Jira.    
-Disclosure — swyx is an angel investor in Manifest.    
-Show notes</p>
-<p>Alex Shaw (@alexgshaw)</p>
-<p>Manifest and Harbor Hub launch</p>
-<p>Xiangning Lin’s NeurIPS takeaways</p>
-<p>Harbor documentation</p>
-<p>Harbor Hub</p>
-<p>Our earlier Terminal-Bench episode
-    
-Chapters    
-00:00 How Harbor became the standard for agent evals    
-00:37 Manifest    
-01:20 Evals 301    
-01:40 Jira by Atlassian    
-02:33 Alex Shaw introduces Manifest    
-03:43 Harbor takes off    
-04:24 From SWE-bench patches to terminal agents    
-06:46 Inside a Harbor task    
-11:08 Why Terminal-Bench keeps getting harder    
-16:30 A math task in Harbor Hub    
-20:30 Testing the grader by asking agents to cheat    
-26:00 Turning taste into a</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI用GPT-6 Cyber与动态怪机器编程评估NGINX漏洞</title>
-    <link>https://openai.com/index/dynamic-weird-machine-programming</link>
-    <guid isPermaLink="false">overseas-e86aae62215a24bc</guid>
-    <pubDate>Wed, 16 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/dynamic-weird-machine-programming">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 使用 GPT-6 Cyber 和动态怪机器编程（dynamic weird machine programming）对 NGINX HTTP/2 的一个漏洞进行了评估。结果显示，某些缺陷可能比此前认为的更容易被稳定利用。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Ben&#x27;s Bites] 电脑与脚踏板：跟AI说话的新姿势</title>

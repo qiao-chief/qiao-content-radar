@@ -9,38 +9,32 @@
     <title>☀️ 乔帮主高管早报 · 12月17日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-17</link>
     <guid isPermaLink="false">qiao-brief-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 14:23:49 +0800</pubDate>
+    <pubDate>Thu, 17 Dec 2026 18:20:07 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 谷歌发布Gemini Decision 2：一次判定文本音频PDF</h3>
-<p><code>Josh Woodward</code> · 2026-12-15 · <a href="https://x.com/joshwoodward/status/2132967719947633087">看推文 ↗</a></p>
-<blockquote><p>不用再拼一堆分类器加慢速大模型来给内容打分。Gemini Decision 2 一次调用就能对文本、音频、PDF 做判定，支持 256K 多模态上下文，输入每百万 token 0.1 美元、输出免费。适合做审核、分类、质检这类重复判断工作。</p></blockquote>
-<h3>2. Replit用AI任务优化自家计费，快9倍</h3>
-<p><code>Amjad Masad</code> · 2026-12-15 · <a href="https://x.com/amasad/status/2132894608556486732">看推文 ↗</a></p>
-<blockquote><p>Replit 让自家 AI 任务系统去改计费基础设施：大客户计费速度提升 9 倍，数据库写入减少 77%，还用 Lean 形式化证明了计费公式正确。说明 AI 代理已经能接手真实生产系统的优化，不只是写小脚本。</p></blockquote>
-<h3>3. Salesforce接入Claude，销售营销技能上线</h3>
-<p><code>Claude</code> · 2026-12-15 · <a href="https://x.com/claudeai/status/2132962348159676551">看推文 ↗</a></p>
-<blockquote><p>Claude 里的 Salesforce 集成正式可用，新增营销、收入云、B2B 电商等技能，和销售技能一起在 Team 与 Enterprise 套餐开放。对用 Salesforce 的团队来说，可以直接在 Claude 里查客户、跑流程，少切几个系统。</p></blockquote>
+<h3>1. Notebook播客升级：可加音效、10位主播</h3>
+<p><code>Josh Woodward</code> · 2026-12-16 · <a href="https://x.com/joshwoodward/status/2133262953063534669">看推文 ↗</a></p>
+<blockquote><p>Google Notebook 的音频概览功能大升级：能加背景音乐和音效，最多设10位主播，还能给每人分配角色（联合主持、主持+嘉宾等）。做培训课件、播客节目、课程音频时，直接把文档变成多人对话音频，Pro和Ultra用户现在就能用。</p></blockquote>
+<h3>2. Gemini智能体上线一天就能设为默认</h3>
+<p><code>Josh Woodward</code> · 2026-12-17 · <a href="https://x.com/joshwoodward/status/2133435077417943283">看推文 ↗</a></p>
+<blockquote><p>Google 的 Gemini 智能体刚开放，用户就集体要求把它设成默认助手，不到24小时官方就加上了这个开关。说明这个智能体已经能直接接管日常任务，不用每次手动切换。想试AI助手的人可以把它设成默认，先跑一周看看顺不顺手。</p></blockquote>
+<h3>3. Astra 6.3持久模式：能派它干6小时活</h3>
+<p><code>Dan Shipper</code> · 2026-12-16 · <a href="https://x.com/danshipper/status/2133336668480421945">看推文 ↗</a></p>
+<blockquote><p>Dan Shipper 团队实测：Astra 6.3 的持久模式能连续工作数小时，团队开始习惯直接说“这个任务你去跑6小时”。以前AI只能一问一答，现在可以挂长任务，适合写长报告、整理资料、批量处理这类耗时的活。</p></blockquote>
 <hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 摆摊都这么高科技了吗？</h3>
-<p><code>林亦LYi</code> · 12-16 21:21 · <a href="https://www.iesdouyin.com/share/video/7719861563858930987/">看视频 ↗</a></p>
-<blockquote><p>用豆包AI全程指挥深圳街头摆摊，从选址到算账验证普通人能否靠AI挣钱。</p></blockquote>
-<h3>2. Skydive刷屏，具身智能迎来新解法</h3>
-<p><code>清华姜学长</code> · 12-16 23:14 · <a href="https://www.iesdouyin.com/share/video/7719920452478471451/">看视频 ↗</a></p>
-<blockquote><p>OpenAI新功能Skydive实现Agent实时看屏控制电脑，响应提速最高26倍。</p></blockquote>
-<h3>3. 别删软件，只写不读</h3>
-<p><code>姜胡说</code> · 12-16 23:00 · <a href="https://www.iesdouyin.com/share/video/7719916976671337707/">看视频 ↗</a></p>
-<blockquote><p>不删社交软件，改为只写不读，用写作卡点决定学什么。</p></blockquote>
-<h3>4. 别在框里找答案</h3>
-<p><code>姜胡说</code> · 12-16 00:00 · <a href="https://www.iesdouyin.com/share/video/7719561242276916662/">看视频 ↗</a></p>
-<blockquote><p>成事公式：初始成功、社会适用度、幸运表面积、概率四要素相乘。</p></blockquote>
+<h3>1. 【ai教程】：毕业论文从28篇文献到开题大纲</h3>
+<p><code>FredTalk</code> · 12-16 12:00 · <a href="https://www.iesdouyin.com/share/video/7719421669898456360/">看视频 ↗</a></p>
+<blockquote><p>上传28篇文献PDF，7分钟生成按主题分组、标注页码的15页综述文档。</p></blockquote>
+<h3>2. DeepSeek新斩杀线！Harness新手全教程</h3>
+<p><code>FredTalk</code> · 12-16 08:52 · <a href="https://www.iesdouyin.com/share/video/7719698277247077674/">看视频 ↗</a></p>
+<blockquote><p>介绍DeepSeek Harness安装与Agent概念，能读写文件跑命令并自检交付。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3621.18</code></td><td>🟢 ▼ -0.03%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.53</code></td><td>🔴 ▲ +0.01%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.06</code></td><td>🔴 ▲ +0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.89%</code></td><td>🔴 ▲ +1.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.550</code></td><td>🔴 ▲ +0.05%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3701.3</code></td><td>🔴 ▲ +1.72%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7181</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
-<h3>1. 欧央行紧跟美联储加息，全球资金再收紧</h3>
-<p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html">看原文 ↗</a></p>
-<blockquote><p>欧洲主要央行预计年底跟随美联储加息，英央行和欧央行或各加25个基点。这意味着全球利率同步走高，美元相对吸引力仍在，资金回流发达市场的压力不减。对中国而言，外部融资成本上升、人民币汇率承压，大类资产波动可能加大，需关注外资流向和国内政策对冲节奏。</p></blockquote>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3616.04</code></td><td>🟢 ▼ -0.17%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3992.54</code></td><td>🟢 ▼ -0.07%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.14</code></td><td>🔴 ▲ +0.08%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.89%</code></td><td>🔴 ▲ +1.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.557</code></td><td>🔴 ▲ +0.15%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3700.0</code></td><td>🔴 ▲ +1.68%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7129</code></td><td>🟢 ▼ -0.07%</td></tr></tbody></table>
+<h3>1. AI股若崩盘，衰退或比2008更凶险</h3>
+<p><code>Project Syndicate</code> · 2026-12-16 · <a href="https://www.project-syndicate.org/commentary/ai-bust-would-it-cause-severe-recession-by-kenneth-rogoff-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家提醒，市场普遍低估了AI泡沫破裂的连锁风险。AI相关股票市值巨大且高度集中，一旦暴跌，财富缩水会迅速传导到消费和信贷，冲击可能超过2001年、接近2008年。对国内投资者来说，这意味着美股科技板块的波动会通过资金流向和风险偏好传导到A股和港股，需提前留好安全垫。</p></blockquote>
 <h3>2. 中国11月数据再走弱，投资拖累明显</h3>
 <p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
-<blockquote><p>中国11月关键经济指标普遍不及预期，投资下滑仍在延续，显示内需修复偏慢。对投资者来说，这意味着稳增长政策可能进一步加码，但短期经济底仍需确认。资金面上，弱数据会强化宽松预期，利好债市和部分政策受益板块，但人民币和外资流入节奏可能受制于中美利差。</p></blockquote>]]></description>
+<blockquote><p>11月中国投资继续下滑，多项关键经济指标不及预期，内需修复仍偏慢。对普通人来说，这意味着经济复苏不是一条直线，政策加码的预期会升温。资金层面，弱数据会强化市场对降准降息的押注，人民币和A股短期承压，但也会让资金更关注政策受益方向，比如基建和消费刺激。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月16日</title>

@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月17日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-17</link>
     <guid isPermaLink="false">qiao-brief-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 08:29:14 +0800</pubDate>
+    <pubDate>Thu, 17 Dec 2026 14:23:49 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Gemini 推出决策模型，一次搞定文本音频PDF</h3>
+<h3>1. 谷歌发布Gemini Decision 2：一次判定文本音频PDF</h3>
 <p><code>Josh Woodward</code> · 2026-12-15 · <a href="https://x.com/joshwoodward/status/2132967719947633087">看推文 ↗</a></p>
-<blockquote><p>Google 发布 Gemini Decision 2，专门用来给文本、音频、PDF 打分或做判断。以前得拼一堆分类器和慢模型，现在一次调用就能完成，支持 256K 多模态上下文，输入每百万 token 只要 0.1 美元、输出免费。适合做内容审核、表单分类、合同筛查这类重复判断工作。</p></blockquote>
-<h3>2. Lyria 4 上线：音乐生成能改局部不重来</h3>
-<p><code>Josh Woodward</code> · 2026-12-15 · <a href="https://x.com/joshwoodward/status/2132899782121365980">看推文 ↗</a></p>
-<blockquote><p>Google 发布 Lyria 4，号称音乐版 Nano Banana。以前一段桥段写坏了整首歌得重做，现在可以单独换音轨、换曲风、改歌词、翻译人声，还能围绕你自己的录音继续创作。在 Google Flow Music 或 Gemini API 里就能用，适合做短视频配乐、播客片头、培训课件背景音乐。</p></blockquote>
-<h3>3. Replit 用 AI 任务优化自家计费，快 9 倍</h3>
+<blockquote><p>不用再拼一堆分类器加慢速大模型来给内容打分。Gemini Decision 2 一次调用就能对文本、音频、PDF 做判定，支持 256K 多模态上下文，输入每百万 token 0.1 美元、输出免费。适合做审核、分类、质检这类重复判断工作。</p></blockquote>
+<h3>2. Replit用AI任务优化自家计费，快9倍</h3>
 <p><code>Amjad Masad</code> · 2026-12-15 · <a href="https://x.com/amasad/status/2132894608556486732">看推文 ↗</a></p>
-<blockquote><p>Replit CEO 晒出实操：让 Replit Missions 去优化自己的计费系统，结果大客户计费速度提升 9 倍，数据库写入减少 77%，还用 Lean 形式化验证了计费公式正确。这说明 AI 代理已经能接手真实的生产系统改造，不只是写玩具代码，值得管理者关注这种「把 AI 派去干脏活」的用法。</p></blockquote>
+<blockquote><p>Replit 让自家 AI 任务系统去改计费基础设施：大客户计费速度提升 9 倍，数据库写入减少 77%，还用 Lean 形式化证明了计费公式正确。说明 AI 代理已经能接手真实生产系统的优化，不只是写小脚本。</p></blockquote>
+<h3>3. Salesforce接入Claude，销售营销技能上线</h3>
+<p><code>Claude</code> · 2026-12-15 · <a href="https://x.com/claudeai/status/2132962348159676551">看推文 ↗</a></p>
+<blockquote><p>Claude 里的 Salesforce 集成正式可用，新增营销、收入云、B2B 电商等技能，和销售技能一起在 Team 与 Enterprise 套餐开放。对用 Salesforce 的团队来说，可以直接在 Claude 里查客户、跑流程，少切几个系统。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 摆摊都这么高科技了吗？</h3>
+<p><code>林亦LYi</code> · 12-16 21:21 · <a href="https://www.iesdouyin.com/share/video/7719861563858930987/">看视频 ↗</a></p>
+<blockquote><p>用豆包AI全程指挥深圳街头摆摊，从选址到算账验证普通人能否靠AI挣钱。</p></blockquote>
+<h3>2. Skydive刷屏，具身智能迎来新解法</h3>
+<p><code>清华姜学长</code> · 12-16 23:14 · <a href="https://www.iesdouyin.com/share/video/7719920452478471451/">看视频 ↗</a></p>
+<blockquote><p>OpenAI新功能Skydive实现Agent实时看屏控制电脑，响应提速最高26倍。</p></blockquote>
+<h3>3. 别删软件，只写不读</h3>
+<p><code>姜胡说</code> · 12-16 23:00 · <a href="https://www.iesdouyin.com/share/video/7719916976671337707/">看视频 ↗</a></p>
+<blockquote><p>不删社交软件，改为只写不读，用写作卡点决定学什么。</p></blockquote>
+<h3>4. 别在框里找答案</h3>
+<p><code>姜胡说</code> · 12-16 00:00 · <a href="https://www.iesdouyin.com/share/video/7719561242276916662/">看视频 ↗</a></p>
+<blockquote><p>成事公式：初始成功、社会适用度、幸运表面积、概率四要素相乘。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3622.14</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.20</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.04</code></td><td>🔴 ▲ +0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.89%</code></td><td>🔴 ▲ +1.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.546</code></td><td>🟢 ▼ -0.22%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3679.8</code></td><td>🟢 ▼ -1.56%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7152</code></td><td>🟢 ▼ -0.03%</td></tr></tbody></table>
-<h3>1. 欧央行跟进美联储加息，全球利率同步收紧</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3621.18</code></td><td>🟢 ▼ -0.03%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.53</code></td><td>🔴 ▲ +0.01%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.06</code></td><td>🔴 ▲ +0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.89%</code></td><td>🔴 ▲ +1.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.550</code></td><td>🔴 ▲ +0.05%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3701.3</code></td><td>🔴 ▲ +1.72%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7181</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
+<h3>1. 欧央行紧跟美联储加息，全球资金再收紧</h3>
 <p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html">看原文 ↗</a></p>
-<blockquote><p>欧洲主要央行年底跟随美联储加息，英国和欧元区利率分别升至4.25%和2.75%。这意味着全球资金成本继续抬高，美元相对吸引力仍在，资金回流美国的压力没有解除。对中国而言，外部利率高企会限制降息空间，人民币和跨境资金流动需盯紧利差变化。</p></blockquote>
-<h3>2. 中国11月数据再走弱，投资拖累内需</h3>
+<blockquote><p>欧洲主要央行预计年底跟随美联储加息，英央行和欧央行或各加25个基点。这意味着全球利率同步走高，美元相对吸引力仍在，资金回流发达市场的压力不减。对中国而言，外部融资成本上升、人民币汇率承压，大类资产波动可能加大，需关注外资流向和国内政策对冲节奏。</p></blockquote>
+<h3>2. 中国11月数据再走弱，投资拖累明显</h3>
 <p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
-<blockquote><p>中国11月投资继续下滑，关键经济指标普遍低于预期，显示内需修复仍不稳。对投资者来说，这意味着政策加码的预期会升温，但经济见底信号还没确认。资金可能更偏向防御，关注后续财政和地产政策能否真正托住投资，否则人民币资产波动会加大。</p></blockquote>]]></description>
+<blockquote><p>中国11月关键经济指标普遍不及预期，投资下滑仍在延续，显示内需修复偏慢。对投资者来说，这意味着稳增长政策可能进一步加码，但短期经济底仍需确认。资金面上，弱数据会强化宽松预期，利好债市和部分政策受益板块，但人民币和外资流入节奏可能受制于中美利差。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月16日</title>

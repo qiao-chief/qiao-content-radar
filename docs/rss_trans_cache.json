@@ -1,12 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/german-afd-can-traditional-parties-anticipate-stop-its-rise-by-mark-leonard-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "德国选择党下一步走向何方？",
-    "zh_body": "德国主流政党不该以为能照搬布莱希特那句反讽的指令——解散人民、另选一批——就能解决问题。他们真正需要弄明白的是：为什么这么多选民宁愿跳过建制派设下的“防火墙”，也要把票投给极右翼的德国选择党（AfD）。一味否认问题，只会让问题变得更糟。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "2027年，欧元能否走向全球？",
-    "zh_body": "自近两年前重返白宫以来，美国总统唐纳德·特朗普在货币及其他经济政策上频频失误，或许已经为美元之外的替代选项打开了大门。但欧洲尚未迈出那一步。"
-  },
   "macro:https://www.project-syndicate.org/commentary/why-we-cannot-recycle-our-way-out-of-the-climate-crisis-by-johanna-sydow-and-alejandro-gonzalez-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "迈向公平的循环经济",
     "zh_body": "随着世界对矿产的需求不断增长，采矿带来的环境和社会代价也在加大，从水污染到森林砍伐，问题层出不穷。回收利用有助于控制这些代价，但前提是我们必须重新思考生产和消费商品的方式，并让企业对它们产生的废弃物负责。"
@@ -798,5 +790,13 @@
   "macro:https://www.project-syndicate.org/commentary/how-to-keep-humanity-safe-from-ai-by-peter-singer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "如何防止AI末日降临",
     "zh_body": "人工智能行业里的人会互相打听对方的“p(doom)”——也就是自己估计，AI在某个时间段内导致人类灭绝或永久丧失自主权的概率有多大。这个问题之所以存在，是因为这个行业面临着一个巨大的集体行动难题。"
+  },
+  "overseas:https://latent.space/p/dyno/": {
+    "zh_title": "给生物学造一块GPU：Dyno如何用AI加速基因药物",
+    "zh_body": "AI模型能为生物学家做的最有价值的事是什么？Sam Sinai给出了一个相当不错的答案：帮他们省掉一次实验。\n\nSam和Adrian Veres在成为联合创始人之前，早就是室友了。在Dyno Therapeutics，他们花了好几年时间研究一个看似简单的问题：如果你知道哪些细胞需要基因药物，那怎么把药送到它们手里？\n\nAdrian把他们的实验室比作一块GPU。并行跑这么多实验，最有意思的部分恰恰是从所有失败里学到的东西。Sam则看到了一个对齐问题：你完全可以把实验室里会发生什么预测得很准，却仍然对病人身上会发生什么判断错误。\n\n本期AI for Science节目由Brandon Anderson和RJ Honicky主持。如果条件允许，建议去YouTube看完整对话，有画面辅助理解。\n\n本期内容\n\n为什么一次失败的实验可能比又一次命中更有价值\n\n更快的预测和更短的研究周期之间有什么区别\n\n为什么Sam把“与人类的相关性”看作一个对齐问题\n\nDyno有没有可能把递送问题解决得太好，以至于把自己干倒闭？\n\n智能体干完活之后，科学家还得做什么\n\n与Anthropic的合作，以及一个生物学基准测试漏掉了什么\n\n“基因能动性”对患者和他们的家人意味着什么\n\n节目笔记\n\nAdrian Veres（@adrianveres），联合创始人兼首席科学官\n\nSam Sinai（@samsinai），联合创始人兼机器学习负责人\n\nDyno Therapeutics\n\n章节\n\n00:00 一个蛋白质，700个字母\n\n01:27 认识Adrian Veres和Sam Sinai\n\n02:01 模型能帮你省掉一次实验吗？\n\n05:30 在一片失败中，一次命中长什么样\n\n08:21 什么才算基因药物？\n\n12:06 一个计算机科学家眼中的基因治疗\n\n14:50 动物研究能告诉我们关于人类的什么\n\n16:25 Sam的对齐问题\n\n20:47 Adrian的GPU类比\n\n26:50 Dyno要怎样才会把自己干倒闭？\n\n29:02 基因药物能从外科手术学到什么\n\n40:08 为什么大脑是个特例\n\n46:37 临床试验能教给模型什么\n\n51:23 基础模型适合放在哪里\n\n58:39 与患者家属合作\n\n1:01:52 AI智能体在哪里帮科学家省时间\n\n1:10:04 苦涩的教训遇上实验室\n\n1:11:51 从室友到联合创始人\n\n1:30:16 什么样的测量才可信？\n\n1:36:04 与Anthropic一起做基准测试\n\n1:45:41 这个领域对基因药物的误解\n\n1:50:53 Sam说的“基因能动性”是什么意思"
+  },
+  "macro:https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html": {
+    "zh_title": "新加坡11月非石油出口增速骤降，远低于预期",
+    "zh_body": "这一增幅低于路透社调查经济学家给出的51.1%中值预期，也较10月创下的数十年纪录79.8%有所回落。"
   }
 }

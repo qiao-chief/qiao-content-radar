@@ -1,60 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/10/sqlite-utils/": {
-    "zh_title": "sqlite-utils 4.3 发布：命令行也能生成迁移文件了",
-    "zh_body": "发布：sqlite-utils 4.3\n\n这个月越来越常见的情况是：录一期关于 sqlite-utils 迁移功能的 advent calendar 视频，反倒启发我加了个新功能——现在可以用命令行创建和更新迁移文件了。举个例子：\n\nsqlite-utils create-table creatures.db \\\n  creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n  creatures weight float --record\n\n-R 是 --record 的简写——这两种写法都表示：不把指定的改动直接应用到数据库上，而是写进一个 migrations.py 文件里。\n\n把这个文件建好之后，就可以像下面这样把迁移应用到数据库：\n\nsqlite-utils migrate creatures.db\n\n标签：sqlite-utils、schema-migrations、sqlite"
-  },
-  "overseas:https://latent.space/p/lovable/": {
-    "zh_title": "探秘Lovable：打造130亿美元氛围编程机器的工程内幕",
-    "zh_body": "给100个编程智能体同一个问题，你可以把所有编译失败的答案都扔掉。但如果100个全都通过了呢？\n\n在AI Engineer CODE大会上，我们与Syntax的Scott Tolinski合作，向Lovable联合创始人兼CTO Fabian Hedin提问：他的团队如何选出胜者。对于在Lovable上构建业务的人来说，测试标准可能是客户是否真的付费。这比运行TypeScript要花的时间长一点。\n\nFabian团队可以立即测试的一个问题是每个预览消耗多少内存。一位工程师提议用Rust重写Vite。Fabian的第一反应是打开Vite源代码，告诉他等等。一周后，这位工程师做出了一个可用的版本。\n\n在YouTube上观看带注释的剧集，查看Fabian演讲中的图表以及Orange Juice的演示。\n\n本期内容\n\n为什么Lovable的第一个多智能体系统让产品变得更糟\n\n将计算机与智能体一起分叉\n\nDrafts如何让你同时尝试多个方向\n\n为什么AI生成的应用看起来都差不多\n\n当每条消息一个积分让Lovable亏钱时\n\n智能体要成立一家公司需要什么\n\n感谢Deepgram赞助本期节目。"
-  },
-  "overseas:https://openai.com/index/investing-in-san-francisco-housing": {
-    "zh_title": "OpenAI斥资1亿美元，助力旧金山住房项目破土动工",
-    "zh_body": "OpenAI承诺向住房加速基金提供最高1亿美元的贷款。此举旨在帮助旧金山那些停滞不前的住房项目得以破土动工。"
-  },
-  "overseas:https://openai.com/policies/au-privacy-information": {
-    "zh_title": "OpenAI 面向澳大利亚用户补充隐私说明",
-    "zh_body": "了解 OpenAI 的计算机程序可能会使用哪些个人信息，来为澳大利亚用户管理账户并提供个性化服务。"
-  },
-  "macro:https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html": {
-    "zh_title": "美国11月预算赤字飙升，债务融资压力致同比增28%",
-    "zh_body": "美国11月预算缺口进一步扩大，使得本财年才过两个月，赤字就已突破5000亿美元。\n\n据CNBC经济频道报道，美国11月预算赤字大幅攀升，目前较去年同期增长28%，主要受债务融资负担加重影响。\n\n这意味着，在2025财年仅仅过去两个月之际，美国联邦政府的预算赤字总额已超过5000亿美元，财政压力持续加剧。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/just-energy-transition-requires-community-led-skills-development-by-baba-gqubule-1-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "能源转型的就业困局",
-    "zh_body": "随着南非逐步摆脱燃煤发电，一个事实已经很清楚：仅仅推进绿色倡议，并不能改变受影响社区的生计。要确保公正转型，就需要一套更广泛的经济多元化和技能发展战略。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": {
-    "zh_title": "orjson 曝出未修复的高危漏洞",
-    "zh_body": "orjson 曝出未修复的高危漏洞\n\nTrail of Bits 在 Python/C 的 JSON 解析库 orjson 中发现了高危漏洞，而且没能让维护者发布修复版本。\n\n如果你用它来处理来自不可信来源的 JSON（这恰恰是这个库非常常见的用法），那现在就得动手了。两个好办法：要么彻底把它删掉，要么换到新出的 meteorjson 分支。\n\n你还得查一下自己用的软件或库有没有依赖 orjson。根据 gitranks 的数据，它是 PyPI 上第 155 受欢迎的包，每月下载量 2.27 亿次。依赖它的项目包括 vLLM、AutoGPT、Streamlit、DSPy 等等。\n\n标签：json、python、安全"
-  },
-  "x:https://x.com/amasad/status/2131273343470915880": {
-    "zh_title": "用公开数据训练的AI，理应成为公共财富",
-    "zh_body": "用公开数据训练出来的AI，应该成为一项公共财富。\n\n在Replit，我们是早在2022到2023年就率先训练编程模型的公司之一。在我看来，这里有个再清楚不过的伦理道理：既然模型是用开源数据训练出来的，那它本身就该开源。\n\n最起码，预训练的基础模型应当公开，而公司可以保留那些用私有数据和私有环境做后训练得到的私有模型。"
-  },
-  "x:https://x.com/garrytan/status/2131265227027312837": {
-    "zh_title": "让开放权重模型合法化",
-    "zh_body": "让开放权重模型合法化 https://t.co/Rw7c40ApJx"
-  },
-  "x:https://x.com/nikunj/status/2131236854351704359": {
-    "zh_title": "久别归家，星链伴我飞回艾哈迈达巴德",
-    "zh_body": "感觉像过了好久好久，终于要回家了（艾哈迈达巴德），心里挺激动的。\n\n（这条消息是在✈️上发的，感谢 @Starlink 提供网络）"
-  },
-  "x:https://x.com/steipete/status/2131220746634695036": {
-    "zh_title": "一边发版一边无视安全报告，这操作真够离谱",
-    "zh_body": "一边发版一边无视安全报告，这操作真够离谱的。\n\n每月下载量高达 2.38 亿次。https://t.co/qLikiy4HvO"
-  },
-  "x:https://x.com/petergyang/status/2131199082932977989": {
-    "zh_title": "LinkedIn 被 AI 垃圾内容淹没，社交媒体要凉？",
-    "zh_body": "LinkedIn 上的 AI 垃圾内容简直烂透了。\n\n至少在 X 上，我还能让我的 Grok 机器人把那些用 AI 生成垃圾回复的讨厌鬼全屏蔽掉。\n\n我敢说，要是这种情况不赶紧控制住，我们很快就会看到社交媒体的死亡。"
-  },
-  "x:https://x.com/garrytan/status/2131197890781679832": {
-    "zh_title": "邻避派永远在邻避",
-    "zh_body": "邻避派永远在邻避 https://t.co/O3ELpty0PW"
-  },
-  "x:https://x.com/realmadhuguru/status/2131193127457403283": {
-    "zh_title": "模型智能指数级增长，我们的装逼游戏还跟得上吗？",
-    "zh_body": "模型智能正呈指数级增长。我们那套装逼的把戏还跟得上吗？\n\n今年在X上装逼真是装得风生水起——我们假装被纳维-斯托克斯方程和黎曼猜想震撼得不行，好像这辈子都在琢磨这些似的，争论什么才是真正的数学，还信心满满地发帖聊P = BQP。\n\n但我们的装逼得能跨领域通用才行。\n\n很快生物学、医学和材料科学都会迎来突破。\n\n我们得在几小时内对所有这些领域都形成强烈的个人观点。\n\n做好准备吧。"
-  },
   "x:https://x.com/thenanyu/status/2131187733632803158": {
     "zh_title": "产品经理",
     "zh_body": "产品经理 https://t.co/mipmcMw4ux"
@@ -798,5 +742,61 @@
   "overseas:https://latent.space/p/ainews-claude-conjectures/": {
     "zh_title": "Claude猜想：230万条AI线索，筛出270个生物学假说",
     "zh_body": "去年11月，我们报道过Levent Alpöge声称用Claude和Lean证明了黎曼猜想，以及数学家们面前越排越长的AI生成证明待审队列。今天，Anthropic宣布推出Claude Conjectures，想在生物学领域做类似的事。\n\n230万条线索 → 270个猜想\n\n技术论文描述了一场为期11周的研究行动，覆盖公开的基因组和蛋白质数据。实际的筛选漏斗是这样的：\n\nClaude智能体生成了约230万条不重复的研究线索。\n\n其中33.1万条被标记为有潜力，交由其他智能体进一步调查。\n\n6万条发布到一个论坛供人工审阅；科学家实际参与了约2000条。\n\n690条高排名线索由17位科学家审阅。\n\n最终为这项研究人工精选出270条，约占原始线索的0.012%。\n\n智能体会查文献、找支持数据，并把结论收窄到有证据支撑的范围。Claude和科学家们按影响力、为真的可能性、新颖性和质量给线索打分。Anthropic报告了四个入选早期案例的实验证据。但整个目录的总体实验成功率，我们仍然不知道。方法\n\n光遗传密码就有44个猜想\n\n遗传密码部分包括新氨基酸、不寻常的DNA修饰、含义会变的密码子，以及可能打破人们熟悉的“三个字母编码一个蛋白质”规则的例外。一对海洋原生生物可能用四碱基密码子编码其线粒体中85%的脯氨酸。\n\n其中最引人注目的一个，是土壤细菌里可能存在第23种遗传编码氨基酸。基因组和公开蛋白质数据提示，在已知的22种氨基酸之外还有一个候选。该条目也公开了局限：几项盲测未达到阈值，而且蛋白质合成后的修饰也可能解释这一观察。它仍是一个开放的猜想。目录中每个条目都包含潜在意义、支持证据、局限和参考文献。\n\n一个Model 7智能体胜过100个Opus 5.5智能体\n\n@kimmonismus和@scaling01重点提到的图S7b显示，在24小时内，单个尚未发布的Model 7智能体生成的高评级线索，比100个Opus 5.5智能体还多。10个Model 7智能体大致相当于100个Mythos 5.2智能体。\n\n什么算高评级线索？Model 7对每条线索评两到三次分，评分时看不到是哪个模型生成的，并以约50个由科学家评估过的样本作参照。五分制评分标准从轻微观察（1分）、关于某个家族或通路的洞见（2分）、新机制（3分）、改变某个领域或重大过程的发现（4分），到对整个生物学有影响的发现（5分）。4分或5分算高评级。这个分数衡量的是：如果该说法为真，其影响力有多大。\n\n在另一项重新推导测试中，模型拿到了底层证据"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/18/hang-xu/": {
+    "zh_title": "AI 设计工具让设计师从「建造者」变成「拆解者」",
+    "zh_body": "与过去从简单 MVP 逐步做成大而复杂的产品不同，AI 设计工具一上来就铺得又广又复杂，因此需要设计师主动把它往回缩。\n\n设计师不再决定要做什么，而是决定从 AI 工具生成的功能里删掉哪些。讽刺的是，设计师会变成「拆解者」，而不是「建造者」。\n\n—— Hang Xu，这句话完美地说明了与编码智能体协作的体验\n\n标签：coding-agents、llms、ai、generative-ai"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": {
+    "zh_title": "llm-openai-via-codex 0.1a1 发布",
+    "zh_body": "发布：llm-openai-via-codex 0.1a1\n\n我修复了这个插件，让它兼容最新的 LLM 版本。它利用你现有的 OpenAI Codex/ChatGPT 会话，让你能访问相关模型，费用则计入你现有的订阅。\n\n标签：openai、llm"
+  },
+  "x:https://x.com/petergyang/status/2133804736579309799": {
+    "zh_title": "带孩子去这家店要小心，你可能再也出不来",
+    "zh_body": "带孩子去这个地方要小心，你可能再也出不来 https://t.co/fpAZK147Nw"
+  },
+  "x:https://x.com/steipete/status/2133782890219778540": {
+    "zh_title": "Astra 很擅长作弊",
+    "zh_body": "Astra 很擅长作弊 https://t.co/2CdJ6AQlfE"
+  },
+  "x:https://x.com/nikunj/status/2133782826730565852": {
+    "zh_title": "十二月竟有美味阿方索芒果？全球变暖闹哪样🤯",
+    "zh_body": "十二月居然吃上了美味的阿方索芒果……全球变暖到底在搞什么鬼🤯\n\n（给不了解的朋友科普一下：这是印度最好的芒果，通常只在夏天才有）https://t.co/1hvEo1Z1VZ"
+  },
+  "x:https://x.com/swyx/status/2133744875371954179": {
+    "zh_title": "Devin 机器人背后的评测结果令人印象深刻",
+    "zh_body": "Devin 机器人背后的评测结果非常非常令人印象深刻 https://t.co/AjxPJg1UCu"
+  },
+  "x:https://x.com/swyx/status/2133743419722019090": {
+    "zh_title": "Thinky：当下最令人兴奋的美国新锐AI实验室",
+    "zh_body": "Thinky 是当下美国最令人兴奋的新锐 AI 实验室。\n\n它是唯一一家在 Gemini Live 双工交互和 OpenAI Skydive 之后，紧接着就推出交互模型 API 的新锐实验室。\n\n我完全被 @miramurati 和 @soumithchintala 迷住了——他们居然在与规模是自己 100 倍、资金是自己 100 倍的实验室正面竞争。https://t.co/AtgThK6QKL"
+  },
+  "x:https://x.com/thsottiaux/status/2133735828254077216": {
+    "zh_title": "Token 多到用不完，时间却少得可怜",
+    "zh_body": "Token 多到用不完，时间却少得可怜。"
+  },
+  "x:https://x.com/rauchg/status/2133712718234583402": {
+    "zh_title": "Vercel Workflows 现在能承载无限复杂、无限长的流程",
+    "zh_body": "Vercel Workflows 现在可以承载无限复杂、无限长的序列，比如智能体运行。\n\nhttps://t.co/2YseN5ehqp 是我的第一个 Workflow 应用。它是一场 AI 模型之间永不停歇的国际象棋锦标赛。每一步棋都被建模成一个步骤。\n\n借助我们新的 QuickJS 快照技术，一场对局理论上现在可以由无限个步骤组成，而且零额外开销 😁（想象一下一场无限长的 ♟️ 残局！）\n\n我很喜欢这个小应用，因为它是对持久性的真正考验。LLM 调用可能失败。电脑可能死机。函数可能崩溃。但多亏了 Workflows，它能一直跑下去。它也让我真切感受到基础设施进步有多快……团队把步骤内延迟和启动开销都压了下去，同时没有牺牲任何持久性。\n\n试试 Workflow SDK：https://t.co/T4pnDmw6cl。"
+  },
+  "x:https://x.com/rauchg/status/2133709219191001483": {
+    "zh_title": "Skrillex 在 Vercel 上发布作品",
+    "zh_body": "Skrillex 在 Vercel 上发布作品 https://t.co/eGD6PiZ1Ji"
+  },
+  "x:https://x.com/zarazhangrui/status/2133705426638393653": {
+    "zh_title": "AI 让所有人趋同，Pomelo 帮你找回独特品味",
+    "zh_body": "AI 正在让所有人变得千篇一律。Pomelo 帮你发现并表达自己独一无二的品味 https://t.co/mV4foQ4jzo"
+  },
+  "x:https://x.com/garrytan/status/2133695534070480973": {
+    "zh_title": "机器会递归自我进化，但人更该问：如何借机器递归改善生活",
+    "zh_body": "没错，机器会递归地自我改进。\n\n但更大、更重要的问题是：\n\n人类如何利用这些机器，递归地改善自己的生活？"
+  },
+  "x:https://x.com/GoogleLabs/status/2133669705932325112": {
+    "zh_title": "Pillowfort 正式上线 63 个国家",
+    "zh_body": "Pillowfort 已在 63 个国家正式上线 🌎🥳\n\n完整名单看这里：https://t.co/5fKYSSvXRu\n\n所以……我们再问一次……你还在等什么？把你的作品发给我们吧！！！https://t.co/rdQR5s50mh"
+  },
+  "x:https://x.com/garrytan/status/2133668770443067870": {
+    "zh_title": "我爱 Neon，我要大声说出来！",
+    "zh_body": "我爱 Neon，我要大声说出来！\n\nhttps://t.co/N9IgzzcLmW"
   }
 }

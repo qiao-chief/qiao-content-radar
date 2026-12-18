@@ -1,8 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": {
-    "zh_title": "sqlite-utils 迁移功能：可重复地对 SQLite 数据库应用模式变更（Advent 第10天）",
-    "zh_body": "我在七月份发布的 sqlite-utils 4 版中加入了数据库迁移功能，今天我又在 4.3 版中对其进行了扩展，新增了用于创建新迁移的 CLI 命令。今天的视频展示了如何使用这个 CLI 工具来创建和修改表，并将这些变更记录在一个 migrations.py 文件中，之后可以将这个文件应用到同一数据库的其他副本上。\n\n标签：模式迁移、sqlite、sqlite-utils"
-  },
   "overseas:https://simonwillison.net/2026/Dec/10/sqlite-utils/": {
     "zh_title": "sqlite-utils 4.3 发布：命令行也能生成迁移文件了",
     "zh_body": "发布：sqlite-utils 4.3\n\n这个月越来越常见的情况是：录一期关于 sqlite-utils 迁移功能的 advent calendar 视频，反倒启发我加了个新功能——现在可以用命令行创建和更新迁移文件了。举个例子：\n\nsqlite-utils create-table creatures.db \\\n  creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n  creatures weight float --record\n\n-R 是 --record 的简写——这两种写法都表示：不把指定的改动直接应用到数据库上，而是写进一个 migrations.py 文件里。\n\n把这个文件建好之后，就可以像下面这样把迁移应用到数据库：\n\nsqlite-utils migrate creatures.db\n\n标签：sqlite-utils、schema-migrations、sqlite"
@@ -798,5 +794,9 @@
   "macro:https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html": {
     "zh_title": "欧洲央行跟随美联储加息，英国意外按兵不动",
     "zh_body": "欧洲央行在最新员工宏观经济预测中预计，2026年和2027年通胀率平均为3.1%，直到2029年才会回到2%的目标水平。"
+  },
+  "overseas:https://latent.space/p/ainews-claude-conjectures/": {
+    "zh_title": "Claude猜想：230万条AI线索，筛出270个生物学假说",
+    "zh_body": "去年11月，我们报道过Levent Alpöge声称用Claude和Lean证明了黎曼猜想，以及数学家们面前越排越长的AI生成证明待审队列。今天，Anthropic宣布推出Claude Conjectures，想在生物学领域做类似的事。\n\n230万条线索 → 270个猜想\n\n技术论文描述了一场为期11周的研究行动，覆盖公开的基因组和蛋白质数据。实际的筛选漏斗是这样的：\n\nClaude智能体生成了约230万条不重复的研究线索。\n\n其中33.1万条被标记为有潜力，交由其他智能体进一步调查。\n\n6万条发布到一个论坛供人工审阅；科学家实际参与了约2000条。\n\n690条高排名线索由17位科学家审阅。\n\n最终为这项研究人工精选出270条，约占原始线索的0.012%。\n\n智能体会查文献、找支持数据，并把结论收窄到有证据支撑的范围。Claude和科学家们按影响力、为真的可能性、新颖性和质量给线索打分。Anthropic报告了四个入选早期案例的实验证据。但整个目录的总体实验成功率，我们仍然不知道。方法\n\n光遗传密码就有44个猜想\n\n遗传密码部分包括新氨基酸、不寻常的DNA修饰、含义会变的密码子，以及可能打破人们熟悉的“三个字母编码一个蛋白质”规则的例外。一对海洋原生生物可能用四碱基密码子编码其线粒体中85%的脯氨酸。\n\n其中最引人注目的一个，是土壤细菌里可能存在第23种遗传编码氨基酸。基因组和公开蛋白质数据提示，在已知的22种氨基酸之外还有一个候选。该条目也公开了局限：几项盲测未达到阈值，而且蛋白质合成后的修饰也可能解释这一观察。它仍是一个开放的猜想。目录中每个条目都包含潜在意义、支持证据、局限和参考文献。\n\n一个Model 7智能体胜过100个Opus 5.5智能体\n\n@kimmonismus和@scaling01重点提到的图S7b显示，在24小时内，单个尚未发布的Model 7智能体生成的高评级线索，比100个Opus 5.5智能体还多。10个Model 7智能体大致相当于100个Mythos 5.2智能体。\n\n什么算高评级线索？Model 7对每条线索评两到三次分，评分时看不到是哪个模型生成的，并以约50个由科学家评估过的样本作参照。五分制评分标准从轻微观察（1分）、关于某个家族或通路的洞见（2分）、新机制（3分）、改变某个领域或重大过程的发现（4分），到对整个生物学有影响的发现（5分）。4分或5分算高评级。这个分数衡量的是：如果该说法为真，其影响力有多大。\n\n在另一项重新推导测试中，模型拿到了底层证据"
   }
 }

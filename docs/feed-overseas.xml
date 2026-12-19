@@ -6,6 +6,38 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] OpenAI、谷歌、Thinking Machines 齐推实时双工 AI，最低工资水平就能用上</title>
+    <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
+    <guid isPermaLink="false">overseas-34e35f141d9f4f95</guid>
+    <pubDate>Sat, 19 Dec 2026 14:17:33 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-gpt-live-1-2/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>四天前，我们报道了 Skydive 从截图转向连续屏幕视频和音频来做电脑操作。竞争对手的模型在过去三天里纷纷发布……结果在基准测试上被 GPT-Live-1.2 比了下去，这大概就是 Skydive 那个以 API 形式提供的模型。</p>
+<p>12 月 2 日——Gemini 4 Live 和 Live Translate。谷歌报告首段音频延迟 0.39 秒，比 3.8 Live 快 3 倍多，支持主动视频和可选的高推理强度。Live Translate 把初始翻译延迟几乎砍了一半。[AINews 12 月 2 日]</p>
+<p>12 月 16 日——Gemini Live Duplex 1 和 Live 1。谷歌首个全双工音视频模型在 Artificial Analysis 语音到语音指数上以 90.9 分登顶第一。生产版模型 Live 1 同步上线，支持 70 多种语言和 2000 多种音色。[AINews 12 月 16 日]</p>
+<p>12 月 17 日——Inkling Interaction。Thinking Machines 的模型总参数 410B、激活参数 11.6B，能在对话的同时协调工具调用和后端任务。目前以免费美国区 playground 预览形式提供，API 访问初期仅限设计合作伙伴。[AINews 12 月 17 日]</p>
+<p>实时模型负责对话</p>
+<p>GPT-Live-1.2 把 GPT-Live-1 的全双工音频架构扩展到了视频。系统卡描述了一个能看、能听、能说的前端，可以把请求转交给后端推理模型。前端本身没有直接的工具访问权限。对开发者来说，新增的 speech_eagerness 设置控制模型多积极地插话。</p>
+<p>OpenAI 的 8 节 GPT-Live 课程很好地解释了来龙去脉：最初的语音转文字 → 大模型 → 文字转语音流水线，被 GPT-Realtime（原生音频、离散轮次）取代，现在又进化到 GPT-Live（连续音视频、异步委派）。实时模型每秒会多次决定是说话、继续听还是暂停。</p>
+<p>新 API 文档里有几个细节值得划重点：</p>
+<p>自带智能体。OpenAI 可以通过 Responses 管理委派，你也可以接入现有的智能体框架。后端会在对话被打断时继续工作。是否取消任务由你的应用决定。</p>
+<p>多模态委派。在 Responses 模式下，一个请求最多可以包含 8 帧采样视频和用户最近 15 秒的音频（后者需主动开启）。用户沉默时，实时模型也可以根据自己看到的内容发起委派。委派文档</p>
+<p>语音上下文压缩。当 128K 上下文窗口用到 90% 时，GPT-Live 会在同一会话中启动一个替换语音引擎，保留最多 8192 个 token 的对话历史。之前的视频帧会在摘要中丢失。会话文档</p>
+<p>决策即触发器。训练内容展示了如何持续监控输入或输出转录文本，用于界面更新、护栏，或者判断何时强制委派。同一门课还涵盖了从提示词生成语音的内容。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Four days ago, we covered Skydive&#x27;s move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API.</p>
+<p>Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2]</p>
+<p>Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16]</p>
+<p>Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17]</p>
+<p>The live model handles the conversation</p>
+<p>GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes.</p>
+<p>OpenAI&#x27;s 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.</p>
+<p>A few details from the new API docs worth highlighting:</p>
+<p>Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.</p>
+<p>Multimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user&#x27;s most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs</p>
+<p>Voice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 在 Datasette 中搜索开放数据门户并导入数据</title>
     <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
     <guid isPermaLink="false">overseas-33c5e0af4795b598</guid>
@@ -296,46 +328,6 @@ Further reading</p>
 <p>GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频能力。它能在你分享画面时“看见”内容，同时实时听你说话并作出回应。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] Claude猜想：230万条AI线索，筛出270个生物学假说</title>
-    <link>https://latent.space/p/ainews-claude-conjectures/</link>
-    <guid isPermaLink="false">overseas-93a2f522ecf6d4e9</guid>
-    <pubDate>Fri, 18 Dec 2026 11:39:31 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-claude-conjectures/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>去年11月，我们报道过Levent Alpöge声称用Claude和Lean证明了黎曼猜想，以及数学家们面前越排越长的AI生成证明待审队列。今天，Anthropic宣布推出Claude Conjectures，想在生物学领域做类似的事。</p>
-<p>230万条线索 → 270个猜想</p>
-<p>技术论文描述了一场为期11周的研究行动，覆盖公开的基因组和蛋白质数据。实际的筛选漏斗是这样的：</p>
-<p>Claude智能体生成了约230万条不重复的研究线索。</p>
-<p>其中33.1万条被标记为有潜力，交由其他智能体进一步调查。</p>
-<p>6万条发布到一个论坛供人工审阅；科学家实际参与了约2000条。</p>
-<p>690条高排名线索由17位科学家审阅。</p>
-<p>最终为这项研究人工精选出270条，约占原始线索的0.012%。</p>
-<p>智能体会查文献、找支持数据，并把结论收窄到有证据支撑的范围。Claude和科学家们按影响力、为真的可能性、新颖性和质量给线索打分。Anthropic报告了四个入选早期案例的实验证据。但整个目录的总体实验成功率，我们仍然不知道。方法</p>
-<p>光遗传密码就有44个猜想</p>
-<p>遗传密码部分包括新氨基酸、不寻常的DNA修饰、含义会变的密码子，以及可能打破人们熟悉的“三个字母编码一个蛋白质”规则的例外。一对海洋原生生物可能用四碱基密码子编码其线粒体中85%的脯氨酸。</p>
-<p>其中最引人注目的一个，是土壤细菌里可能存在第23种遗传编码氨基酸。基因组和公开蛋白质数据提示，在已知的22种氨基酸之外还有一个候选。该条目也公开了局限：几项盲测未达到阈值，而且蛋白质合成后的修饰也可能解释这一观察。它仍是一个开放的猜想。目录中每个条目都包含潜在意义、支持证据、局限和参考文献。</p>
-<p>一个Model 7智能体胜过100个Opus 5.5智能体</p>
-<p>@kimmonismus和@scaling01重点提到的图S7b显示，在24小时内，单个尚未发布的Model 7智能体生成的高评级线索，比100个Opus 5.5智能体还多。10个Model 7智能体大致相当于100个Mythos 5.2智能体。</p>
-<p>什么算高评级线索？Model 7对每条线索评两到三次分，评分时看不到是哪个模型生成的，并以约50个由科学家评估过的样本作参照。五分制评分标准从轻微观察（1分）、关于某个家族或通路的洞见（2分）、新机制（3分）、改变某个领域或重大过程的发现（4分），到对整个生物学有影响的发现（5分）。4分或5分算高评级。这个分数衡量的是：如果该说法为真，其影响力有多大。</p>
-<p>在另一项重新推导测试中，模型拿到了底层证据</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced&amp;nbsp;Claude Conjectures, its attempt to do something similar for biology.</p>
-<p>2.3 million leads → 270 conjectures</p>
-<p>The technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel:</p>
-<p>2.3 million estimated unique research leads generated by Claude agents.</p>
-<p>331,000 flagged as promising and investigated by other agents.</p>
-<p>60,000 posted to a forum for human review; scientists engaged with about 2,000.</p>
-<p>690 highly ranked leads reviewed by 17 scientists.</p>
-<p>270 manually curated for the study, about 0.012% of the original leads.</p>
-<p>Agents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods</p>
-<p>44 conjectures about genetic codes alone</p>
-<p>The genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons.</p>
-<p>One of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references.</p>
-<p>One Model 7 agent beats 100 Opus 5.5 agents</p>
-<p>Figure S7b, highlighted by @kimmonismus and @scaling01, shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents.</p>
-<p>What counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or p</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 对话亚马逊CEO安迪·贾西：AI投资与代理式电商</title>

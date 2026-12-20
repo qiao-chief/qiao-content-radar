@@ -9,25 +9,25 @@
     <title>☀️ 乔帮主高管早报 · 12月20日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-20</link>
     <guid isPermaLink="false">qiao-brief-2026-12-20</guid>
-    <pubDate>Sun, 20 Dec 2026 08:29:33 +0800</pubDate>
+    <pubDate>Sun, 20 Dec 2026 13:30:02 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. ChatGPT付费版上线实时视频语音</h3>
+<h3>1. ChatGPT付费版上线实时音视频</h3>
 <p><code>Thibault Sottiaux</code> · 2026-12-18 · <a href="https://x.com/thsottiaux/status/2134009075126161575">看推文 ↗</a></p>
-<blockquote><p>ChatGPT 所有付费套餐开始推送实时视频和语音对话，语音质量和理解力同步升级。以前只能打字或单向语音，现在能边看边聊，适合做现场演示、远程协作、口述整理会议纪要这类工作。</p></blockquote>
-<h3>2. Gemini语音可调0.75到2倍速</h3>
+<blockquote><p>ChatGPT 所有付费套餐开始推送实时视频和语音对话，语音质量和智能程度都有明显升级。你可以直接对着摄像头让它看东西、边聊边问，适合做现场演示、远程协作或把手机当随身顾问，不用再打字描述画面。</p></blockquote>
+<h3>2. Gemini语音可调语速0.75到2倍</h3>
 <p><code>Josh Woodward</code> · 2026-12-18 · <a href="https://x.com/joshwoodward/status/2133975780048937262">看推文 ↗</a></p>
-<blockquote><p>Gemini 在安卓和 iOS 的设置里新增语速调节，范围 0.75 倍到 2 倍，对 Gemini Live 和所有朗读内容都生效。听长文档、听会议录音时开 2 倍速省时间，听外语或复杂内容放慢到 0.75 倍更清楚。</p></blockquote>
+<blockquote><p>Gemini 在安卓和 iOS 的设置里新增语音速度调节，范围 0.75 倍到 2 倍，对 Gemini Live 和所有朗读内容都生效。听长文档、开会录音转写时想快就快，给同事或客户演示时想慢就慢，是个很实用的小开关。</p></blockquote>
 <h3>3. Vercel安全审查6周修11万漏洞</h3>
 <p><code>Guillermo Rauch</code> · 2026-12-18 · <a href="https://x.com/rauchg/status/2134027907999887617">看推文 ↗</a></p>
-<blockquote><p>Vercel 的安全审查功能上线 6 周，自动修掉 11 万多个漏洞，其中 2.7 万个属于严重或高危。它主打在代码上线前就拦住问题，对不懂代码、靠 AI 工具搭小应用的人来说，等于多了一道自动体检。</p></blockquote>
+<blockquote><p>Vercel 的安全审查功能上线 6 周，已修复 11 万多个漏洞，其中 2.7 万个属于严重或高危。它的重点是在代码上线前就把问题拦下来。对不懂代码的团队来说，这意味着让 AI 写的小工具也能先过一道自动体检再交付使用。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3619.74</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3990.70</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.98</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.523</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3677.9</code></td><td>🟢 ▼ -1.52%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7108</code></td><td>🟢 ▼ -0.03%</td></tr></tbody></table>
-<h3>1. 美国消费者撑不住？衰退风险抬头</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3619.74</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3990.70</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.98</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.523</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3677.9</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7108</code></td><td>🟢 ▼ -0.03%</td></tr></tbody></table>
+<h3>1. 美国消费承压，2027年衰退风险升温</h3>
 <p><code>Project Syndicate</code> · 2026-12-18 · <a href="https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，通胀黏性、高利率和AI相关投资放缓正在消耗美国消费者的韧性，2027年衰退概率上升但还不至于崩盘。对国内投资者来说，这意味着美元资产波动加大，出口和资金流向可能受美国需求走弱拖累，需提前留好安全垫。</p></blockquote>
-<h3>2. 欧央行跟进加息，全球利率难降</h3>
+<blockquote><p>专家认为，通胀黏性、利率居高不下，加上AI相关投资放缓，美国消费者韧性正受考验。衰退不是马上来，但2027年概率在上升。对国内投资者来说，美元资产和美股波动可能加大，资金会更看重确定性，中国资产和黄金等避险方向值得留意。</p></blockquote>
+<h3>2. 欧央行跟随加息，全球利率难快速回落</h3>
 <p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html">看原文 ↗</a></p>
-<blockquote><p>欧央行跟随美联储加息，并预测通胀到2029年才回到2%目标，说明高利率会维持更久。对非金融背景的投资者来说，这意味着全球资金成本短期难降，美元和欧元资产吸引力仍在，中国资产要等外部利率松动才有更明显的资金回流。</p></blockquote>]]></description>
+<blockquote><p>欧央行在美联储之后也加息，并预计通胀到2029年才回到2%目标。这说明全球主要央行短期不会轻易转向宽松，美元和欧元利率都维持高位。对资金流向的启示是：海外高利率继续吸走资金，中国降息空间和人民币汇率会承压，大类资产波动难免。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月19日</title>

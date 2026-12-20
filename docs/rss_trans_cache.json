@@ -1,52 +1,4 @@
 {
-  "x:https://x.com/amasad/status/2131551171441827898": {
-    "zh_title": "我们始终为客户寻找最划算的Token",
-    "zh_body": "我们一直在努力，帮客户找到最合适的 token，而且价格还最便宜。https://t.co/0rYYBHLyeq"
-  },
-  "x:https://x.com/sama/status/2131546209353634026": {
-    "zh_title": "乐见其成",
-    "zh_body": "我很高兴看到这个 https://t.co/RRkc0cm1sl"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/": {
-    "zh_title": "Datasette 支持 Bluesky 登录，并介绍 Datasette 权限系统（降临节日第12天）",
-    "zh_body": "这个视频介绍了全新的 datasette-auth-atproto 插件，它为 Datasette 实例添加了“用 Bluesky 登录”的功能，或者任何其他 AT Protocol 身份。\n\n与 datasette-auth-github 不同，这个插件不需要你先在第三方服务上配置 OAuth 提供方。安装插件后，它就会立即开始工作。\n\n这里是关于 Datasette 认证和权限方法的完整文档。\n\n标签：youtube, datasette, bluesky"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/": {
-    "zh_title": "datasette-auth-atproto 0.1 发布",
-    "zh_body": "发布：datasette-auth-atproto 0.1\n\n这是 Datasette 的一个新认证插件，也是今天 advent 视频的主题。它让你可以用 Bluesky 账号或其他兼容的 AT Protocol 标识符登录任何 Datasette 实例。\n\n整个体验很像 OpenAI，甚至也用类似 URL 的标识符（我的 Bluesky/AT Protocol 句柄是 simonwillison.net）作为身份来发起登录流程。\n\n不过，用 Bluesky/AT Protocol 登录我最喜欢的一点是：不需要任何设置。如果你想用 GitHub 或 Google 这类提供商做 OAuth，得先到它们迷宫般的后台面板里配置集成。而用 AT Protocol，你只要装上这个 Datasette 插件就完事了。\n\n标签：bluesky、datasette、openai"
-  },
-  "x:https://x.com/thsottiaux/status/2131982894872789205": {
-    "zh_title": "怕错过GPT-6.3 Astra？私信我领一个月Pro 100免费体验",
-    "zh_body": "如果你有错失恐惧症（FOMO），觉得自己订错了套餐，那就私信我，我会送你一个月免费的 Pro 100，让你试试 GPT-6.3 Astra。\n\n我手上有 500 个兑换码可以发。"
-  },
-  "x:https://x.com/ryolu_/status/2131953317786083708": {
-    "zh_title": "在台湾日月潭路上用GPT-6.3 Astra做的实时雨景",
-    "zh_body": "刚去了台湾的日月潭 🇹🇼\n\n回程路上用 gpt-6.3 astra 做了这个\n\n它在浏览器里靠 WebGPU 实时运行。打开声音，让雨下起来，留下来看日落\n\nhttps://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1"
-  },
-  "x:https://x.com/rauchg/status/2131950687844233453": {
-    "zh_title": "代际云：新一代云服务",
-    "zh_body": "代际云 https://t.co/BmxcK2uuQV"
-  },
-  "x:https://x.com/thenanyu/status/2131950127984291859": {
-    "zh_title": "Gotchu",
-    "zh_body": "Gotchu\n\nhttps://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me"
-  },
-  "x:https://x.com/thsottiaux/status/2131944016975696273": {
-    "zh_title": "让Astra从推文串挑10个例子剪成视频",
-    "zh_body": "我让Astra从这条推文串里挑出10个例子，剪成一个视频。\n\n“翻一遍 https://t.co/V4ec9oRSxo ，找出10个让人眼前一亮、类型各异的例子，配上音乐做成视频，再发回X上。要视觉化的，但别把底下的例子都搞成游戏或动画——这类东西大家见得多了，也都知道它在这方面已经强得离谱。”"
-  },
-  "x:https://x.com/garrytan/status/2131933774892118036": {
-    "zh_title": "用 Astra 6.3 同时搞定手头所有项目，比周六玩 GTA6 还爽",
-    "zh_body": "用 Astra 6.3 同时修复我手头正在推进的每一个项目，这感觉比周六窝着打 GTA6 还要带劲。"
-  },
-  "x:https://x.com/nikunj/status/2131925572175433783": {
-    "zh_title": "每年回家，妈妈都为我们准备新主题的庆祝",
-    "zh_body": "每年我们回家，妈妈都会为我们策划一个新的主题庆祝活动。\n\n今年的主题是汽车，为了庆祝我儿子对各种汽车的痴迷。往年有过“船长”主题、我落地时为我花主题婚礼准备的玫瑰花瓣、为我女儿准备的公主/瑞秋女士主题，还有数不清的其他主题。\n\n每年我们都告诉父母，我们会打车回家，因为所有国际航班通常都在当地时间凌晨1点到4点之间到达。\n\n每年爸爸都礼貌地婉拒，然后依然带着最灿烂的笑容出现，尽管他几乎一夜没睡（这次我们的航班凌晨1点提前到达）。他的孙辈，5岁和2岁，跑向他，迫不及待地告诉他飞行的一切，以及他们回家有多兴奋。现在我的婆婆和小叔子也会来接孩子们回家。\n\n最后当我们到家时，我的祖父母通常还醒着迎接我们，喂他们的曾孙们。年龄不饶人，但他们的温暖无穷无尽。当然，他们总是责怪我们没给孩子吃饱😅\n\n不知道我做了什么才配得上这么好的长辈，但很感激拥有他们所有人。重要的不是他们做了多少，而是那份纯粹的心意。直到我自己有了孩子，我才意识到他们的价值，坦白说，我仍然把他们的付出视为理所当然。但如果这引起了你的共鸣，那就多拥抱他们，然后告诉他们你爱他们！"
-  },
-  "x:https://x.com/petergyang/status/2131902599259681186": {
-    "zh_title": "为Jacky讨个公道",
-    "zh_body": "为Jacky讨个公道 https://t.co/aM3fboMNF2"
-  },
   "x:https://x.com/swyx/status/2131898680370516135": {
     "zh_title": "两条链接：AI 时代的资源与思考",
     "zh_body": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7"
@@ -798,5 +750,53 @@
   "x:https://x.com/rauchg/status/2134063735912460781": {
     "zh_title": "传说中的5美元Vercel套餐终于来了，尽情享用！",
     "zh_body": "传说中的5美元Vercel套餐终于来了，尽情享用！🎅 https://t.co/CxSZPwp6dZ"
+  },
+  "x:https://x.com/garrytan/status/2134507027468845080": {
+    "zh_title": "奇点若在私域发生，绝非好事",
+    "zh_body": "奇点若在私域发生，绝非好事\n\nhttps://t.co/YUhBUC3MOz"
+  },
+  "x:https://x.com/ryolu_/status/2134499860426732031": {
+    "zh_title": "来玩吧，单人或组队都行",
+    "zh_body": "来玩吧，单人或组队都行：\n\nhttps://t.co/8utjl19Zi0"
+  },
+  "x:https://x.com/ryolu_/status/2134499713105920390": {
+    "zh_title": "现在，你可以走进我的屏保了",
+    "zh_body": "现在，你可以走进我的屏保了\n\n日月潭现在成了一款开放世界的多人游戏，里面有汽车、船只、实时天气、配音、支线任务、一个电台，还有一部装了 9 个应用的手机\n\n全部都在浏览器里运行\n用 gpt-6.3 astra 做的\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ"
+  },
+  "x:https://x.com/rauchg/status/2134495279487549595": {
+    "zh_title": "Vercel 已修复全部 Node.js 26.x 函数，覆盖 19 个区域",
+    "zh_body": "我们已修复 Vercel 上所有 Node.js 26.x 函数，覆盖 19 个区域。无需重新部署。\n\n非常感谢 Vercel 各团队全天候守护平台安全。\n\n关于 Sandbox、Builds、Containers（Dockerfile）的缓解措施详情，请往下看 ↓ https://t.co/k1DJN4QN1a"
+  },
+  "x:https://x.com/levie/status/2134492217263935788": {
+    "zh_title": "AI原生团队与老牌企业的差距正在拉大",
+    "zh_body": "看到那些深度拥抱AI的团队或初创公司，和现有大企业改造复杂工作流之间的差距，真的挺震撼的。我们看到的AI影响力差异，很大程度上就是由这个差距造成的。\n\n当AI不需要改变任何工作流程、采用AI只是向聊天工具问几个问题时，这种生产力差异微乎其微。但在一个智能体或智能体集群能在后台自主完成大量工作的世界里，这种杠杆效应就完全不同了。\n\n也许两三年前，一个顶尖团队用AI和一个普通团队用AI，生产力差距也就10%到20%。今天这个差距可能接近10到20倍。这正在导致那些能从零开始用AI设计工作流的团队和其他所有人之间的鸿沟越来越大。\n\n这一点在没有历史包袱的初创公司身上看得最清楚。小公司和大公司采用AI的最大区别之一在于：大公司的工作流必然跨越多个部门和团队，而初创公司可以从零开始设计这些工作流，把智能体放在核心位置。\n\n当你从零设计工作流时，你可以在一开始就决定哪些人（或者不需要人）对流程的哪些环节负责，以及如何在流程中尽可能驱动自动化。当你把智能体嫁接在现有工作流上（尤其是跨越多个组织的那种），你往往保留了所有原班人马和步骤，只是把每个环节单独加速。你还得面对一个事实：没有任何一个组织完全拥有这个流程、能端到端地推动它，这进一步增加了把智能体融入其中的难度。\n\n后一种做法可能带来2倍的产出提升，但不太可能让工作流提升10倍。最重要的是，它可能无法以AI整体进步的速度持续复合改进，因为流程中的瓶颈最终不会随着模型进步而改善。而AI原生的工作流或团队几乎能捕获AI进步带来的所有红利。当计算机使用能力或领域智能变得更好时，整个流程都能得到改进。\n\n随着时间推移，这将在AI原生团队和采用较慢的公司之间造成更大的分化，产出的差距会变得非常明显。未来几年会很有意思。"
+  },
+  "x:https://x.com/rauchg/status/2134489649657852221": {
+    "zh_title": "评论区抽送一批 Pro 会员和 Token 通行证",
+    "zh_body": "我会在评论区给一批人送这些东西。免费 Pro 会员 + Token 通行证，一个月。\n\n告诉我你想做出什么产品 ↓ https://t.co/OM6VjcHMAw"
+  },
+  "x:https://x.com/garrytan/status/2134474546413744295": {
+    "zh_title": "如果创始人和科学家能用上 Model 7，世界会有多酷",
+    "zh_body": "想象一下，如果创始人和科学家都能用上 Model 7，这个世界会有多酷。https://t.co/Q5fUpKI0uk"
+  },
+  "x:https://x.com/nikunj/status/2134464306989441529": {
+    "zh_title": "哪些App你只在手机上用？",
+    "zh_body": "有哪些App是你只在手机上用的？"
+  },
+  "x:https://x.com/zarazhangrui/status/2134463806915101100": {
+    "zh_title": "最近用过最可爱的App，太治愈了😍",
+    "zh_body": "这是我最近用过最可爱的App，太让人开心了😍 https://t.co/aSzn01CaMf"
+  },
+  "x:https://x.com/sama/status/2134459705598894566": {
+    "zh_title": "Birch与Swinnerton-Dyer关于椭圆曲线秩的猜想",
+    "zh_body": "Birch与Swinnerton-Dyer关于Q上椭圆曲线秩的猜想：\n\nhttps://t.co/pm80XGnt8h"
+  },
+  "x:https://x.com/swyx/status/2134431836256469350": {
+    "zh_title": "ManifestHQ 与 Jason Wei 的推文链接",
+    "zh_body": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD"
+  },
+  "x:https://x.com/trq212/status/2134421595569709102": {
+    "zh_title": "真正好的vibecoded游戏内容都在Instagram上",
+    "zh_body": "真正好的 vibecoded 游戏内容都在 Instagram 上，而且他们压根不提 AI 或 agent。https://t.co/TWg4ODpeNE"
   }
 }

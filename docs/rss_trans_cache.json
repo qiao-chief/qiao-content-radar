@@ -1,28 +1,4 @@
 {
-  "x:https://x.com/petergyang/status/2131582821026369825": {
-    "zh_title": "都说 Astra 6.3 是 AGI，我让它复刻 GTA 6 预告片",
-    "zh_body": "大家都在说 Astra 6.3 已经算 AGI 了，那我就让它用 threeJS 和 Blender 复刻《GTA 6》预告片里的 4 个场景。\n\n我把预告片视频直接丢给它，把强度调到超高，还给了它 5 次修改机会。\n\n下面是并排对比图。效果还行，但我本来期待更高。\n\n有什么建议吗？是我哪里操作不对？"
-  },
-  "x:https://x.com/petergyang/status/2131576138317336586": {
-    "zh_title": "靠虚拟女友Lucia赚到200万美元，今晚准备通关GTA6",
-    "zh_body": "我终于靠虚拟女友Lucia赚到了200万美元，今晚准备把GTA6打通关。别剧透啊。\n\n另外，不管AI多厉害，它也比不过5000多人花10多年时间、把这款神作每个角落都打磨到位的那股劲儿。"
-  },
-  "x:https://x.com/sama/status/2131570395572842785": {
-    "zh_title": "看看它的波浪模拟，哈哈",
-    "zh_body": "看看它的波浪模拟，哈哈\n\nhttps://t.co/B9xYkTdpug"
-  },
-  "x:https://x.com/sama/status/2131569901655429287": {
-    "zh_title": "GPT-5.2 发布一周年",
-    "zh_body": "GPT-5.2 发布至今，已经整整一年了。\n\n🫡"
-  },
-  "x:https://x.com/petergyang/status/2131563954426290339": {
-    "zh_title": "99%的AI生成游戏都活不过20秒演示",
-    "zh_body": "奇怪的是，这些生成内容里99%都不会变成真正能玩的游戏，或者任何能长久留存的东西。\n\n如果“天哪我做出了《GTA 7》”是真的，那为什么大家不继续投入把游戏做好？把它上架到App Store或Steam，让它真正好玩？\n\n还是说，这已经超出了20秒推特技术演示所能承受的努力范围？"
-  },
-  "x:https://x.com/rauchg/status/2131560563985756662": {
-    "zh_title": "基于英伟达NeDO的Vercel商店演示",
-    "zh_body": "基于英伟达与大连理工大学联合提出的神经可变形优化器（NeDO），我做了一个 Vercel 商店演示。\n\nhttps://t.co/FhpF4YRGre\n\n@AnkaHeChen 这项开放研究贡献简直不可思议。她不仅“解决”（懂这个梗吧？）了布料物理模拟问题，而且还能在浏览器里流畅运行。https://t.co/cAQONFDYM6"
-  },
   "x:https://x.com/amasad/status/2131551171441827898": {
     "zh_title": "我们始终为客户寻找最划算的Token",
     "zh_body": "我们一直在努力，帮客户找到最合适的 token，而且价格还最便宜。https://t.co/0rYYBHLyeq"
@@ -798,5 +774,29 @@
   "x:https://x.com/trq212/status/2134084249175404705": {
     "zh_title": "假期直播预告：聊聊游戏设计",
     "zh_body": "假期里我打算试着搞一场直播，拉上几位游戏设计圈的大神朋友，比如 @OdyLUNCHBOY（《云顶之弈》的创作者之一）https://t.co/9J1FpZoSRJ"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/19/datasette-io/": {
+    "zh_title": "datasette.io 和 Datasette 降临节日历是怎么搭在 Datasette 上的（降临节第 19 天）",
+    "zh_body": "datasette.io（以及 Datasette 降临节日历）是怎么搭在 Datasette 上的（降临节第 19 天）\n\n这篇文章带你看看 datasette.io 是怎么跑在 Datasette 之上的，新的降临节日历是怎么运作的，以及视频文字稿页面是怎么用 MacWhisper 和 Claude Code 做出来的。另请参阅「烘焙数据」架构模式（The Baked Data architectural pattern）以及 GitHub 上的 simonw/datasette.io 仓库。\n\n标签：youtube、datasette、baked-data"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
+    "zh_title": "AI峰会上的“代码/文本鸿沟”：用AI写代码的人与只聊AI的人",
+    "zh_body": "在工作中用过 AI 编程助手的人，和只在聊天框里跟 AI 打过交道的人，之间有一道明显的分界线。凡是借助 AI 写过代码、整理过数据的人，都完全相信 AI 是一种颠覆性技术；而人文社科领域的参与者则更倾向于认为，AI 不过是个被吹过头的引擎，专门把大规模版权侵权变成糟糕的学生作业。\n\n想跨越这道“代码/文本”的分界线去争论，很难不显得居高临下，或者像个邪教成员。\n\n—— Maciej Cegłowski，《AI 峰会山顶笔记》\n\n标签：maciej-cegłowski、编程智能体、生成式 AI、人工智能、大语言模型"
+  },
+  "overseas:https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+    "zh_title": "Anthropic 的护栏挡不住 AI 风险",
+    "zh_body": "昨天，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 发布了一则更新，进一步阐述了他们对 AI 研究的防护措施。这是今年我们看到 Anthropic 试图控制 AI 前沿知识这一系列动作中的一大步。我们来梳理一下这篇文章，以及它背后隐含的对未来的世界观——那是一种狭隘的安全观，归根结底就是“只有我们才值得信任去构建和理解 AI”。\n\n要理解这一步有多早、多狠，这一点非常重要。我们整个行业都很清楚，AI 的扩散是个难题，需要很长时间才能解决。这个假期，我们很多家人第一次接触到 Meta 的 Muse、Instinct 或 Claude Code，并被追问为什么这就是未来。与此同时，语言模型的研发正在起飞——AI 辅助让我们能够监督更复杂的配方，并从更广泛的文献中汲取养分。这些 AI 智能体正深度嵌入我们个人的工作流，但更重要的是，嵌入我们社会处理信息和创造价值的方式。\n\n未来几年，AI 模型将快速演进，在众多领域取得进展，很可能与我们四年前开始用的 ChatGPT 模型相比面目全非。Anthropic 希望我们积累的集体知识就停在这里，或者至少大幅放缓，这样他们就能用自己先进的能力来“拯救世界”，抵御 AI 的风险。\n\nAnthropic 已经认定，对这些 AI 系统的理解太危险了，除了他们自己，谁都不该掌握。借用 alphaXiv（一家为更好理解和跟进 AI 研究而构建工具的初创公司）的一条帖子来放大——Anthropic 说“（AI 风险中的）大部分危险来自发现被传播的风险”，这句话值得和乔治·奥威尔反乌托邦小说《1984》里的一句话放在一起审视：“我们无法容忍世界上任何地方存在错误的思想，无论它多么隐秘、多么无力。”\n\nAI 领域的许多进步让 AI 训练更高效，变得更聪明或更便宜。这些进步让模型能解决更难的问题，但也让扩展更有雄心的 AI 安全研究议程变得更容易。Anthropic 认为这两样我们都不该有。开放模型的出路就是反其道而行之，证明我们能做出有影响力的研究，而且我们使用的开放技术平台能比前沿实验室能想象的任何“可信访问”计划更快地扩散安全与安保方面的进展。\n\n知识就是力量，我相信社会可以用它来做好事，而"
+  },
+  "x:https://x.com/petergyang/status/2134078960518762551": {
+    "zh_title": "我对AI很乐观，但2027年全球岗位替代将非常真实",
+    "zh_body": "我对AI非常乐观，但到2027年前后，全球范围内的岗位替代会变得非常真实。\n\n现实是，大多数公司里的大部分白领工作，AI都能端到端地处理；或者也许你只需要十分之一的人手就能搞定。\n\n长期来看，我希望这能让我们所有人都拥有更有成就感的工作。但短期来看，遗憾的是，阵痛在所难免。"
+  },
+  "x:https://x.com/amasad/status/2134077116895658399": {
+    "zh_title": "Replit 的安全性，连安全公司都信得过",
+    "zh_body": "没有什么比得到那些为所有人守护软件安全的公司的信任，更能证明 Replit 的安全性了。https://t.co/3YK97pkW4W"
+  },
+  "x:https://x.com/rauchg/status/2134063735912460781": {
+    "zh_title": "传说中的5美元Vercel套餐终于来了，尽情享用！",
+    "zh_body": "传说中的5美元Vercel套餐终于来了，尽情享用！🎅 https://t.co/CxSZPwp6dZ"
   }
 }

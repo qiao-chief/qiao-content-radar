@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月20日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-20</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 08:29:33 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. ChatGPT付费版上线实时视频语音</h3>
+<p><code>Thibault Sottiaux</code> · 2026-12-18 · <a href="https://x.com/thsottiaux/status/2134009075126161575">看推文 ↗</a></p>
+<blockquote><p>ChatGPT 所有付费套餐开始推送实时视频和语音对话，语音质量和理解力同步升级。以前只能打字或单向语音，现在能边看边聊，适合做现场演示、远程协作、口述整理会议纪要这类工作。</p></blockquote>
+<h3>2. Gemini语音可调0.75到2倍速</h3>
+<p><code>Josh Woodward</code> · 2026-12-18 · <a href="https://x.com/joshwoodward/status/2133975780048937262">看推文 ↗</a></p>
+<blockquote><p>Gemini 在安卓和 iOS 的设置里新增语速调节，范围 0.75 倍到 2 倍，对 Gemini Live 和所有朗读内容都生效。听长文档、听会议录音时开 2 倍速省时间，听外语或复杂内容放慢到 0.75 倍更清楚。</p></blockquote>
+<h3>3. Vercel安全审查6周修11万漏洞</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-18 · <a href="https://x.com/rauchg/status/2134027907999887617">看推文 ↗</a></p>
+<blockquote><p>Vercel 的安全审查功能上线 6 周，自动修掉 11 万多个漏洞，其中 2.7 万个属于严重或高危。它主打在代码上线前就拦住问题，对不懂代码、靠 AI 工具搭小应用的人来说，等于多了一道自动体检。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3619.74</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3990.70</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.98</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.523</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3677.9</code></td><td>🟢 ▼ -1.52%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7108</code></td><td>🟢 ▼ -0.03%</td></tr></tbody></table>
+<h3>1. 美国消费者撑不住？衰退风险抬头</h3>
+<p><code>Project Syndicate</code> · 2026-12-18 · <a href="https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家认为，通胀黏性、高利率和AI相关投资放缓正在消耗美国消费者的韧性，2027年衰退概率上升但还不至于崩盘。对国内投资者来说，这意味着美元资产波动加大，出口和资金流向可能受美国需求走弱拖累，需提前留好安全垫。</p></blockquote>
+<h3>2. 欧央行跟进加息，全球利率难降</h3>
+<p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html">看原文 ↗</a></p>
+<blockquote><p>欧央行跟随美联储加息，并预测通胀到2029年才回到2%目标，说明高利率会维持更久。对非金融背景的投资者来说，这意味着全球资金成本短期难降，美元和欧元资产吸引力仍在，中国资产要等外部利率松动才有更明显的资金回流。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月19日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-19</link>
     <guid isPermaLink="false">qiao-brief-2026-12-19</guid>
@@ -372,30 +396,6 @@
 <h3>2. OECD警告：AI抛售或拖累全球增长</h3>
 <p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">看原文 ↗</a></p>
 <blockquote><p>OECD上调全球增长预测，但同时提醒通胀、高债务和金融市场风险让经济缓冲垫越来越薄，尤其点名AI概念股若大幅回调会拖累增长。逻辑是资产价格虚高、一旦信心逆转会传导到投资和消费。对中国启示：外需和资金流向更不稳定，出口和港股科技板块要防外部情绪冲击。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月6日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-06</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-06</guid>
-    <pubDate>Sun, 06 Dec 2026 18:20:10 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Gemini iOS版重写：代码砍90%体验变快</h3>
-<p><code>Josh Woodward</code> · 2026-12-06 · <a href="https://x.com/joshwoodward/status/2129386299610267982">看推文 ↗</a></p>
-<blockquote><p>Google Labs负责人透露，Gemini iOS聊天界面原来堆到6.4万行代码，一位工程师重写成6千行，砍掉90%代码，消息加载更快、动画更顺、排版更准。说明AI产品也在靠精简代码提升体验，非技术管理者可借此理解：工具好不好用，常取决于背后敢不敢做减法。</p></blockquote>
-<h3>2. Vercel：2万核心测试让AI改代码更敢放行</h3>
-<p><code>Guillermo Rauch</code> · 2026-12-06 · <a href="https://x.com/rauchg/status/2129406860239520128">看推文 ↗</a></p>
-<blockquote><p>Vercel CEO说他们的项目每次发布要跑约3万项验证，其中2万是核心测试。验证越强，AI代理提交代码就越快、越敢自动合并，产品质量也越高。给非技术管理者的启发：想让AI真正接手工作，先把检查标准建扎实，而不是只买工具。</p></blockquote>
-<h3>3. X平台MCP上线：让AI代理接上实时动态</h3>
-<p><code>Guillermo Rauch</code> · 2026-12-05 · <a href="https://x.com/rauchg/status/2129347953827668189">看推文 ↗</a></p>
-<blockquote><p>Vercel CEO称X的MCP非常好用，能让任何AI代理直接读取平台上正在发生的事，作为回答和判断的依据。对做内容、做市场的人来说，这意味着可以让AI结合实时热点干活，而不是只靠旧知识。MCP正成为把AI接进真实工作现场的关键接口。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3618.69</code></td><td>🟢 ▼ -1.24%</td></tr><tr><td><strong>沪深300</strong></td><td><code>4005.79</code></td><td>🟢 ▼ -1.33%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.29</code></td><td>🟢 ▼ -0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.02%</code></td><td>🟢 ▼ -1.06%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.428</code></td><td>🟢 ▼ -0.95%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3783.3</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6650</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
-<h3>1. OECD警告：AI抛售或拖累全球增长</h3>
-<p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html">看原文 ↗</a></p>
-<blockquote><p>OECD上调全球增长预期，但直言经济缓冲垫越来越薄：通胀、高债务和金融市场风险叠加，AI概念股一旦大幅回调，可能通过财富效应拖累增长。对国内投资者意味着：美股AI板块是全球风险偏好的风向标，它一抖，外资流向和A股科技板块都会跟着晃，别只看美联储。</p></blockquote>
-<h3>2. 就业骤降六千，美联储降息路径生变</h3>
-<p><code>CNBC Economy</code> · 2026-12-04 · <a href="https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html">看原文 ↗</a></p>
-<blockquote><p>11月非农就业意外减少6000人，和此前就业企稳的信号相反，失业率却小幅回落，数据自相矛盾。专家认为这让美联储决策更难：就业走弱支持降息，但数据混乱让官员不敢轻动。对国内的影响是美元和利率预期反复摇摆，人民币汇率和外资进出会更颠簸，做资产配置要留缓冲。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

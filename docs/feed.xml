@@ -9,25 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月21日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-21</link>
     <guid isPermaLink="false">qiao-brief-2026-12-21</guid>
-    <pubDate>Mon, 21 Dec 2026 08:29:18 +0800</pubDate>
+    <pubDate>Mon, 21 Dec 2026 14:03:22 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Levie：AI落地卡在改流程</h3>
-<p><code>Aaron Levie</code> · 2026-12-20 · <a href="https://x.com/levie/status/2134492217263935788">看推文 ↗</a></p>
-<blockquote><p>Box CEO 指出，AI 效果差距不在模型，而在团队敢不敢重设计工作流。新团队从零搭 agent 流程，老企业改一个审批环节都难。想用好 AI，先问自己：愿不愿意改掉现有流程？</p></blockquote>
-<h3>2. 企业上agent缺的是懂行的人</h3>
-<p><code>Aaron Levie</code> · 2026-12-19 · <a href="https://x.com/levie/status/2134193749857042681">看推文 ↗</a></p>
-<blockquote><p>Levie 说 agent 进真实业务，光有技术不够，需要既懂 AI 又懂组织的人去推动。这类人现在极度稀缺，企业普遍卡在没人能把 agent 塞进流程。对非技术管理者是机会：懂业务+会用 AI 就是稀缺岗位。</p></blockquote>
-<h3>3. 浏览器里做出多人开放世界</h3>
+<h3>1. 浏览器里做出多人开放世界游戏</h3>
 <p><code>Ryo Lu</code> · 2026-12-20 · <a href="https://x.com/ryolu_/status/2134499713105920390">看推文 ↗</a></p>
-<blockquote><p>设计师 Ryo Lu 用 AI 在浏览器里做了个日月潭开放世界游戏：能开车开船、有实时天气、语音旁白、支线任务和手机 App，还能和朋友一起玩。说明现在一个人用 AI 就能做出过去要团队做的互动产品。</p></blockquote>
+<blockquote><p>Ryo Lu 用 GPT-6.3 Astra 在浏览器里做了一个可多人联机的开放世界小游戏，有车、船、实时天气、配音、支线任务、电台和手机 App。全程没写代码，说明非技术人也能把想法做成能玩的东西。</p></blockquote>
+<h3>2. Claude 上线主播模式，聊天可隐藏</h3>
+<p><code>Thariq</code> · 2026-12-19 · <a href="https://x.com/trq212/status/2134383291226787907">看推文 ↗</a></p>
+<blockquote><p>Thariq 宣布 Claude 推出主播模式，直播或录屏时能隐藏置顶聊天和自定义分区，避免敏感信息出镜。他还提到模型本身很难吐出敏感内容，所以实际效果有限，但侧边栏还能继续优化。</p></blockquote>
+<h3>3. 企业用 AI 的差距在改不改流程</h3>
+<p><code>Aaron Levie</code> · 2026-12-20 · <a href="https://x.com/levie/status/2134492217263935788">看推文 ↗</a></p>
+<blockquote><p>Aaron Levie 指出，AI 用得好的团队和传统企业的差距，不在工具本身，而在愿不愿意重设计工作流。如果只是让 AI 回答几个问题、流程照旧，效果很有限；真正拉开差距的是把 AI 嵌进流程里重新设计。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. AI翻车了别关窗口，给自己建份不可能清单</h3>
+<p><code>清华姜学长</code> · 12-20 22:31 · <a href="https://www.iesdouyin.com/share/video/7721393767676185896/">看视频 ↗</a></p>
+<blockquote><p>工期除以30做压力测试，并记录AI做不到的任务，模型升级后重测。</p></blockquote>
+<h3>2. 商业闭环七环飞轮</h3>
+<p><code>姜胡说</code> · 12-20 23:00 · <a href="https://www.iesdouyin.com/share/video/7721401229604286463/">看视频 ↗</a></p>
+<blockquote><p>商业闭环七环，支付后的四环才是护城河，获客之外还要筛选客户。</p></blockquote>
+<h3>3. AI一人公司，三台电脑怎么一起用？</h3>
+<p><code>FredTalk</code> · 12-20 18:00 · <a href="https://www.iesdouyin.com/share/video/7721323892748471592/">看视频 ↗</a></p>
+<blockquote><p>三台电脑按开发、剪辑、测试分工，Mac mini用雷雳直连解决无屏幕。</p></blockquote>
+<h3>4. 聊聊最近很火的大睡理论</h3>
+<p><code>晓辉博士</code> · 12-20 14:03 · <a href="https://www.iesdouyin.com/share/video/7721262956729617704/">看视频 ↗</a></p>
+<blockquote><p>大睡理论提醒回到身体、别拼命加班，但内容偏观点缺少具体方法。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3619.74</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3990.70</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.98</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.523</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3694.9</code></td><td>🔴 ▲ +0.46%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7098</code></td><td>🟢 ▼ -0.01%</td></tr></tbody></table>
-<h3>1. 美国消费承压，2027衰退风险升温</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3624.17</code></td><td>🔴 ▲ +0.12%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3988.98</code></td><td>🟢 ▼ -0.04%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.80</code></td><td>🟢 ▼ -0.10%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.505</code></td><td>🟢 ▼ -0.32%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3675.9</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7106</code></td><td>🟢 ▼ -0.00%</td></tr></tbody></table>
+<h3>1. 美国消费者撑不住？2027衰退风险升温</h3>
 <p><code>Project Syndicate</code> · 2026-12-18 · <a href="https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，通胀黏性、高利率和AI相关投资放缓正在削弱美国消费者韧性，2027年衰退概率上升但并非必然。对国内投资者而言，这意味着美元资产波动加大、美联储降息节奏可能反复，需关注外需走弱对出口链和人民币汇率的影响，不宜简单押注单边宽松。</p></blockquote>
-<h3>2. 日本加息至31年高位，全球资金再定价</h3>
-<p><code>CNBC Economy</code> · 2026-12-18 · <a href="https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html">看原文 ↗</a></p>
-<blockquote><p>日本核心通胀升至一年最高，央行把利率推到31年新高，意味着长期廉价日元资金开始变贵。对非金融投资者来说，这会影响全球套息交易和资金流向：部分资金可能从美股、新兴市场回流日本，美元和人民币资产波动加大，需留意汇率与海外配置的再平衡。</p></blockquote>]]></description>
+<blockquote><p>专家认为，通胀没退、利率还高，加上企业投AI的钱开始放缓，美国消费者可能越来越撑不住。虽然不至于马上崩，但2027年衰退概率在上升。对国内启示：美元资产别只看涨，出口和资金回流节奏可能变，手里要留现金、别把仓位押太满。</p></blockquote>
+<h3>2. AI不是提效神器，反而拖慢生产率</h3>
+<p><code>Project Syndicate</code> · 2026-12-18 · <a href="https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家指出，AI带来的黑客攻击和加密破解风险，让原本该去整合AI的人被迫花时间补安全漏洞，结果短期生产率不升反降。对国内启示：别急着把AI当降本万能药，先算清安全成本；资金对AI概念的热度可能降温，投资要看真落地。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月20日</title>

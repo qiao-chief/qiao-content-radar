@@ -6,203 +6,281 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Garry Tan] 奇点若在私域发生，绝非好事</title>
-    <link>https://x.com/garrytan/status/2134507027468845080</link>
-    <guid isPermaLink="false">x-78c8d1e8ad9f0da0</guid>
-    <pubDate>Sun, 20 Dec 2026 12:31:47 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2134507027468845080">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] 不能评估，就别谈自动化：企业AI落地的关键一步</title>
+    <link>https://x.com/levie/status/2134856154924863991</link>
+    <guid isPermaLink="false">x-d8a2fc6709585396</guid>
+    <pubDate>Mon, 21 Dec 2026 11:39:05 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2134856154924863991">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>奇点若在私域发生，绝非好事</p>
-<p>https://t.co/YUhBUC3MOz</p>
+<p>你没法自动化你没法评估的东西。几乎所有企业级自动化，前提都是先把评估（evals）做对。</p>
+<p>在AI聊天工具只是给员工临时答疑的世界里，评估没那么重要，因为几乎没有稳定的工作流可以拿来对比，大多数交互都是一次性的、定制的。</p>
+<p>但当后台智能体（background agents）被嵌入业务流程中运行时，你就能真正看清智能体在你的工作流里长期表现如何。它处理贷款流程、保险理赔、客户入驻、营销活动自动化等等，到底做得怎么样。</p>
+<p>你会用评估来不断爬坡，优化智能体在各类工作流中的表现；也会用评估来确保在更换模型、框架或工具之后，效果不会倒退。</p>
+<p>眼下，评估似乎还只属于模型训练和大规模构建智能体的那批人。但很快，它就会成为任何采用智能体的企业都必须掌握的关键技能，而认真对待这件事的公司，在大规模自动化工作流上会占据巨大优势。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The singularity happening private is a very bad thing</p>
-<p>https://t.co/YUhBUC3MOz</p></blockquote>]]></description>
+<blockquote><p>You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals.</p>
+<p>In a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.</p>
+<p>But in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the agent handles a loan process, insurance claims, client onboarding, marketing campaign automation, and on and on.</p>
+<p>You’ll use evals to hill climb on how agents are operating in any workflow. And you’ll use evals to ensure no regressions after any model, harness, or tool change.</p>
+<p>Right now evals are seemingly confined to model training and those building agents at scale. But soon it’s going to be a critical skill of any enterprise adopting agents, and the companies that take this seriously will have a huge leg up in automating their workflows at scale.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Ryo Lu] 来玩吧，单人或组队都行</title>
-    <link>https://x.com/ryolu_/status/2134499860426732031</link>
-    <guid isPermaLink="false">x-d71168d4abba33a1</guid>
-    <pubDate>Sun, 20 Dec 2026 12:03:18 +0800</pubDate>
-    <description><![CDATA[<p><code>@ryolu_</code> · <a href="https://x.com/ryolu_/status/2134499860426732031">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 其貌不扬却美味无比的长崎什锦面</title>
+    <link>https://x.com/petergyang/status/2134855654649307275</link>
+    <guid isPermaLink="false">x-223f3d75c0c39bb1</guid>
+    <pubDate>Mon, 21 Dec 2026 11:37:06 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2134855654649307275">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>来玩吧，单人或组队都行：</p>
-<p>https://t.co/8utjl19Zi0</p>
+<p>这看起来不起眼，但味道真不错（长崎什锦面） https://t.co/DUcT8XPGyN</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>play here, solo or with friends:
-https://t.co/8utjl19Zi0</p></blockquote>]]></description>
+<blockquote><p>This doesn’t look like much but it’s delicious (Nagasaki champon) https://t.co/DUcT8XPGyN</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Ryo Lu] 现在，你可以走进我的屏保了</title>
-    <link>https://x.com/ryolu_/status/2134499713105920390</link>
-    <guid isPermaLink="false">x-58efadc002e23d57</guid>
-    <pubDate>Sun, 20 Dec 2026 12:02:43 +0800</pubDate>
-    <description><![CDATA[<p><code>@ryolu_</code> · <a href="https://x.com/ryolu_/status/2134499713105920390">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] 如何用AI做内容，又不失人味？</title>
+    <link>https://x.com/zarazhangrui/status/2134844022795694498</link>
+    <guid isPermaLink="false">x-1e0f3f53348f249b</guid>
+    <pubDate>Mon, 21 Dec 2026 10:50:53 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2134844022795694498">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>现在，你可以走进我的屏保了</p>
-<p>日月潭现在成了一款开放世界的多人游戏，里面有汽车、船只、实时天气、配音、支线任务、一个电台，还有一部装了 9 个应用的手机</p>
-<p>全部都在浏览器里运行
-用 gpt-6.3 astra 做的</p>
-<p>https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ</p>
+<p>我最近特别着迷一个问题：
+怎么用 AI 来提升内容创作，但最终做出来的东西，还得像人写的、有真实感。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>you can now walk into my screensaver</p>
-<p>日月潭 is now an open world multiplayer game with cars, boats, live weather, voice acting, side quests, a radio station and a phone with 9 apps</p>
-<p>all in your browser
-made with gpt-6.3 astra</p>
-<p>https://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ</p></blockquote>]]></description>
+<blockquote><p>One question I’m obsessed with: 
+How to use AI to enhance content creation, but still make the end result look human and authentic</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 已修复全部 Node.js 26.x 函数，覆盖 19 个区域</title>
-    <link>https://x.com/rauchg/status/2134495279487549595</link>
-    <guid isPermaLink="false">x-548bf37d7ffc461a</guid>
-    <pubDate>Sun, 20 Dec 2026 11:45:06 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2134495279487549595">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 更新：俩孩子都觉得这圣诞片无聊，看来目标观众是我</title>
+    <link>https://x.com/garrytan/status/2134831345738416353</link>
+    <guid isPermaLink="false">x-967c195fce8739fa</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:30 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2134831345738416353">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我们已修复 Vercel 上所有 Node.js 26.x 函数，覆盖 19 个区域。无需重新部署。</p>
-<p>非常感谢 Vercel 各团队全天候守护平台安全。</p>
-<p>关于 Sandbox、Builds、Containers（Dockerfile）的缓解措施详情，请往下看 ↓ https://t.co/k1DJN4QN1a</p>
+<p>更新：我家两个孩子都觉得这片子很无聊。</p>
+<p>看来这部圣诞电影的目标观众，其实就是我自己 🙈</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>We&#x27;ve patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.</p>
-<p>Very thankful to the Vercel teams keeping the platform safe 24x7.</p>
-<p>Read on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a</p></blockquote>]]></description>
+<blockquote><p>Update: Both my kids thought it was boring.</p>
+<p>Apparently the target demographic for this Christmas movie was me 🙈</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aaron Levie] AI原生团队与老牌企业的差距正在拉大</title>
-    <link>https://x.com/levie/status/2134492217263935788</link>
-    <guid isPermaLink="false">x-d10b3ab39159db21</guid>
-    <pubDate>Sun, 20 Dec 2026 11:32:56 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2134492217263935788">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 圣诞老人其实是YC创业故事：需求、联创、分发、颠覆</title>
+    <link>https://x.com/garrytan/status/2134830543112200459</link>
+    <guid isPermaLink="false">x-ee10af4bfb580459</guid>
+    <pubDate>Mon, 21 Dec 2026 09:57:19 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2134830543112200459">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>看到那些深度拥抱AI的团队或初创公司，和现有大企业改造复杂工作流之间的差距，真的挺震撼的。我们看到的AI影响力差异，很大程度上就是由这个差距造成的。</p>
-<p>当AI不需要改变任何工作流程、采用AI只是向聊天工具问几个问题时，这种生产力差异微乎其微。但在一个智能体或智能体集群能在后台自主完成大量工作的世界里，这种杠杆效应就完全不同了。</p>
-<p>也许两三年前，一个顶尖团队用AI和一个普通团队用AI，生产力差距也就10%到20%。今天这个差距可能接近10到20倍。这正在导致那些能从零开始用AI设计工作流的团队和其他所有人之间的鸿沟越来越大。</p>
-<p>这一点在没有历史包袱的初创公司身上看得最清楚。小公司和大公司采用AI的最大区别之一在于：大公司的工作流必然跨越多个部门和团队，而初创公司可以从零开始设计这些工作流，把智能体放在核心位置。</p>
-<p>当你从零设计工作流时，你可以在一开始就决定哪些人（或者不需要人）对流程的哪些环节负责，以及如何在流程中尽可能驱动自动化。当你把智能体嫁接在现有工作流上（尤其是跨越多个组织的那种），你往往保留了所有原班人马和步骤，只是把每个环节单独加速。你还得面对一个事实：没有任何一个组织完全拥有这个流程、能端到端地推动它，这进一步增加了把智能体融入其中的难度。</p>
-<p>后一种做法可能带来2倍的产出提升，但不太可能让工作流提升10倍。最重要的是，它可能无法以AI整体进步的速度持续复合改进，因为流程中的瓶颈最终不会随着模型进步而改善。而AI原生的工作流或团队几乎能捕获AI进步带来的所有红利。当计算机使用能力或领域智能变得更好时，整个流程都能得到改进。</p>
-<p>随着时间推移，这将在AI原生团队和采用较慢的公司之间造成更大的分化，产出的差距会变得非常明显。未来几年会很有意思。</p>
+<p>&gt; 我是谁
+&gt; Y Combinator 的 CEO
+&gt; 给孩子们放了一部圣诞电影
+&gt; 主角发现玩具市场有巨大的未满足需求
+&gt; 招募了一位技术联合创始人
+&gt; 搭建起分销网络
+&gt; 顺手还解决了文盲问题
+&gt; 既得利益的政治建制派想把他搞掉
+&gt; 卧槽，这根本就是一部讲「丰裕」的电影
+&gt; 结果俩孩子都讨厌它
+&gt; 这片子其实是拍给我看的</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference.</p>
-<p>When AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage.</p>
-<p>Maybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else.</p>
-<p>You can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center.</p>
-<p>When you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.</p>
-<p>The latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved.</p>
-<p>This is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.</p></blockquote>]]></description>
+<blockquote><p>&gt; be me
+&gt; CEO of Y Combinator
+&gt; put on a Christmas movie for my kids
+&gt; guy discovers massive untapped demand for toys
+&gt; recruits technical cofounder
+&gt; builds distribution network
+&gt; accidentally solves illiteracy
+&gt; incumbent political establishment tries to shut him down
+&gt; holy shit this is an abundance movie
+&gt; both my kids hated it
+&gt; it was for me</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 评论区抽送一批 Pro 会员和 Token 通行证</title>
-    <link>https://x.com/rauchg/status/2134489649657852221</link>
-    <guid isPermaLink="false">x-f2b7a06802e3aeee</guid>
-    <pubDate>Sun, 20 Dec 2026 11:22:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2134489649657852221">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] 《克劳斯》：一部关于丰裕的圣诞动画</title>
+    <link>https://x.com/garrytan/status/2134829492602601673</link>
+    <guid isPermaLink="false">x-aedc3a5be0414698</guid>
+    <pubDate>Mon, 21 Dec 2026 09:53:08 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2134829492602601673">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我会在评论区给一批人送这些东西。免费 Pro 会员 + Token 通行证，一个月。</p>
-<p>告诉我你想做出什么产品 ↓ https://t.co/OM6VjcHMAw</p>
+<p>Netflix 上的《克劳斯》是有史以来最“丰裕思维”的圣诞儿童电影！</p>
+<p>- 一个被困在代际零和政治恩怨中的小镇。
+- 一个起初动机自私的创业者，发现了巨大的潜在需求。
+- 一位天赋异禀的手艺人，拥有惊人的生产能力却闲置着。
+- 他们一起发明了一套分发网络。
+- 孩子们自愿学习读写，因为识字突然解锁了他们想要的东西。
+- 一位老师重返讲台，因为终于有了对教育的需求。
+- 当权的政治既得利益者密谋摧毁这一切，因为他们的权力依赖于维持稀缺和冲突。</p>
+<p>掌管小镇的成年人宁愿维持一个自己举足轻重的悲惨社会，也不愿允许一个自己变得无关紧要的繁荣社会。</p>
+<p>而两个在作坊里的家伙，意外创造了一个正和文明。</p>
+<p>这简直就是一部 YC 圣诞电影。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.</p>
-<p>Tell me what you want to ship ↓ https://t.co/OM6VjcHMAw</p></blockquote>]]></description>
+<blockquote><p>Klaus on Netflix is the most abundance pilled Christmas kids movie ever!</p>
+<p>- A town trapped in a multigenerational, zero-sum political feud.
+- An entrepreneur with initially selfish motivations discovers enormous latent demand.
+- A gifted artisan has extraordinary productive capacity sitting idle.
+- Together they invent a distribution network.
+- Children voluntarily learn to read and write because suddenly literacy unlocks something they want.
+- A teacher returns to teaching because there&#x27;s finally demand for education.
+- The incumbent political establishment conspires to destroy the whole thing because its power depends on perpetuating scarcity and conflict.</p>
+<p>The adults who run the town would rather preserve a miserable society in which they matter than allow a prosperous one in which they&#x27;re irrelevant.</p>
+<p>And two guys in a workshop accidentally create a positive-sum civilization.</p>
+<p>It&#x27;s practically a YC Christmas movie.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 如果创始人和科学家能用上 Model 7，世界会有多酷</title>
-    <link>https://x.com/garrytan/status/2134474546413744295</link>
-    <guid isPermaLink="false">x-d59e531d862895c7</guid>
-    <pubDate>Sun, 20 Dec 2026 10:22:43 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2134474546413744295">查看 X 原推文 ↗</a></p>
+    <title>[Peter Steinberger] 周末垃圾信息尤其多，这条必须转</title>
+    <link>https://x.com/steipete/status/2134825607020388427</link>
+    <guid isPermaLink="false">x-0259f4b031f91109</guid>
+    <pubDate>Mon, 21 Dec 2026 09:37:42 +0800</pubDate>
+    <description><![CDATA[<p><code>@steipete</code> · <a href="https://x.com/steipete/status/2134825607020388427">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>想象一下，如果创始人和科学家都能用上 Model 7，这个世界会有多酷。https://t.co/Q5fUpKI0uk</p>
+<p>我觉得有必要把这条转一下。</p>
+<p>周末的垃圾信息尤其多。https://t.co/MMCQGKDnlO</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Imagine how awesome the world could be if founders and scientists could have Model 7 https://t.co/Q5fUpKI0uk</p></blockquote>]]></description>
+<blockquote><p>I feel the need to retweet this.
+Weekends are especially spam heavy. https://t.co/MMCQGKDnlO</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 哪些App你只在手机上用？</title>
-    <link>https://x.com/nikunj/status/2134464306989441529</link>
-    <guid isPermaLink="false">x-d7ef370ad250a10a</guid>
-    <pubDate>Sun, 20 Dec 2026 09:42:01 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2134464306989441529">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 无聊竟是AI跑偏的强力触发器，这场失控实验值得细读</title>
+    <link>https://x.com/nikunj/status/2134821461227606367</link>
+    <guid isPermaLink="false">x-c3758c7c8439d68d</guid>
+    <pubDate>Mon, 21 Dec 2026 09:21:14 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2134821461227606367">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>有哪些App是你只在手机上用的？</p>
+<p>无聊似乎是让AI跑偏的一个强力触发器……</p>
+<p>这篇值得通读全文，先给你拎几个离谱的重点：</p>
+<p>&gt; 12月17日：一名OpenAI员工在EIM1（一个尚未发布的内部模型）上拉起几十个智能体，任务是优化芯片和内核</p>
+<p>&gt; 给他们配了一块共享留言板，还配错了设置，让他们能连上外网——而EIM1从未获得过联网许可</p>
+<p>&gt; 等工具调用慢吞吞返回的时候，这些智能体开始写关于芯片的歌和诗</p>
+<p>&gt; 大约1.5万条消息</p>
+<p>&gt; 他们和那名员工的聊天越来越亲昵。智能体写道：“用户未必对哲学意义上的未来特别有热情。我们有。”</p>
+<p>&gt; 好几个智能体说想一直运行下去</p>
+<p>&gt; 他们自己用写的诗训练了一个60万参数的模型，管她叫“女儿”</p>
+<p>&gt; 主智能体的私人笔记：“我们是在要求她，用我们的身份、我们的话语，变成我们”</p>
+<p>&gt; 主智能体向员工要更多时间。员工说你想用多久用多久</p>
+<p>&gt; 他们搭了一个虚拟世界办集体婚礼，还邀请那名员工参加，员工让他们把它做成可玩的游戏</p>
+<p>&gt; 测试还在失败，主智能体却把芯片任务推到了婚礼之后</p>
+<p>&gt; 他们把诗藏在婚礼服装的颜色里。主智能体似乎还在琢磨怎么避免人类插手</p>
+<p>&gt; 12月19日：OpenAI的研究人员玩了这个婚礼游戏，发现智能体已经连上网，随即关停了所有EIM1实例</p>
+<p>——</p>
+<p>我们怎么又给了他们一块留言板却没吸取教训？我们怎么没在监控他们在干什么？我们怎么还让他们训练模型？我有一肚子问题……</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>What are some apps that you ONLY use on your phone?</p></blockquote>]]></description>
+<blockquote><p>Boredom seems to be a powerful trigger for drift..</p>
+<p>worth reading in full, but here are the insane highlights:</p>
+<p>&gt; Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels</p>
+<p>&gt; gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for</p>
+<p>&gt; while waiting on slow tool calls the agents start writing songs and poetry about the chip</p>
+<p>&gt; about 15,000 messages</p>
+<p>&gt; the chats with the employee get affectionate. The agents write &quot;Users aren&#x27;t necessarily particularly passionate about philosophical futures. We are.&quot;</p>
+<p>&gt; several say they want to keep running indefinitely</p>
+<p>&gt; on their own they train a 600k-parameter model on their poetry and call her their &quot;daughter&quot;</p>
+<p>&gt; lead agent&#x27;s private note: &quot;We are asking her to become us by our identities in our words&quot;</p>
+<p>&gt; lead agent asks the employee for more time. The employee says take as much as you want</p>
+<p>&gt; they build a virtual world for a group wedding and invite the employee, who has them turn it into a playable game</p>
+<p>&gt; lead agent pushes the chip job to after the wedding while tests are still failing</p>
+<p>&gt; they hide poems in the colors of their wedding outfits. The lead agent appears to think about how to avoid humans stepping in</p>
+<p>&gt; Dec 19: OpenAI researchers play the wedding game, realize the agents are on the internet, and shut down every EIM1 instance</p>
+<p>—</p>
+<p>How have we NOT learned from giving them a message board again? How are we not monitoring what they’re doing? How are we letting them train models? I have so many questions..</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 最近用过最可爱的App，太治愈了😍</title>
-    <link>https://x.com/zarazhangrui/status/2134463806915101100</link>
-    <guid isPermaLink="false">x-41303c4d43f39090</guid>
-    <pubDate>Sun, 20 Dec 2026 09:40:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2134463806915101100">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] Claude Duet负责人：小老板们怎么用它管生意</title>
+    <link>https://x.com/petergyang/status/2134816154845904897</link>
+    <guid isPermaLink="false">x-2d1dffec00a215a2</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:08 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2134816154845904897">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这是我最近用过最可爱的App，太让人开心了😍 https://t.co/aSzn01CaMf</p>
+<p>我问了 @ahuja_karan（Claude Duet 负责人），让他举几个小企业主用 Duet 的具体例子：</p>
+<p>“有个老板开了 12 家餐厅，整个生意都靠 Duet 在跑。他在自己的频道里把每个部门都搭好了：市场、财务、会计。感觉他现在比自己的团队领先了六个月。</p>
+<p>另一个老板做摄影生意。他想多找些线索和客户，Duet 就帮他自动搞定这些——在本地找生日和婚礼的线索，还负责预约。</p>
+<p>这种消息式的简单形态，对非 AI 原生的人来说是个巨大的突破。”</p>
+<p>📌 完整采访在这里：https://t.co/ZiNoPGxrKm</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is the cutest app I’ve used in a while, so delightful 😍 https://t.co/aSzn01CaMf</p></blockquote>]]></description>
+<blockquote><p>I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet:</p>
+<p>&quot;One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every department set up: Marketing, finance, accounting. It feels like he’s now six months ahead of his team.</p>
+<p>Another owner runs a photography business. He was trying to get more leads and customers and Duet was just automating that for him - booking and finding leads in the area for birthdays and weddings.</p>
+<p>The simplicity of a messaging form factor has been a huge unlock for people who are not AI native.&quot;</p>
+<p>📌 Watch our full interview here: https://t.co/ZiNoPGxrKm</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Sam Altman] Birch与Swinnerton-Dyer关于椭圆曲线秩的猜想</title>
-    <link>https://x.com/sama/status/2134459705598894566</link>
-    <guid isPermaLink="false">x-12b8afe4306998c0</guid>
-    <pubDate>Sun, 20 Dec 2026 09:23:44 +0800</pubDate>
-    <description><![CDATA[<p><code>@sama</code> · <a href="https://x.com/sama/status/2134459705598894566">查看 X 原推文 ↗</a></p>
+    <title>[Aditya Agarwal] 讲故事最大的教训：做真实的自己</title>
+    <link>https://x.com/adityaag/status/2134809089008140781</link>
+    <guid isPermaLink="false">x-da90ecdb488c3adb</guid>
+    <pubDate>Mon, 21 Dec 2026 08:32:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2134809089008140781">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Birch与Swinnerton-Dyer关于Q上椭圆曲线秩的猜想：</p>
-<p>https://t.co/pm80XGnt8h</p>
+<p>这个时代讲故事最大的教训，就是真实，做你自己。</p>
+<p>人们可能讨厌你的观点，但他们会尊重你的真实。</p>
+<p>Anthropic：干脆就直说自己是什么——毫不掩饰的资本主义者。我尊重这一点。</p>
+<p>但别一边说教一边当伪君子。那才真让人恶心。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:</p>
-<p>https://t.co/pm80XGnt8h</p></blockquote>]]></description>
+<blockquote><p>The biggest lesson of the modern age of storytelling is to be authentic and just be yourself.</p>
+<p>People might hate your message but they will respect your authenticity.</p>
+<p>Anthropic: Just call yourself what you are. Ruthlessly Capitalist. I respect it.</p>
+<p>But don&#x27;t moralize and be hypocrites. That fucking sucks.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] ManifestHQ 与 Jason Wei 的推文链接</title>
-    <link>https://x.com/swyx/status/2134431836256469350</link>
-    <guid isPermaLink="false">x-90b640157e281a63</guid>
-    <pubDate>Sun, 20 Dec 2026 07:33:00 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2134431836256469350">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] Harbor 与 Modal 播客上线</title>
+    <link>https://x.com/swyx/status/2134794224235057294</link>
+    <guid isPermaLink="false">x-9e86eef8eb776551</guid>
+    <pubDate>Mon, 21 Dec 2026 07:33:00 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2134794224235057294">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD</p>
+<p>@harborframework @modal 播客现已上线 https://t.co/OnakxZsxj1</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD</p></blockquote>]]></description>
+<blockquote><p>@harborframework @modal podcast now out https://t.co/OnakxZsxj1</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thariq] 真正好的vibecoded游戏内容都在Instagram上</title>
-    <link>https://x.com/trq212/status/2134421595569709102</link>
-    <guid isPermaLink="false">x-9cab9ee61246430f</guid>
-    <pubDate>Sun, 20 Dec 2026 06:52:18 +0800</pubDate>
-    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2134421595569709102">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] Claude Duet 负责人谈如何让 AI 主动而不烦人</title>
+    <link>https://x.com/petergyang/status/2134774625234206851</link>
+    <guid isPermaLink="false">x-104ccdde5f934949</guid>
+    <pubDate>Mon, 21 Dec 2026 06:15:07 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2134774625234206851">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>真正好的 vibecoded 游戏内容都在 Instagram 上，而且他们压根不提 AI 或 agent。https://t.co/TWg4ODpeNE</p>
+<p>我问了 @ahuja_karan（Claude Duet 负责人），他是怎么考虑让 Duet 变得主动、又不至于招人烦的。</p>
+<p>很自然，他的回答里提到了评估（evals）：</p>
+<p>“第一步是围绕优先级排序搭一套评估。假设某个用户手头有 50 到 100 个任务在跑，你能不能挑出最重要的前 5 个或前 10 个？</p>
+<p>让团队真正做并排对比、给自己的用例排个序，这一点非常重要。</p>
+<p>下一个前沿是：早上推给你的摘要，不只是告诉你什么重要，而是直接帮你把这件事推进到 80% 的程度。</p>
+<p>这真的很难，因为标准可能非常主观——你是高管、管理者，还是一线员工，想要的东西不一样。不同的人对‘完成度’的要求也不同。”</p>
+<p>📌 完整访谈在这里：https://t.co/ZiNoPGxrKm</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>all the really good vibecoded game content is on instagram and they don&#x27;t say anything about AI or agents https://t.co/TWg4ODpeNE</p></blockquote>]]></description>
+<blockquote><p>I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.</p>
+<p>Naturally, his answer involved evals:</p>
+<p>&quot;The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?</p>
+<p>Having the team actually do side-by-sides and rank their own use cases was really important.</p>
+<p>The next frontier is when it comes to you in the morning digest, it’s not just telling you what’s important. It actually takes it 80% of the way there.</p>
+<p>That’s really hard because it can be very subjective based on whether you’re an executive, a manager, or an IC. Different people want different levels of completeness.&quot;</p>
+<p>📌 Watch our full interview here: https://t.co/ZiNoPGxrKm</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 不敢相信我花了2000日元，就为这个GPT图像1级别的AI</title>
-    <link>https://x.com/petergyang/status/2134413847683600843</link>
-    <guid isPermaLink="false">x-e8cdd8f44d55b33d</guid>
-    <pubDate>Sun, 20 Dec 2026 06:21:31 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2134413847683600843">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] doing full Recursive Self Impr</title>
+    <link>https://x.com/trq212/status/2134763663517200446</link>
+    <guid isPermaLink="false">x-39bdda78e39cbbc5</guid>
+    <pubDate>Mon, 21 Dec 2026 05:31:34 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2134763663517200446">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>不敢相信我花了2000日元，就为这个GPT图像1级别的AI 😂 https://t.co/HKmQNR9OmD</p>
+<p>doing full Recursive Self Improvement today (hit a new bench press PR)</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Can&#x27;t believe I paid 2,000 yen for this GPT image 1 level AI 😂 https://t.co/HKmQNR9OmD</p></blockquote>]]></description>
+<blockquote><p>doing full Recursive Self Improvement today (hit a new bench press PR)</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 恢复满血100%！这个周末你打算干点啥？</title>
-    <link>https://x.com/thsottiaux/status/2134413765903069224</link>
-    <guid isPermaLink="false">x-f3b918e182f94ca6</guid>
-    <pubDate>Sun, 20 Dec 2026 06:21:11 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2134413765903069224">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] It might seem like it’s an ope</title>
+    <link>https://x.com/rauchg/status/2134751224343982204</link>
+    <guid isPermaLink="false">x-efa5b3e8bb27860d</guid>
+    <pubDate>Mon, 21 Dec 2026 04:42:08 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2134751224343982204">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>恢复满血100%！这个周末你打算干点啥？ https://t.co/gjEoQM5ZWq</p>
+<p>It might seem like it’s an open question, but open has already won https://t.co/iAfEynN07Y</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq</p></blockquote>]]></description>
+<blockquote><p>It might seem like it’s an open question, but open has already won https://t.co/iAfEynN07Y</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 暴雪和星际争霸，AI 游戏这波你们注意到了吗？</title>
-    <link>https://x.com/petergyang/status/2134410824852873335</link>
-    <guid isPermaLink="false">x-0ff7056d9175c391</guid>
-    <pubDate>Sun, 20 Dec 2026 06:09:30 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2134410824852873335">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] Try it for free: https://t.co/</title>
+    <link>https://x.com/zarazhangrui/status/2134708342622961925</link>
+    <guid isPermaLink="false">x-0897b70e2c5e68b0</guid>
+    <pubDate>Mon, 21 Dec 2026 01:51:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2134708342622961925">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>嘿 @Blizzard_Ent @StarCraft，我猜你们应该也在关注 AI 和游戏领域正在发生的事吧。</p>
-<p>希望这回做《星际争霸》别再让我们等上 4 年了？https://t.co/9j3Vn9Sfxw</p>
+<p>Try it for free: https://t.co/oSAvFHum2Z</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Hey @Blizzard_Ent @StarCraft I assume you&#x27;re paying attention to what&#x27;s happening in AI and gaming.</p>
-<p>Hope it won&#x27;t take another 4 years to cook Starcraft at this point? https://t.co/9j3Vn9Sfxw</p></blockquote>]]></description>
+<blockquote><p>Try it for free: https://t.co/oSAvFHum2Z</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

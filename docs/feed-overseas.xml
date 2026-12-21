@@ -6,6 +6,25 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] datasette-lite Web 组件：把 Datasette 塞进网页</title>
+    <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
+    <guid isPermaLink="false">overseas-e006ff0f05c8082c</guid>
+    <pubDate>Mon, 21 Dec 2026 06:50:17 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>《datasette-lite》Web 组件（Datasette 降临节日历第 20 天）</p>
+<p>Datasette Lite 借助 Pyodide 和 WebAssembly，让 Datasette 完全跑在你的浏览器里——想了解具体原理，可以看之前那期视频。</p>
+<p>直到最近，想在自己的网站上自托管 Datasette Lite，还是个没文档、绕来绕去的麻烦事。我刚发布了一个 datasette-lite npm 包，把 Datasette Lite 变成了可复用的 Web 组件——你可以用 npm 安装，也可以直接从 CDN 加载。</p>
+<p>新的 Datasette Lite Web 组件配置工具提供了一个界面，用来配置 Datasette Lite，还会生成一段可复制粘贴的 HTML。你把这段 HTML 丢进任何应用里，就能从 UNPKG 加载它并展示你自己的数据。</p>
+<p>标签：youtube、datasette、web-components、datasette-lite</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)
+Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.</p>
+<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.</p>
+<p>The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.</p>
+<p>Tags: youtube, datasette, web-components, datasette-lite</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] datasette.io 和 Datasette 降临节日历是怎么搭在 Datasette 上的（降临节第 19 天）</title>
     <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
     <guid isPermaLink="false">overseas-09f4f39bbaa4d32c</guid>
@@ -90,27 +109,6 @@ So many advancements in AI make it so AI can be trained more efficiently, becomi
 <p>Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.</p>
 <p>Multimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user&#x27;s most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs</p>
 <p>Voice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 在 Datasette 中搜索开放数据门户并导入数据</title>
-    <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
-    <guid isPermaLink="false">overseas-33c5e0af4795b598</guid>
-    <pubDate>Sat, 19 Dec 2026 05:31:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/18/search-open-data-portals/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在 Datasette 中搜索开放数据门户并导入数据（Datasette 降临节日历第 18 天）</p>
-<p>今天为 Datasette 降临节日历带来两个新插件：</p>
-<p>datasette-import-from-url 提供一个界面，你可以粘贴 CSV、TSV 和 JSON 数据的 URL，直接导入到一张表中</p>
-<p>datasette-open-data-search 会搜索 Socrata 政府开放数据门户，找到数据的 URL，然后自动填好 import-from-url 表单，直接启动导入。</p>
-<p>你可以直接在浏览器里的 Datasette Lite 中试用它们。</p>
-<p>标签：open-data, youtube, datasette, datasette-lite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Search open data portals and import data into Datasette (Datasette Advent Day 18)
-Two new plugins for Datasette Advent today:</p>
-<p>datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</p>
-<p>datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.</p>
-<p>You can try them out directly in Datasette Lite in your browser.</p>
-<p>Tags: open-data, youtube, datasette, datasette-lite</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.51：小组件与工作台</title>
@@ -388,97 +386,6 @@ A Sports Fanatic | Early Amazon | Starting AWS | Becoming CEO | Solving Grocery 
 <p>AJ: It&amp;#8217;s great to be with you. I grew up in New York, just outside of New York City, I was the middle of three kids. My dad was, and is, a sports fanatic, and so I became one as well, I grew up playing competitive sports.</p>
 <p>I heard you&amp;#8217;re still a hardcore fantasy sports player, is that right?</p>
 <p>AJ: I&amp;#8217;m just a very passionate, fanatical sports fan, and so I watch a lot. I play a little bit of fantasy, I don&amp;#8217;t have a ton of time for it, but I follow it a lot. I played compet</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Ben&#x27;s Bites] 电脑与脚踏板：跟AI说话的新姿势</title>
-    <link>https://www.bensbites.com/p/computers-and-feet</link>
-    <guid isPermaLink="false">overseas-5a5eced86ae50f41</guid>
-    <pubDate>Tue, 15 Dec 2026 22:19:43 +0800</pubDate>
-    <description><![CDATA[<p><code>Ben&#x27;s Bites</code> · <a href="https://www.bensbites.com/p/computers-and-feet">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>今天的研究由 Parallel 赞助：
-为 AI 规模打造的最快、最准的网页搜索。让你的智能体从实时网络中拿到最新鲜的答案，还带来源。Harvey、Notion 和 Rogo 都在生产环境里用它。今天注册，最高可领 80 美元免费额度。</p>
-<p>过去几天，我看到一个叫 xQc 的主播用脚踏板跟电脑说话，让 AI 帮他做游戏。
-然后昨天我读 Stratechery，发现 Ben Thompson 桌子底下有三个踏板。
-我听说过有创业公司爱脚爱到实行「进门脱鞋」的办公室政策，但这也太离谱了……
-这是 xQc 演示怎么让 AI 知道他想要角色怎么翻滚的。</p>
-<p>附：这篇文章的完整交互版在这里。</p>
-<p>他不是游戏开发者。但他知道自己玩的时候，游戏该长什么样、手感该是什么样。
-我也做类似的事（只不过不会在房间里滚来滚去）。我不懂技术，所以我就描述我想怎么体验我要做的东西。
-「我不知道你该怎么弄，你自己想办法。」
-如果我知道怎么搭，我大概会花一半的提示词去教智能体怎么做。但它可能知道更好的办法。
-昨天 OpenAI 发布了 Skydive。它能看见你的屏幕，你一边跟它说话，它一边操作你的电脑。
-英国还没上线，所以我用 Astra 给自己做了个 VPN 应用。
-现在我在芝加哥了。</p>
-<p>我想让这个应用好看点，就开始口述提示词，让 Astra 出几张效果图。结果 Skydive 开着，它替我把提示词写好并发出去了。
-效果图回来的时候，「我们俩」一起在看，我问它「你觉得怎么样？」
-它告诉我哪些地方说不通、它会怎么调整。
-「行，就这么办。」
-它就去了，给 Astra 写了一段比我写得强得多的提示词。
-我低估了 Skydive 的能力。这让我想起 Shopify CEO Tobi Lütke 说的「不够有野心的提示」。
-他告诉 AI，有个虚构的工程师朋友找到了让代码快 10 倍的办法；AI 道了歉，然后做到了 6 倍。
-我们对让 AI 做什么、对想象电脑能成为什么，都太没野心了。
-我的孩子已经在看着我对着电脑说话、把东西做出来。我在想，他们会不会比我更擅长回答这个问题：「你想让电脑做什么？」
-看 Skydive 发布会的时候我想，好吧，如果大家都要整天跟电脑说话，那我们得把格子间请回来了。
-我知道这想法挺大胆。
-但我为什么非得跟我的电脑待在一个房间？我直接给它打电话不就行了？或者它直接打给我。
-就算这样，我脑子里还是浮现出它坐在那儿、用我 MacBook 上所有应用的画面。而且我为什么还需要</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Today&amp;#8217;s research is powered by Parallel:
-The fastest, most accurate web search built for AI scale. Give your agents the freshest answers from the live web, with sources. Harvey, Notion and Rogo run it in production. Sign up and get up to $80 in free credits today.</p>
-<p>Over the last few days I&amp;#8217;ve seen a streamer called xQc make games with AI by using a foot pedal to talk to his computer.
-Then yesterday I read Stratechery and Ben Thompson&amp;#8217;s got three pedals under his desk.
-I&amp;#8217;ve heard of startups loving feet so much they have a &amp;#8216;shoes off&amp;#8217; office policy, but this is absurd...
-Here&amp;#8217;s how xQc showed the AI how he wanted his character to roll.</p>
-<p>P.S. The full interactive version of this post is here.</p>
-<p>He&amp;#8217;s not a game developer. But he knows how he wants the game to look and feel when he&amp;#8217;s playing it.
-I do a version of this (with less rolling around my room). I&amp;#8217;m not technical so I explain how I&amp;#8217;d like to experience whatever it is I&amp;#8217;m building.
-&amp;#8220;I dunno how you&amp;#8217;d do that, figure it out.&amp;#8221;
-If I knew how to build it, I&amp;#8217;d probably spend half the prompt telling the agent how. But it might know a better way.
-Yesterday OpenAI launched Skydive. It can see your screen and use your computer as you talk to it.
-Not available in the UK yet, so I used Astra to make me a VPN app.
-Now I&amp;#8217;m in Chicago.</p>
-<p>I wanted the app to look nicer so I started dictating a prompt asking Astra for a few mockups. Except Skydive was on, it wrote the prompt and sent it for me.
-When the mockups came back &amp;#8216;we&amp;#8217; were both looking at them and I said &amp;#8220;what do you think?&amp;#8221;
-It told me which bits didn&amp;#8217;t make sense and what it&amp;#8217;d move where.
-&amp;#8220;Yep. Do that.&amp;#8221;
-Off it went and wrote Astra a much better prompt than I&amp;#8217;d have written.
-I&amp;#8217;d underestimated what Skydive could do. It made me think of what Shopify CEO Tobi L&amp;#252;tke calls &amp;#8220;insufficiently ambitious prompting&amp;#8221;.
-He told the AI a made-up engineering friend had found a way to make his code run 10x faster; it apologised and managed 6x.
-We&amp;#8217;re insufficiently ambitious about what we ask AI to do, and what we imagine a computer could be.
-My kids already watch me talk to computers to get things made. I wonder if they&amp;#8217;ll be better than I am at answering: &amp;#8220;What do you want a computer to do?&amp;#8221;
-Watching the Skydive launch I thought, well, if everyone&amp;#8217;s going to be talking to</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] Hugging Face下载量还能当成功指标吗？</title>
-    <link>https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads</link>
-    <guid isPermaLink="false">overseas-93b7b93175665666</guid>
-    <pubDate>Tue, 15 Dec 2026 20:02:51 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>这是我在研究开放模型经济与生态系列中的一篇。系列里的更多文章在这里（付费），数据在这里（免费）。这类以图表为主的文章没有语音讲解。</p>
-<p>长期以来，Hugging Face 上所谓的模型“下载量”一直是整个开放模型生态中最流行的采用指标。几年来，我们一直仔细追踪所有最热门大语言模型的下载量，以了解开放模型之间的增长和影响力平衡。最近几个月，我们看到了两个明显的新趋势：</p>
-<p>整体下载量放缓，这与 Hugging Face 团队对工具的调整有关。</p>
-<p>本地模型的采用量大幅激增，例如 GGML Universal File（GGUF）——这是本地模型最流行的格式。</p>
-<p>这让最近的分析变得相当混乱，但也讲出了一些关于人们如何使用开放模型的有趣故事。其他趋势，比如小模型的下载量远超大型模型，则更容易通过我们的“相对采用指标”（RAM）之类的方法来控制。</p>
-<p>分享</p>
-<p>首先，让我们回顾一下“下载”的定义。通俗地说，它可以被理解为任何从 Hugging Face 仓库中的文件获取信息的网络请求。具体定义见下载文档：</p>
-<p>统计模型的下载次数并不是一件简单的事，因为单个模型仓库可能包含多个文件，包括多个模型权重文件（例如分片模型）以及取决于库的不同格式（GGUF、PyTorch、TensorFlow 等）。为了避免重复计算下载（例如把一次模型下载算成多次下载），Hub 使用一组查询文件来进行下载计数。不会从用户那里发送任何信息，也不会为此发起额外调用。计数是在服务器端完成的，由 Hub 在提供文件下载时进行。</p>
-<p>对这些文件的每一次 HTTP 请求，包括 GET 和 HEAD，都会被计为一次下载。默认情况下，当没有指定库时，Hub 使用 config.json 作为默认查询文件。否则，查询文件取决于各个库，Hub 可能会检查 pytorch_model.bin 或 adapter_config.json 等文件。</p>
-<p>1. 是什么导致了下载量放缓？</p>
-<p>工具方面有一个核心变化导致了下载数字的变化。以前，每次用 Transformers 或 vLLM 加载模型，比如 model.from_pretrained(…)，都会被算作一次下载。现在，这些命令会传入一个 resolve_revision 标志，用于检查基础设施上是否有缓存的模型。如果模型已缓存，就不再算作下载。由于许多下载来自 CI/CD 等自动化系统，这导致了下载量的明显下降。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>This is part of my new series researching the open model economy &amp;amp; ecosystem. More writing in the series is here (paywalled) and the data is here (freely available). These visuals-heavy posts do not have a voiceover.
-So-called &amp;#8220;downloads&amp;#8221; of a model from Hugging Face have long been the most popular adoption metric across the open model ecosystem in its entirety. For a few years, we have carefully monitored the downloads of all the most popular LLMs to understand the growth and balance of influence across open models. In recent months we&amp;#8217;ve been seeing two clear (new) trends:</p>
-<p>An overall slowdown in downloads, calibrating to tooling changes by the Hugging Face team.</p>
-<p>A large surge in adoption of local models, e.g. GGML Universal File (GGUF)1 &amp;#8212; the most popular format for local models.
-This has made analytics fairly muddled recently, but it tells some interesting stories about how people are using open models. The other trends, such as small models getting way more downloads than large models, have been easier to control for, with methods like our Relative Adoption Metric (RAM).
-Share
-To start, let us recall the definition of a download, which colloquially can be thought of as any web request to get information from a file in the Hugging Face repository. For the specific definition, see the download docs:
-Counting the number of downloads for models is not a trivial task, as a single model repository might contain multiple files, including multiple model weight files (e.g., with sharded models) and different formats depending on the library (GGUF, PyTorch, TensorFlow, etc.). To avoid double counting downloads (e.g., counting a single download of a model as multiple downloads), the Hub uses a set of query files that are employed for download counting. No information is sent from the user, and no additional calls are made for this. The count is done server-side as the Hub serves files for downloads.
-Every HTTP request to these files, including GET and HEAD, will be counted as a download. By default, when no library is specified, the Hub uses config.json as the default query file. Otherwise, the query file depends on each library, and the Hub might examine files such as pytorch_model.bin or adapter_config.json.
-1. What caused the download slowdown?
-There has been one core change in tooling that caused the download numbers to change. Previously, every time a model was loaded with Transformers or vLLM like model.from_pretrained(&amp;#8230;)</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

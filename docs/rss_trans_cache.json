@@ -1,20 +1,4 @@
 {
-  "x:https://x.com/swyx/status/2131898680370516135": {
-    "zh_title": "两条链接：AI 时代的资源与思考",
-    "zh_body": "https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7"
-  },
-  "x:https://x.com/petergyang/status/2131891791440019772": {
-    "zh_title": "70小时通关《GTA 6》后，我的真实评测",
-    "zh_body": "我花了70小时通关《GTA 6》，以下是评测：\n\n1. 杰森和露西亚的斗嘴是游戏的核心。只要有机会，我就让他俩一起行动。我喜欢这两个角色想要摆脱犯罪、开始新生活的动机，以及这如何迫使你选择把钱花在哪里（比如家庭储蓄，或者新车和枪械）。\n\n2. 策划银行抢劫总是让人兴奋。我喜欢某些准备工作能帮你更轻松地抢劫银行金库（比如在附近车库藏一辆车以便快速换车），但我也喜欢抢劫出错时那种疯狂的局面。例如，我操控露西亚时，为了摆脱四星通缉逃进沼泽，差点被鳄鱼吃掉。不得不以几乎为零的血量等待杰森来救我。\n\n3. 最精彩的时刻是每一章的最终任务。一个小建议：让AI给你一份无剧透的章节列表，这样你就能在最终任务前存档并重玩。我最喜欢的是第一章结尾，因为它太出人意料了；还有第三章结尾，因为完美完成抢劫所需的技巧。这些任务比99%的大片都更刺激。\n\n4. 故事并不完美。主要反派本可以在整个游戏中更有存在感，而不是几乎没什么镜头。第五章也有点离谱，新角色我毫不关心，任务也荒诞不经。但结局很感人，甚至令人惊讶，也许是因为我打出了最好的结局🙂 露西亚的配音演员Manni值得所有的赞美。\n\n5. Justice乐队的音乐太棒了。原创歌曲都是神曲，而且出现在恰当的时刻。我喜欢Dua Lipa的《Go Easy》，现在是我健身时的必听曲目：）\n\n6. 我对游戏毫无自制力，所以只玩杰作，比如《博德之门3》、《赛博朋克2077》，现在还有《GTA 6》。这款游戏和《赛博朋克》的《往日之影》是我玩过的最好的剧情驱动开放世界游戏。我不后悔花了70小时，还打算完成剩下的支线任务。\n\n7. 很明显，这款游戏的每个角落都是手工打造的，因为有人在乎每一句NPC台词、每一个随机事件和每一个小细节。我不认为任何AI能在没有人类指导的情况下生成接近这样的内容。我期待更多既关心工艺、又能运用最佳AI工具将梦想变为现实的游戏开发者带来杰作，而不是一键生成的垃圾。\n\n简而言之：这是有史以来最好的开放世界爱情故事，去玩吧。"
-  },
-  "x:https://x.com/danshipper/status/2131884080262238450": {
-    "zh_title": "完整报道见 @every 前沿动态",
-    "zh_body": "完整报道请见 @every 前沿动态：https://t.co/4xsreOvWuq"
-  },
-  "x:https://x.com/danshipper/status/2131883963006468135": {
-    "zh_title": "完整实验报告见 @every 前沿动态",
-    "zh_body": "完整实验报告见 @every 前沿动态：https://t.co/PqUtuPDOZF"
-  },
   "x:https://x.com/danshipper/status/2131880392089075846": {
     "zh_title": "GPT-6.3 Astra 持久模式可视化：同一任务三种模式对比",
     "zh_body": "GPT-6.3 Astra 的持久模式，一图看懂：\n\n这是 Astra 6.3 在做同一个任务——重写一个靠“感觉”拼凑出来的烂代码库——分别在 high、xhigh 和 persistent 三种模式下的表现对比。https://t.co/7JUJXepkhY"
@@ -798,5 +782,21 @@
   "x:https://x.com/trq212/status/2134421595569709102": {
     "zh_title": "真正好的vibecoded游戏内容都在Instagram上",
     "zh_body": "真正好的 vibecoded 游戏内容都在 Instagram 上，而且他们压根不提 AI 或 agent。https://t.co/TWg4ODpeNE"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": {
+    "zh_title": "datasette-lite Web 组件：把 Datasette 塞进网页",
+    "zh_body": "《datasette-lite》Web 组件（Datasette 降临节日历第 20 天）\n\nDatasette Lite 借助 Pyodide 和 WebAssembly，让 Datasette 完全跑在你的浏览器里——想了解具体原理，可以看之前那期视频。\n\n直到最近，想在自己的网站上自托管 Datasette Lite，还是个没文档、绕来绕去的麻烦事。我刚发布了一个 datasette-lite npm 包，把 Datasette Lite 变成了可复用的 Web 组件——你可以用 npm 安装，也可以直接从 CDN 加载。\n\n新的 Datasette Lite Web 组件配置工具提供了一个界面，用来配置 Datasette Lite，还会生成一段可复制粘贴的 HTML。你把这段 HTML 丢进任何应用里，就能从 UNPKG 加载它并展示你自己的数据。\n\n标签：youtube、datasette、web-components、datasette-lite"
+  },
+  "x:https://x.com/petergyang/status/2134413847683600843": {
+    "zh_title": "不敢相信我花了2000日元，就为这个GPT图像1级别的AI",
+    "zh_body": "不敢相信我花了2000日元，就为这个GPT图像1级别的AI 😂 https://t.co/HKmQNR9OmD"
+  },
+  "x:https://x.com/thsottiaux/status/2134413765903069224": {
+    "zh_title": "恢复满血100%！这个周末你打算干点啥？",
+    "zh_body": "恢复满血100%！这个周末你打算干点啥？ https://t.co/gjEoQM5ZWq"
+  },
+  "x:https://x.com/petergyang/status/2134410824852873335": {
+    "zh_title": "暴雪和星际争霸，AI 游戏这波你们注意到了吗？",
+    "zh_body": "嘿 @Blizzard_Ent @StarCraft，我猜你们应该也在关注 AI 和游戏领域正在发生的事吧。\n\n希望这回做《星际争霸》别再让我们等上 4 年了？https://t.co/9j3Vn9Sfxw"
   }
 }

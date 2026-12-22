@@ -1,72 +1,4 @@
 {
-  "x:https://x.com/danshipper/status/2132290190366613710": {
-    "zh_title": "常青推文",
-    "zh_body": "常青推文 https://t.co/mAbWgHVShY"
-  },
-  "x:https://x.com/trq212/status/2132288181903212677": {
-    "zh_title": "随便玩玩流媒体，用 Codex 边聊边写代码",
-    "zh_body": "就是随便折腾一下流媒体，顺便用 Codex 试试「氛围编程」（vibecoding）。"
-  },
-  "x:https://x.com/trq212/status/2132287860523118694": {
-    "zh_title": "反「氛围编程」的氛围编程俱乐部",
-    "zh_body": "反「氛围编程」的氛围编程俱乐部 https://t.co/HMmCrJa3eh"
-  },
-  "x:https://x.com/nikunj/status/2132287124024303811": {
-    "zh_title": "2027：人类将用 token 重写技术架构的每一块基石",
-    "zh_body": "2027 年，人类将开始用 token 重写由人编写的技术架构中的每一个基础构件。\n\n与此同时，也会消耗大量 token 来保护公司、修补漏洞，抵御恶意行为者，作为过渡期的权宜之计。\n\n我认为，从过去几个月发生的事来看，市场已经理解这一点，但还没有真正把它计入价格。"
-  },
-  "x:https://x.com/trq212/status/2132281813284602212": {
-    "zh_title": "得给 Codex 加个主播模式了",
-    "zh_body": "看来得给 Codex 内置一个主播模式了。"
-  },
-  "x:https://x.com/petergyang/status/2132279447936254228": {
-    "zh_title": "Linear CEO：跑一堆AI代理，却不知自己干了啥",
-    "zh_body": "“大家都在跑一堆AI代理，但一天下来却一头雾水，忍不住问自己：‘我到底干成了什么？’\n\nLinear CEO @karrisaarinen 这么说：\n\n“人们之所以那么爱用待办清单类应用，原因之一就是：你有一份清单，一天结束时划掉了几项，就觉得自己今天确实做了点事。\n\n对我有帮助的做法是，把我们正在做的项目加进我的工作台。所有上下文——现在的、将来的——都会影响我和AI代理一起做的工作。\n\n比如今天我在做一个功能，明天可能收到一些用户反馈。这些反馈可以汇入项目，再进入我的工作台。\n\n它还会创建任务、把你正在做的事归拢起来。这样你就能更清楚地知道自己完成了什么。”\n\n📌 完整采访视频：https://t.co/uxfLgd0UDd"
-  },
-  "macro:https://www.project-syndicate.org/magazine/human-meaning-making-in-ai-age-by-william-h-janeway-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI时代：从数据到意义",
-    "zh_body": "不可否认，随着大语言模型被喂入越来越多的数据，它们已经揭示出人类话语中存在着多么丰富的统计规律。然而，如何从这些信息中提取或赋予可信且令人信服的意义，这一挑战依然和以往一样艰巨。"
-  },
-  "macro:https://www.project-syndicate.org/magazine/will-ai-prove-marx-right-underconsumption-underclass-revolt-by-nouriel-roubini-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI 会证明马克思是对的吗？",
-    "zh_body": "如今，我们正飞速奔向一个 AI 与机器人可能消灭大多数工作、造成大规模长期失业的未来，卡尔·马克思关于资本主义将如何终结的基本论断，似乎重新有了现实意义。幸运的是，这一论断也在无意间指向了一些解决方案，或许能让我们免于过度动荡。"
-  },
-  "macro:https://www.project-syndicate.org/magazine/2026-learning-from-successful-anti-populist-strategies-by-jan-werner-mueller-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "民粹主义这一年：极右翼势头未减，但反制策略也赢了",
-    "zh_body": "尽管在一些国家，极右翼仍在持续从主流政党手中拉走支持者，但2026年也出现了奏效的反制策略——一些看似毫无胜算击败民粹主义现任者的政治人物，最终却赢了。从这些成功案例中，我们能学到什么？"
-  },
-  "macro:https://www.project-syndicate.org/magazine/cost-of-living-in-age-of-shocks-by-minouche-shafik-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "冲击时代下的可负担性",
-    "zh_body": "在一个冲击反复出现、彼此交织的时代，这些冲击推高了物价，也让各国央行直面自身权力的边界。此时，为家庭、企业和政府建立缓冲垫就成了关键。过去几年已经确凿地表明，应对生活成本危机的方法有优劣之分。"
-  },
-  "overseas:https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek": {
-    "zh_title": "最新开源成果（第26期）：DeepSeek新作、Thinking Machines登顶，Qwen 4在监管迷雾中终于现身",
-    "zh_body": "距离我（Nathan）写下那篇警告——监管即将对开源模型经济的前景发起攻击，并称开源模型“只剩六个月寿命”——已经过去了155天。如今，我们正目睹过去几年里最大的一波反开源AI监管浪潮。需要指出的是，这并非什么前所未有的恶劣行径，因为过去也有过不少会伤害开源生态的提案季（比如SB 1047那场辩论，距今已经两年多了）。\n\n上周，两项联邦法案主导了讨论，也让开源支持者们行动起来。如果你关心如何维持一个充满活力的开源模型经济，那么2027年的华盛顿将会非常忙碌——而且我们需要主动出击，展示开源模型如何能够安全地构建，并整体上创造一个更安全的生态。新上任的议员们有一种“必须做点什么”的紧迫感，所以光跟他们说“把开源模型豁免出去”是行不通的。值得注意的两项法案是：\n\nSAFE AI Act（《人工智能安全与可问责联邦评估法案》，一份讨论中的草案）：把对开源权重模型进行微调和修改的责任，推回给原始模型开发者（针对训练算力超过某一阈值的模型，同样是10的26次方FLOPs）。它还包含一个强制性的安全框架，看起来很可能通过一个永久拨款的CAISI，演变成针对模型的许可制度。\n\nTRACE Act（没有缩写全称，是一项在众议院正式提出的法案）：除其他内容外，它要求对从Hugging Face和GitHub下载的开源权重模型实行“了解你的客户”（KYC）制度。它还会把来自中国和其他“受关注国家”的模型自动归入这套KYC机制。\n\n分享\n\nSAFE AI Act对开源模型经济的打击会直接得多，因为开源模型厂商在华盛顿的存在感要弱得多，而且/或者它们也没有为开源权重模型设定更高安全标准的选项。坦率地说，这两项法案都很糟糕，都是监管开源模型的早期尝试。它们根本没有试图去理解开源模型固有的权衡取舍。\n\n我唯一能感到的一丝安慰是，在当前这届政府下，这些法案极不可能通过。不过，控制AI是一个两党立场高度一致的议题，所以联邦层面的行动并非不可能。许多州很可能会效仿这些联邦提案，让开源模型的监管辩论变得更加难以追踪（而且节奏更快、更耗时，等等）。\n\n尽管如此，我还是被一件事打了个措手不及：那些有影响力的政治观察人士对开源权重模型的看法，竟然恶化得如此之快。看起来，许多有影响力的人已经飞快地越过了权衡取舍的深思熟虑阶段，直接跳到了“它们会被禁止”的假设上（而且……"
-  },
-  "overseas:https://stratechery.com/2026/ai-computers/": {
-    "zh_title": "AI 电脑：从 MacBook 到 231 磅的工作台",
-    "zh_body": "苹果新出的 MacBook Pro 是我等了好多年的电脑：M5 Pro 和 Max 芯片性能强劲，还终于上了 OLED 触屏。更让人惊喜的是，新机比上一代还轻。性能更强、能力更多、体积更小。太棒了！\n\n不过，我最新添置的这台电脑走的是完全不同的路线：性能糟糕，没有键盘也没有鼠标（更别提触屏），重达 231 磅。这是厂商网页上的图片：\n\n比起 MacBook Pro——或者说任何苹果产品——这台机器才更像一台真正的 AI 电脑。它现在就摆在我的工作间里：\n\n我今年早些时候写过「薄即是潮」；而这台，是你见过的最厚的瘦客户端。\n\n工作台电脑\n\n最近几周我一直在聊——包括在《代理式商务》和《购物车构建》里——AI 的真正价值不在于完成一笔交易，而在于和你一起在更高的抽象层级上工作：\n\n新范式不是采购员，而是搭档。它是 Jim 的数字化身，和我一起解决问题，然后在互联网上构建购物车，提供实现方案的各个部件。按这个思路，我对「购物版 Alexa」毫无兴趣：我不会跟一个购物机器人反复打磨我的问题，我是跟负责整个项目的代理一起打磨；那么到了该买的时候，指望随便哪个代理来填我的购物车就很荒谬了。我想用来帮我买东西的代理，就是那个帮我理解问题、帮我构思解决方案的代理。\n\n我的新电脑，服务的是订单送达之后的那段旅程；现在我得真正动手干活了。而事实证明，在工作台这类场景里用 AI 是件很痛苦的事：用手机的话，你得找到它、解锁、打开应用、拍照（这就要点五下），然后还得跟着一个未必适合当前问题的聊天界面走（而且它可能正忙着别的一堆活儿）。\n\n一个办法是手边真放一台电脑，我确实有！洞洞板后面挂着一台 Mac mini，配了显示器、键盘和鼠标，还有关键的麦克风，因为那确实是跟 AI 交互的最佳方式。不过这也挺烦人的：想象你正在量东西、要把数字报给 AI；你得双手量，然后走到电脑前，唤起麦克风，说出数字，按回车——这些听起来都是小事，但当你正在忙别的事时，小事会累积成大麻烦！\n\n这就是我的新电脑派上用场的地方；它……"
-  },
-  "x:https://x.com/thsottiaux/status/2132270030339580035": {
-    "zh_title": "大家试过的一些有趣玩法",
-    "zh_body": "大家说过或试过的一些有趣玩法 https://t.co/NmoYpGS7jB"
-  },
-  "x:https://x.com/rauchg/status/2132268668138688620": {
-    "zh_title": "𝕏 自动翻译功能太天才了，它正在把世界连在一起",
-    "zh_body": "𝕏 的自动翻译功能真是个天才设计。它正在把世界连在一起。我现在能发现一些真正出色、原创的内容，比如来自日本和中国博主的内容——放在过去，我根本不会注意到这些。"
-  },
-  "x:https://x.com/petergyang/status/2132254033054498842": {
-    "zh_title": "用GPT-6.3 Astra Ultra复刻GTA 6预告片4个镜头",
-    "zh_body": "好了，这次我用 GPT-6.3 Astra Ultra 的持久模式，把 GTA 6 预告片里的这 4 个镜头重新做了一遍。\n\n上面是原版预告片，下面是 Astra 的版本。我觉得这次它做得明显好多了。车里的人看着还是有点僵，但花一个小时能做成这样已经挺不错了。\n\n另外，它只消耗了我 Pro 额度的 3%。\n\n📌 完整的 Astra 与 Neon 对比在这里：https://t.co/T8ugXfIwEx"
-  },
-  "macro:https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html": {
-    "zh_title": "库克听证会临场反转：司法部根本没在查她",
-    "zh_body": "司法部原定周一出席丽莎·库克的听证会，但该部门并没有在针对她推进任何案件。"
-  },
-  "macro:https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html": {
-    "zh_title": "印度11月零售通胀升至6.17%，低于预期",
-    "zh_body": "印度11月零售通胀率升至6.17%，低于市场预期。\n\n预计印度零售通胀将连续三个季度高于央行6%的警戒线，这可能促使央行再加息两次。"
-  },
   "overseas:https://simonwillison.net/2026/Dec/14/refactoring-tables/": {
     "zh_title": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）",
     "zh_body": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）\n\n今天的演示是一个我刚合入、但还没在 alpha 版本里发布的功能——「提取列」（PR 在这里）。它给 Datasette 加了一个界面，用来重构一张非规范化的表：把一列或几列提取出去，单独建一张表，再用外键关联起来。\n\n我正在一步步给 Datasette 增加更多数据清洗方面的功能。这个功能其实就是把 sqlite-utils 的 extract 机制包了一层界面——这已经慢慢成了 Datasette 新功能的一个套路。\n\n\n\n标签：youtube、datasette、sqlite-utils"
@@ -798,5 +730,73 @@
   "x:https://x.com/petergyang/status/2134774625234206851": {
     "zh_title": "Claude Duet 负责人谈如何让 AI 主动而不烦人",
     "zh_body": "我问了 @ahuja_karan（Claude Duet 负责人），他是怎么考虑让 Duet 变得主动、又不至于招人烦的。\n\n很自然，他的回答里提到了评估（evals）：\n\n“第一步是围绕优先级排序搭一套评估。假设某个用户手头有 50 到 100 个任务在跑，你能不能挑出最重要的前 5 个或前 10 个？\n\n让团队真正做并排对比、给自己的用例排个序，这一点非常重要。\n\n下一个前沿是：早上推给你的摘要，不只是告诉你什么重要，而是直接帮你把这件事推进到 80% 的程度。\n\n这真的很难，因为标准可能非常主观——你是高管、管理者，还是一线员工，想要的东西不一样。不同的人对‘完成度’的要求也不同。”\n\n📌 完整访谈在这里：https://t.co/ZiNoPGxrKm"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
+    "zh_title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶智能指数榜首",
+    "zh_body": "Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。其中 Opus 5.6 在 Artificial Analysis 智能指数上拿下第一，而单任务成本还不到 Fable 5.2 的一半。\n\nClaude Opus 5.6（max）在智能指数上得分 65，比此前榜首 Fable 5.2 高出 3 分，比 Opus 5.5 高出 10 分。它在各个努力档位上都表现强劲：Opus 5.6（low）的得分甚至高于 Opus 5.5（max），分别是 59 和 55。\n\n—— Artificial Analysis\n\n标签：anthropic、claude、artificial-analysis、llm-pricing、generative-ai、ai、llms"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/21/claude-5-6/": {
+    "zh_title": "Claude 5.6 Sonnet 与 Opus：能力升级，但 Anthropic 会放你用它吗？",
+    "zh_body": "Anthropic 今天发布了两款新模型，大概率是圣诞节前的最后一批。Claude Sonnet 5.6 和 Claude Opus 5.6 定价与前代相同，但能力上看起来是大幅升级。订阅用户还能在假期期间享受 2 倍用量上限和一次免费重置。\n\n不过这次发布被 Anthropic 最近宣布的模型使用新限制抢了风头。Anthropic 联合创始人 Sam McCandlish 的一条推文把这事说得最清楚：\n\n「从我们的下一代 Opus 模型开始，我们会阻止用于 LLM 预训练的研究。[...]\n\n具体来说，模型在发现『算力倍增器』方面越来越强：这类算法能让开发者在同等算力下造出更强的模型。\n\n如果算力倍增器变得随手可得，强大 AI 的风险就会迅速扩散。我不希望 Claude 在没有防护措施的情况下帮助造出危险模型，让别人拿去造生物武器或发动网络攻击。我也不希望 Claude 助长一场人类控制不了的智能爆炸，或者帮威权政府缩小与民主国家的差距。[...]\n\n我们自己的研究模型没有这些限制。同样的风险也适用于我们，但当我们的模型帮我们找到算力倍增器时，我们会尽力守住它、测试用它造出来的东西，并在需要时放慢脚步。」\n\n这看起来全都围绕 RSI——递归自我改进。Anthropic 自己的研究已经因为模型的辅助而获得显著提升。他们把这说成安全问题，但很难不让人觉得这是在把梯子抽走——确保外部研究者没法用 Claude 帮自己追上来。\n\n这项新政策招来一片骂声。一个叫 MITNC-1.0 的新许可证开始流传，意思是「MIT + 禁止 Claude」，对除 Anthropic 以外的所有人按宽松条款提供软件，据说已经出现在 1.1 万个代码仓库里。\n\n考虑到 GPT-6.3 Astra 和 Gemini 4 Neon 的强劲表现，这两款新 Claude 模型要证明的东西不少。Anthropic 自己公布的基准测试显示它们压过了竞争对手，但实际用起来到底怎么样？\n\n把 SFO 变成一台踩踏机甲\n\n新模型发布时，我正坐在旧金山机场的候机厅里，于是自然决定把这座机场变成一台巨型踩踏机甲（之前的机甲项目见 GPT-6.3 Astra、Gemini 4 Neon、Carbon 和 Claude Fable 5.2）。\n\n我在 Claude 的 iPhone 应用里跑了这个提示词，用的是 Opus 5.6，努力程度设为中等：\n\n研究 SFO 机场布局的详细示意图，然后给我做一个动画，让机场航站楼全都变成……"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/21/datasette-files/": {
+    "zh_title": "Datasette Files：给 Datasette 加上文件存储与管理",
+    "zh_body": "Datasette Files（Datasette 降临节日历第 21 天）\n\ndatasette-files 是一个插件，为 Datasette 增加了文件存储和管理功能。\n\n文件内容可以存放在 BLOB 表中、文件系统上，或者通过 datasette-files-s3 这类插件存到对象存储里。\n\n文件可以挂到已有的行上，也可以在上传一批文件后，自动为每个文件在表里生成一行。\n\n你可以在浏览器里用 Datasette Lite 预览它。\n\n标签：youtube、datasette、datasette-lite"
+  },
+  "overseas:https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/": {
+    "zh_title": "YC如何为AI重塑自己：代码量九个月翻四倍",
+    "zh_body": "在YouTube上打开视频 ↗\n\n如今，Y Combinator 的创业公司常常能在三个月的孵化期内，从零做到 200 万美元的年度经常性收入（ARR）。Jared Friedman 认为，在 AI 出现之前，没有哪家公司做到过这一点。本期节目，我们与 Jared 聊了聊——他是 YC 的合伙人，也是 Scribd 的联合创始人——话题是编程智能体如何改变了创业公司乃至 YC 自身开发软件的方式。\n\nYC 自 2007 年 Paul Graham 写出 Hacker News 起就一直在写软件，但到 2025 年底，它的整个代码库还不到一百万行。然后，Claude Code 在圣诞假期期间变得好用了，YC 在九个月内就突破了 400 万行。一路走来，YC 还为创始人打造了一套 AI 工具，包括一个销售 CRM、一个自动化的法务与财务后台，以及一个用五家 YC 公司工具搭建的 AI 版 YC 办公时间。\n\n有几件事让我们很意外。一些 YC 公司只靠四个人就做到了 1000 万美元的 ARR。还有一些早期团队，每招一个工程师就配两个销售。Jared 认为，大语言模型写文章的能力反而变差了，因为各家实验室几乎把全部精力都押在了编程上。他还改变了对在太空建数据中心的看法——鉴于各国政府在地球上建数据中心有多难，他现在觉得这主意挺靠谱。\n\nJared 还告诉我们，Boom Supersonic 是怎么靠测试喷气发动机赚钱的，以及为什么 YC 的 GPU 集群一上线就卖光了。我们还聊到，为什么怀疑论者总是低估强化学习环境的需求，以及为什么后训练正在回潮。几十年来头一回，软件公司得操心每服务一个新用户要花多少钱。我们讨论了这种变化的原因、为什么下一个大市场是给智能体用的软件，以及为什么创始人对护城河太过执念。\n\n那张被全网嘲笑的 400 万行代码图\n\n在我们录制前几周，Jared 发了一张展示 YC 代码库规模的图表。人们嘲笑它是 AI 生成的垃圾。Jared 并不在意。他认为这种反应很快就会过时，因为几乎所有软件很快都会由 AI 来写。更值得问的问题是：一个创业孵化器为什么需要那么多代码？\n\n答案是，YC 在大部分历史里一直悄悄是一家软件公司。Paul Graham 在 2007 年写出了 Hacker News，还用 Lisp 做了第一个审核申请的工具。后来 Garry Tan 做了 Bookface，这是大多数 YC 创始人每天都在用的私密社交网络。再后来是 Work at a Startup、Startup School 和联合创始人匹配。Jared 把 YC 比作谷歌：投资 Airbnb、Coinbase 和 Stripe 这样的公司赚来的钱，支付了其他所有开销，所以 YC 可以把有用的软件免费送出去。\n\n限制始终在于一个小团队能写多少代码。YC 的软件团队大约每年增加一个人，到 2025 年底也就十来个人。然后，所有人都在圣诞假期里用……（原文在此处截断）"
+  },
+  "overseas:https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep": {
+    "zh_title": "我在睡梦中造出的机器",
+    "zh_body": "前几天，我用手机拍了一段画质很差的视频：我在台面上打字，但没有真正的键盘，手指下只有光秃秃的台面。我把视频交给 GPT-6.3 Astra，问它：“弄清楚我在打什么字。然后把字母加到视频底部，配上酷炫的动画。”它第一次就认对了文字，还自己决定了怎么分析、怎么让字母在台面上动起来。\n\n这是个很妙的把戏，而且和我接下来要给你看的所有东西一样，它的意义远远超出 AI 第一眼看上去做了什么。当 AI 能看一段视频就判断出你在打什么字，或者拿无人机航拍画面做安全标注时，这里面既有巨大的好事机会（也有显而易见的监控问题）。而且，当你开始琢磨这些系统在达成目标时到底自己做了多少判断，意义就超出了任务本身。\n\n这也说明事情推进得有多快。过去六周里，Google、OpenAI 和 Anthropic 各自发布了新模型，三家都说 AI 现在正在帮他们造下一代 AI。所以我们还在沿着 AI 能力的陡峭指数曲线往上爬，每一次发布都能做到上一次做不到的事。我觉得，要说明我们现在处在什么位置，最好的办法是给你看看我过去一周左右用非凡的新模型 Claude Opus 5.6，以及实力接近的竞争对手 GPT-6.3 Astra（显然今早已经过时了，发布还不到一周）和 Gemini 4 Carbon1 做了些什么。我先从做着玩的项目讲起，最后讲我为工作做的那些野心更大的项目。项目越大，你越要留意 AI 自己做了多少选择。\n\n黄铜做的语言模型，代码做的怪物\n\n如果 AI 正在帮忙造下一代 AI，我就好奇：几乎不给方向，它会造出什么？我让 Claude Opus 5.6“造一台最不可思议的复杂机器：它得能运转！还得做点小事（也许可以讽刺一下 LLM 要费多大劲才能回答一个问题？）”。然后我就去睡了。醒来时，它跳过了讽刺那部分，直接用虚拟的黄铜齿轮、滑轮和绳子造出了一个真正能用的语言模型，能告诉你你的茶烫不烫。它把每个零件都做成 3D 模型，训练了语言模型，再把结果编码进滑轮的位置和板子上的刻痕里。一开机，那些运动部件就像真正的 LLM 一样，一个词一个词地算出答案（不过它是个很小的语言模型，只认识 24 个词）。\n\n你可以在这部 12 分钟的短片里看到它怎么运作（YouTube 版本），片子也是 AI 自己写脚本、做动画、配乐的，讲的是它和 LLM 是怎么工作的。不过你真该用这个链接亲手试一下实时版。\n\n那些画面"
+  },
+  "overseas:https://latent.space/p/yc-ai/": {
+    "zh_title": "YC如何为AI重塑自己：代码破400万行",
+    "zh_body": "最新一期《Forward Deployed》播客由 Basil Chatha 主持。我们很喜欢这一期，因为它从内部视角讲述了 Y Combinator 那场颇具争议的“AI 原生”自我改造。YC 合伙人 Jared Friedman（@snowmaker）解释了 AI 编程如何改变了 YC 自身，以及这对下一代创始人意味着什么。\n\n完整对话可在 YouTube 观看。\n\n本期内容\n\n为什么 YC 的代码库突破了 400 万行\n\nBookface 如何演变成一套面向创始人的软件套件\n\n大多数 YC 合伙人又开始写代码了\n\nYC 成为自家初创公司的早期客户\n\n打造 YC 合伙人的 AI 分身\n\n为 YC 初创公司提供 GPU 资源，以及在太空建数据中心\n\n创始人如何在 YC 一期训练营期间从零做到 200 万美元 ARR\n\n为什么创始人现在可以在一期训练营里多次转型\n\n硬科技在 YC 初创公司中的占比不断上升\n\n章节\n\n0:00 冷开场\n0:48 介绍 Jared Friedman\n1:45 那张疯传的 YC 代码库图表\n4:49 YC 如何搭建内部软件\n6:03 走进 Bookface\n12:43 面向创始人的软件工具\n17:28 YC 合伙人重新写代码\n20:57 YC 当客户\n24:38 YC 合伙人的 AI 分身\n36:37 GPU 资源\n43:19 StarCloud\n46:10 AI 原生初创公司训练营\n49:11 更快的转型\n57:48 Agent Phone\n1:01:46 硬科技的崛起\n\nJared Friedman · Y Combinator"
+  },
+  "overseas:https://openai.com/index/voyager": {
+    "zh_title": "OpenAI 推出 Voyager 计划",
+    "zh_body": "OpenAI Voyager 是一项新计划，让企业和研究人员能够用上 AI 能力的下一次重大突破，去解决长期存在的问题，并取得此前不可能实现的结果。"
+  },
+  "overseas:https://stratechery.com/2026/the-2026-stratechery-year-in-review/": {
+    "zh_title": "2026年Stratechery年度回顾：AI新纪元",
+    "zh_body": "我习惯用季节来理解自己的人生和Stratechery。头几年是打出名号、创办事业；接下来的一个季节，是记录科技的一个特定时期——聚合器时代；第三个季节以Stratechery Interviews的创立为标志，承认了我在科技生态中位置的变化。\n\n今年标志着一个新季节的开始。多亏了AI，科技正在经历我一生中最大的变革，而Stratechery——尤其是Sharp Tech——正在大展拳脚，先从线下视频节目开始。\n\n这得益于Stratechery商业模式的扩展，纳入了Stripe的赞助；这个新季节让我充满干劲，对2027年我们计划的一切也无比期待。\n\n以下是过去13年的年度回顾：\n\n2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013\n\n今年Stratechery发表了32篇免费文章、101篇订阅者更新和39篇访谈。下面汇总了大部分文章、访谈，以及我精选的一些年度更新。\n\n浏览量最高的五篇文章\n\n按页面浏览量统计，Stratechery上浏览量最高的五篇文章：\n\n谁害怕中国模型？—— 所有人都在担心中国模型，但前沿实验室会没事的；我们需要扶持美国的开源替代方案。\n\n讣告 —— 黄仁勋的落幕是许多事情的终结，包括英伟达的长期前景、AI泡沫，以及美国看待自身在世界中位置的独特方式。\n\nThe iPhone's Last Stand —— Siri算不上最先进，但只要它能用——而且看起来确实能用——对消费市场来说就足够了。\n\nAnthropic的安全超能力 —— Anthropic对自身安全承诺的信念，给了这家公司放手激进地偏袒自身业务、甚至挑战美国政府的底气。\n\n苹果与黑客的未来 —— 多年来我在苹果的围墙花园里过得很开心；但有了AI之后，他们的保护措施感觉更像是限制。\n\n智能体与软件\n\n微软与软件生存战 —— 微软因产能分配决策在华尔街遭到重挫，而那些决策其实是正确的：最终胜出的软件，会用AI去取代其他软件。\n\n自主性与创新 —— 在智能体网络安全这件事上，激励机制偏向进攻；正是同样的动态，长期来看会限制在位者、催生初创公司。\n\n把事情写下来 —— 把事情写下来很有力量，对人类和AI都是如此；但首先要想清楚写什么、为什么写，以及真正把事情做成。\n\n应用、智能体与聚合 —— 智能体是终极的聚合器；它们揭示了应用只是手段而非目的，而提供智能体是科技界最大的奖赏。\n\n智能体商务与购物车构建 —— 智能体商务是"
+  },
+  "overseas:https://openai.com/index/gpt-ada-physics": {
+    "zh_title": "GPT-Ada 助物理学家攻克数十年难题",
+    "zh_body": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们为加速膨胀的宇宙建模，并朝着实时模拟标准模型更近一步。"
+  },
+  "overseas:https://openai.com/index/next-generation-game-development": {
+    "zh_title": "游戏开发的下一代：OpenAI 用 GPT-Ada 两周做出两款游戏",
+    "zh_body": "OpenAI 用 GPT-Ada 在两周内做出了两款游戏。我们与电影制作人合作改编了 CRITTERZ，并从零开始打造了 Bite Size Town。"
+  },
+  "x:https://x.com/trq212/status/2134763663517200446": {
+    "zh_title": "今天完成了一轮完整的递归自我提升（卧推刷新个人纪录）",
+    "zh_body": "今天完成了一轮完整的递归自我提升（卧推刷新了个人纪录）。"
+  },
+  "x:https://x.com/rauchg/status/2134751224343982204": {
+    "zh_title": "开放已成定局：开源早已胜出",
+    "zh_body": "这看起来像是个悬而未决的问题，但开放早已赢了。https://t.co/iAfEynN07Y"
+  },
+  "x:https://x.com/zarazhangrui/status/2134708342622961925": {
+    "zh_title": "免费试用：https://t.co/oSAvFHum2Z",
+    "zh_body": "免费试用：https://t.co/oSAvFHum2Z"
+  },
+  "macro:https://www.project-syndicate.org/commentary/samsung-approach-to-offshoring-benefits-south-korea-by-keun-lee-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "离岸生产但不外包：三星反超苹果的秘诀",
+    "zh_body": "苹果首款折叠屏手机 iPhone Duo 的发布，比三星率先开创这项技术晚了整整七年——这与 2007 年智能手机革命之初苹果领跑的局面正好相反。这一逆转的部分原因，在于三星选择了把生产放到海外，却没有把生产外包出去。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "中等强国正对冲美国风险",
+    "zh_body": "印度与加拿大新近宣布的贸易协定，反映出两国希望减少对一个奉行胁迫的美国之依赖。唐纳德·特朗普“美国优先”议程的悖论正在于此：他动用一切筹码来榨取让步，反而促使美国的盟友和伙伴联合起来削弱这些筹码。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/recent-wave-of-youth-led-protests-carries-a-stark-lesson-for-vladimir-putin-by-nina-l-khrushcheva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "反抗的幽灵正笼罩着世界的老一代",
+    "zh_body": "俄罗斯总统弗拉基米尔·普京没有从1968年吸取教训——甚至也没有从2026年吸取教训，那一年法国、塞尔维亚、阿尔巴尼亚、印度等地爆发了由年轻人主导的抗议活动。克里姆林宫竭力推行政治服从，包括通过“爱国”学校课程，但这只是在助长一种隐秘却日益壮大的异见。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "超大规模云厂商如何助力削减甲烷排放",
+    "zh_body": "得益于对人工智能基础设施的投资速度，超大规模云厂商有机会为应对气候变化作出重大贡献——并借此赢回一些公众信任。通过利用自身对电力的巨大需求，它们可以大幅减少一种全球“超级污染物”的排放。"
   }
 }

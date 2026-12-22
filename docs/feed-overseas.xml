@@ -6,55 +6,268 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Simon Willison] datasette-lite Web 组件：把 Datasette 塞进网页</title>
-    <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
-    <guid isPermaLink="false">overseas-e006ff0f05c8082c</guid>
-    <pubDate>Mon, 21 Dec 2026 06:50:17 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶智能指数榜首</title>
+    <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
+    <guid isPermaLink="false">overseas-77021dadb6f519a8</guid>
+    <pubDate>Tue, 22 Dec 2026 07:59:32 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>《datasette-lite》Web 组件（Datasette 降临节日历第 20 天）</p>
-<p>Datasette Lite 借助 Pyodide 和 WebAssembly，让 Datasette 完全跑在你的浏览器里——想了解具体原理，可以看之前那期视频。</p>
-<p>直到最近，想在自己的网站上自托管 Datasette Lite，还是个没文档、绕来绕去的麻烦事。我刚发布了一个 datasette-lite npm 包，把 Datasette Lite 变成了可复用的 Web 组件——你可以用 npm 安装，也可以直接从 CDN 加载。</p>
-<p>新的 Datasette Lite Web 组件配置工具提供了一个界面，用来配置 Datasette Lite，还会生成一段可复制粘贴的 HTML。你把这段 HTML 丢进任何应用里，就能从 UNPKG 加载它并展示你自己的数据。</p>
-<p>标签：youtube、datasette、web-components、datasette-lite</p>
+<p>Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。其中 Opus 5.6 在 Artificial Analysis 智能指数上拿下第一，而单任务成本还不到 Fable 5.2 的一半。</p>
+<p>Claude Opus 5.6（max）在智能指数上得分 65，比此前榜首 Fable 5.2 高出 3 分，比 Opus 5.5 高出 10 分。它在各个努力档位上都表现强劲：Opus 5.6（low）的得分甚至高于 Opus 5.5（max），分别是 59 和 55。</p>
+<p>—— Artificial Analysis</p>
+<p>标签：anthropic、claude、artificial-analysis、llm-pricing、generative-ai、ai、llms</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The &amp;lt;datasette-lite&amp;gt; Web Component (Datasette Advent Day 20)
-Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.</p>
-<p>Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.</p>
-<p>The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.</p>
-<p>Tags: youtube, datasette, web-components, datasette-lite</p></blockquote>]]></description>
+<blockquote><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p>
+<p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).</p>
+<p>&amp;mdash; Artificial Analysis</p>
+<p>Tags: anthropic, claude, artificial-analysis, llm-pricing, generative-ai, ai, llms</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] datasette.io 和 Datasette 降临节日历是怎么搭在 Datasette 上的（降临节第 19 天）</title>
-    <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
-    <guid isPermaLink="false">overseas-09f4f39bbaa4d32c</guid>
-    <pubDate>Sun, 20 Dec 2026 07:56:01 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/19/datasette-io/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] Claude 5.6 Sonnet 与 Opus：能力升级，但 Anthropic 会放你用它吗？</title>
+    <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+    <guid isPermaLink="false">overseas-c4be88a329f7690a</guid>
+    <pubDate>Tue, 22 Dec 2026 07:47:39 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>datasette.io（以及 Datasette 降临节日历）是怎么搭在 Datasette 上的（降临节第 19 天）</p>
-<p>这篇文章带你看看 datasette.io 是怎么跑在 Datasette 之上的，新的降临节日历是怎么运作的，以及视频文字稿页面是怎么用 MacWhisper 和 Claude Code 做出来的。另请参阅「烘焙数据」架构模式（The Baked Data architectural pattern）以及 GitHub 上的 simonw/datasette.io 仓库。</p>
-<p>标签：youtube、datasette、baked-data</p>
+<p>Anthropic 今天发布了两款新模型，大概率是圣诞节前的最后一批。Claude Sonnet 5.6 和 Claude Opus 5.6 定价与前代相同，但能力上看起来是大幅升级。订阅用户还能在假期期间享受 2 倍用量上限和一次免费重置。</p>
+<p>不过这次发布被 Anthropic 最近宣布的模型使用新限制抢了风头。Anthropic 联合创始人 Sam McCandlish 的一条推文把这事说得最清楚：</p>
+<p>「从我们的下一代 Opus 模型开始，我们会阻止用于 LLM 预训练的研究。[...]</p>
+<p>具体来说，模型在发现『算力倍增器』方面越来越强：这类算法能让开发者在同等算力下造出更强的模型。</p>
+<p>如果算力倍增器变得随手可得，强大 AI 的风险就会迅速扩散。我不希望 Claude 在没有防护措施的情况下帮助造出危险模型，让别人拿去造生物武器或发动网络攻击。我也不希望 Claude 助长一场人类控制不了的智能爆炸，或者帮威权政府缩小与民主国家的差距。[...]</p>
+<p>我们自己的研究模型没有这些限制。同样的风险也适用于我们，但当我们的模型帮我们找到算力倍增器时，我们会尽力守住它、测试用它造出来的东西，并在需要时放慢脚步。」</p>
+<p>这看起来全都围绕 RSI——递归自我改进。Anthropic 自己的研究已经因为模型的辅助而获得显著提升。他们把这说成安全问题，但很难不让人觉得这是在把梯子抽走——确保外部研究者没法用 Claude 帮自己追上来。</p>
+<p>这项新政策招来一片骂声。一个叫 MITNC-1.0 的新许可证开始流传，意思是「MIT + 禁止 Claude」，对除 Anthropic 以外的所有人按宽松条款提供软件，据说已经出现在 1.1 万个代码仓库里。</p>
+<p>考虑到 GPT-6.3 Astra 和 Gemini 4 Neon 的强劲表现，这两款新 Claude 模型要证明的东西不少。Anthropic 自己公布的基准测试显示它们压过了竞争对手，但实际用起来到底怎么样？</p>
+<p>把 SFO 变成一台踩踏机甲</p>
+<p>新模型发布时，我正坐在旧金山机场的候机厅里，于是自然决定把这座机场变成一台巨型踩踏机甲（之前的机甲项目见 GPT-6.3 Astra、Gemini 4 Neon、Carbon 和 Claude Fable 5.2）。</p>
+<p>我在 Claude 的 iPhone 应用里跑了这个提示词，用的是 Opus 5.6，努力程度设为中等：</p>
+<p>研究 SFO 机场布局的详细示意图，然后给我做一个动画，让机场航站楼全都变成……</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)
-A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.</p>
-<p>Tags: youtube, datasette, baked-data</p></blockquote>]]></description>
+<blockquote><p>Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>
+<p>The release is overshadowed by Anthropic&#x27;s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:</p>
+<p>Starting with our next Opus model, we’ll block research on LLM pretraining. [...]</p>
+<p>In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.</p>
+<p>If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]</p>
+<p>Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.</p>
+<p>This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They&#x27;re framing this as a safety issue, but it&#x27;s hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can&#x27;t use Claude to help them catch up.</p>
+<p>This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for &quot;MIT + NO CLAUDE&quot; has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.</p>
+<p>Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic&#x27;s self-reported benchmarks have them beating the competition, but what are they actually like to use?</p>
+<p>Turning SFO into a stomping mech</p>
+<p>I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mec</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] AI峰会上的“代码/文本鸿沟”：用AI写代码的人与只聊AI的人</title>
-    <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
-    <guid isPermaLink="false">overseas-c67c8d9b0a496c7d</guid>
-    <pubDate>Sun, 20 Dec 2026 05:53:24 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">查看网页原文 ↗</a></p>
+    <title>[Simon Willison] Datasette Files：给 Datasette 加上文件存储与管理</title>
+    <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
+    <guid isPermaLink="false">overseas-3dfe39ce7564497d</guid>
+    <pubDate>Tue, 22 Dec 2026 04:27:51 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/datasette-files/">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>在工作中用过 AI 编程助手的人，和只在聊天框里跟 AI 打过交道的人，之间有一道明显的分界线。凡是借助 AI 写过代码、整理过数据的人，都完全相信 AI 是一种颠覆性技术；而人文社科领域的参与者则更倾向于认为，AI 不过是个被吹过头的引擎，专门把大规模版权侵权变成糟糕的学生作业。</p>
-<p>想跨越这道“代码/文本”的分界线去争论，很难不显得居高临下，或者像个邪教成员。</p>
-<p>—— Maciej Cegłowski，《AI 峰会山顶笔记》</p>
-<p>标签：maciej-cegłowski、编程智能体、生成式 AI、人工智能、大语言模型</p>
+<p>Datasette Files（Datasette 降临节日历第 21 天）</p>
+<p>datasette-files 是一个插件，为 Datasette 增加了文件存储和管理功能。</p>
+<p>文件内容可以存放在 BLOB 表中、文件系统上，或者通过 datasette-files-s3 这类插件存到对象存储里。</p>
+<p>文件可以挂到已有的行上，也可以在上传一批文件后，自动为每个文件在表里生成一行。</p>
+<p>你可以在浏览器里用 Datasette Lite 预览它。</p>
+<p>标签：youtube、datasette、datasette-lite</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.</p>
-<p>It was hard to argue across this code/text divide without sounding condescending or like a cult member.</p>
-<p>&amp;mdash; Maciej Cegłowski, Notes From Atop the AI Summit</p>
-<p>Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms</p></blockquote>]]></description>
+<blockquote><p>Datasette Files (Datasette Advent Day 21)
+datasette-files is a plugin that adds file storage and management to Datasette.</p>
+<p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.</p>
+<p>Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.</p>
+<p>You can preview it in your browser using Datasette Lite.</p>
+<p>Tags: youtube, datasette, datasette-lite</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] YC如何为AI重塑自己：代码量九个月翻四倍</title>
+    <link>https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/</link>
+    <guid isPermaLink="false">overseas-78f3911c9a1c2dc6</guid>
+    <pubDate>Tue, 22 Dec 2026 03:58:55 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>在YouTube上打开视频 ↗</p>
+<p>如今，Y Combinator 的创业公司常常能在三个月的孵化期内，从零做到 200 万美元的年度经常性收入（ARR）。Jared Friedman 认为，在 AI 出现之前，没有哪家公司做到过这一点。本期节目，我们与 Jared 聊了聊——他是 YC 的合伙人，也是 Scribd 的联合创始人——话题是编程智能体如何改变了创业公司乃至 YC 自身开发软件的方式。</p>
+<p>YC 自 2007 年 Paul Graham 写出 Hacker News 起就一直在写软件，但到 2025 年底，它的整个代码库还不到一百万行。然后，Claude Code 在圣诞假期期间变得好用了，YC 在九个月内就突破了 400 万行。一路走来，YC 还为创始人打造了一套 AI 工具，包括一个销售 CRM、一个自动化的法务与财务后台，以及一个用五家 YC 公司工具搭建的 AI 版 YC 办公时间。</p>
+<p>有几件事让我们很意外。一些 YC 公司只靠四个人就做到了 1000 万美元的 ARR。还有一些早期团队，每招一个工程师就配两个销售。Jared 认为，大语言模型写文章的能力反而变差了，因为各家实验室几乎把全部精力都押在了编程上。他还改变了对在太空建数据中心的看法——鉴于各国政府在地球上建数据中心有多难，他现在觉得这主意挺靠谱。</p>
+<p>Jared 还告诉我们，Boom Supersonic 是怎么靠测试喷气发动机赚钱的，以及为什么 YC 的 GPU 集群一上线就卖光了。我们还聊到，为什么怀疑论者总是低估强化学习环境的需求，以及为什么后训练正在回潮。几十年来头一回，软件公司得操心每服务一个新用户要花多少钱。我们讨论了这种变化的原因、为什么下一个大市场是给智能体用的软件，以及为什么创始人对护城河太过执念。</p>
+<p>那张被全网嘲笑的 400 万行代码图</p>
+<p>在我们录制前几周，Jared 发了一张展示 YC 代码库规模的图表。人们嘲笑它是 AI 生成的垃圾。Jared 并不在意。他认为这种反应很快就会过时，因为几乎所有软件很快都会由 AI 来写。更值得问的问题是：一个创业孵化器为什么需要那么多代码？</p>
+<p>答案是，YC 在大部分历史里一直悄悄是一家软件公司。Paul Graham 在 2007 年写出了 Hacker News，还用 Lisp 做了第一个审核申请的工具。后来 Garry Tan 做了 Bookface，这是大多数 YC 创始人每天都在用的私密社交网络。再后来是 Work at a Startup、Startup School 和联合创始人匹配。Jared 把 YC 比作谷歌：投资 Airbnb、Coinbase 和 Stripe 这样的公司赚来的钱，支付了其他所有开销，所以 YC 可以把有用的软件免费送出去。</p>
+<p>限制始终在于一个小团队能写多少代码。YC 的软件团队大约每年增加一个人，到 2025 年底也就十来个人。然后，所有人都在圣诞假期里用……（原文在此处截断）</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Open video on YouTube ↗</p>
+<p>Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software.</p>
+<p>YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies.</p>
+<p>A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth.</p>
+<p>Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats.</p>
+<p>The 4-million-line chart the internet made fun of</p>
+<p>A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by AI. The better question is why a startup accelerator needs that much code at all.</p>
+<p>The answer is that YC has quietly been a software company for most of its history. Paul Graham wrote Hacker News in 2007 and built the first tool for reviewing applications in Lisp. Garry Tan later built Bookface, the private social network that most YC founders use every day. Then came Work at a Startup, Startup School and cofounder matching. Jared compares YC to Google. Funding companies like A</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[One Useful Thing] 我在睡梦中造出的机器</title>
+    <link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
+    <guid isPermaLink="false">overseas-b39a1e6e406bafbe</guid>
+    <pubDate>Tue, 22 Dec 2026 03:38:51 +0800</pubDate>
+    <description><![CDATA[<p><code>One Useful Thing</code> · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>前几天，我用手机拍了一段画质很差的视频：我在台面上打字，但没有真正的键盘，手指下只有光秃秃的台面。我把视频交给 GPT-6.3 Astra，问它：“弄清楚我在打什么字。然后把字母加到视频底部，配上酷炫的动画。”它第一次就认对了文字，还自己决定了怎么分析、怎么让字母在台面上动起来。</p>
+<p>这是个很妙的把戏，而且和我接下来要给你看的所有东西一样，它的意义远远超出 AI 第一眼看上去做了什么。当 AI 能看一段视频就判断出你在打什么字，或者拿无人机航拍画面做安全标注时，这里面既有巨大的好事机会（也有显而易见的监控问题）。而且，当你开始琢磨这些系统在达成目标时到底自己做了多少判断，意义就超出了任务本身。</p>
+<p>这也说明事情推进得有多快。过去六周里，Google、OpenAI 和 Anthropic 各自发布了新模型，三家都说 AI 现在正在帮他们造下一代 AI。所以我们还在沿着 AI 能力的陡峭指数曲线往上爬，每一次发布都能做到上一次做不到的事。我觉得，要说明我们现在处在什么位置，最好的办法是给你看看我过去一周左右用非凡的新模型 Claude Opus 5.6，以及实力接近的竞争对手 GPT-6.3 Astra（显然今早已经过时了，发布还不到一周）和 Gemini 4 Carbon1 做了些什么。我先从做着玩的项目讲起，最后讲我为工作做的那些野心更大的项目。项目越大，你越要留意 AI 自己做了多少选择。</p>
+<p>黄铜做的语言模型，代码做的怪物</p>
+<p>如果 AI 正在帮忙造下一代 AI，我就好奇：几乎不给方向，它会造出什么？我让 Claude Opus 5.6“造一台最不可思议的复杂机器：它得能运转！还得做点小事（也许可以讽刺一下 LLM 要费多大劲才能回答一个问题？）”。然后我就去睡了。醒来时，它跳过了讽刺那部分，直接用虚拟的黄铜齿轮、滑轮和绳子造出了一个真正能用的语言模型，能告诉你你的茶烫不烫。它把每个零件都做成 3D 模型，训练了语言模型，再把结果编码进滑轮的位置和板子上的刻痕里。一开机，那些运动部件就像真正的 LLM 一样，一个词一个词地算出答案（不过它是个很小的语言模型，只认识 24 个词）。</p>
+<p>你可以在这部 12 分钟的短片里看到它怎么运作（YouTube 版本），片子也是 AI 自己写脚本、做动画、配乐的，讲的是它和 LLM 是怎么工作的。不过你真该用这个链接亲手试一下实时版。</p>
+<p>那些画面</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: &amp;#8220;Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.&amp;#8221; It got the text right the first time by deciding how to analyze and animate the letters across the counter.</p>
+<p>This is a fascinating trick, and, like everything else I am going to show you, it has implications that extend far beyond what the AI does at first glance. When an AI can take a video and figure out what you are typing, or take drone footage and annotate it for safety concerns, there are fantastic opportunities for good (and obvious issues with surveillance). And the implications go beyond the task as you start to consider how much judgment these systems now exercise in how they accomplish their goals.
+It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn&amp;#8217;t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon1.  I&amp;#8217;ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.
+A language model made of brass, a monster made of code
+If AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to &amp;#8220;build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a huge amount of work to answer a question?).&amp;#8221; I went to bed. When I woke up, it had skipped the parody and built an actual working language model out of virtual brass gears, pulleys and string, which can tell you whether your tea is hot. It made every part as a 3D model, trained the language model, and encoded the results into the positions of pulleys and the cuts on tablets. Turn it on, and the moving parts work out each word of the answer just as a real</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] YC如何为AI重塑自己：代码破400万行</title>
+    <link>https://latent.space/p/yc-ai/</link>
+    <guid isPermaLink="false">overseas-f09050ca44ce8be6</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/yc-ai/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>最新一期《Forward Deployed》播客由 Basil Chatha 主持。我们很喜欢这一期，因为它从内部视角讲述了 Y Combinator 那场颇具争议的“AI 原生”自我改造。YC 合伙人 Jared Friedman（@snowmaker）解释了 AI 编程如何改变了 YC 自身，以及这对下一代创始人意味着什么。</p>
+<p>完整对话可在 YouTube 观看。</p>
+<p>本期内容</p>
+<p>为什么 YC 的代码库突破了 400 万行</p>
+<p>Bookface 如何演变成一套面向创始人的软件套件</p>
+<p>大多数 YC 合伙人又开始写代码了</p>
+<p>YC 成为自家初创公司的早期客户</p>
+<p>打造 YC 合伙人的 AI 分身</p>
+<p>为 YC 初创公司提供 GPU 资源，以及在太空建数据中心</p>
+<p>创始人如何在 YC 一期训练营期间从零做到 200 万美元 ARR</p>
+<p>为什么创始人现在可以在一期训练营里多次转型</p>
+<p>硬科技在 YC 初创公司中的占比不断上升</p>
+<p>章节</p>
+<p>0:00 冷开场
+0:48 介绍 Jared Friedman
+1:45 那张疯传的 YC 代码库图表
+4:49 YC 如何搭建内部软件
+6:03 走进 Bookface
+12:43 面向创始人的软件工具
+17:28 YC 合伙人重新写代码
+20:57 YC 当客户
+24:38 YC 合伙人的 AI 分身
+36:37 GPU 资源
+43:19 StarCloud
+46:10 AI 原生初创公司训练营
+49:11 更快的转型
+57:48 Agent Phone
+1:01:46 硬科技的崛起</p>
+<p>Jared Friedman · Y Combinator</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.    
+Watch the full conversation on YouTube.    
+In this episode</p>
+<p>Why YC’s codebase blew past 4 million lines</p>
+<p>How Bookface evolved into a suite of software for founders</p>
+<p>Most YC partners are writing code again</p>
+<p>YC becoming an early customer of its own startups</p>
+<p>Building AI avatars of YC partners</p>
+<p>GPU access for YC startups and data centers in space</p>
+<p>How founders can go from zero to $2M ARR during a YC batch</p>
+<p>Why founders can now pivot several times in one batch</p>
+<p>Hard tech’s growing share of YC startups
+    
+Chapters    
+0:00 Cold open
+0:48 Introducing Jared Friedman
+1:45 The viral YC codebase chart
+4:49 How YC built its internal software
+6:03 Inside Bookface
+12:43 Software tools for founders
+17:28 YC partners writing code
+20:57 YC as a customer
+24:38 AI avatars of YC partners
+36:37 GPU access
+43:19 StarCloud
+46:10 AI-native startup batches
+49:11 Faster pivots
+57:48 Agent Phone
+1:01:46 Hard tech’s rise    
+Jared Friedman · Y Combinator</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 推出 Voyager 计划</title>
+    <link>https://openai.com/index/voyager</link>
+    <guid isPermaLink="false">overseas-9935b53850acd722</guid>
+    <pubDate>Mon, 21 Dec 2026 22:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/voyager">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI Voyager 是一项新计划，让企业和研究人员能够用上 AI 能力的下一次重大突破，去解决长期存在的问题，并取得此前不可能实现的结果。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] 2026年Stratechery年度回顾：AI新纪元</title>
+    <link>https://stratechery.com/2026/the-2026-stratechery-year-in-review/</link>
+    <guid isPermaLink="false">overseas-1264d10da5401174</guid>
+    <pubDate>Mon, 21 Dec 2026 19:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我习惯用季节来理解自己的人生和Stratechery。头几年是打出名号、创办事业；接下来的一个季节，是记录科技的一个特定时期——聚合器时代；第三个季节以Stratechery Interviews的创立为标志，承认了我在科技生态中位置的变化。</p>
+<p>今年标志着一个新季节的开始。多亏了AI，科技正在经历我一生中最大的变革，而Stratechery——尤其是Sharp Tech——正在大展拳脚，先从线下视频节目开始。</p>
+<p>这得益于Stratechery商业模式的扩展，纳入了Stripe的赞助；这个新季节让我充满干劲，对2027年我们计划的一切也无比期待。</p>
+<p>以下是过去13年的年度回顾：</p>
+<p>2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013</p>
+<p>今年Stratechery发表了32篇免费文章、101篇订阅者更新和39篇访谈。下面汇总了大部分文章、访谈，以及我精选的一些年度更新。</p>
+<p>浏览量最高的五篇文章</p>
+<p>按页面浏览量统计，Stratechery上浏览量最高的五篇文章：</p>
+<p>谁害怕中国模型？—— 所有人都在担心中国模型，但前沿实验室会没事的；我们需要扶持美国的开源替代方案。</p>
+<p>讣告 —— 黄仁勋的落幕是许多事情的终结，包括英伟达的长期前景、AI泡沫，以及美国看待自身在世界中位置的独特方式。</p>
+<p>The iPhone&#x27;s Last Stand —— Siri算不上最先进，但只要它能用——而且看起来确实能用——对消费市场来说就足够了。</p>
+<p>Anthropic的安全超能力 —— Anthropic对自身安全承诺的信念，给了这家公司放手激进地偏袒自身业务、甚至挑战美国政府的底气。</p>
+<p>苹果与黑客的未来 —— 多年来我在苹果的围墙花园里过得很开心；但有了AI之后，他们的保护措施感觉更像是限制。</p>
+<p>智能体与软件</p>
+<p>微软与软件生存战 —— 微软因产能分配决策在华尔街遭到重挫，而那些决策其实是正确的：最终胜出的软件，会用AI去取代其他软件。</p>
+<p>自主性与创新 —— 在智能体网络安全这件事上，激励机制偏向进攻；正是同样的动态，长期来看会限制在位者、催生初创公司。</p>
+<p>把事情写下来 —— 把事情写下来很有力量，对人类和AI都是如此；但首先要想清楚写什么、为什么写，以及真正把事情做成。</p>
+<p>应用、智能体与聚合 —— 智能体是终极的聚合器；它们揭示了应用只是手段而非目的，而提供智能体是科技界最大的奖赏。</p>
+<p>智能体商务与购物车构建 —— 智能体商务是</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next season was chronicling a specific period of tech — the Aggregators — and the third, defined by the establishment of Stratechery Interviews, was an acknowledgment of my changing place in the tech ecosystem.</p>
+<p>This year marks a new season. Tech is undergoing the most transformative change of my life, thanks to AI, and Stratechery — particularly Sharp Tech — is going big, starting with in-person video episodes.</p>
+<p>This is enabled by an expansion of the Stratechery business model to include sponsorship from Stripe; I am incredibly energized by this new season, and very excited about everything we have planned for 2027.</p>
+<p>Here are the previous 13 Years in Review:</p>
+<p>2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013</p>
+<p>This year Stratechery published 32 free Articles, 101 subscriber Updates, and 39 Interviews. Below is a summary of most of the Articles, Interviews, and a selection of my favorite Updates of the year.</p>
+<p>The Five Most-Viewed Articles</p>
+<p>The five most-viewed Articles on Stratechery according to page views:</p>
+<p>Who’s Afraid of Chinese Models? — Everyone is worried about Chinese models, but the frontier labs will be fine; we need to enable open U.S. alternatives.</p>
+<p>Obituaries — The demise of Jensen Huang was the end of a great many things, including Nvidia’s long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.</p>
+<p>The iPhone’s Last Stand — Siri isn’t state of the art, but as long as it works — and it appears it does — it’s good enough for the consumer market.</p>
+<p>Anthropic’s Safety Superpower — Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.</p>
+<p>Apple and a Hacker’s Future — I was happy for years in Apple’s walled garden; with AI, however, their protections feel like limitations.</p>
+<p>Agents and Software</p>
+<p>Microsoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.</p>
+<p>Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.</p>
+<p>Write Things Down — Writing things down is powerful, for humans and for AI; what comes</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] GPT-Ada 助物理学家攻克数十年难题</title>
+    <link>https://openai.com/index/gpt-ada-physics</link>
+    <guid isPermaLink="false">overseas-446ffdd3202a17c5</guid>
+    <pubDate>Mon, 21 Dec 2026 14:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/gpt-ada-physics">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们为加速膨胀的宇宙建模，并朝着实时模拟标准模型更近一步。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 游戏开发的下一代：OpenAI 用 GPT-Ada 两周做出两款游戏</title>
+    <link>https://openai.com/index/next-generation-game-development</link>
+    <guid isPermaLink="false">overseas-7686e777aa8296aa</guid>
+    <pubDate>Mon, 21 Dec 2026 13:44:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/next-generation-game-development">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 用 GPT-Ada 在两周内做出了两款游戏。我们与电影制作人合作改编了 CRITTERZ，并从零开始打造了 Bite Size Town。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] Anthropic 的护栏挡不住 AI 风险</title>
@@ -137,168 +350,6 @@ So many advancements in AI make it so AI can be trained more efficiently, becomi
 <p>One of the big questions coming 2026 was whether intelligence would become a commodity. The assumption, of course, was that this would</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Latent Space] 上下文层之争：Databricks为何开源Unity Ontology</title>
-    <link>https://latent.space/p/databricks-unity-ontology/</link>
-    <guid isPermaLink="false">overseas-6f199a3390449043</guid>
-    <pubDate>Sat, 19 Dec 2026 01:59:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/databricks-unity-ontology/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>本周，Databricks宣布开源Unity Ontology——一个数据上下文层，此前它被称为Genie Ontology。这紧接在上个月发布新版Genie之后，Genie是该公司“面向企业工作、全天候运行的自主智能体”。</p>
-<p>Databricks还宣布了40亿美元的战略融资，估值达2360亿美元。对于一家起步于2010年代大数据时代的公司来说，它在AI时代的增长相当亮眼——营收年化运行率已突破80亿美元，同比增长超过70%。</p>
-<p>关键在于，Databricks表示最新融资将用于推进Genie和Unity Ontology，这表明Databricks正全力押注企业智能体。它不再只是一家数据湖公司了！</p>
-<p>Unity Ontology架构图；图片来源：Databricks</p>
-<p>为了理解Genie和Unity Ontology如何协同工作，我们采访了Genie产品负责人Ken Wong。</p>
-<p>使用Genie和Unity Ontology</p>
-<p>Wong每天开始工作时，都会和他的智能体做一次“氛围检查”。因为Genie连接了Databricks的产品使用数据和Slack，它会把业务数据与Slack对话关联起来——既包括内部频道，也包括与客户的外部讨论。</p>
-<p>“在过去……姑且说三个月里，[Genie]已经形成了这样一种理解：这些对话如何映射到我关心的个人和话题上，”他解释道。“而且它实际上会帮我起草邮件和Slack消息，让我去联系组织内不同团队，讨论这些不同的热点话题。”</p>
-<p>他开玩笑说，Genie比他能说会道，但更重要的是，“它比我拥有更完整的业务视角。”</p>
-<p>这种更广阔的视角正是得益于Unity Ontology。</p>
-<p>Databricks“数据+AI平台”；图片来源：Databricks官网</p>
-<p>Databricks将Unity Ontology描述为“一个开放的、受治理的上下文层，每家企业都可以拥有它”。</p>
-<p>关于开源，Databricks表示，Unity Ontology的初始实现已发布“在Unity Catalog OSS的一个分支上”，Unity Catalog OSS是该公司现有的治理平台。这两个产品合在一起，“将数据、AI和企业上下文纳入同一个开放治理模型”。</p>
-<p>整体方案还包括Ontology Manager（控制平面）、Unity Ontology MCP以及各种API。Databricks计划支持RDF、OWL、OKF和Apache Ossie等格式的本体导入和导出。</p>
-<p>上下文层市场</p>
-<p>早在6月，我们曾邀请Databricks联合创始人Matei Zaharia和Reynold Xin做客播客，讨论该公司如何从湖仓一体走向完整的数据与AI操作系统。那是在Genie Ontology发布后不久，同期发布的还有Genie One，它将最初的Genie从对话式分析扩展到了更广的范围。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release of a new version of Genie, the company’s “always-on, autonomous agent for enterprise work.”</p>
-<p>Databricks also announced $4 billion in strategic funding at a $236B valuation. For a company that initially began in the big data era of the 2010s, it has been growing remarkably well in the AI era — it’s surpassed an $8 billion revenue run-rate, an increase of more than 70% year-over-year.</p>
-<p>Crucially, Databricks says the latest funding will be used to advance Genie and Unity Ontology, an indication that Databricks is going all-in on enterprise agents. This is no longer just a data lakes company!&amp;nbsp;</p>
-<p>Unity Ontology architecture; diagram by Databricks</p>
-<p>To understand how Genie and Unity Ontology work together, we spoke with Genie product lead, Ken Wong.</p>
-<p>Using Genie and Unity Ontology</p>
-<p>When Wong starts every work day, he does a “vibe check” with his agent. Because Genie is connected to Databricks’ product usage data and Slack, it will correlate business data with Slack conversations — across both internal channels and external discussions with customers.</p>
-<p>“Over the last…let’s call it three months, [Genie] has developed this understanding of how these conversations map to individuals and topics that I care about,” he explained. “And it&#x27;ll actually draft up emails and Slacks for me to go ping different groups inside the organization about these different hot topics.”</p>
-<p>He joked that Genie is more articulate than him, but more importantly “has a much more complete view of the business than I do.”</p>
-<p>That wider view is courtesy of Unity Ontology.</p>
-<p>The Databricks “Data + AI Platform”; diagram via Databricks website</p>
-<p>Databricks describes Unity Ontology as “an open, governed context layer that every business can own.”</p>
-<p>On the open sourcing, Databricks stated that an initial implementation of Unity Ontology has been released “on a branch in Unity Catalog OSS,” the company’s existing governance platform. The two products together “bring data, AI, and enterprise context under one open governance model.”</p>
-<p>Also part of the overall package is Ontology Manager (the control plane), the Unity Ontology MCP, and various APIs. Databricks plans to support ontology import and export in formats including RDF, OWL, OKF and Apache Ossie.</p>
-<p>The context layer market</p>
-<p>Back in June, we had Databri</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] “黑灯工厂”纯属扯淡——Atlassian CEO Mike Cannon-Brookes</title>
-    <link>https://latent.space/p/atlassian/</link>
-    <guid isPermaLink="false">overseas-e6bec482c5724e45</guid>
-    <pubDate>Fri, 18 Dec 2026 23:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/atlassian/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在 YouTube 上观看带注释的完整节目：
-📺 https://youtu.be/5AC_gIAjrtg</p>
-<p>2015 年 $TEAM 上市时，swyx 写过一篇看多它的文章，当时 Atlassian 的年收入大约是 3 亿美元。十年后，ARR 到了 70 亿美元，核心问题依然没变：怎么给团队足够的上下文，让他们围绕最重要的工作协作？（这一次，还要加上智能体！）</p>
-<p>本期内容</p>
-<p>走进 Eduardo Sonnino 和 David Hoang 的 Story Factory，以及那个像素级还原的 Loom 复刻版（16:05）</p>
-<p>把智能体带进会议，和派它替你去开会，是两回事</p>
-<p>Jira 如何把规格说明和团队决策接到 Claude Code、Codex 和 Cursor 上</p>
-<p>Teamwork Graph 如何为单个 Jira 议题挑选上下文，Rovo 又如何让它跨应用可搜索</p>
-<p>DX 从 500 多家组织的 34 万多名工程师身上学到了什么</p>
-<p>10 月份，AI 生成的代码占合并代码的 70%。其中有多少真正留了下来？</p>
-<p>如何把你最优秀的 AI 工程师从“巫师塔”里请出来，带到“市政广场”上</p>
-<p>Dex Horthy 的《No AI Slop Manifesto》，以及哪些改动可以放心跳过人工审查</p>
-<p>如果你按故事点付费，那谁来估算工作量？</p>
-<p>Atlassian 内部如何使用 Dia，以及为什么一个浏览器要跑 Linux 虚拟机才能玩井字棋</p>
-<p>想了解软件开发生命周期如何演进的最新 DX 数据，可以看看 Atlassian 的 AI SDLC Index。
-想了解开发者工具和 Atlassian 创新的最新动态，请访问 jira.dev。</p>
-<p>章节
-00:00 冷开场
-00:57 报道 Atlassian 的 IPO
-03:31 为什么股票代码是 TEAM
-07:37 结对、委派与自主
-09:30 从 AI 新手到 AI 原生
-11:00 从提示词到软件工厂
-13:03 打造 Story Factory
-15:12 从 PR 到可编程资产
-16:05 Loom 演示与 Swift 复刻版
-19:31 Atlassian 为什么开始做 Teamwork Graph
-23:12 一个任务需要多少上下文？
-25:26 把会话变成记忆
-27:29 超越 token 排行榜
-30:30 比较团队与公司
-32:52 有多少 AI 代码能活下来？
-37:01 代码审查与产出的成本
-38:19 按故事点付费
-40:52 巫师塔
-42:19 《No AI Slop Manifesto》
-45:18 一座活的软件工厂
-49:37 一次昂贵的通宵运行
-51:20 The Browser Company、Arc 与 Dia
-54:29 结语</p>
-<p>延伸阅读</p>
-<p>Teamwork Graph CLI</p>
-<p>Atlassian AI SDLC Index</p>
-<p>DX 2026 年 4 月至 10 月的分析</p>
-<p>No AI Slop Manifesto</p>
-<p>敏捷宣言</p>
-<p>The Browser Company 加入 Atlassian</p>
-<p>Dia</p>
-<p>感谢 Atlassian 赞助 Latent Space 并安排本次采访！</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Watch the annotated episode on YouTube:    
-📺 https://youtu.be/5AC_gIAjrtg    
-When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)    
-    
-In this episode</p>
-<p>Inside Eduardo Sonnino and David Hoang’s Story Factory and the pixel-perfect Loom replica (16:05)</p>
-<p>Bringing an agent to a meeting vs. sending it in your place</p>
-<p>How Jira connects specs and team decisions to Claude Code, Codex and Cursor</p>
-<p>How Teamwork Graph picks the context for one Jira issue and Rovo makes it searchable across apps</p>
-<p>What DX learned from 340,000+ engineers across 500+ organizations</p>
-<p>AI’s share of merged code hit 70% in October. How much of it stuck around?</p>
-<p>How to get your best AI engineers out of the “wizard tower” and into the town square</p>
-<p>Dex Horthy’s No AI Slop Manifesto and which changes can safely skip human review</p>
-<p>If you pay by the story point, who gets to estimate the work?</p>
-<p>How Atlassian uses Dia internally and why a browser needs a Linux VM to play tic-tac-toe
-    
-Check out Atlassian&#x27;s AI SDLC Index for the latest DX data on how the software development lifecycle is evolving.    
-For the latest in developer tooling and Atlassian&#x27;s innovation, head over to jira.dev.    
-    
-Chapters    
-00:00 Cold open
-00:57 Covering Atlassian’s IPO
-03:31 Why the ticker is TEAM
-07:37 Pairing, delegation and autonomy
-09:30 From AI novice to AI native
-11:00 From prompts to software factories
-13:03 Building Story Factory
-15:12 From PRs to programmable assets
-16:05 The Loom demo and the Swift replica
-19:31 Why Atlassian started building Teamwork Graph
-23:12 How much context does a task need?
-25:26 Turning sessions into memories
-27:29 Beyond token leaderboards
-30:30 Comparing teams and companies
-32:52 How much AI code survives?
-37:01 Code review and the cost of output
-38:19 Paying by the story point
-40:52 The wizard tower
-42:19 The No AI Slop Manifesto
-45:18 A living software factory
-49:37 A costly overnight run
-51:20 The Browser Company, Arc and Dia
-54:29 Closing thoughts    
-Further reading</p>
-<p>Teamwork Graph CLI</p>
-<p>Atlassian AI SDLC Index</p>
-<p>DX’s April–October 2026 analysis</p>
-<p>No AI Slop Manifesto</p>
-<p>Agile Manifesto</p>
-<p>The Browser Company joins Atlassian</p>
-<p>Dia</p>
-<p>Thanks to Atlassian for sponsoring Latent Space and arranging this interview!</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 如何衡量人类对 AI 代理研究过程的监督</title>
-    <link>https://openai.com/index/human-oversight-of-ai-research</link>
-    <guid isPermaLink="false">overseas-88f5bfc0a828ea1a</guid>
-    <pubDate>Fri, 18 Dec 2026 19:30:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/human-oversight-of-ai-research">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 正在衡量 AI 研究过程中的人类监督情况，追踪 Codex 在设计实验时做出的决策，以及研究人员能识别出这些决策的频率。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Stratechery] Sharp Tech视频上线：造新电脑、OpenAI跳水与Claude小组件、物理世界护城河</title>
     <link>https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/</link>
     <guid isPermaLink="false">overseas-3eb93149fd621fcb</guid>
@@ -320,72 +371,6 @@ Further reading</p>
 <p>If you haven&amp;#8217;t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm.</p>
 <p>We are going to send out these emails about new videos every week; if you don&amp;#8217;t want to receive them, you can update your email preferences on Passport:</p>
 <p>Have a great weekend!</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] ChatGPT 智能界面是怎么做出来的</title>
-    <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-    <guid isPermaLink="false">overseas-88243b2551bd3a7b</guid>
-    <pubDate>Fri, 18 Dec 2026 16:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/how-we-built-intelligent-ui">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>了解 OpenAI 如何用全新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，在 ChatGPT 中打造出智能界面。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 发布 GPT-Live-1.2：支持全双工视频</title>
-    <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-    <guid isPermaLink="false">overseas-59a3bc9939b05d6b</guid>
-    <pubDate>Fri, 18 Dec 2026 16:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/introducing-gpt-live-1-2">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频能力。它能在你分享画面时“看见”内容，同时实时听你说话并作出回应。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 对话亚马逊CEO安迪·贾西：AI投资与代理式电商</title>
-    <link>https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/</link>
-    <guid isPermaLink="false">overseas-0bf516877c72231c</guid>
-    <pubDate>Thu, 17 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>收听本文：</p>
-<p>早上好，</p>
-<p>本周的 Stratechery 访谈对象是亚马逊 CEO 安迪·贾西。贾西在亚马逊 IPO 前三周加入公司，后来成为杰夫·贝佐斯的“技术助理”，之后主导创建了 AWS。在把 AWS 做成全球最重要的业务之一后，贾西于 2021 年接替贝佐斯出任亚马逊 CEO；贝佐斯说过，只有贾西愿意接这个班，他才会退下来。</p>
-<p>在这次访谈中，我们聊了贾西一路走到 CEO 的经历，包括为什么他觉得如果不接这个职位，自己会像个伪君子。我们谈了 AWS 的起源故事，聊了他是否后悔亚马逊在疫情期间的过度扩张，以及这件事对亚马逊在 AI 基础设施上激进投资意味着什么。我们还讨论了为什么贾西认为 AI 是亚马逊有史以来最大的机会、亚马逊与 Anthropic 的关系，最后围绕“代理式电商”到底意味着什么、亚马逊的做法对客户是否有利展开了一场辩论。</p>
-<p>提醒一下，所有 Stratechery 内容（包括访谈）都可以作为播客收听；点击本邮件顶部的链接，就能把 Stratechery 加到你的播客播放器里。</p>
-<p>下面进入访谈：</p>
-<p>对话亚马逊 CEO 安迪·贾西：AI投资与代理式电商</p>
-<p>本次访谈为清晰起见做了轻微编辑。</p>
-<p>话题：
-体育狂热分子 | 早期亚马逊 | 创建 AWS | 成为 CEO | 解决生鲜杂货 | AI 资本开支 | 在商品化市场里竞争 | 代理式电商</p>
-<p>体育狂热分子</p>
-<p>安迪·贾西，欢迎来到 Stratechery。</p>
-<p>AJ：谢谢邀请。</p>
-<p>对我来说这显然是“亚马逊月”，我其实还想谢谢你——你上周生病了，本来你要和 [AWS CEO] 马特·加曼背靠背接受采访，现在我把你们错开了。不过在那之前，我有好多问题想问你，但我不想跳过我一贯的背景问题，因为我一直很喜欢这些。跟我说说你的背景吧。你在哪里长大，小时候想成为什么样的人？</p>
-<p>AJ：很高兴和你聊。我在纽约长大，就在纽约市郊外，家里三个孩子，我排中间。我爸过去是、现在也是体育狂热分子，所以我也成了体育迷，从小打竞技体育。</p>
-<p>我听说你现在还是硬核的范特西体育玩家，是吗？</p>
-<p>AJ：我就是个非常热情、狂热的体育迷，所以看得很多。范特西我也玩一点，但没太多时间，不过关注得很多。我从高中到大学一直打竞技体育，现在依然充满热情。我小时候想当体育解说员，那就是我的梦想。</p>
-<p>所以我上大学时没参加任何招聘，也没上过经济学课，有几个夏天我在……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Listen to this post:</p>
-<p>Good morning,</p>
-<p>This week&amp;#8217;s Stratechery Interview is with Amazon CEO Andy Jassy. Jassy joined Amazon three weeks before its IPO, became Jeff Bezos&amp;#8217; technical assistant, before leading the creation of AWS. Then, after making AWS into one of the most important businesses in the world, Jassy succeeded Bezos as Amazon&amp;#8217;s CEO in 2021; Bezos said he would only step down if Jassy were willing to take the job.</p>
-<p>In this interview, we explore Jassy&amp;#8217;s journey to CEO, including why he would have felt like a hypocrite if he didn&amp;#8217;t accept the job. We cover the origin story of AWS, whether or not he regrets Amazon.com&amp;#8217;s overbuild during COVID, and what that says about Amazon&amp;#8217;s aggressive investments in AI infrastructure. We discuss why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, its relationship with Anthropic, and end with a debate about what agentic commerce means and whether or not Amazon&amp;#8217;s approach is good for customers.</p>
-<p>As a reminder, all Stratechery content, including interviews, is available as a podcast; click the link at the top of this email to add Stratechery to your podcast player.</p>
-<p>On to the Interview:</p>
-<p>An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce</p>
-<p>This interview is lightly edited for clarity.</p>
-<p>Topics:
-A Sports Fanatic | Early Amazon | Starting AWS | Becoming CEO | Solving Grocery | AI Capex | Competing in Commodity Markets | Agentic Commerce</p>
-<p>A Sports Fanatic</p>
-<p>Andy Jassy, welcome to Stratechery.</p>
-<p>AJ: Thanks for having me.</p>
-<p>This is clearly Amazon month for me, I actually want to thank you — you got sick last week, and you were going to be back-to-back with [AWS CEO] Matt Garman, but now I spaced you out. But before then, I have so many questions for you, but I don&amp;#8217;t want to skip over my usual background questions, because I do always love them. Tell me about yours. Where did you grow up, and what did you want to be when you grew up?</p>
-<p>AJ: It&amp;#8217;s great to be with you. I grew up in New York, just outside of New York City, I was the middle of three kids. My dad was, and is, a sports fanatic, and so I became one as well, I grew up playing competitive sports.</p>
-<p>I heard you&amp;#8217;re still a hardcore fantasy sports player, is that right?</p>
-<p>AJ: I&amp;#8217;m just a very passionate, fanatical sports fan, and so I watch a lot. I play a little bit of fantasy, I don&amp;#8217;t have a ton of time for it, but I follow it a lot. I played compet</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

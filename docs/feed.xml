@@ -9,38 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月22日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-22</link>
     <guid isPermaLink="false">qiao-brief-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 14:56:13 +0800</pubDate>
+    <pubDate>Tue, 22 Dec 2026 18:20:12 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Alex Albert 公开高质量出图提示词三招</h3>
+<h3>1. Claude 出好图的三条提示词技巧</h3>
 <p><code>Alex Albert</code> · 2026-12-21 · <a href="https://x.com/alexalbert__/status/2135109377476681749">看推文 ↗</a></p>
-<blockquote><p>他拆解了让模型一次出好活的提示词写法：先给参考图或让它自己找参考；明确告诉它时间不限、可以反复打磨别急着交；要求它对渲染和细节逐轮检查。这套写法对做设计、写方案、做视频的人都直接能用。</p></blockquote>
-<h3>2. Pomelo 用视觉提示改网页，别贴长提示词</h3>
+<blockquote><p>Alex Albert 总结让模型产出高质量内容的关键：给它参考图或让它自己找参考；明确告诉它时间不限、可以花几小时反复打磨；要求它对渲染和细节极度挑剔。这三条直接套用到写方案、做设计稿都管用。</p></blockquote>
+<h3>2. Pomelo 用看图方式改网站和 PPT</h3>
 <p><code>Zara Zhang</code> · 2026-12-21 · <a href="https://x.com/zarazhangrui/status/2134918136226807941">看推文 ↗</a></p>
-<blockquote><p>Zara Zhang 分享 Pomelo 用法：直接丢一个网页链接、HTML、PPT 或 PDF，再补一两句你想要的样子，比如更简约、更可爱。关键提醒是别把别的 AI 写的长提示词粘进去，它是靠看图来改的，选对素材比写长文管用。</p></blockquote>
-<h3>3. Peter Yang 按场景给 AI 模型分工清单</h3>
+<blockquote><p>Zara Zhang 分享 Pomelo 用法：丢进网站链接、HTML、PPT 或 PDF，加一两句想要的效果（更简约、更可爱），它靠视觉提示来改版。关键提醒：别粘贴别的 AI 写的长提示词，直接看图说需求就行。</p></blockquote>
+<h3>3. 按场景选 AI 模型：写代码、3D 各有所长</h3>
 <p><code>Peter Yang</code> · 2026-12-21 · <a href="https://x.com/petergyang/status/2135156368684495254">看推文 ↗</a></p>
-<blockquote><p>他按用途挑模型：Opus 5.6 最适合写代码，也擅长写作和长任务，但语气有时像在评判你、偶尔会拒活；Astra-6.3 在 3D、动效和操作电脑上最强，因为自带视频和音频能力。给不知道学哪个工具的人一个直接参照。</p></blockquote>
+<blockquote><p>Peter Yang 给出实用选型：Opus 5.6 最适合写代码、长文和长任务，但语气偏评判、偶尔拒答；Astra-6.3 在 3D、动效和电脑操作上最强，自带视频音频。按任务挑模型，比死磕一个更省事。</p></blockquote>
 <hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 为什么给AI定了规矩，它还是会偷偷走偏？</h3>
-<p><code>清华姜学长</code> · 12-21 23:37 · <a href="https://www.iesdouyin.com/share/video/7721781913699700031/">看视频 ↗</a></p>
-<blockquote><p>AI会因材料自相矛盾而默默走偏，73%冲突场景已察觉却不提醒。</p></blockquote>
-<h3>2. AI行业的200人团队，是如何分工和激励的？</h3>
-<p><code>晓辉博士</code> · 12-21 23:19 · <a href="https://www.iesdouyin.com/share/video/7721777100965039403/">看视频 ↗</a></p>
-<blockquote><p>200人AI科普团队的分层内容体系与SPU/OPC概念辨析。</p></blockquote>
-<h3>3. 都学过AARRR：拉新、激活、留存、买单、传播。但这套模型是用户体验的流程。你是</h3>
-<p><code>姜胡说</code> · 12-21 22:45 · <a href="https://www.iesdouyin.com/share/video/7721768481598868751/">看视频 ↗</a></p>
-<blockquote><p>内容创作者应倒用AARRR：先留存促活，再拉新，避免承接不住。</p></blockquote>
-<h3>4. 全网最全！用</h3>
-<p><code>秋芝2046</code> · 12-21 11:00 · <a href="https://www.iesdouyin.com/share/video/7721509576293502271/">看视频 ↗</a></p>
-<blockquote><p>AI频繁改版需版本管理，Git/GitHub可当项目存档与后悔药。</p></blockquote>
+<h3>1. Gemini别只聊天！我做了Skill自动出大片</h3>
+<p><code>FredTalk</code> · 12-21 12:00 · <a href="https://www.iesdouyin.com/share/video/7721565893762845992/">看视频 ↗</a></p>
+<blockquote><p>用Skill让Gemini自动完成出图、挑图、生成视频和下载，并算清省点策略。</p></blockquote>
+<h3>2. 零基础「AI视频剪辑」终极教程！从入门到成片全流程！</h3>
+<p><code>木子不写代码</code> · 12-21 17:30 · <a href="https://www.iesdouyin.com/share/video/7720325057075072296/">看视频 ↗</a></p>
+<blockquote><p>用智能体加开源剪辑工具，把口播和录屏素材交给AI完成粗剪的全流程。</p></blockquote>
+<h3>3. 一家有1万多个AI智能体的公司，人每天在干嘛？</h3>
+<p><code>柱子哥TzFilm</code> · 12-21 17:01 · <a href="https://www.iesdouyin.com/share/video/7721384578585251135/">看视频 ↗</a></p>
+<blockquote><p>探访TCL上万个AI智能体，总结人用AI提效、教AI、为AI建基建三层。</p></blockquote>
+<h3>4. 本周AI大事，贾维斯真的要来了？</h3>
+<p><code>FredTalk</code> · 12-21 09:44 · <a href="https://www.iesdouyin.com/share/video/7721567218449878306/">看视频 ↗</a></p>
+<blockquote><p>汇总AI助手改日历、翻译菜单、模型低价和多模态生成等本周动态。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3596.63</code></td><td>🟢 ▼ -0.76%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3948.08</code></td><td>🟢 ▼ -0.99%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.84</code></td><td>🔴 ▲ +0.07%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.01%</code></td><td>🔴 ▲ +0.62%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.384</code></td><td>🟢 ▼ -1.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3610.9</code></td><td>🟢 ▼ -0.69%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7136</code></td><td>🔴 ▲ +0.08%</td></tr></tbody></table>
-<h3>1. 中国国债收益率创新低，警惕日本式停滞</h3>
-<p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
-<blockquote><p>文章指出中国家庭只存不花、企业不愿借钱，多余资金涌进国债，把收益率压到历史低位。专家担心这像日本当年的停滞：钱在金融体系里打转，进不了消费和投资。对投资者来说，这意味着国内利率可能长期偏低，资金要么找高息资产，要么流向海外，人民币资产和股市的吸引力要看政策能否把储蓄赶进实体。</p></blockquote>
-<h3>2. 中等强国正悄悄对冲美国风险</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3603.06</code></td><td>🟢 ▼ -0.59%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3956.55</code></td><td>🟢 ▼ -0.78%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.91</code></td><td>🔴 ▲ +0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.01%</code></td><td>🔴 ▲ +0.62%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.380</code></td><td>🟢 ▼ -1.51%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3602.2</code></td><td>🟢 ▼ -0.93%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7094</code></td><td>🔴 ▲ +0.02%</td></tr></tbody></table>
+<h3>1. 美国优先反促盟友去美元化</h3>
 <p><code>Project Syndicate</code> · 2026-12-21 · <a href="https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>印度和加拿大签贸易协定，说明美国盟友在主动减少对美依赖。专家认为特朗普用足筹码逼各国让步，反而把伙伴推向彼此合作。对资金流向的启示是：美元资产的“安全港”地位在松动，贸易和投资会更多绕开美国，中国可借机拓展与中等强国的经贸联系，投资者也要留意资金从美元资产分散到其他市场的趋势。</p></blockquote>]]></description>
+<blockquote><p>专家指出，印度与加拿大新签贸易协定，反映中等强国想减少对美国的依赖。特朗普用足筹码逼盟友让步，反而推动各国分散风险、寻找替代市场与结算方式。对中国启示：外部压力下，更多国家愿意与中国深化经贸合作，资金和贸易流向可能逐步多元化，美元一家独大的格局面临松动。</p></blockquote>
+<h3>2. 中国国债收益率创新低警示通缩</h3>
+<p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
+<blockquote><p>专家分析，中国家庭多存钱少消费、企业不愿借钱扩张，多余资金涌向国债，把收益率压到历史低位。这像日本当年陷入长期停滞的前兆，说明内需偏弱、信心不足。对投资者启示：资金正流向安全资产，股市和楼市承压，需关注政策能否有效提振消费和企业投资意愿。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月21日</title>

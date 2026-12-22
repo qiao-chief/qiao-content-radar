@@ -6,6 +6,48 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本降 10 倍</title>
+    <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
+    <guid isPermaLink="false">overseas-4e7cd1a29a9b2389</guid>
+    <pubDate>Tue, 22 Dec 2026 11:18:21 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Anthropic 今天发布了 Claude Opus 5.6 和 Sonnet 5.6。三天前，它刚宣布限制外部大模型预训练研究，随后引发了 #DeClaude 的反弹。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>虽然 Fable 5.2 仍是全球第一的大模型，但 Gemini Neon 和广受好评的 GPT 6.3 Astra 已经大幅缩小了差距，所以是时候放出 Anthropic 一直暗示拥有的两个内部模型之一了：按 Anthropic 8 月和 12 月的风险更新，它们分别是 Model 6 和 Model 7。</p>
+<p>智能成本降 10 倍</p>
+<p>两个模型维持前代价格：Opus 每百万输入/输出 token 为 4/20 美元，Sonnet 为 2/10 美元，上下文窗口 100 万 token。在 Artificial Analysis 智能指数上，Opus 5.6 以 65 分（最高档）拿下第一。更有意思的是同等智能水平下的成本——相比前几个小版本，效率提升堪称巨大：</p>
+<p>Opus 5.6 在低档位得 59 分，每任务 1.42 美元；而 Opus 5.5 在最高档位才 55 分，每任务 12.22 美元！！！</p>
+<p>Opus 5.6 在高档位与 GPT-6.3 Astra 最高档位打平（61 分），每任务 2.20 美元对 8.06 美元。</p>
+<p>Sonnet 5.6 在 xhigh 档位得 57 分，每任务 2.80 美元。在成本重叠的区间，低档位的 Opus 往往更划算。</p>
+<p>Anthropic 的一个演示正好接上上周 GPT 拆碎纸机的故事：Opus 5.6 用鼠标和键盘在 13–17 分钟内解开了拼图，五次运行全部成功；Opus 5.5 一次都没完成。另一个演示里，一块兼作电动机的模拟电路板在五次尝试中有三次通过了全部自动设计检查。</p>
+<p>总的来说，这是一个非常非常好的模型，只是被一小撮声音极大的研究者给拖累了——他们不认同新出台的、禁止用这些模型做预训练任务的禁令。</p>
+<p>AI 推特回顾</p>
+<p>头条：Claude Opus 5.6 和 Sonnet 5.6 在安全措施争议中发布</p>
+<p>发生了什么</p>
+<p>Anthropic 于 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，在编程、3D 模拟和成本效率上都有大幅提升——而发布时机正撞上开发者因新限制 AI 预训练研究而发起的抵制。</p>
+<p>模型按原价发布：在 Claude Code 2.1.354 中有人发现 claude-opus-5-6 和 claude-sonnet-5-6（@synthwavedd），加上 The Verge 的报道（@kimmonismus）之后，Anthropic 正式推出这两个模型，上下文窗口 100 万 token，每 token 定价与 5.5 代完全相同（@claudeai、@AnthropicAI、@mikeyk）。</p>
+<p>内部 Model 6 公开面世：根据新发布的系统卡（@AndrewCurran_），Opus 5.6 对应 Anthropic 内部的 Model 6（Model 7 暂时仍留在内部），而 Sonnet 5.6 的能力档位与 Opus 5.5 相当，token 价格却只有大约一半（@kimmonismus、@swyx）。</p>
+<p>重夺前沿基准第一：Opus 5.6 在 Artificial Analysis 智能指数上以 65 分拿下第一（@ArtificialAnlys），与 OpenAI 尚未发布的……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash.</p>
+<p>View post on X ↗</p>
+<p>While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT 6.3 Astra closed a LOT of that gap, so it was time to release one of two internal models that Anthropic had been hinting at having: Model 6 and Model 7 per Anthropic’s August and December risk updates.</p>
+<p>10x drop in cost of intelligence</p>
+<p>Both models keep their predecessors&#x27; prices: Opus $4/$20 and Sonnet $2/$10 per million input/output tokens, with 1M context. On the Artificial Analysis Intelligence Index, Opus 5.6 takes first place at 65 (max). The cost at matched intelligence is more interesting - DRAMATIC efficiency gains from the previous minor generations:</p>
+<p>Opus 5.6 at low scores 59 at $1.42/task, versus Opus 5.5 at max (55 at $12.22/task)!!!</p>
+<p>Opus 5.6 at high matches GPT-6.3 Astra at max (61) for $2.20 vs $8.06/task.</p>
+<p>Sonnet 5.6 at xhigh scores 57 for $2.80/task. Where the costs overlap, lower-effort Opus is often the better deal.</p>
+<p>One of Anthropic&#x27;s demos is a particularly good follow-up to last week&#x27;s GPT unshredding story: Opus 5.6 solved a jigsaw via mouse and keyboard in 13–17 minutes on all five runs. Opus 5.5 finished none. In another demo, a simulated circuit board that doubled as an electric motor passed all automated design checks on three of five attempts.</p>
+<p>All in all, a very very good model, marred by an extremely vocal minority of researchers who disagree with the new prohibition against using these models for pretraining tasks.</p>
+<p>AI Twitter Recap</p>
+<p>Top Story: Claude Opus 5.6 and Sonnet 5.6 Launch Amid Safeguards Backlash</p>
+<p>What Happened</p>
+<p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21—delivering major gains in coding, 3D simulation, and cost-efficiency—directly into the teeth of a developer boycott over its new restrictions on AI pretraining research.</p>
+<p>Models released at unchanged list prices: Following sightings of claude-opus-5-6 and claude-sonnet-5-6 in Claude Code 2.1.354 @synthwavedd and a Verge report @kimmonismus, Anthropic officially launched both models with a 1M-token context window and identical per-token pricing to the 5.5 generation @claudeai, @AnthropicAI, @mikeyk.</p>
+<p>Internal Model 6 ships publicly: According to the newly published system card @AndrewCurran_, Opus 5.6 corresponds to Anthropic’s int</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶智能指数榜首</title>
     <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
     <guid isPermaLink="false">overseas-77021dadb6f519a8</guid>
@@ -290,38 +332,6 @@ Through the next few years, AI models will rapidly evolve, making progress in nu
 Share
 Anthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv &amp;#8212; a startup building tools for better understanding and following AI research &amp;#8212; Anthropic says &amp;#8220;Much of the danger [in AI risks] comes from the risk of discoveries spreading,&amp;#8221; which deserves to be interrogated right next to a quote from George Orwell&amp;#8217;s dystopian 1984: &amp;#8220;It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be.&amp;#8221;
 So many advancements in AI make it so AI can be trained more efficiently, becoming smarter or cheaper. These advancements allow the models to solve harder problems, but also make it easier to scale more ambitious AI safety research agendas. Anthropic thinks we should have neither of these. The path forward for op</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] OpenAI、谷歌、Thinking Machines 齐推实时双工 AI，最低工资水平就能用上</title>
-    <link>https://latent.space/p/ainews-gpt-live-1-2/</link>
-    <guid isPermaLink="false">overseas-34e35f141d9f4f95</guid>
-    <pubDate>Sat, 19 Dec 2026 14:17:33 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-gpt-live-1-2/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>四天前，我们报道了 Skydive 从截图转向连续屏幕视频和音频来做电脑操作。竞争对手的模型在过去三天里纷纷发布……结果在基准测试上被 GPT-Live-1.2 比了下去，这大概就是 Skydive 那个以 API 形式提供的模型。</p>
-<p>12 月 2 日——Gemini 4 Live 和 Live Translate。谷歌报告首段音频延迟 0.39 秒，比 3.8 Live 快 3 倍多，支持主动视频和可选的高推理强度。Live Translate 把初始翻译延迟几乎砍了一半。[AINews 12 月 2 日]</p>
-<p>12 月 16 日——Gemini Live Duplex 1 和 Live 1。谷歌首个全双工音视频模型在 Artificial Analysis 语音到语音指数上以 90.9 分登顶第一。生产版模型 Live 1 同步上线，支持 70 多种语言和 2000 多种音色。[AINews 12 月 16 日]</p>
-<p>12 月 17 日——Inkling Interaction。Thinking Machines 的模型总参数 410B、激活参数 11.6B，能在对话的同时协调工具调用和后端任务。目前以免费美国区 playground 预览形式提供，API 访问初期仅限设计合作伙伴。[AINews 12 月 17 日]</p>
-<p>实时模型负责对话</p>
-<p>GPT-Live-1.2 把 GPT-Live-1 的全双工音频架构扩展到了视频。系统卡描述了一个能看、能听、能说的前端，可以把请求转交给后端推理模型。前端本身没有直接的工具访问权限。对开发者来说，新增的 speech_eagerness 设置控制模型多积极地插话。</p>
-<p>OpenAI 的 8 节 GPT-Live 课程很好地解释了来龙去脉：最初的语音转文字 → 大模型 → 文字转语音流水线，被 GPT-Realtime（原生音频、离散轮次）取代，现在又进化到 GPT-Live（连续音视频、异步委派）。实时模型每秒会多次决定是说话、继续听还是暂停。</p>
-<p>新 API 文档里有几个细节值得划重点：</p>
-<p>自带智能体。OpenAI 可以通过 Responses 管理委派，你也可以接入现有的智能体框架。后端会在对话被打断时继续工作。是否取消任务由你的应用决定。</p>
-<p>多模态委派。在 Responses 模式下，一个请求最多可以包含 8 帧采样视频和用户最近 15 秒的音频（后者需主动开启）。用户沉默时，实时模型也可以根据自己看到的内容发起委派。委派文档</p>
-<p>语音上下文压缩。当 128K 上下文窗口用到 90% 时，GPT-Live 会在同一会话中启动一个替换语音引擎，保留最多 8192 个 token 的对话历史。之前的视频帧会在摘要中丢失。会话文档</p>
-<p>决策即触发器。训练内容展示了如何持续监控输入或输出转录文本，用于界面更新、护栏，或者判断何时强制委派。同一门课还涵盖了从提示词生成语音的内容。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Four days ago, we covered Skydive&#x27;s move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API.</p>
-<p>Dec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2]</p>
-<p>Dec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16]</p>
-<p>Dec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17]</p>
-<p>The live model handles the conversation</p>
-<p>GPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes.</p>
-<p>OpenAI&#x27;s 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.</p>
-<p>A few details from the new API docs worth highlighting:</p>
-<p>Bring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.</p>
-<p>Multimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user&#x27;s most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs</p>
-<p>Voice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026.51：小组件与工作台</title>

@@ -9,22 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月22日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-22</link>
     <guid isPermaLink="false">qiao-brief-2026-12-22</guid>
-    <pubDate>Tue, 22 Dec 2026 08:29:16 +0800</pubDate>
+    <pubDate>Tue, 22 Dec 2026 14:56:13 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Claude Duet 实战：12家餐厅老板全流程管生意</h3>
-<p><code>Peter Yang</code> · 2026-12-21 · <a href="https://x.com/petergyang/status/2134816154845904897">看推文 ↗</a></p>
-<blockquote><p>Claude Duet 负责人分享真实案例：一位拥有12家餐厅的老板，在 Duet 里按部门建了营销、财务、会计等频道，把整盘生意搬进去跑，自称感觉比团队领先半年。另一位摄影师用它找线索。说明非技术老板也能把 AI 当“虚拟部门”用。</p></blockquote>
-<h3>2. Pomelo 上线：把 AI 味设计一键改好看</h3>
-<p><code>Zara Zhang</code> · 2026-12-20 · <a href="https://x.com/zarazhangrui/status/2134708132962283929">看推文 ↗</a></p>
-<blockquote><p>Zara Zhang 放出 Pomelo 演示：把你不满意的落地页、PPT、PDF、客户材料、海报丢进去，它自动改成好看的设计，专门治“AI 生成感太重”的毛病。对做内容、做提案、做客户交付的非技术人，等于多了一个随叫随到的设计助理，可免费试用。</p></blockquote>
-<h3>3. Levie：不能评估的流程，就别谈自动化</h3>
-<p><code>Aaron Levie</code> · 2026-12-21 · <a href="https://x.com/levie/status/2134856154924863991">看推文 ↗</a></p>
-<blockquote><p>Box CEO 指出：过去 AI 聊天工具只是临时问答，所以“评估”不重要；但一旦用后台 Agent 跑业务流程，就必须先有评估标准，否则无法判断对错。给管理者的实操提醒：想用 AI 自动化某件事，先定义“怎样算做对了”，再谈上线。</p></blockquote>
+<h3>1. Alex Albert 公开高质量出图提示词三招</h3>
+<p><code>Alex Albert</code> · 2026-12-21 · <a href="https://x.com/alexalbert__/status/2135109377476681749">看推文 ↗</a></p>
+<blockquote><p>他拆解了让模型一次出好活的提示词写法：先给参考图或让它自己找参考；明确告诉它时间不限、可以反复打磨别急着交；要求它对渲染和细节逐轮检查。这套写法对做设计、写方案、做视频的人都直接能用。</p></blockquote>
+<h3>2. Pomelo 用视觉提示改网页，别贴长提示词</h3>
+<p><code>Zara Zhang</code> · 2026-12-21 · <a href="https://x.com/zarazhangrui/status/2134918136226807941">看推文 ↗</a></p>
+<blockquote><p>Zara Zhang 分享 Pomelo 用法：直接丢一个网页链接、HTML、PPT 或 PDF，再补一两句你想要的样子，比如更简约、更可爱。关键提醒是别把别的 AI 写的长提示词粘进去，它是靠看图来改的，选对素材比写长文管用。</p></blockquote>
+<h3>3. Peter Yang 按场景给 AI 模型分工清单</h3>
+<p><code>Peter Yang</code> · 2026-12-21 · <a href="https://x.com/petergyang/status/2135156368684495254">看推文 ↗</a></p>
+<blockquote><p>他按用途挑模型：Opus 5.6 最适合写代码，也擅长写作和长任务，但语气有时像在评判你、偶尔会拒活；Astra-6.3 在 3D、动效和操作电脑上最强，因为自带视频和音频能力。给不知道学哪个工具的人一个直接参照。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 为什么给AI定了规矩，它还是会偷偷走偏？</h3>
+<p><code>清华姜学长</code> · 12-21 23:37 · <a href="https://www.iesdouyin.com/share/video/7721781913699700031/">看视频 ↗</a></p>
+<blockquote><p>AI会因材料自相矛盾而默默走偏，73%冲突场景已察觉却不提醒。</p></blockquote>
+<h3>2. AI行业的200人团队，是如何分工和激励的？</h3>
+<p><code>晓辉博士</code> · 12-21 23:19 · <a href="https://www.iesdouyin.com/share/video/7721777100965039403/">看视频 ↗</a></p>
+<blockquote><p>200人AI科普团队的分层内容体系与SPU/OPC概念辨析。</p></blockquote>
+<h3>3. 都学过AARRR：拉新、激活、留存、买单、传播。但这套模型是用户体验的流程。你是</h3>
+<p><code>姜胡说</code> · 12-21 22:45 · <a href="https://www.iesdouyin.com/share/video/7721768481598868751/">看视频 ↗</a></p>
+<blockquote><p>内容创作者应倒用AARRR：先留存促活，再拉新，避免承接不住。</p></blockquote>
+<h3>4. 全网最全！用</h3>
+<p><code>秋芝2046</code> · 12-21 11:00 · <a href="https://www.iesdouyin.com/share/video/7721509576293502271/">看视频 ↗</a></p>
+<blockquote><p>AI频繁改版需版本管理，Git/GitHub可当项目存档与后悔药。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3624.26</code></td><td>🔴 ▲ +0.12%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3987.46</code></td><td>🟢 ▼ -0.08%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.78</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.01%</code></td><td>🔴 ▲ +0.62%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.493</code></td><td>🟢 ▼ -0.48%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3639.7</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7089</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
-<h3>1. 印度加拿大抱团，美元霸权松动</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3596.63</code></td><td>🟢 ▼ -0.76%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3948.08</code></td><td>🟢 ▼ -0.99%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.84</code></td><td>🔴 ▲ +0.07%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.01%</code></td><td>🔴 ▲ +0.62%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.384</code></td><td>🟢 ▼ -1.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3610.9</code></td><td>🟢 ▼ -0.69%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7136</code></td><td>🔴 ▲ +0.08%</td></tr></tbody></table>
+<h3>1. 中国国债收益率创新低，警惕日本式停滞</h3>
+<p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
+<blockquote><p>文章指出中国家庭只存不花、企业不愿借钱，多余资金涌进国债，把收益率压到历史低位。专家担心这像日本当年的停滞：钱在金融体系里打转，进不了消费和投资。对投资者来说，这意味着国内利率可能长期偏低，资金要么找高息资产，要么流向海外，人民币资产和股市的吸引力要看政策能否把储蓄赶进实体。</p></blockquote>
+<h3>2. 中等强国正悄悄对冲美国风险</h3>
 <p><code>Project Syndicate</code> · 2026-12-21 · <a href="https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>印度和加拿大签贸易协议，本质是想少依赖美国。专家指出，特朗普用关税逼盟友让步，反而把伙伴推向彼此。对中国的启示：各国都在分散风险，美元资产不再是唯一选择，资金可能更多流向非美市场，人民币和中国资产会受益于这种多元化趋势。</p></blockquote>]]></description>
+<blockquote><p>印度和加拿大签贸易协定，说明美国盟友在主动减少对美依赖。专家认为特朗普用足筹码逼各国让步，反而把伙伴推向彼此合作。对资金流向的启示是：美元资产的“安全港”地位在松动，贸易和投资会更多绕开美国，中国可借机拓展与中等强国的经贸联系，投资者也要留意资金从美元资产分散到其他市场的趋势。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月21日</title>

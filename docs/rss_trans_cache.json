@@ -1,60 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/14/refactoring-tables/": {
-    "zh_title": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）",
-    "zh_body": "用「提取列」重构 Datasette 里的表（Datasette 降临节日历第 14 天）\n\n今天的演示是一个我刚合入、但还没在 alpha 版本里发布的功能——「提取列」（PR 在这里）。它给 Datasette 加了一个界面，用来重构一张非规范化的表：把一列或几列提取出去，单独建一张表，再用外键关联起来。\n\n我正在一步步给 Datasette 增加更多数据清洗方面的功能。这个功能其实就是把 sqlite-utils 的 extract 机制包了一层界面——这已经慢慢成了 Datasette 新功能的一个套路。\n\n\n\n标签：youtube、datasette、sqlite-utils"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/14/sarah-drasner/": {
-    "zh_title": "AI 正在改变 WebAssembly 的性价比",
-    "zh_body": "AI 改变了一些事情：它吸收了大量工具链以及 FFI/绑定层面的摩擦——这些摩擦过去让团队不愿以 WASM 为目标，同时它又催生了对快速、可移植沙箱的巨大新需求。[...]\n\n你不再需要一支谷歌规模的平台团队才会去关心这件事。如果你正在构建插件系统、边缘计算、多客户端共享逻辑，或者为 AI 生成的代码搭建沙箱，那么 WASM 的账已经变了。如果你几年前就把它划掉了，值得重新看一眼。\n\n—— Sarah Drasner，《重新计算我们如何使用 WebAssembly》\n\n标签：沙箱、WebAssembly"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/14/sqlite-utils/": {
-    "zh_title": "sqlite-utils 4.4 发布",
-    "zh_body": "发布：sqlite-utils 4.4\n\n\ntable.transform() 和 table.extract() 现在接受 before_swap= 回调。你可以在数据行复制完成之后、替换表正式取代原表之前，用它来检查或修改替换表。（#1064）\n\n这个功能是 GPT-6.3 Astra 建议的，用来帮助解决 Datasette 中列提取实现的一个边缘情况。\n\n\n\n标签：sqlite-utils、annotated-release-notes"
-  },
-  "overseas:https://openai.com/index/norad-tracks-santa-2026": {
-    "zh_title": "OpenAI 携手 NORAD，为“NORAD 追踪圣诞老人”增添节日魔法",
-    "zh_body": "在节日工坊里，探索 OpenAI 与 NORAD 带来的三项节日活动：给精灵换装、设计你自己的玩具，或者为经典节日故事添上你的创意。"
-  },
-  "overseas:https://openai.com/index/meet-skydive": {
-    "zh_title": "认识 Skydive：让 ChatGPT 实时看并操作你的 Mac",
-    "zh_body": "Skydive 让 ChatGPT 能够实时查看并操作你的 Mac。你可以用打字或语音给它下指令，并在它干活时随时引导它。"
-  },
-  "overseas:https://openai.com/index/preserving-human-understanding": {
-    "zh_title": "超智能时代，如何守住人类的理解力",
-    "zh_body": "OpenAI 阐述了它打算如何让 AI 研究始终处于人类的掌控之下，以及为什么它不会追求完全递归式的自我改进。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/narrative-about-right-wing-wave-europe-latin-america-facile-by-jorge-g-castaneda-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "右翼浪潮真的来了吗？",
-    "zh_body": "不少评论人士把拉美和欧洲最近的选举结果解读为右翼浪潮的铁证。可这种说法不光把左翼的胜选给盖住了，还忽略了一个关键问题：右翼议程里那些重头戏，真要落地，障碍可不小。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/private-credit-fears-are-overblown-by-dambisa-moyo-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "私人信贷危机？目前还谈不上",
-    "zh_body": "债券收益率上升，加上更广泛的金融市场波动，正让私人信贷头寸承受越来越大的压力。不过，从赎回压力减弱到机构资本持续流入，我们有充分理由相信，私人信贷的根基依然相当稳固。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/warren-buffett-fortune-was-subsidized-by-american-taxpayers-and-consumers-by-christopher-marquis-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "沃伦·巴菲特并非资本主义圣人",
-    "zh_body": "“奥马哈先知”在个人生活中或许是个体面人，但他真的是资本主义最佳典范吗？从含糖饮料、廉价汉堡到化石燃料，他最著名的许多投资都投向了那些利润以消费者和纳税人为代价的企业。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/israel-likely-trajectory-under-new-eisenkot-government-by-shlomo-ben-ami-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "内塔尼亚胡之后的以色列",
-    "zh_body": "总理加迪·艾森科特为组建政府做出了经过盘算的让步，他很可能会推动以色列在关键问题上的处理方式有所改善。但他并不支持两国方案——不是因为他拒绝巴勒斯坦自决，而是因为他知道，过去的和平愿景与当前的现实并不相符。"
-  },
-  "overseas:https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/": {
-    "zh_title": "OpenAI 发布 Skydive：实时电脑操作提速 10-26 倍",
-    "zh_body": "半年前，大家对“电脑操作”的吐槽就一个字：慢。慢到我们把它做成了 DevDay 2026 报道的重头戏，还专门采访了 Ari Weinstein。今天，他在 OpenAI 的团队在 Mac 上推出了 Skydive，收获一片叫好：\n\n在 X 上查看帖子 ↗\n\n旧的电脑操作循环是这样的：先请求截图，把截图发给模型，执行一个动作，再请求一张新截图，看看发生了什么。看 OpenAI 示意图的下半部分。模型在动手的同时一直在看。整个桌面以实时视频流的形式传进来，你的声音直接以音频 token 的形式进入模型。等你说出“再往左一点……对，就这儿”的时候，你们俩盯着的屏幕已经变了。\n\n那到底快了 10 倍的是什么？OpenAI 测了 Terra 从“看到屏幕上发生变化”到“点击响应”要花多久。默认模式下快了 17 倍，最快模式下快了 26 倍。应用本身该花的时间你还是得等。在 OSWorld 2.1 上，同一个模型把每个任务从 11 分钟缩短到了大约 2 分钟，准确率差不多。\n\nCodex 电脑操作简史：\n\nAI 推特回顾\n\n头条：OpenAI 发布 Skydive，实时语音驱动的电脑操作\n\n发生了什么\n\n12 月 14 日，OpenAI 推出了 Skydive，这是 ChatGPT/Codex 的一个模式，可以在你说话或打字的同时实时操作你的 Mac。OpenAI 把它定位为一种新的输入范式，而不是一个渐进式的智能体功能。\n\n预热与直播。OpenAI 的“Dive in.”和 Altman 的“今天给你们整点魔法！”之后，是一场太平洋时间上午 11 点的直播（@gdb、@BorisMPower），标签是“以思维的速度使用你的电脑”。@kimmonismus 指出，“即时电脑操作”的传闻得到了证实。\n\n官方发布帖（@OpenAI，约 8.66 万互动）：“你开口。Skydive 动手。”你用语音或文字告诉它你想要什么，然后看着它“以闪电般的速度”发生。\n\n怎么用（@OpenAI）：\n\n更新桌面应用，点击左下角、个人资料旁边的新图标。\n\n你还在说话的时候，它就可以开始动手了。\n\n你可以随时在语音和文字之间切换。\n\nCodex 集成（@OpenAIDevs）：Skydive 也随 Codex 桌面应用一起发布。你可以在动作进行中用语音或文字打断它。开发者示例包括翻查云控制台、测试本地构建，以及摸索不熟悉的工具。\n\n可用范围（@OpenAI、@OpenAIDevs、文档）：\n\n仅限 macOS。\n\n面向欧洲经济区、英国和瑞士以外的 ChatGPT Pro 用户，以及全球的 Business Premium 用户。\n\nWindows 和被排除的地区承诺“很快”推出。\n\n媒体定调。彭博社的 @markgurman：Altman 把 Skydive 比作继多点触控之后的下一代输入范式，控制速度达到“人类或快于人类”的水平。Axios 和 The Rundown 也有报道（“比该公司旧的电脑操作快 10 倍以上”）。\n\n无障碍演示。OpenAI 传播最广的一段视频（@OpenAI，8700 次互动）请来了喜剧演员 Steve Way，他失去了 k"
-  },
-  "x:https://x.com/zarazhangrui/status/2132711133861847322": {
-    "zh_title": "去 YouTube 看视频：https://t.co/Tzc6TiPE6S",
-    "zh_body": "去 YouTube 看视频：https://t.co/Tzc6TiPE6S"
-  },
-  "x:https://x.com/zarazhangrui/status/2132711008917688417": {
-    "zh_title": "手把手教程：我是怎么做出来的",
-    "zh_body": "手把手教程：我是怎么做出来的：https://t.co/7mncnXmnJt"
-  },
-  "x:https://x.com/petergyang/status/2132709803478905193": {
-    "zh_title": "Skydive 打星际2：能赢简单电脑，打不过困难",
-    "zh_body": "又打了几局《星际争霸2》，Skydive 能打赢简单电脑，中等难度可能也行，但遇到困难难度就挂了。\n\n它大局观（宏观运营）不错，但单位微操很差。也许我得买那个 500 的套餐，才能用上 Skydive 的快速模式。"
-  },
   "x:https://x.com/levie/status/2132709049334734938": {
     "zh_title": "AI时代，真正的护城河是什么？",
     "zh_body": "这条推文抓住了未来护城河的一大块核心。\n\n你得先接受一个前提：处理或产出任何数字内容所需的时间和精力，至少被加速了100倍。软件、研究、洞察、网络安全决策、娱乐内容、制造设计，等等，都是如此。\n\n这些东西的产出速度会比以前快上好几个数量级。这意味着，你的护城河不能再像过去某些领域那样，仅仅靠组织产出的数字成果来撑着了。\n\n既然如此，那从长远看，护城河就得是那些因为别的原因而没法以同样速度被加速的东西——比如物理规律的限制、用户或客户之间的网络效应、跟客户建立信任、积累或获取海量数据、深度应对监管或知识产权、基于客户反馈闭环打磨出独特专长或洞察（这些反馈因为某些原因没法被模型捕捉到），等等。\n\n就目前而言，AI还远不能以处理数字内容那样的速度去加速这些领域。随着时间推移，这些护城河的部分强度会减弱，但总体来看，押注它们还是比押注其他选项更稳妥。关键在于搞清楚该重点打磨哪几条。"
@@ -798,5 +742,61 @@
   "macro:https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "超大规模云厂商如何助力削减甲烷排放",
     "zh_body": "得益于对人工智能基础设施的投资速度，超大规模云厂商有机会为应对气候变化作出重大贡献——并借此赢回一些公众信任。通过利用自身对电力的巨大需求，它们可以大幅减少一种全球“超级污染物”的排放。"
+  },
+  "overseas:https://latent.space/p/ainews-claude-opus-sonnet-5-6/": {
+    "zh_title": "Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本降 10 倍",
+    "zh_body": "Anthropic 今天发布了 Claude Opus 5.6 和 Sonnet 5.6。三天前，它刚宣布限制外部大模型预训练研究，随后引发了 #DeClaude 的反弹。\n\n在 X 上查看帖子 ↗\n\n虽然 Fable 5.2 仍是全球第一的大模型，但 Gemini Neon 和广受好评的 GPT 6.3 Astra 已经大幅缩小了差距，所以是时候放出 Anthropic 一直暗示拥有的两个内部模型之一了：按 Anthropic 8 月和 12 月的风险更新，它们分别是 Model 6 和 Model 7。\n\n智能成本降 10 倍\n\n两个模型维持前代价格：Opus 每百万输入/输出 token 为 4/20 美元，Sonnet 为 2/10 美元，上下文窗口 100 万 token。在 Artificial Analysis 智能指数上，Opus 5.6 以 65 分（最高档）拿下第一。更有意思的是同等智能水平下的成本——相比前几个小版本，效率提升堪称巨大：\n\nOpus 5.6 在低档位得 59 分，每任务 1.42 美元；而 Opus 5.5 在最高档位才 55 分，每任务 12.22 美元！！！\n\nOpus 5.6 在高档位与 GPT-6.3 Astra 最高档位打平（61 分），每任务 2.20 美元对 8.06 美元。\n\nSonnet 5.6 在 xhigh 档位得 57 分，每任务 2.80 美元。在成本重叠的区间，低档位的 Opus 往往更划算。\n\nAnthropic 的一个演示正好接上上周 GPT 拆碎纸机的故事：Opus 5.6 用鼠标和键盘在 13–17 分钟内解开了拼图，五次运行全部成功；Opus 5.5 一次都没完成。另一个演示里，一块兼作电动机的模拟电路板在五次尝试中有三次通过了全部自动设计检查。\n\n总的来说，这是一个非常非常好的模型，只是被一小撮声音极大的研究者给拖累了——他们不认同新出台的、禁止用这些模型做预训练任务的禁令。\n\nAI 推特回顾\n\n头条：Claude Opus 5.6 和 Sonnet 5.6 在安全措施争议中发布\n\n发生了什么\n\nAnthropic 于 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，在编程、3D 模拟和成本效率上都有大幅提升——而发布时机正撞上开发者因新限制 AI 预训练研究而发起的抵制。\n\n模型按原价发布：在 Claude Code 2.1.354 中有人发现 claude-opus-5-6 和 claude-sonnet-5-6（@synthwavedd），加上 The Verge 的报道（@kimmonismus）之后，Anthropic 正式推出这两个模型，上下文窗口 100 万 token，每 token 定价与 5.5 代完全相同（@claudeai、@AnthropicAI、@mikeyk）。\n\n内部 Model 6 公开面世：根据新发布的系统卡（@AndrewCurran_），Opus 5.6 对应 Anthropic 内部的 Model 6（Model 7 暂时仍留在内部），而 Sonnet 5.6 的能力档位与 Opus 5.5 相当，token 价格却只有大约一半（@kimmonismus、@swyx）。\n\n重夺前沿基准第一：Opus 5.6 在 Artificial Analysis 智能指数上以 65 分拿下第一（@ArtificialAnlys），与 OpenAI 尚未发布的……"
+  },
+  "x:https://x.com/steipete/status/2135259805732491376": {
+    "zh_title": "品味过时了，这里越来越挤",
+    "zh_body": "品味过时了。这里越来越挤了。https://t.co/xvT3nKawlu"
+  },
+  "x:https://x.com/thsottiaux/status/2135244540336316427": {
+    "zh_title": "OpenAI 新模型发布：X 平台热议",
+    "zh_body": "https://t.co/rRzUsyFkV8"
+  },
+  "x:https://x.com/thsottiaux/status/2135243751832363451": {
+    "zh_title": "Daybreak 用户们，我们还能改进什么？大小都行",
+    "zh_body": "Daybreak 的用户们，我们还能改进什么？大事小事都可以说。"
+  },
+  "x:https://x.com/levie/status/2135220766698537062": {
+    "zh_title": "代码正在吞掉一切：AI 时代的生产力大爆发",
+    "zh_body": "今年一个重大的变化是，编程实际上正在变成大多数事情。这不是因为今天所有东西都是代码，而是因为 AI 在代码和类代码任务上的表现会好得多，以至于它们会吞并大多数其他工作——因为推动这些领域自动化的激励实在太强了。\n\n智能体在电脑操作、工具使用、自己写代码解决问题、或者利用开源工具完成任务方面已经变得非常强，所以你会看到这些领域相关的工作加速推进。\n\n因此，任何看起来像编程的领域，自动化都会更快起飞。结果是，模型在这些类型的任务上会越来越强。同时会有更多工具和软件被做出来，让这些领域的能力更强。\n\n会形成软件生态，让所有这些功能在智能体的加持下能力大幅提升，甚至可能让智能体使用的软件随着时间推移出现类似 RSI（递归自我改进）那样的提升速度。\n\n网络安全、科学研究、医疗健康、制造业、机器人、游戏、动画、电影、金融，以及数百个其他领域，都是与以下能力高度相关的工作领域：你能多快处理信息、在工作流中（常常是不假思索地）使用工具、以及生成新信息（代码、文档、视频等等）。\n\n所有这些领域都会因为靠近代码而迎来生产力的爆发。随着代码吃掉越来越多的任务，越来越多的领域会随着时间推移被加速。"
+  },
+  "x:https://x.com/garrytan/status/2135212958137589999": {
+    "zh_title": "如果ASI让百花齐放，而不是只开一朵？",
+    "zh_body": "如果ASI（超级智能）让百花齐放，而不是只开一朵，会怎样？\n\n要我说，这不仅可能，而且相当大概率——前提是我们争取开放权重、自由的市场准入和竞争。https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS"
+  },
+  "x:https://x.com/petergyang/status/2135208996432990707": {
+    "zh_title": "我们在日本发现了隐藏的荷兰RPG小镇，太惊艳了",
+    "zh_body": "我们在日本发现了隐藏的荷兰RPG小镇，太惊艳了。抄送 @BillyM2k https://t.co/qAbZKJUCNP"
+  },
+  "x:https://x.com/garrytan/status/2135198937200099395": {
+    "zh_title": "玩笑回应：让有这问题的人都去玩GTA6第二章",
+    "zh_body": "玩笑回应：让所有有这个问题的人至少去玩一下《GTA6》的第二章 https://t.co/rrBiS2cMM4"
+  },
+  "x:https://x.com/zarazhangrui/status/2135197012866093109": {
+    "zh_title": "想摆脱Claude味？试试这个去AI味工具",
+    "zh_body": "如果你想给内容去去Claude味，试试 https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn"
+  },
+  "x:https://x.com/garrytan/status/2135196815456899538": {
+    "zh_title": "是的，没错",
+    "zh_body": "是的 https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6"
+  },
+  "x:https://x.com/danshipper/status/2135195716100424133": {
+    "zh_title": "泰勒定律",
+    "zh_body": "泰勒定律 https://t.co/nEsKgH3n3b"
+  },
+  "x:https://x.com/danshipper/status/2135183769107640476": {
+    "zh_title": "看到 @TylerNishida 的作品登上热门推文，真不错！",
+    "zh_body": "看到 @TylerNishida 的作品出现在这里的头条推文里，真挺酷的！https://t.co/fIkfnO1Y4A"
+  },
+  "x:https://x.com/sama/status/2135179055028662577": {
+    "zh_title": "AI 能让互联网比今天安全得多，我们想和密码学界一起做",
+    "zh_body": "AI 可以帮助让互联网比今天安全得多，我们希望与密码学界合作来实现这一点：https://t.co/M0Yvtde1e0"
+  },
+  "macro:https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": {
+    "zh_title": "中国国债收益率创新低，引发日本式停滞担忧",
+    "zh_body": "居民宁愿存钱也不愿花钱，企业也不愿借贷，投资者正越来越多地把过剩的流动性投入政府债券。"
   }
 }

@@ -1,48 +1,4 @@
 {
-  "x:https://x.com/adityaag/status/2132698868924170478": {
-    "zh_title": "苹果可能还没意识到，自家软件生态正被颠覆",
-    "zh_body": "我觉得苹果压根没意识到，他们的软件、操作系统和应用生态现在正被颠覆到什么程度。\n\n而且没错，咱们还是继续聊那个连语音转文字都做不好的 SiriAI 吧。"
-  },
-  "x:https://x.com/petergyang/status/2132694300727406712": {
-    "zh_title": "FarzaTV 与 heyclicky 半年前就开创了这条路",
-    "zh_body": "得给 @FarzaTV 和 @heyclicky 记一功，他们半年前就开创了这条路 https://t.co/jZHNJTwzvL"
-  },
-  "x:https://x.com/rauchg/status/2132663978543534086": {
-    "zh_title": "Vercel 的正确读法：ver·cél，不是 vér·cel",
-    "zh_body": "✅ ver · cél\n❌ vér · cel https://t.co/7zVqOQ0UhM"
-  },
-  "x:https://x.com/danshipper/status/2132646244057034927": {
-    "zh_title": "看看我们对 @every 的完整解读",
-    "zh_body": "看看我们对 @every 的完整解读：https://t.co/xjbqR3dBHL"
-  },
-  "x:https://x.com/swyx/status/2132643502832169199": {
-    "zh_title": "6个月前，电脑操作还被嫌太慢",
-    "zh_body": "6个月前，电脑操作还被认为“太慢”，以至于需要一套全新的训练范式 https://t.co/WAfPhKiK1c https://t.co/IjpZa1kh8N"
-  },
-  "x:https://x.com/alexalbert__/status/2132636504531046574": {
-    "zh_title": "小时候的梦想成真了：AI 实时看着你干活，像托尼·斯塔克一样手把手教你",
-    "zh_body": "这要是我小时候，简直是做梦都想有的东西。一个 AI 看着你干活，一边跟你聊，一边带你把你想要的东西做出来，就跟你是托尼·斯塔克似的。\n\n用不了多久，架个摄像头、实时接受指导就会变成稀松平常的事——从焊接手艺到高尔夫挥杆，什么都能教。https://t.co/9F1J692Ohj"
-  },
-  "macro:https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html": {
-    "zh_title": "中国经济11月持续疲软，关键指标不及预期",
-    "zh_body": "中国经济11月投资低迷态势延续，这个全球第二大经济体的多项关键经济指标表现均不及预期。"
-  },
-  "overseas:https://openai.com/index/the-judgement-bubble": {
-    "zh_title": "判断力泡沫：AI 时代，人类判断为何仍不可替代",
-    "zh_body": "Hemanth Asirvatham 和 Elliott Mokski 探讨了为什么即便有了超级智能 AI，获取建议的成本依然为人类判断力留出了空间。"
-  },
-  "overseas:https://openai.com/index/dynamic-weird-machine-programming": {
-    "zh_title": "OpenAI用GPT-6 Cyber与动态怪机器编程评估NGINX漏洞",
-    "zh_body": "OpenAI 使用 GPT-6 Cyber 和动态怪机器编程（dynamic weird machine programming）对 NGINX HTTP/2 的一个漏洞进行了评估。结果显示，某些缺陷可能比此前认为的更容易被稳定利用。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/15/hn-50906511/": {
-    "zh_title": "如何让自己不越用越笨？保持好奇，往底层学",
-    "zh_body": "这是我在 Hacker News 上对「Ask HN：我该怎么让自己不越用越笨」这个问题的回答。\n\n保持好奇心。\n\n我听过最有用的编程建议之一，来自 Brad Fitzpatrick——他做出了 LiveJournal，还搞出了 memcached 等等一堆东西。\n\n在《Coders at Work》那本书的访谈里，他（大意）说：他不断发现，去学技术栈里更底层的东西，回报特别大。比如在 LiveJournal 的时候，弄明白数据在旋转硬盘盘片上是怎么排布的，就帮他找到了优化网站的新办法。\n\n另外也推荐 Joel Spolsky 的《抽象泄漏定律》：https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a...\n\nAI 让这件事变容易了，因为你能加快自己学不同主题的速度——前提是你用得有心，并且想清楚怎么把它当成学习资源来用。比如我最近就玩得很开心，让它给我做一些能动手操作的讲解小工具。\n\n如果你现在正担心自己没在学东西，那说明你其实已经处在不错的位置上了，因为你正在主动思考自己的成长。顺着这个劲头走，给自己设点挑战，并且提醒自己：要学的新东西永远学不完。\n\n（职业生涯后期我还发现，去学那些远远超出自己舒适区的东西，能让我保持谦卑，也让我一直琢磨怎么成长。比如我一直在社区大学上踢踏舞课，而且我跳得很烂。）\n\n标签：joel-spolsky、brad-fitzpatrick、ai、hacker-news、careers"
-  },
-  "overseas:https://www.bensbites.com/p/computers-and-feet": {
-    "zh_title": "电脑与脚踏板：跟AI说话的新姿势",
-    "zh_body": "今天的研究由 Parallel 赞助：\n为 AI 规模打造的最快、最准的网页搜索。让你的智能体从实时网络中拿到最新鲜的答案，还带来源。Harvey、Notion 和 Rogo 都在生产环境里用它。今天注册，最高可领 80 美元免费额度。\n\n过去几天，我看到一个叫 xQc 的主播用脚踏板跟电脑说话，让 AI 帮他做游戏。\n然后昨天我读 Stratechery，发现 Ben Thompson 桌子底下有三个踏板。\n我听说过有创业公司爱脚爱到实行「进门脱鞋」的办公室政策，但这也太离谱了……\n这是 xQc 演示怎么让 AI 知道他想要角色怎么翻滚的。\n\n附：这篇文章的完整交互版在这里。\n\n他不是游戏开发者。但他知道自己玩的时候，游戏该长什么样、手感该是什么样。\n我也做类似的事（只不过不会在房间里滚来滚去）。我不懂技术，所以我就描述我想怎么体验我要做的东西。\n「我不知道你该怎么弄，你自己想办法。」\n如果我知道怎么搭，我大概会花一半的提示词去教智能体怎么做。但它可能知道更好的办法。\n昨天 OpenAI 发布了 Skydive。它能看见你的屏幕，你一边跟它说话，它一边操作你的电脑。\n英国还没上线，所以我用 Astra 给自己做了个 VPN 应用。\n现在我在芝加哥了。\n\n我想让这个应用好看点，就开始口述提示词，让 Astra 出几张效果图。结果 Skydive 开着，它替我把提示词写好并发出去了。\n效果图回来的时候，「我们俩」一起在看，我问它「你觉得怎么样？」\n它告诉我哪些地方说不通、它会怎么调整。\n「行，就这么办。」\n它就去了，给 Astra 写了一段比我写得强得多的提示词。\n我低估了 Skydive 的能力。这让我想起 Shopify CEO Tobi Lütke 说的「不够有野心的提示」。\n他告诉 AI，有个虚构的工程师朋友找到了让代码快 10 倍的办法；AI 道了歉，然后做到了 6 倍。\n我们对让 AI 做什么、对想象电脑能成为什么，都太没野心了。\n我的孩子已经在看着我对着电脑说话、把东西做出来。我在想，他们会不会比我更擅长回答这个问题：「你想让电脑做什么？」\n看 Skydive 发布会的时候我想，好吧，如果大家都要整天跟电脑说话，那我们得把格子间请回来了。\n我知道这想法挺大胆。\n但我为什么非得跟我的电脑待在一个房间？我直接给它打电话不就行了？或者它直接打给我。\n就算这样，我脑子里还是浮现出它坐在那儿、用我 MacBook 上所有应用的画面。而且我为什么还需要"
-  },
   "overseas:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads": {
     "zh_title": "Hugging Face下载量还能当成功指标吗？",
     "zh_body": "这是我在研究开放模型经济与生态系列中的一篇。系列里的更多文章在这里（付费），数据在这里（免费）。这类以图表为主的文章没有语音讲解。\n\n长期以来，Hugging Face 上所谓的模型“下载量”一直是整个开放模型生态中最流行的采用指标。几年来，我们一直仔细追踪所有最热门大语言模型的下载量，以了解开放模型之间的增长和影响力平衡。最近几个月，我们看到了两个明显的新趋势：\n\n整体下载量放缓，这与 Hugging Face 团队对工具的调整有关。\n\n本地模型的采用量大幅激增，例如 GGML Universal File（GGUF）——这是本地模型最流行的格式。\n\n这让最近的分析变得相当混乱，但也讲出了一些关于人们如何使用开放模型的有趣故事。其他趋势，比如小模型的下载量远超大型模型，则更容易通过我们的“相对采用指标”（RAM）之类的方法来控制。\n\n分享\n\n首先，让我们回顾一下“下载”的定义。通俗地说，它可以被理解为任何从 Hugging Face 仓库中的文件获取信息的网络请求。具体定义见下载文档：\n\n统计模型的下载次数并不是一件简单的事，因为单个模型仓库可能包含多个文件，包括多个模型权重文件（例如分片模型）以及取决于库的不同格式（GGUF、PyTorch、TensorFlow 等）。为了避免重复计算下载（例如把一次模型下载算成多次下载），Hub 使用一组查询文件来进行下载计数。不会从用户那里发送任何信息，也不会为此发起额外调用。计数是在服务器端完成的，由 Hub 在提供文件下载时进行。\n\n对这些文件的每一次 HTTP 请求，包括 GET 和 HEAD，都会被计为一次下载。默认情况下，当没有指定库时，Hub 使用 config.json 作为默认查询文件。否则，查询文件取决于各个库，Hub 可能会检查 pytorch_model.bin 或 adapter_config.json 等文件。\n\n1. 是什么导致了下载量放缓？\n\n工具方面有一个核心变化导致了下载数字的变化。以前，每次用 Transformers 或 vLLM 加载模型，比如 model.from_pretrained(…)，都会被算作一次下载。现在，这些命令会传入一个 resolve_revision 标志，用于检查基础设施上是否有缓存的模型。如果模型已缓存，就不再算作下载。由于许多下载来自 CI/CD 等自动化系统，这导致了下载量的明显下降。"
@@ -798,5 +754,49 @@
   "x:https://x.com/bcherny/status/2135160429538423287": {
     "zh_title": "第一张图表的数据来源",
     "zh_body": "第一张图表的数据来源：\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
+    "zh_title": "datasette-export-database 0.3a3 发布",
+    "zh_body": "发布：datasette-export-database 0.3a3\n\n修复了一个 bug：导出数据库时，如果文件名带有恶意内容，可能触发代码执行。#8\n\n这个问题是我在把该插件集成到另一个项目时，由 Claude Opus 5.6 发现的。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
+    "zh_title": "llm-anthropic 0.32 版本发布",
+    "zh_body": "发布：llm-anthropic 0.32\n\n新增模型 claude-opus-5.6 和 claude-sonnet-5.6 #110\n\n标签：llm、anthropic、claude"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/22/asgi-gzip/": {
+    "zh_title": "asgi-gzip 0.4 版本发布",
+    "zh_body": "发布：asgi-gzip 0.4\n\n我的 asgi-gzip 库模仿了 Starlette 的 gzip 压缩支持，并用一种抓取技术来提醒我该库的变化。\n\n这个版本跟上了 Starlette 最新的实现，包括在线程中为大型响应运行压缩任务（Pyodide 除外，因为该平台不支持额外的线程）。\n\n标签：starlette、gzip、asgi、pyodide"
+  },
+  "overseas:https://openai.com/index/chatgpt-financial-services-updates": {
+    "zh_title": "ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强",
+    "zh_body": "全新升级的ChatGPT金融服务版现已搭载GPT-6.3 Astra：金融推理能力更强，金融搜索体验更佳，新增公司筛选工具，并扩充了金融数据覆盖范围。"
+  },
+  "overseas:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/": {
+    "zh_title": "Stratechery 冬歇：12月22日至1月4日",
+    "zh_body": "Stratechery 将于 2025 年 12 月 22 日至 2026 年 1 月 2 日休刊，下一期 Stratechery Update 将于 1 月 5 日（周二）恢复更新。\n\n此外，Sharp Tech、Sharp China 和 Dithering 三档节目都将在 1 月 4 日那一周回归。Greatest of All Talk 和 Asianometry 则会在假期期间以缩减后的排期继续更新。\n\n完整的 Stratechery 发布日程可在此查看。\n\n圣诞快乐，新年快乐！"
+  },
+  "overseas:https://openai.com/index/openai-safety-cases-update": {
+    "zh_title": "OpenAI 安全案例方法更新：何时启动或暂停训练",
+    "zh_body": "OpenAI 用安全案例来决定何时启动或暂停一次训练运行。我们解释各团队如何评估对齐、遏制与监控。"
+  },
+  "overseas:https://openai.com/index/opening-an-openai-office-in-canada": {
+    "zh_title": "OpenAI 在多伦多开设办公室，本地招人",
+    "zh_body": "OpenAI 正在多伦多开设办公室，并在当地招聘。看看加拿大公司如何用 AI 管理库存、审阅财务文件。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/amr-superbugs-incentives-for-new-antibiotics-and-diagnostics-by-jim-o-neill-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "如何对抗超级细菌",
+    "zh_body": "尽管各国政府和资助方已开始加大对研发新型抗生素的激励力度，但他们现在也必须对诊断技术采取同样的措施，让检测与治疗同步推进。否则，抗生素将继续被过度使用，耐药性也会不断加剧。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/un80-reform-needs-bottom-up-engagement-local-communities-by-marisa-viana-da-silva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "联合国改革成功的关键",
+    "zh_body": "我们该如何改革多边机构，同时又不削弱全球标准——那些数以千万计的人赖以维护自身权利的标准？捍卫多边主义最可靠的办法，确实是让它焕然一新，但任何革新都必须自下而上地构建，而不是自上而下地强加。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/liberal-democracy-and-open-societies-require-self-reflective-civic-virtue-by-thomas-bernt-henriksen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "自由民主的真正威胁",
+    "zh_body": "在当今的民主国家，我们面临的不是开放社会与封闭社会之间的选择，而是开放社会与狭隘、偏执、小气社会之间的选择——后者让我们向内看而非向外看，并放任卑劣的冲动肆意横行。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/america-declining-alcohol-consumption-could-prove-economic-boon-by-todd-g-buchholz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "美国年轻人少喝酒，经济反而受益",
+    "zh_body": "Z世代喝酒比前几代人少得多，美国经济未来几十年都可能从中受益。如果今天的年轻人坚持这种节制的生活方式，那么将来会有更少的美国人，在退休后还要靠纳税人的钱去对抗本可预防的肝病和心脏病。"
   }
 }

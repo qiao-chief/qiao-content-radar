@@ -6,6 +6,96 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] datasette-export-database 0.3a3 发布</title>
+    <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
+    <guid isPermaLink="false">overseas-eb850db32ab8532e</guid>
+    <pubDate>Wed, 23 Dec 2026 07:57:20 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：datasette-export-database 0.3a3</p>
+<p>修复了一个 bug：导出数据库时，如果文件名带有恶意内容，可能触发代码执行。#8</p>
+<p>这个问题是我在把该插件集成到另一个项目时，由 Claude Opus 5.6 发现的。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: datasette-export-database 0.3a3</p>
+<p>Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8</p>
+<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] llm-anthropic 0.32 版本发布</title>
+    <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
+    <guid isPermaLink="false">overseas-9a919a35cbf83acc</guid>
+    <pubDate>Wed, 23 Dec 2026 07:53:09 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：llm-anthropic 0.32</p>
+<p>新增模型 claude-opus-5.6 和 claude-sonnet-5.6 #110</p>
+<p>标签：llm、anthropic、claude</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: llm-anthropic 0.32</p>
+<p>Added models claude-opus-5.6 and claude-sonnet-5.6 #110</p>
+<p>Tags: llm, anthropic, claude</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] asgi-gzip 0.4 版本发布</title>
+    <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
+    <guid isPermaLink="false">overseas-f4b33855187dd6d1</guid>
+    <pubDate>Wed, 23 Dec 2026 07:49:26 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>发布：asgi-gzip 0.4</p>
+<p>我的 asgi-gzip 库模仿了 Starlette 的 gzip 压缩支持，并用一种抓取技术来提醒我该库的变化。</p>
+<p>这个版本跟上了 Starlette 最新的实现，包括在线程中为大型响应运行压缩任务（Pyodide 除外，因为该平台不支持额外的线程）。</p>
+<p>标签：starlette、gzip、asgi、pyodide</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Release: asgi-gzip 0.4
+        
+My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.</p>
+<p>This release catches up to Starlette&#x27;s most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads).
+    
+    
+        
+Tags: starlette, gzip, asgi, pyodide</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>
+    <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+    <guid isPermaLink="false">overseas-485b3725f878d0a2</guid>
+    <pubDate>Wed, 23 Dec 2026 03:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/chatgpt-financial-services-updates">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>全新升级的ChatGPT金融服务版现已搭载GPT-6.3 Astra：金融推理能力更强，金融搜索体验更佳，新增公司筛选工具，并扩充了金融数据覆盖范围。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Stratechery] Stratechery 冬歇：12月22日至1月4日</title>
+    <link>https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/</link>
+    <guid isPermaLink="false">overseas-f3b5337d4755bfa4</guid>
+    <pubDate>Tue, 22 Dec 2026 23:04:04 +0800</pubDate>
+    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Stratechery 将于 2025 年 12 月 22 日至 2026 年 1 月 2 日休刊，下一期 Stratechery Update 将于 1 月 5 日（周二）恢复更新。</p>
+<p>此外，Sharp Tech、Sharp China 和 Dithering 三档节目都将在 1 月 4 日那一周回归。Greatest of All Talk 和 Asianometry 则会在假期期间以缩减后的排期继续更新。</p>
+<p>完整的 Stratechery 发布日程可在此查看。</p>
+<p>圣诞快乐，新年快乐！</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5.</p>
+<p>In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.</p>
+<p>The full Stratechery posting schedule is here.</p>
+<p>Merry Christmas and Happy New Year!</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] OpenAI 安全案例方法更新：何时启动或暂停训练</title>
+    <link>https://openai.com/index/openai-safety-cases-update</link>
+    <guid isPermaLink="false">overseas-bcb138e2775990be</guid>
+    <pubDate>Tue, 22 Dec 2026 20:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/openai-safety-cases-update">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 用安全案例来决定何时启动或暂停一次训练运行。我们解释各团队如何评估对齐、遏制与监控。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本降 10 倍</title>
     <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
     <guid isPermaLink="false">overseas-4e7cd1a29a9b2389</guid>
@@ -48,75 +138,15 @@
 <p>Internal Model 6 ships publicly: According to the newly published system card @AndrewCurran_, Opus 5.6 corresponds to Anthropic’s int</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶智能指数榜首</title>
-    <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
-    <guid isPermaLink="false">overseas-77021dadb6f519a8</guid>
-    <pubDate>Tue, 22 Dec 2026 07:59:32 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/">查看网页原文 ↗</a></p>
+    <title>[OpenAI News] OpenAI 在多伦多开设办公室，本地招人</title>
+    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+    <guid isPermaLink="false">overseas-f0d10c2831494cc6</guid>
+    <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/opening-an-openai-office-in-canada">查看网页原文 ↗</a></p>
 <h2>中文精翻</h2>
-<p>Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。其中 Opus 5.6 在 Artificial Analysis 智能指数上拿下第一，而单任务成本还不到 Fable 5.2 的一半。</p>
-<p>Claude Opus 5.6（max）在智能指数上得分 65，比此前榜首 Fable 5.2 高出 3 分，比 Opus 5.5 高出 10 分。它在各个努力档位上都表现强劲：Opus 5.6（low）的得分甚至高于 Opus 5.5（max），分别是 59 和 55。</p>
-<p>—— Artificial Analysis</p>
-<p>标签：anthropic、claude、artificial-analysis、llm-pricing、generative-ai、ai、llms</p>
+<p>OpenAI 正在多伦多开设办公室，并在当地招聘。看看加拿大公司如何用 AI 管理库存、审阅财务文件。</p>
 <hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p>
-<p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55).</p>
-<p>&amp;mdash; Artificial Analysis</p>
-<p>Tags: anthropic, claude, artificial-analysis, llm-pricing, generative-ai, ai, llms</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Claude 5.6 Sonnet 与 Opus：能力升级，但 Anthropic 会放你用它吗？</title>
-    <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-    <guid isPermaLink="false">overseas-c4be88a329f7690a</guid>
-    <pubDate>Tue, 22 Dec 2026 07:47:39 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/claude-5-6/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Anthropic 今天发布了两款新模型，大概率是圣诞节前的最后一批。Claude Sonnet 5.6 和 Claude Opus 5.6 定价与前代相同，但能力上看起来是大幅升级。订阅用户还能在假期期间享受 2 倍用量上限和一次免费重置。</p>
-<p>不过这次发布被 Anthropic 最近宣布的模型使用新限制抢了风头。Anthropic 联合创始人 Sam McCandlish 的一条推文把这事说得最清楚：</p>
-<p>「从我们的下一代 Opus 模型开始，我们会阻止用于 LLM 预训练的研究。[...]</p>
-<p>具体来说，模型在发现『算力倍增器』方面越来越强：这类算法能让开发者在同等算力下造出更强的模型。</p>
-<p>如果算力倍增器变得随手可得，强大 AI 的风险就会迅速扩散。我不希望 Claude 在没有防护措施的情况下帮助造出危险模型，让别人拿去造生物武器或发动网络攻击。我也不希望 Claude 助长一场人类控制不了的智能爆炸，或者帮威权政府缩小与民主国家的差距。[...]</p>
-<p>我们自己的研究模型没有这些限制。同样的风险也适用于我们，但当我们的模型帮我们找到算力倍增器时，我们会尽力守住它、测试用它造出来的东西，并在需要时放慢脚步。」</p>
-<p>这看起来全都围绕 RSI——递归自我改进。Anthropic 自己的研究已经因为模型的辅助而获得显著提升。他们把这说成安全问题，但很难不让人觉得这是在把梯子抽走——确保外部研究者没法用 Claude 帮自己追上来。</p>
-<p>这项新政策招来一片骂声。一个叫 MITNC-1.0 的新许可证开始流传，意思是「MIT + 禁止 Claude」，对除 Anthropic 以外的所有人按宽松条款提供软件，据说已经出现在 1.1 万个代码仓库里。</p>
-<p>考虑到 GPT-6.3 Astra 和 Gemini 4 Neon 的强劲表现，这两款新 Claude 模型要证明的东西不少。Anthropic 自己公布的基准测试显示它们压过了竞争对手，但实际用起来到底怎么样？</p>
-<p>把 SFO 变成一台踩踏机甲</p>
-<p>新模型发布时，我正坐在旧金山机场的候机厅里，于是自然决定把这座机场变成一台巨型踩踏机甲（之前的机甲项目见 GPT-6.3 Astra、Gemini 4 Neon、Carbon 和 Claude Fable 5.2）。</p>
-<p>我在 Claude 的 iPhone 应用里跑了这个提示词，用的是 Opus 5.6，努力程度设为中等：</p>
-<p>研究 SFO 机场布局的详细示意图，然后给我做一个动画，让机场航站楼全都变成……</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p>
-<p>The release is overshadowed by Anthropic&#x27;s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish:</p>
-<p>Starting with our next Opus model, we’ll block research on LLM pretraining. [...]</p>
-<p>In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.</p>
-<p>If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...]</p>
-<p>Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to.</p>
-<p>This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They&#x27;re framing this as a safety issue, but it&#x27;s hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can&#x27;t use Claude to help them catch up.</p>
-<p>This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for &quot;MIT + NO CLAUDE&quot; has started circulating that provides software on permissive terms for everyone except Anthropic, and has apparently shown up in 11,000 repos already.</p>
-<p>Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic&#x27;s self-reported benchmarks have them beating the competition, but what are they actually like to use?</p>
-<p>Turning SFO into a stomping mech</p>
-<p>I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mec</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette Files：给 Datasette 加上文件存储与管理</title>
-    <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-    <guid isPermaLink="false">overseas-3dfe39ce7564497d</guid>
-    <pubDate>Tue, 22 Dec 2026 04:27:51 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/21/datasette-files/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Files（Datasette 降临节日历第 21 天）</p>
-<p>datasette-files 是一个插件，为 Datasette 增加了文件存储和管理功能。</p>
-<p>文件内容可以存放在 BLOB 表中、文件系统上，或者通过 datasette-files-s3 这类插件存到对象存储里。</p>
-<p>文件可以挂到已有的行上，也可以在上传一批文件后，自动为每个文件在表里生成一行。</p>
-<p>你可以在浏览器里用 Datasette Lite 预览它。</p>
-<p>标签：youtube、datasette、datasette-lite</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Files (Datasette Advent Day 21)
-datasette-files is a plugin that adds file storage and management to Datasette.</p>
-<p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3.</p>
-<p>Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch.</p>
-<p>You can preview it in your browser using Datasette Lite.</p>
-<p>Tags: youtube, datasette, datasette-lite</p></blockquote>]]></description>
+<blockquote><p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] YC如何为AI重塑自己：代码量九个月翻四倍</title>
@@ -234,17 +264,6 @@ Chapters
 Jared Friedman · Y Combinator</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[OpenAI News] OpenAI 推出 Voyager 计划</title>
-    <link>https://openai.com/index/voyager</link>
-    <guid isPermaLink="false">overseas-9935b53850acd722</guid>
-    <pubDate>Mon, 21 Dec 2026 22:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/voyager">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI Voyager 是一项新计划，让企业和研究人员能够用上 AI 能力的下一次重大突破，去解决长期存在的问题，并取得此前不可能实现的结果。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Stratechery] 2026年Stratechery年度回顾：AI新纪元</title>
     <link>https://stratechery.com/2026/the-2026-stratechery-year-in-review/</link>
     <guid isPermaLink="false">overseas-1264d10da5401174</guid>
@@ -288,28 +307,6 @@ Jared Friedman · Y Combinator</p></blockquote>]]></description>
 <p>Microsoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.</p>
 <p>Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.</p>
 <p>Write Things Down — Writing things down is powerful, for humans and for AI; what comes</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] GPT-Ada 助物理学家攻克数十年难题</title>
-    <link>https://openai.com/index/gpt-ada-physics</link>
-    <guid isPermaLink="false">overseas-446ffdd3202a17c5</guid>
-    <pubDate>Mon, 21 Dec 2026 14:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/gpt-ada-physics">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们为加速膨胀的宇宙建模，并朝着实时模拟标准模型更近一步。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 游戏开发的下一代：OpenAI 用 GPT-Ada 两周做出两款游戏</title>
-    <link>https://openai.com/index/next-generation-game-development</link>
-    <guid isPermaLink="false">overseas-7686e777aa8296aa</guid>
-    <pubDate>Mon, 21 Dec 2026 13:44:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/next-generation-game-development">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 用 GPT-Ada 在两周内做出了两款游戏。我们与电影制作人合作改编了 CRITTERZ，并从零开始打造了 Bite Size Town。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] Anthropic 的护栏挡不住 AI 风险</title>
@@ -358,29 +355,6 @@ So many advancements in AI make it so AI can be trained more efficiently, becomi
 <p>Andy Jassy on Amazon, AWS, and Agents. This week’s Stratechery Interview with Amazon CEO Andy Jassy provides a capstone of sorts to two months of Stratechery and Sharp Tech conversations on the future of agents and e-commerce (and Amazon&amp;#8217;s role in it), but I’ll add two qualifiers here. First, e-commerce aside, as usual my favorite part of the interview was the background section where we heard about Jassy’s beginnings in business (and his takeover from Bezos in 2021). Second, while Jassy provides a nice bookend to the past few months of coverage, I have no doubt the lively debates over agentic commerce (and the future of advertising businesses) will continue throughout 2027. — AS</p>
 <p>Presented by</p>
 <p>One of the big questions coming 2026 was whether intelligence would become a commodity. The assumption, of course, was that this would</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] Sharp Tech视频上线：造新电脑、OpenAI跳水与Claude小组件、物理世界护城河</title>
-    <link>https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/</link>
-    <guid isPermaLink="false">overseas-3eb93149fd621fcb</guid>
-    <pubDate>Fri, 18 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Sharp Tech首次推出视频版。你有两种观看方式：YouTube 或 Spotify。</p>
-<p>YouTube</p>
-<p>Spotify</p>
-<p>此外，周日将在订阅者专属频道上线一期订阅者专享节目；本周话题包括软件调试、智能体与个人理财、“Why Not?”时代、体育方面的担忧、手表、电影等等。</p>
-<p>如果你还没有把订阅源添加到播客播放器，可以到 sharptech.fm 添加。</p>
-<p>我们每周都会发送这类新视频通知邮件；如果你不想收到，可以在 Passport 上更新你的邮件偏好设置：</p>
-<p>周末愉快！</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify.</p>
-<p>YouTube</p>
-<p>Spotify</p>
-<p>In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week&amp;#8217;s topics include debugging software, agents and personal finance, the &amp;#8220;Why Not?&amp;#8221; era, Sports worries, watches, movies, and more.</p>
-<p>If you haven&amp;#8217;t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm.</p>
-<p>We are going to send out these emails about new videos every week; if you don&amp;#8217;t want to receive them, you can update your email preferences on Passport:</p>
-<p>Have a great weekend!</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

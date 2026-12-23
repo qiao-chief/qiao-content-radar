@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月23日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-23</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 08:29:14 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Opus 5.6 来了，Sonnet 只配干杂活</h3>
+<p><code>Swyx</code> · 2026-12-21 · <a href="https://x.com/swyx/status/2135134970553528709">看推文 ↗</a></p>
+<blockquote><p>Swyx 拆解新模型：Opus 5.6 就是原代号 model 6，内部版 model 7 也没强多少；Sonnet 已被同价位 Opus 全面碾压，只适合每任务成本低于 1 美元的简单活。选模型时别再默认用 Sonnet。</p></blockquote>
+<h3>2. 让 AI 出好活的三个提示词技巧</h3>
+<p><code>Alex Albert</code> · 2026-12-21 · <a href="https://x.com/alexalbert__/status/2135109377476681749">看推文 ↗</a></p>
+<blockquote><p>Alex Albert 总结高质量输出的关键：给模型参考图或让它自己找参考；告诉它时间不限、可以花几小时反复打磨，别提前收工；要求它对渲染、迭代、检查每个细节都较真。这套写法对做视频、设计、长任务都管用。</p></blockquote>
+<h3>3. Pomelo 改设计：别贴长提示词，用图说话</h3>
+<p><code>Zara Zhang</code> · 2026-12-21 · <a href="https://x.com/zarazhangrui/status/2134918136226807941">看推文 ↗</a></p>
+<blockquote><p>Zara Zhang 分享 Pomelo 用法：丢给它一个网站链接、HTML、PPT 或 PDF，再加一两句想要的效果（比如更极简、更可爱）即可。关键是别粘贴别的 AI 写的长提示词，它靠视觉提示工作，直接给素材和方向最有效。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3603.06</code></td><td>🟢 ▼ -0.59%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3956.55</code></td><td>🟢 ▼ -0.78%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.91</code></td><td>🔴 ▲ +0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.01%</code></td><td>🔴 ▲ +0.02%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.380</code></td><td>🟢 ▼ -1.51%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3616.7</code></td><td>🟢 ▼ -0.53%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7094</code></td><td>🟢 ▼ -0.01%</td></tr></tbody></table>
+<h3>1. 中国国债收益率创新低，通缩风险升温</h3>
+<p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
+<blockquote><p>文章指出中国居民只存不花、企业不愿借钱，多余资金涌入国债，把收益率压到历史低位，市场担心重演日本式长期停滞。对投资者启示：国内利率易下难上，资金更倾向安全资产，需关注政策能否把储蓄赶向消费和投资。</p></blockquote>
+<h3>2. 中等国家正对冲美国，美元信任松动</h3>
+<p><code>Project Syndicate</code> · 2026-12-21 · <a href="https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>印度与加拿大签贸易协定，意在减少对强势美国的依赖。专家认为特朗普用足筹码逼盟友让步，反而推动各国分散风险、另找贸易和结算伙伴。对中国启示：外部资金和贸易格局在重组，美元资产不再是唯一避风港，需留意资金流向变化。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月22日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-22</link>
     <guid isPermaLink="false">qiao-brief-2026-12-22</guid>
@@ -388,40 +412,6 @@
 <h3>2. 特朗普政策或动摇美元，欧元有机会但没接住</h3>
 <p><code>Project Syndicate</code> · 2026-12-09 · <a href="https://www.project-syndicate.org/commentary/europe-wants-to-globalize-the-euro-but-not-taking-steps-by-barry-eichengreen-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
 <blockquote><p>专家指出，特朗普重返白宫后一系列货币和经济政策失误，可能让世界开始寻找美元的替代品，欧元是最自然的候选。但欧洲自己没抓住这个机会，还没真正迈出那一步。对中国的启示是：美元一家独大的格局出现松动迹象，但短期美元仍是主导，资金流向不会一夜转向，配置上可留意欧元资产的中长期机会，但别过早下重注。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月9日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-09</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 19:52:04 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Nano Banana 3 接入 Flow：拖拽改图</h3>
-<p><code>Josh Woodward</code> · 2026-12-08 · <a href="https://x.com/joshwoodward/status/2130413153288876277">看推文 ↗</a></p>
-<blockquote><p>Google 图像新模型上线 Flow，支持透明背景、物体分割、字体颜色样式控制，还能拖拽移动元素、圈选标注直接改图。做海报、PPT 配图、社媒素材的人不用再反复写提示词，像修图软件一样点着改。</p></blockquote>
-<h3>2. 对 AI 说「skillify」让它记住做法</h3>
-<p><code>Garry Tan</code> · 2026-12-08 · <a href="https://x.com/garrytan/status/2130360804856004849">看推文 ↗</a></p>
-<blockquote><p>YC 总裁 Garry Tan 分享：想让 AI 把某件事做得更好，就说「skillify」，它会把这个做法写进自己的技能文件，以后自动照做。不用懂代码，普通人也能让 AI 越用越顺手，省去每次重复交代。</p></blockquote>
-<h3>3. Claude 接入 QuickBooks 管账对账</h3>
-<p><code>Claude</code> · 2026-12-08 · <a href="https://x.com/claudeai/status/2130290328305565878">看推文 ↗</a></p>
-<blockquote><p>Claude 现在能连 QuickBooks，自动给公司交易分类、核对账户、管理账单，改完先给你确认再保存。美国所有 Claude 套餐可用。小老板和非财务背景的管理者，记账对账这类杂活可以交给 AI 打下手。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. AI小白卡住的6个词，一次全讲明白！</h3>
-<p><code>FredTalk</code> · 12-08 08:00 · <a href="https://www.iesdouyin.com/share/video/7716549461081689385/">看视频 ↗</a></p>
-<blockquote><p>用聊天框、点单窗口等生活比喻讲清终端、API等六个AI入门术语，非技术人可直接听懂。</p></blockquote>
-<h3>2. 国产视频模型的DeepSeek时刻来了</h3>
-<p><code>FredTalk</code> · 12-08 18:47 · <a href="https://www.iesdouyin.com/share/video/7716882931138071818/">看视频 ↗</a></p>
-<blockquote><p>国产视频模型Happy One的数字人口播对比测试，口型误差约10ms，成本降至约四分之一。</p></blockquote>
-<h3>3. 什么？这是数字人！全自动剪辑大升级</h3>
-<p><code>FredTalk</code> · 12-08 14:02 · <a href="https://www.iesdouyin.com/share/video/7716809681242557734/">看视频 ↗</a></p>
-<blockquote><p>数字人口播从原图三视图打磨到多机位生成的完整流程，单期成本从几十元降到十几元。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3635.07</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.85</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.54</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.00%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.655</code></td><td>🟢 ▼ -0.84%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3800.8</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6757</code></td><td>🔴 ▲ +0.03%</td></tr></tbody></table>
-<h3>1. 特朗普施压美联储要求最低利率</h3>
-<p><code>CNBC Economy</code> · 2026-12-09 · <a href="https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html">看原文 ↗</a></p>
-<blockquote><p>特朗普公开要求美联储把利率降到全球最低，但市场普遍预期这次仍会加息25个基点来压通胀。这说明白宫和美联储在利率方向上公开较劲，美元短期走势会更看政治博弈而非纯经济数据。对国内投资者来说，美元和人民币汇率波动可能加大，做外贸或持有美元资产的要留好缓冲。</p></blockquote>
-<h3>2. 中国产业政策投入是美国的五倍</h3>
-<p><code>CNBC Economy</code> · 2026-12-09 · <a href="https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html">看原文 ↗</a></p>
-<blockquote><p>专家指出2019到2024年中国在产业政策上花了超5万亿美元，是美国的五倍多，黄仁勋的热度掩盖了中美科技竞争的真实格局。这意味着中国在制造和科技供应链上的国家投入仍在加码，相关板块有政策托底，但也可能招来更多外部摩擦。对资金流向的启示是：别只盯美国科技股，中国政策受益方向值得单独跟踪。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

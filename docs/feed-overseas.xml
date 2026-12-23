@@ -6,6 +6,28 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 用 OpenTelemetry 追踪 Datasette 慢 SQL</title>
+    <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+    <guid isPermaLink="false">overseas-92c366383e30cea8</guid>
+    <pubDate>Wed, 23 Dec 2026 07:58:27 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Alex Garcia 今年早些时候给 Datasette 加上了 OpenTelemetry 支持。在今天的 Datasette Advent 视频里，他用这套功能在一个基于 700 万条航班数据的仪表盘上揪出了一条慢 SQL 查询，然后用索引把它修好了。</p>
+<p>视频里用到了下面这几个插件，全都是 Alex 做的：</p>
+<p>datasette-otel-viewer：在本地调试 trace</p>
+<p>datasette-otel-otlp-exporter：把 trace 发到 OTLP 端点
+datasette-otel-file-exporter：把 trace 导出成 JSON 或 Parquet，可以存本地，也可以存到 S3</p>
+<p>标签：youtube、datasette、alex-garcia、opentelemetry</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
+Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>
+<p>The video features these plugins, all created by Alex:</p>
+<p>datasette-otel-viewer for debugging traces locally</p>
+<p>datasette-otel-otlp-exporter for sending them to OTLP endpoints</p>
+<p>datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3</p>
+<p>Tags: youtube, datasette, alex-garcia, opentelemetry</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] datasette-export-database 0.3a3 发布</title>
     <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
     <guid isPermaLink="false">overseas-eb850db32ab8532e</guid>
@@ -34,27 +56,6 @@
 <blockquote><p>Release: llm-anthropic 0.32</p>
 <p>Added models claude-opus-5.6 and claude-sonnet-5.6 #110</p>
 <p>Tags: llm, anthropic, claude</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] asgi-gzip 0.4 版本发布</title>
-    <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
-    <guid isPermaLink="false">overseas-f4b33855187dd6d1</guid>
-    <pubDate>Wed, 23 Dec 2026 07:49:26 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/asgi-gzip/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：asgi-gzip 0.4</p>
-<p>我的 asgi-gzip 库模仿了 Starlette 的 gzip 压缩支持，并用一种抓取技术来提醒我该库的变化。</p>
-<p>这个版本跟上了 Starlette 最新的实现，包括在线程中为大型响应运行压缩任务（Pyodide 除外，因为该平台不支持额外的线程）。</p>
-<p>标签：starlette、gzip、asgi、pyodide</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: asgi-gzip 0.4
-        
-My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.</p>
-<p>This release catches up to Starlette&#x27;s most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads).
-    
-    
-        
-Tags: starlette, gzip, asgi, pyodide</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>

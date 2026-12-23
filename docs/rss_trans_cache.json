@@ -1,12 +1,4 @@
 {
-  "overseas:https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads": {
-    "zh_title": "Hugging Face下载量还能当成功指标吗？",
-    "zh_body": "这是我在研究开放模型经济与生态系列中的一篇。系列里的更多文章在这里（付费），数据在这里（免费）。这类以图表为主的文章没有语音讲解。\n\n长期以来，Hugging Face 上所谓的模型“下载量”一直是整个开放模型生态中最流行的采用指标。几年来，我们一直仔细追踪所有最热门大语言模型的下载量，以了解开放模型之间的增长和影响力平衡。最近几个月，我们看到了两个明显的新趋势：\n\n整体下载量放缓，这与 Hugging Face 团队对工具的调整有关。\n\n本地模型的采用量大幅激增，例如 GGML Universal File（GGUF）——这是本地模型最流行的格式。\n\n这让最近的分析变得相当混乱，但也讲出了一些关于人们如何使用开放模型的有趣故事。其他趋势，比如小模型的下载量远超大型模型，则更容易通过我们的“相对采用指标”（RAM）之类的方法来控制。\n\n分享\n\n首先，让我们回顾一下“下载”的定义。通俗地说，它可以被理解为任何从 Hugging Face 仓库中的文件获取信息的网络请求。具体定义见下载文档：\n\n统计模型的下载次数并不是一件简单的事，因为单个模型仓库可能包含多个文件，包括多个模型权重文件（例如分片模型）以及取决于库的不同格式（GGUF、PyTorch、TensorFlow 等）。为了避免重复计算下载（例如把一次模型下载算成多次下载），Hub 使用一组查询文件来进行下载计数。不会从用户那里发送任何信息，也不会为此发起额外调用。计数是在服务器端完成的，由 Hub 在提供文件下载时进行。\n\n对这些文件的每一次 HTTP 请求，包括 GET 和 HEAD，都会被计为一次下载。默认情况下，当没有指定库时，Hub 使用 config.json 作为默认查询文件。否则，查询文件取决于各个库，Hub 可能会检查 pytorch_model.bin 或 adapter_config.json 等文件。\n\n1. 是什么导致了下载量放缓？\n\n工具方面有一个核心变化导致了下载数字的变化。以前，每次用 Transformers 或 vLLM 加载模型，比如 model.from_pretrained(…)，都会被算作一次下载。现在，这些命令会传入一个 resolve_revision 标志，用于检查基础设施上是否有缓存的模型。如果模型已缓存，就不再算作下载。由于许多下载来自 CI/CD 等自动化系统，这导致了下载量的明显下降。"
-  },
-  "overseas:https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/": {
-    "zh_title": "湖人转播权交易与MLB停摆：免费分发改变一切",
-    "zh_body": "湖人队可能失去他们的区域体育网络（RSN）转播协议；这背后的原因也解释了另一桩体育大事：美国职业棒球大联盟（MLB）的停摆。免费分发改变了一切。"
-  },
   "overseas:https://openai.com/index/enterprise-ai-in-2027": {
     "zh_title": "AI应用加速，企业间的差距也在拉大",
     "zh_body": "2026年，企业级AI的使用量增长了一倍多，智能体（Agent）也在各行业铺开。来看看前沿企业是怎么用AI的，以及如何为2027年的智能体企业做好准备。"
@@ -798,5 +790,13 @@
   "macro:https://www.project-syndicate.org/commentary/america-declining-alcohol-consumption-could-prove-economic-boon-by-todd-g-buchholz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "美国年轻人少喝酒，经济反而受益",
     "zh_body": "Z世代喝酒比前几代人少得多，美国经济未来几十年都可能从中受益。如果今天的年轻人坚持这种节制的生活方式，那么将来会有更少的美国人，在退休后还要靠纳税人的钱去对抗本可预防的肝病和心脏病。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
+    "zh_title": "用 OpenTelemetry 追踪 Datasette 慢 SQL",
+    "zh_body": "Alex Garcia 今年早些时候给 Datasette 加上了 OpenTelemetry 支持。在今天的 Datasette Advent 视频里，他用这套功能在一个基于 700 万条航班数据的仪表盘上揪出了一条慢 SQL 查询，然后用索引把它修好了。\n\n视频里用到了下面这几个插件，全都是 Alex 做的：\n\ndatasette-otel-viewer：在本地调试 trace\n\ndatasette-otel-otlp-exporter：把 trace 发到 OTLP 端点\ndatasette-otel-file-exporter：把 trace 导出成 JSON 或 Parquet，可以存本地，也可以存到 S3\n\n标签：youtube、datasette、alex-garcia、opentelemetry"
+  },
+  "macro:https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
+    "zh_title": "日本三大银行押注印度信贷热潮，豪掷数十亿美元",
+    "zh_body": "日本银行业巨头正豪掷数十亿美元押注印度的经济增长，而西方银行则在谨慎观望这个市场的扩张机会。"
   }
 }

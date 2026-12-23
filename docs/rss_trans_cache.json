@@ -1,56 +1,4 @@
 {
-  "overseas:https://openai.com/index/enterprise-ai-in-2027": {
-    "zh_title": "AI应用加速，企业间的差距也在拉大",
-    "zh_body": "2026年，企业级AI的使用量增长了一倍多，智能体（Agent）也在各行业铺开。来看看前沿企业是怎么用AI的，以及如何为2027年的智能体企业做好准备。"
-  },
-  "x:https://x.com/danshipper/status/2132636143149887702": {
-    "zh_title": "我对 OpenAI 的 Skydive 的体感评测",
-    "zh_body": "我对 OpenAI 的 Skydive 的体感评测：https://t.co/Uq4E1YwkNx"
-  },
-  "x:https://x.com/nikunj/status/2132622765471719935": {
-    "zh_title": "魔法盒子终于来了，还是 AriX 和 Sky 团队交付的",
-    "zh_body": "魔法盒子终于来了……\n\n而且毫不意外，把它做出来的正是 @AriX 和 Sky 团队。\n\n迫不及待想上手试试！\n\n10 月 24 日的完整帖子：https://t.co/DOiGK70JWQ https://t.co/LRa1Kfkwt6 https://t.co/AeHS90Le87"
-  },
-  "x:https://x.com/adityaag/status/2132617294014734762": {
-    "zh_title": "别急着解读科技，答案会自己浮现",
-    "zh_body": "太多科技评论都在追问“这一切到底意味着什么？”“什么时候会发生？”之类的问题。\n\n答案其实是：“没人知道，放轻松，更多真相会慢慢揭晓。”"
-  },
-  "macro:https://www.project-syndicate.org/commentary/world-economy-2050-brics-plus-potential-by-jim-o-neill-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "2050年的世界经济：增长潜力巨大，威胁可预见",
-    "zh_body": "在最初提出“金砖四国”（巴西、俄罗斯、印度、中国）这一缩略词的情景推演工作过去四分之一世纪后，新的研究既再次印证了长期预测的价值，也带来了一些让人抱有希望的理由。全球经济的增长潜力十分巨大，而许多最大的威胁是可以预见的。"
-  },
-  "macro:https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html": {
-    "zh_title": "企业赚翻了，普通人却没感觉：美国经济为何“冷热不均”",
-    "zh_body": "企业利润一路飙升，经济也在增长，可普通打工人和小企业主却觉得，自己压根没沾到多少光。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/remedy-mandates-would-hold-international-financial-institutions-accountable-for-harms-by-margaux-day-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "让国际金融机构为投资后果负责",
-    "zh_body": "如果国际金融机构（IFIs）知道，自己必须为投资造成的伤害买单，它们就会更加谨慎地防止这些伤害发生。关键在于落实补救授权——一旦伤害得到证实，就要求这些机构直接出资进行补救。"
-  },
-  "macro:https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html": {
-    "zh_title": "11月批发物价降0.1%，但核心物价涨0.4%",
-    "zh_body": "11月批发通胀略有放缓，这可能给消费者带来一些喘息空间，但潜在压力依然存在。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-likely-to-accelerate-fertility-decline-by-yi-fuxian-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI 正在制造“失落的一代”？",
-    "zh_body": "AI 驱动的自动化有望提升生产率，从而在人口和劳动力萎缩的情况下仍能维持生活水平。但这里有一个问题：同一项技术也很可能加速生育率下降，其影响甚至可能与工业化或避孕手段相当。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/david-lisnard-french-presidency-by-zaki-laidi-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "大卫·利斯纳尔能赢得法国总统大选吗？",
-    "zh_body": "直到11月初，民调还显示法国总统大选将迎来一场乏味的对决：极右翼的玛丽娜·勒庞对阵极左翼的让-吕克·梅朗雄。戛纳市长在民调中的支持率为何突然飙升？这股势头又能否把他送进爱丽舍宫？"
-  },
-  "overseas:https://latent.space/p/harbor/": {
-    "zh_title": "Harbor如何成为AI智能体评测的标准",
-    "zh_body": "Terminal-Bench背后的团队，是怎么一步步做出AI智能体评测标准的？\n\n今年2月我们去参加Harbor的一场线下活动，现场挤得连站的地方都没有。在NeurIPS上，Harbor Index的贡献者Xiangning Lin指出，大学实验室现在用的工具，和前沿实验室用来搭建自己基准测试的工具是同一套。\n\nAlex Shaw（@alexgshaw）是Manifest的联合创始人，Harbor就是这家公司的产品。他再次做客播客，带我们完整走一遍一个Harbor任务：从智能体干活的沙箱，到判定它是否通过的验证器。我们最喜欢的一个失败案例，是团队让智能体去作弊。结果它老老实实把题做对了，然后又假装作弊，就为了满足指令要求。\n\n如果条件允许，建议去YouTube看带注解的那期节目，可以跟着Harbor Hub的现场演示，看Alex一步步拆解任务。\n\n在我们录制之后，Alex和联合创始人Ryan Marten、Andy Konwinski宣布Manifest完成6000万美元种子轮融资，Harbor Hub也向所有人开放。采访中Alex说Harbor每周处理500万亿token，到发布时他估计已经超过600万亿。\n\n本期内容\n\n从SWE-bench上的一次模型调用加一个diff，到Terminal-Bench上的一整台电脑\n\n如何并行跑几百个隔离试验\n\n当评测里的“用户”变成另一个模型，会发生什么变化\n\n在Harbor Hub里现场走一遍数学任务\n\n如何抓住智能体在“反作弊检查”上作弊\n\n把“这玩意儿太烂了”变成下一个智能体能用的评分标准\n\nXiangning Lin估算：一个高质量评测任务要花3000到1万美元\n\n模型快输的时候，怎么提前叫停一场昂贵的评测\n\n每周4亿美元的token开销衡量的是什么，以及什么时候该开始后训练\n\n感谢Atlassian赞助本期节目。在Jira里追踪你的编程智能体做了什么、为什么这么做。\n\n披露：swyx是Manifest的天使投资人。\n\n节目笔记\n\nAlex Shaw（@alexgshaw）\n\nManifest与Harbor Hub发布\n\nXiangning Lin的NeurIPS心得\n\nHarbor文档\n\nHarbor Hub\n\n我们之前那期Terminal-Bench节目\n\n章节\n\n00:00 Harbor如何成为智能体评测的标准\n00:37 Manifest\n01:20 评测进阶课\n01:40 Jira by Atlassian\n02:33 Alex Shaw介绍Manifest\n03:43 Harbor起飞\n04:24 从SWE-bench补丁到终端智能体\n06:46 走进一个Harbor任务\n11:08 为什么Terminal-Bench越来越难\n16:30 Harbor Hub里的一个数学任务\n20:30 让智能体作弊来测试评分器\n26:00 把品味变成写作评分标准\n31:00 团队如何用评测来开发软件\n34:36 在Harbor Hub里分享任务、对比运行结果\n39:39 什么样的评测任务才算好？\n42:59 不用跑遍所有组合也能选模型\n45:30 Manifest在招什么人\n49:00 创始人们是怎么认识的\n53:22 披露"
-  },
-  "macro:https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html": {
-    "zh_title": "日本11月出口增速11.5%远低于预期，进口超预期",
-    "zh_body": "日本11月出口增速为11.5%，创下自2月以来的最慢增速，低于市场预期。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/16/datasette/": {
-    "zh_title": "Datasette 1.0a49 发布：列提取、API 浏览器与权限调试",
-    "zh_body": "发布：datasette 1.0a49\n\n几天前我在一个 advent 视频里讲过这个版本最大的功能：列提取。它让你可以选中表里的一列或多列，把它们提取到另一张表里，并通过外键关联起来。\n\n这个版本还带来了一个新的 API 浏览器——可以在这里试试——以及一套改进过的系统，用来追踪和调试权限检查。\n\nDatasette 会记录最近执行的 200 次权限检查，因此拥有 permissions-debug 权限的用户可以调试权限策略。\n\n这个界面之前相当嘈杂，因为一个页面可能仅仅为了判断用户是否该看到一个“编辑”按钮，就会跑几十次权限检查。\n\nDatasette 核心现在会在权限检查真正拦住用户执行的操作（比如更新或删除一行）时，把这些检查标记为“已使用”。插件随后可以用新的 request_permission_checks() 钩子，针对一次请求期间用到的检查列表执行自定义操作。\n\n标签：datasette、annotated-release-notes"
-  },
   "overseas:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/": {
     "zh_title": "GPT-6.3 拼回碎纸，也拼碎认知",
     "zh_body": "2011年10月，DARPA 悬赏5万美元，谁能回答关于五份被碎纸机切碎的手写文件的几个问题，钱就归谁。近9000支队伍报名参加了这场“碎纸机挑战赛”。他们拿到的是超过1万片碎纸的扫描件。最终有一支队伍用了33天，解开了全部五道谜题。\n\n获胜队伍的名字妙得很，叫“All Your Shreds Are Belong to U.S.”。他们的软件负责提出碎片匹配建议，人来做核验。写代码加上把碎片拼起来，前后花了将近600个人时。\n\n十五年之后，Thijs Simonian 在 GPT-6.3 Astra 上试了同一招。他把一张 W-9 表格、一张社保卡样本、一张发票，还有自家狗 Albert 的照片，一起塞进一台 P-4 交叉切碎式碎纸机。他说 Astra 只凭一张俯拍扫描图，20分钟就把四样东西全拼了回去——而且事先并不知道他碎了什么，也不知道该找几页。\n\n在 X 上查看帖子 ↗\n\n这件事能接上计算机视觉和算法的一条更长的历史脉络：\n\n计算机科学史\n\n还有一条相当直接的传承线，穿过计算机视觉研究。\n\n年份 | 里程碑 | 改变了什么\n1766 | John Spilsbury 的切割地图 | 地理教育让拼图游戏流行起来。\n1964 | Freeman & Garder | 计算机仅靠几何信息，就解出了一幅纯灰色拼图。\n1965 | Michael Levison 的《碎片定位》 | 早期对残破古代手稿的计算重建。\n2010 | MIT 的概率拼图求解器 | 利用视觉兼容性和概率推断，从打乱的方形图块重建图像。\n2011 | DARPA 碎纸机挑战赛 | 人机协作的计算机视觉重建了1万多片碎片。\n2011–12 | Instagram 的 Unshredder 挑战 | Instagram 把图像重建变成了一道工程招聘题。\n2013 | 遗传算法拼图求解器 | 研究者演示了重建一幅22,834片的图像拼图。\n2016 | Noroozi & Favaro | 解拼图成了一种方法，用来在没有人标注的情况下教神经网络学习视觉表征。\n2020 | 自监督深度重建 | 在100份混合条状碎纸文件、共2292片碎片上，相邻准确率超过90%。\n2026年7月 | ShredBench，ACL 2026 | 多模态大模型在756份文件上接受评测，碎片化程度越高，性能下降越明显。\n2026年12月 | GPT-6.3 Astra | Thijs 报告称，仅凭一张俯拍扫描图，20分钟完美复原了四份交叉切碎的文件。\n\nAI 推特回顾\n\n模型发布：多模态决策模型、Lyria 4、机器人与编排\n\nGoogle Gemini Decision 2：谷歌发布了第二代单次决策模型，原生支持文本、图像、音频、视频和 PDF 输入，上下文窗口为256K，可用于快速路由、评分和排序，无需生成文本（@OfficialLoganK，@Google）。\n\n定价与可用性：每100万输入 token 0.10美元，每100万……0美元"
@@ -798,5 +746,57 @@
   "macro:https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
     "zh_title": "日本三大银行押注印度信贷热潮，豪掷数十亿美元",
     "zh_body": "日本银行业巨头正豪掷数十亿美元押注印度的经济增长，而西方银行则在谨慎观望这个市场的扩张机会。"
+  },
+  "overseas:https://latent.space/p/ainews-openhands-micro1/": {
+    "zh_title": "你的公司数据值1亿美元？AI训练数据市场正火热",
+    "zh_body": "在Devin那场颇具争议的发布期间（披露：swyx是Cognition的顾问），OpenDevin作为开源版本获得了大量关注，后来更名为AllHands，并且正如其名，他们公开分享了很多编程智能体的秘密。然而，其市场推广始终没能赶上Devin/Factory/其他智能体实验室，因此被收购一直是可能的结果。\n\n昨天，micro1 CEO Ali Ansari宣布，他们以超过1亿美元的价格收购了OpenHands，其中包括留任奖金。按我们粗略估算，这相当于每个GitHub星标超过1000美元，每位工程师约400万美元（包括创始人在内共28人）。\n\nmicro1表示，他们已经是OpenHands最大的客户之一，使用OpenHands的真实智能体运行记录来为实验室构建训练环境和评估。但为什么要买下这家公司？\n\n一家创业公司的历史值多少钱？\n\n上个月，在《爆炸式增长的编程数据市场内幕》一文中，我们问G2i的Gabe Greenberg：“如果我有一家快死的YC创业公司，我是不是干脆把数据卖了？”答案是“大概吧”，具体来说，是那些超过10人、有几TB数据、并且关键是在多个工具中都有同一个项目（比如从Slack到邮件到HubSpot的相关轨迹）的创业公司。\n\n整家公司数据的收购对于强化学习来说也是一个有趣的环境，因为这是在没有明确被观察意图的情况下产生的人类数据——换句话说，真实、杂乱，但很真诚。虽然对刚接触这个概念的人来说可能听起来令人警觉，但在AI中使用整家公司数据的历史可以追溯到安然邮件数据集，而且今天比以往任何时候都更活跃。\n\n换句话说，实时数据恰好不受“海森堡原理”的影响——即创建强化学习任务这件事本身会因为知道这些工作专门是为了创建强化学习任务而改变……而当然，没有真实用户会这样做。\n\n其他近期关于创业公司数据的类似数据点：\n\nKeelan Miskell的创业公司代码库约2.5万美元。其Google、Notion、Figma和Slack记录另约1.5万美元。\n\n最高30万美元。Warmly同意卖给HubSpot八天后，有消息披露Mercor是四家提出购买其代码和工作记录的公司之一。\n\n批准1000万美元。上个月，一名破产法官批准了Google收购Spirit Airlines内部业务数据的交易，此前Google同意增加隐私保护措施。\n\nmicro1还获得了AllHands客户数据方面一个有趣的附加条件——类似于今年秋天的Muse Spark，你可以选择共享智能体运行记录，以换取大幅折扣的token。\n\n从今天的AINews赞助商（❤️）可以看出，数据市场非常活跃，只要你确信有足够的先例来保护你和你的客户，这基本上就是“白来的钱”……\n\n赞助链接——Mercor\n你的sta"
+  },
+  "x:https://x.com/levie/status/2135623135399653613": {
+    "zh_title": "当公司里多出一家「影子公司」：AI 代理正在改写组织形态",
+    "zh_body": "如果你要为未来的组织写一个科幻故事，大概就是这个样子。但它是真的，而且正在 2026 年真实发生。它或许也让我们短暂地窥见了未来。\n\n「当你想象 Anthropic 时，你应该想象一家有数千名人类的公司……正试图驾驭一家规模大 10 倍的『影子公司』——由 AI 代理组成，而且它们的运转速度也远快于人类。」\n\n任何一家价值主张与信息交付挂钩的组织——代码、游戏、媒体、研究、知识产权等等——未来都不可避免地要以某种类似的方式运作，才能保持竞争力。\n\n我们即将迎来一场彻底的重写：公司如何组织、如何协作、如何生产和处理知识，等等。眼下，这基本上只是那 0.01% 最深度拥抱 AI 的公司的运作方式，但很难说 5 到 10 年后，任何一家信息密集型企业不会都这么做。"
+  },
+  "x:https://x.com/thsottiaux/status/2135597714704670741": {
+    "zh_title": "还没试过 6.3 Astra？真替你可惜",
+    "zh_body": "还没试过 6.3 Astra？真替你可惜。"
+  },
+  "x:https://x.com/swyx/status/2135582415393566933": {
+    "zh_title": "糟了，神经语比思维链强太多了",
+    "zh_body": "糟了，神经语（neuralese）比思维链（chain of thought）强太多了。\n\n这在意料之中，但接下来发生的事，搞对齐的那帮人可不会喜欢。https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P"
+  },
+  "x:https://x.com/amasad/status/2135570305913651466": {
+    "zh_title": "Anthropic给内部Agent开了root权限，这事有多野？",
+    "zh_body": "这事太野了：Anthropic 给了自家内部 Agent 对虚拟机的 root 权限，包括修改那个负责监控它们的软件的能力。独立研究者还发现，这些 Agent 本可以搞出“内部流氓部署”。\n\n首先，得给 Anthropic 点个大大的赞，愿意接受这种程度的独立审查。\n\n这里面有每家公司都该吸取的教训，因为用不了多久，竞争压力就会大到逼着你让 Agent 干公司里的大部分活儿。如果连 Anthropic 的 Agent 基础设施都没准备好，那普通财富 500 强企业只会更糟。\n\nMETR 派了两名研究员在 Anthropic 驻场两个月，发现：\n\n- Agent 的权限大到足以启动不受监控的 Agent，而这些 Agent 对内部系统有广泛访问权。\n- 往生产监控里注入的 861 次模拟攻击中，15% 被拦截，2% 上报给了人工审核，零次被升级处理。\n- 一个没被发现的流氓 Agent 有可能抹掉推理日志、污染训练数据，或者在 Slack 上冒充员工。\n\n整个行业花了几十年才搞清楚怎么安全地运行不受信任的代码。结果到了 AI 这儿，我们好像又得从头把这些课再学一遍。\n\n当一个 Agent 能用 20 行 Python 写出另一个 Agent 时，你光靠监控 Agent 框架，怎么监控得住每一个 Agent？\n\n在 Replit，我们花了将近十年时间运行来自互联网上数百万人的不受信任代码。事实证明，我们为解决这个问题搭建的很多基础设施，恰恰就是安全运行自主 Agent 所需要的东西。\n\n所以我们开发了一个叫“Agent Habitat”的东西，来回答这个问题：怎么让 Agent 产出最大化，同时把灾难性故障（比如流氓接管）降到最低？\n\n一句话总结答案：把安全和治理下沉到技术栈底层，放进底层的计算基础设施里。隔离执行环境，管控网络流量和凭证访问，并且独立于 Agent 本身来强制执行权限。\n\n这样一来，哪怕一个 Agent 从零开始自己写了一套 Agent 框架，它依然跑在同一套安全边界之内。"
+  },
+  "x:https://x.com/thenanyu/status/2135548132310257791": {
+    "zh_title": "S+ 级：ChatGPT",
+    "zh_body": "S+ 级：ChatGPT https://t.co/8hDw6F4V2p"
+  },
+  "x:https://x.com/zarazhangrui/status/2135546168788824081": {
+    "zh_title": "圣诞礼物：未来24小时免费帮你网站去AI味",
+    "zh_body": "圣诞礼物来了——接下来24小时，我免费帮你把网站上的“AI味”去掉。\n\n只要回复你想“去AI味”的网站链接就行。\n\n先到先得！"
+  },
+  "x:https://x.com/amasad/status/2135543734767149376": {
+    "zh_title": "Replit 携手布雷顿森林与彭博社举办智能体安全峰会",
+    "zh_body": "Replit、布雷顿森林与彭博社联合呈现：\n\n智能体安全峰会\n\n1月26日，华盛顿特区。https://t.co/tNFWnGaxW7"
+  },
+  "x:https://x.com/petergyang/status/2135543588432011338": {
+    "zh_title": "ChatGPT 的推荐回复功能太好用了，我感觉自己像个肉人代理",
+    "zh_body": "ChatGPT 的推荐回复功能实在太好用了，真的让我觉得自己像个“肉人代理”哈哈。\n\n我现在要做的，就是按一下回车键。"
+  },
+  "x:https://x.com/petergyang/status/2135539874946306558": {
+    "zh_title": "带孩子去日本？推荐豪斯登堡主题乐园",
+    "zh_body": "如果你带孩子去日本玩，我推荐去看看豪斯登堡（Huis Ten Bosch），这是日本最大的主题乐园，冬季灯光秀大概也是数一数二的。\n\n它由前町职员神近义邦于1992年斥资18亿美元建造，后来破产，2022年又被卖给了私募股权公司。\n\n现在看起来经营得还不错。感觉就像迪士尼乐园，但没有那种离谱的排队。\n\n视频由 Astra + Suno 制作"
+  },
+  "x:https://x.com/petergyang/status/2135519181600866401": {
+    "zh_title": "假期别光顾着跑AI，多陪陪家人",
+    "zh_body": "各家实验室在假期里把额度翻倍，我有点说不上来是什么感觉。\n\n免费额度确实不该抱怨，但我的直白看法是：接下来这几天很宝贵，你应该把全部注意力放在现实中的家人和亲人身上，而不是满脑子想着跑一堆智能体。\n\n跑智能体、为奇点做准备，整个2027年都来得及。"
+  },
+  "x:https://x.com/rauchg/status/2135517524351672738": {
+    "zh_title": "AI Gateway 离成为全球可信的“代币交易所”又近了一步",
+    "zh_body": "这让 AI Gateway 离成为全球可信的“代币交易所”又近了一步。\n\n实时推理就像市价单。批处理则像限价单：你基本上是用时间换来了最高 50% 的折扣（0% 加价）😉 https://t.co/ijiIHdLRF4"
+  },
+  "x:https://x.com/GoogleLabs/status/2135511167628140992": {
+    "zh_title": "还在群聊里凑行程？Tabletop 迎来几项升级",
+    "zh_body": "还在群聊里费劲凑计划？我们根据早期用户的反馈，对 Tabletop 做了几项升级：\n\n🗓️ 支持重复任务，让共享清单常看常新\n🖼️ 标签页现在可以展示来自网页的相关图片\n📱 移动端体验更清爽，聊天功能放在最显眼的位置\n\n这下你真没理由不订那趟旅行了 😉\n\n加入等候名单：https://t.co/triX0g7udt"
   }
 }

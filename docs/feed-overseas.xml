@@ -6,6 +6,42 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 你的公司数据值1亿美元？AI训练数据市场正火热</title>
+    <link>https://latent.space/p/ainews-openhands-micro1/</link>
+    <guid isPermaLink="false">overseas-5dc8b1370dd4dec2</guid>
+    <pubDate>Wed, 23 Dec 2026 15:44:11 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-openhands-micro1/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>在Devin那场颇具争议的发布期间（披露：swyx是Cognition的顾问），OpenDevin作为开源版本获得了大量关注，后来更名为AllHands，并且正如其名，他们公开分享了很多编程智能体的秘密。然而，其市场推广始终没能赶上Devin/Factory/其他智能体实验室，因此被收购一直是可能的结果。</p>
+<p>昨天，micro1 CEO Ali Ansari宣布，他们以超过1亿美元的价格收购了OpenHands，其中包括留任奖金。按我们粗略估算，这相当于每个GitHub星标超过1000美元，每位工程师约400万美元（包括创始人在内共28人）。</p>
+<p>micro1表示，他们已经是OpenHands最大的客户之一，使用OpenHands的真实智能体运行记录来为实验室构建训练环境和评估。但为什么要买下这家公司？</p>
+<p>一家创业公司的历史值多少钱？</p>
+<p>上个月，在《爆炸式增长的编程数据市场内幕》一文中，我们问G2i的Gabe Greenberg：“如果我有一家快死的YC创业公司，我是不是干脆把数据卖了？”答案是“大概吧”，具体来说，是那些超过10人、有几TB数据、并且关键是在多个工具中都有同一个项目（比如从Slack到邮件到HubSpot的相关轨迹）的创业公司。</p>
+<p>整家公司数据的收购对于强化学习来说也是一个有趣的环境，因为这是在没有明确被观察意图的情况下产生的人类数据——换句话说，真实、杂乱，但很真诚。虽然对刚接触这个概念的人来说可能听起来令人警觉，但在AI中使用整家公司数据的历史可以追溯到安然邮件数据集，而且今天比以往任何时候都更活跃。</p>
+<p>换句话说，实时数据恰好不受“海森堡原理”的影响——即创建强化学习任务这件事本身会因为知道这些工作专门是为了创建强化学习任务而改变……而当然，没有真实用户会这样做。</p>
+<p>其他近期关于创业公司数据的类似数据点：</p>
+<p>Keelan Miskell的创业公司代码库约2.5万美元。其Google、Notion、Figma和Slack记录另约1.5万美元。</p>
+<p>最高30万美元。Warmly同意卖给HubSpot八天后，有消息披露Mercor是四家提出购买其代码和工作记录的公司之一。</p>
+<p>批准1000万美元。上个月，一名破产法官批准了Google收购Spirit Airlines内部业务数据的交易，此前Google同意增加隐私保护措施。</p>
+<p>micro1还获得了AllHands客户数据方面一个有趣的附加条件——类似于今年秋天的Muse Spark，你可以选择共享智能体运行记录，以换取大幅折扣的token。</p>
+<p>从今天的AINews赞助商（❤️）可以看出，数据市场非常活跃，只要你确信有足够的先例来保护你和你的客户，这基本上就是“白来的钱”……</p>
+<p>赞助链接——Mercor
+你的sta</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quite matched up to Devin/Factory/other agent labs, and so an acquisition was always on the radar as a possible outcome.</p>
+<p>Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages. By our back-of-the-envelope math, that’s over $1,000 per GitHub star and ~$4M per engineer (28 people including the founders).</p>
+<p>micro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?</p>
+<p>What’s a startup’s history worth?</p>
+<p>Last month, in Inside the exploding Coding Data Market, we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot).</p>
+<p>Whole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today.</p>
+<p>In other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does.</p>
+<p>Other similar recent datapoints on startup data:</p>
+<p>~$25K for&amp;nbsp;Keelan Miskell’s startup codebase. Another ~$15K for its Google, Notion, Figma and Slack records.</p>
+<p>Up to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records.</p>
+<p>$10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections.</p>
+<p>micro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 用 OpenTelemetry 追踪 Datasette 慢 SQL</title>
     <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
     <guid isPermaLink="false">overseas-92c366383e30cea8</guid>
@@ -195,74 +231,6 @@ Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today
 It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn&amp;#8217;t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon1.  I&amp;#8217;ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.
 A language model made of brass, a monster made of code
 If AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to &amp;#8220;build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a huge amount of work to answer a question?).&amp;#8221; I went to bed. When I woke up, it had skipped the parody and built an actual working language model out of virtual brass gears, pulleys and string, which can tell you whether your tea is hot. It made every part as a 3D model, trained the language model, and encoded the results into the positions of pulleys and the cuts on tablets. Turn it on, and the moving parts work out each word of the answer just as a real</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] YC如何为AI重塑自己：代码破400万行</title>
-    <link>https://latent.space/p/yc-ai/</link>
-    <guid isPermaLink="false">overseas-f09050ca44ce8be6</guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/yc-ai/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>最新一期《Forward Deployed》播客由 Basil Chatha 主持。我们很喜欢这一期，因为它从内部视角讲述了 Y Combinator 那场颇具争议的“AI 原生”自我改造。YC 合伙人 Jared Friedman（@snowmaker）解释了 AI 编程如何改变了 YC 自身，以及这对下一代创始人意味着什么。</p>
-<p>完整对话可在 YouTube 观看。</p>
-<p>本期内容</p>
-<p>为什么 YC 的代码库突破了 400 万行</p>
-<p>Bookface 如何演变成一套面向创始人的软件套件</p>
-<p>大多数 YC 合伙人又开始写代码了</p>
-<p>YC 成为自家初创公司的早期客户</p>
-<p>打造 YC 合伙人的 AI 分身</p>
-<p>为 YC 初创公司提供 GPU 资源，以及在太空建数据中心</p>
-<p>创始人如何在 YC 一期训练营期间从零做到 200 万美元 ARR</p>
-<p>为什么创始人现在可以在一期训练营里多次转型</p>
-<p>硬科技在 YC 初创公司中的占比不断上升</p>
-<p>章节</p>
-<p>0:00 冷开场
-0:48 介绍 Jared Friedman
-1:45 那张疯传的 YC 代码库图表
-4:49 YC 如何搭建内部软件
-6:03 走进 Bookface
-12:43 面向创始人的软件工具
-17:28 YC 合伙人重新写代码
-20:57 YC 当客户
-24:38 YC 合伙人的 AI 分身
-36:37 GPU 资源
-43:19 StarCloud
-46:10 AI 原生初创公司训练营
-49:11 更快的转型
-57:48 Agent Phone
-1:01:46 硬科技的崛起</p>
-<p>Jared Friedman · Y Combinator</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.    
-Watch the full conversation on YouTube.    
-In this episode</p>
-<p>Why YC’s codebase blew past 4 million lines</p>
-<p>How Bookface evolved into a suite of software for founders</p>
-<p>Most YC partners are writing code again</p>
-<p>YC becoming an early customer of its own startups</p>
-<p>Building AI avatars of YC partners</p>
-<p>GPU access for YC startups and data centers in space</p>
-<p>How founders can go from zero to $2M ARR during a YC batch</p>
-<p>Why founders can now pivot several times in one batch</p>
-<p>Hard tech’s growing share of YC startups
-    
-Chapters    
-0:00 Cold open
-0:48 Introducing Jared Friedman
-1:45 The viral YC codebase chart
-4:49 How YC built its internal software
-6:03 Inside Bookface
-12:43 Software tools for founders
-17:28 YC partners writing code
-20:57 YC as a customer
-24:38 AI avatars of YC partners
-36:37 GPU access
-43:19 StarCloud
-46:10 AI-native startup batches
-49:11 Faster pivots
-57:48 Agent Phone
-1:01:46 Hard tech’s rise    
-Jared Friedman · Y Combinator</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Stratechery] 2026年Stratechery年度回顾：AI新纪元</title>

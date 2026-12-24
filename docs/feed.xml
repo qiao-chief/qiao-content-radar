@@ -9,35 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月24日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-24</link>
     <guid isPermaLink="false">qiao-brief-2026-12-24</guid>
-    <pubDate>Thu, 24 Dec 2026 14:34:27 +0800</pubDate>
+    <pubDate>Thu, 24 Dec 2026 18:20:25 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
 <h3>1. Claude Code 作者：让 AI 生成讲解视频</h3>
 <p><code>Boris Cherny</code> · 2026-12-23 · <a href="https://x.com/bcherny/status/2135821803000156538">看推文 ↗</a></p>
-<blockquote><p>Boris Cherny 分享：接手陌生代码库或复杂系统时，让 Claude 生成可交互的讲解视频和 artifact，像和同事在白板前讨论一样，还能追问设计取舍和关键决策，快速建立全局理解。</p></blockquote>
-<h3>2. Google Labs 新功能：动画一键配音效</h3>
+<blockquote><p>Boris Cherny 分享：接手陌生代码库或复杂系统时，让 Claude 生成可交互的讲解视频和文档，像和同事在小白板前讨论一样，还能追问设计取舍和关键决策，快速建立全局理解。</p></blockquote>
+<h3>2. Google 新工具：给动画和视频一键配音</h3>
 <p><code>Thibault Sottiaux</code> · 2026-12-24 · <a href="https://x.com/thsottiaux/status/2135894450614550969">看推文 ↗</a></p>
-<blockquote><p>Thibault Sottiaux 宣布，现在可以为动画、游戏开发、播客、视频等所有创作生成音效，解决此前“静音”的尴尬。做内容的人不用再找素材库，直接让 AI 配声音。</p></blockquote>
-<h3>3. 做游戏配乐新招：给 AI 一段参考录音</h3>
+<blockquote><p>Thibault Sottiaux 宣布，现在可以为动画、游戏开发、播客、视频生成声音，也能随手给按钮做音效。之前这些场景都是静音的，做内容的人不用再单独找配音工具。</p></blockquote>
+<h3>3. 给 AI 一段录音，就能控制生成音效</h3>
 <p><code>Thariq</code> · 2026-12-24 · <a href="https://x.com/trq212/status/2135902019483480122">看推文 ↗</a></p>
-<blockquote><p>Thariq 分享：用 Codex 做游戏音效时，想更精准控制声音，可以给它一段节拍或音效的参考录音，哪怕只是自己用嘴哼出来的声音也行，AI 会照着这个感觉生成。</p></blockquote>
+<blockquote><p>Thariq 演示：想让 AI 生成的声音更可控，可以给它一段节拍或音效的参考录音，哪怕是自己用嘴哼的怪声也行。做游戏、做视频时，用这个方法调音效比纯文字描述更准。</p></blockquote>
 <hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 四道机制让AI真正干活</h3>
-<p><code>清华姜学长</code> · 12-23 20:39 · <a href="https://www.iesdouyin.com/share/video/7722478086663938297/">看视频 ↗</a></p>
-<blockquote><p>给AI写规则要具体到可执行，并按需加载，避免笼统和全量塞入。</p></blockquote>
-<h3>2. 赚不到钱的三个原因</h3>
-<p><code>姜胡说</code> · 12-23 19:53 · <a href="https://www.iesdouyin.com/share/video/7722466413050416435/">看视频 ↗</a></p>
-<blockquote><p>赚不到钱源于没见过、没做过、没算过，属泛认知观点。</p></blockquote>
-<h3>3. 即使模型比我们强，又能如何呢？</h3>
-<p><code>晓辉博士</code> · 12-23 11:23 · <a href="https://www.iesdouyin.com/share/video/7722334810152258850/">看视频 ↗</a></p>
-<blockquote><p>OpenAI发布Ada模型与Voyager计划，覆盖芯片、机器人等企业领域。</p></blockquote>
+<h3>1. 免费AI视频模型来啦！从一张图到一支商业广告</h3>
+<p><code>木子不写代码</code> · 12-23 17:30 · <a href="https://www.iesdouyin.com/share/video/7722079976136117538/">看视频 ↗</a></p>
+<blockquote><p>免费视频模型可反复试错，平台封装商业广告流程，新手三步出片。</p></blockquote>
+<h3>2. 我有预感未来所有的剪辑的工作都会交给AI</h3>
+<p><code>光郡</code> · 12-23 12:50 · <a href="https://www.iesdouyin.com/share/video/7722357418874125817/">看视频 ↗</a></p>
+<blockquote><p>用自然语言指挥AI写代码做视频，作者称已数月不用剪辑软件。</p></blockquote>
+<h3>3. 游戏、官网、广告，一个Agent全做了</h3>
+<p><code>FredTalk</code> · 12-23 12:00 · <a href="https://www.iesdouyin.com/share/video/7722047265187056923/">看视频 ↗</a></p>
+<blockquote><p>一个Agent完成游戏、官网、广告，含插件技能复用与中文对话配置。</p></blockquote>
+<h3>4. 具身高薪人才</h3>
+<p><code>Koji杨远骋</code> · 12-23 08:00 · <a href="https://www.iesdouyin.com/share/video/7722092904369491250/">看视频 ↗</a></p>
+<blockquote><p>具身智能人才四类来源及大模型转行薪酬难对标现状。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3578.32</code></td><td>🟢 ▼ -0.01%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3922.77</code></td><td>🟢 ▼ -0.17%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.75</code></td><td>🟢 ▼ -0.01%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.34%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.474</code></td><td>🔴 ▲ +1.34%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3674.9</code></td><td>🔴 ▲ +1.87%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6851</code></td><td>🟢 ▼ -0.33%</td></tr></tbody></table>
-<h3>1. 美国核心通胀三年新高，降息预期再降温</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3583.72</code></td><td>🔴 ▲ +0.14%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3929.50</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.76</code></td><td>🟢 ▼ -0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.34%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.471</code></td><td>🔴 ▲ +1.30%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3667.8</code></td><td>🔴 ▲ +1.68%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6833</code></td><td>🟢 ▼ -0.36%</td></tr></tbody></table>
+<h3>1. 美国核心通胀创三年新高，降息预期再降温</h3>
 <p><code>CNBC Economy</code> · 2026-12-23 · <a href="https://www.cnbc.com/2026/12/23/pce-inflation-november.html">看原文 ↗</a></p>
-<blockquote><p>美联储最看重的通胀指标11月核心PCE同比涨3.7%，创三年新高，市场原本期待的降息可能要往后拖。这意味着美元利率会维持高位更久，美元资产吸引力仍在，资金短期难大规模流向新兴市场，对A股和人民币汇率形成压力，投资者要留意利率敏感型资产的波动。</p></blockquote>
+<blockquote><p>美联储最看重的通胀指标11月同比涨3.7%，核心通胀创三年新高，说明物价压力没真正退潮。这意味着美联储短期很难大幅降息，美元利率会维持高位，全球资金更倾向留在美元资产。对国内投资者来说，人民币汇率和外资流入节奏仍受牵制，别急着押注宽松。</p></blockquote>
 <h3>2. 中国国债收益率创新低，警惕日本式停滞</h3>
 <p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
-<blockquote><p>中国居民存钱不消费、企业不愿借钱，多余资金涌进国债，把收益率压到历史新低。专家担心这像日本当年的通缩停滞：钱在金融体系空转，进不了实体。对投资者来说，说明内需偏弱、宽松政策还会加码，债券和红利资产受追捧，但也要防经济长期低增长的隐忧。</p></blockquote>]]></description>
+<blockquote><p>中国国债收益率跌到历史低位，背后是居民只存不花、企业不愿借钱，多余资金全涌进债券。专家担心这像日本当年的通缩停滞：钱在金融体系里打转，进不了实体。对普通投资者，这意味着存款和理财收益继续走低，资产配置要更看重现金流和抗通缩能力。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月23日</title>

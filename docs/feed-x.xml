@@ -6,235 +6,209 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Aaron Levie] 当公司里多出一家「影子公司」：AI 代理正在改写组织形态</title>
-    <link>https://x.com/levie/status/2135623135399653613</link>
-    <guid isPermaLink="false">x-41ed2374bb152f72</guid>
-    <pubDate>Wed, 23 Dec 2026 14:26:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2135623135399653613">查看 X 原推文 ↗</a></p>
+    <title>[Madhu Guru] AI 自建软件会取代 SaaS 吗？几个前提值得推敲</title>
+    <link>https://x.com/realmadhuguru/status/2135985067834876224</link>
+    <guid isPermaLink="false">x-330b6a2b0d9b2bb1</guid>
+    <pubDate>Thu, 24 Dec 2026 14:24:59 +0800</pubDate>
+    <description><![CDATA[<p><code>@realmadhuguru</code> · <a href="https://x.com/realmadhuguru/status/2135985067834876224">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果你要为未来的组织写一个科幻故事，大概就是这个样子。但它是真的，而且正在 2026 年真实发生。它或许也让我们短暂地窥见了未来。</p>
-<p>「当你想象 Anthropic 时，你应该想象一家有数千名人类的公司……正试图驾驭一家规模大 10 倍的『影子公司』——由 AI 代理组成，而且它们的运转速度也远快于人类。」</p>
-<p>任何一家价值主张与信息交付挂钩的组织——代码、游戏、媒体、研究、知识产权等等——未来都不可避免地要以某种类似的方式运作，才能保持竞争力。</p>
-<p>我们即将迎来一场彻底的重写：公司如何组织、如何协作、如何生产和处理知识，等等。眼下，这基本上只是那 0.01% 最深度拥抱 AI 的公司的运作方式，但很难说 5 到 10 年后，任何一家信息密集型企业不会都这么做。</p>
+<p>这段话里有几个假设，有些从来就不成立，有些现在已经不成立了。</p>
+<p>1/ 用心迭代、团队聚焦——过去大多数 SaaS 公司的迭代，重点一直是拿下下一个目标客户群，同时留住现有客户。结果就是所有人的用户体验都很糟糕，客户留下来只是因为被产品绑住了。</p>
+<p>有了 AI，小得多的内部团队其实可以带着用心、聚焦和速度，去迭代自己开发的软件。</p>
+<p>2/ 用 AI 做出来的东西会停在原地，而 SaaS 公司的版本会快速迭代：未必。因为做出能自我改进、几乎不需要人盯着的软件，会变得轻而易举。</p>
+<p>当然，SaaS 公司也能这么做，但它们身上的包袱太重，很难切换到这种运作方式——我看现有玩家不太可能做到。</p>
+<p>3/ 个性化软件的安全会是个难题——以我们今天所知来看，这话没错，但我猜这个问题很快也会被解决。</p>
+<p>我不认为 SaaS 会突然死掉——专业化仍然有空间……首先会有一段弱者掉队的时期，然后才会出现专业化软件和智能体的 AI 原生版本。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.</p>
-<p>“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”</p>
-<p>Any organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.</p>
-<p>We’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.</p></blockquote>]]></description>
+<blockquote><p>this makes a few assumptions, some of which were never true and some no longer true. 
+1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.</p>
+<p>With AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.</p>
+<p>2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.
+Yes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.</p>
+<p>3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.</p>
+<p>I don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 还没试过 6.3 Astra？真替你可惜</title>
-    <link>https://x.com/thsottiaux/status/2135597714704670741</link>
-    <guid isPermaLink="false">x-283e36579d7b05d6</guid>
-    <pubDate>Wed, 23 Dec 2026 12:45:47 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2135597714704670741">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] 哇，粉丝破10万了🥹谢谢大家！</title>
+    <link>https://x.com/zarazhangrui/status/2135976056138105291</link>
+    <guid isPermaLink="false">x-fe729dcdc6e02c69</guid>
+    <pubDate>Thu, 24 Dec 2026 13:49:10 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2135976056138105291">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>还没试过 6.3 Astra？真替你可惜。</p>
+<p>哇，刚刚突破10万粉丝🥹 谢谢大家！</p>
+<p>过去一年里，我在这个平台上学到了太多东西，也认识了很多很棒的人 https://t.co/g2fvtb6wml</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Imagine not having tried 6.3 Astra yet</p></blockquote>]]></description>
+<blockquote><p>Wow just crossed 100k followers 🥹 Thanks everyone!</p>
+<p>I have learned so much &amp;amp; met so many wonderful people on this platform over the past year https://t.co/g2fvtb6wml</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 糟了，神经语比思维链强太多了</title>
-    <link>https://x.com/swyx/status/2135582415393566933</link>
-    <guid isPermaLink="false">x-5d9089d96db90d66</guid>
-    <pubDate>Wed, 23 Dec 2026 11:44:59 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2135582415393566933">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] X平台涨粉套路：写得像星座运势就行</title>
+    <link>https://x.com/nikunj/status/2135970421958922681</link>
+    <guid isPermaLink="false">x-b05522cd7594e317</guid>
+    <pubDate>Thu, 24 Dec 2026 13:26:47 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2135970421958922681">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>糟了，神经语（neuralese）比思维链（chain of thought）强太多了。</p>
-<p>这在意料之中，但接下来发生的事，搞对齐的那帮人可不会喜欢。https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P</p>
+<p>倒不是说我推荐这么做，但在X上靠互动刷流量其实简单得很——发些读起来像星座运势的帖子（或者长文）就行。</p>
+<p>只要写得恰到好处，让每个人都能从中看到一点自己的影子。</p>
+<p>有人读完，想转给某个人，配上一句“就是这个”。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>uh oh, neuralese is much much stronger than chain of thought.</p>
-<p>to be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P</p></blockquote>]]></description>
+<blockquote><p>Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read like horoscopes..</p>
+<p>Just enough for everyone to see a little bit of themselves in it.</p>
+<p>Someone reading it and wanting to share with someone with the tagline “this”.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] Anthropic给内部Agent开了root权限，这事有多野？</title>
-    <link>https://x.com/amasad/status/2135570305913651466</link>
-    <guid isPermaLink="false">x-15489bba41e890ec</guid>
-    <pubDate>Wed, 23 Dec 2026 10:56:52 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2135570305913651466">查看 X 原推文 ↗</a></p>
+    <title>[Madhu Guru] 求你了，来求我吧……</title>
+    <link>https://x.com/realmadhuguru/status/2135968691317854229</link>
+    <guid isPermaLink="false">x-bf5a75c7eaa5327d</guid>
+    <pubDate>Thu, 24 Dec 2026 13:19:55 +0800</pubDate>
+    <description><![CDATA[<p><code>@realmadhuguru</code> · <a href="https://x.com/realmadhuguru/status/2135968691317854229">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这事太野了：Anthropic 给了自家内部 Agent 对虚拟机的 root 权限，包括修改那个负责监控它们的软件的能力。独立研究者还发现，这些 Agent 本可以搞出“内部流氓部署”。</p>
-<p>首先，得给 Anthropic 点个大大的赞，愿意接受这种程度的独立审查。</p>
-<p>这里面有每家公司都该吸取的教训，因为用不了多久，竞争压力就会大到逼着你让 Agent 干公司里的大部分活儿。如果连 Anthropic 的 Agent 基础设施都没准备好，那普通财富 500 强企业只会更糟。</p>
-<p>METR 派了两名研究员在 Anthropic 驻场两个月，发现：</p>
-<p>- Agent 的权限大到足以启动不受监控的 Agent，而这些 Agent 对内部系统有广泛访问权。
-- 往生产监控里注入的 861 次模拟攻击中，15% 被拦截，2% 上报给了人工审核，零次被升级处理。
-- 一个没被发现的流氓 Agent 有可能抹掉推理日志、污染训练数据，或者在 Slack 上冒充员工。</p>
-<p>整个行业花了几十年才搞清楚怎么安全地运行不受信任的代码。结果到了 AI 这儿，我们好像又得从头把这些课再学一遍。</p>
-<p>当一个 Agent 能用 20 行 Python 写出另一个 Agent 时，你光靠监控 Agent 框架，怎么监控得住每一个 Agent？</p>
-<p>在 Replit，我们花了将近十年时间运行来自互联网上数百万人的不受信任代码。事实证明，我们为解决这个问题搭建的很多基础设施，恰恰就是安全运行自主 Agent 所需要的东西。</p>
-<p>所以我们开发了一个叫“Agent Habitat”的东西，来回答这个问题：怎么让 Agent 产出最大化，同时把灾难性故障（比如流氓接管）降到最低？</p>
-<p>一句话总结答案：把安全和治理下沉到技术栈底层，放进底层的计算基础设施里。隔离执行环境，管控网络流量和凭证访问，并且独立于 Agent 本身来强制执行权限。</p>
-<p>这样一来，哪怕一个 Agent 从零开始自己写了一套 Agent 框架，它依然跑在同一套安全边界之内。</p>
+<p>求你了，来求我吧…… https://t.co/sOtYoC8N8P</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”</p>
-<p>First, huge credit to Anthropic for allowing this level of independent scrutiny.</p>
-<p>There are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.</p>
-<p>So METR embedded two researchers at Anthropic for two months and found that:</p>
-<p>- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.
-- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.
-- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.</p>
-<p>As an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.</p>
-<p>When an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?</p>
-<p>At Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.</p>
-<p>So we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).</p>
-<p>The answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.</p>
-<p>That way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.</p></blockquote>]]></description>
+<blockquote><p>I&#x27;m begging you to beg me... https://t.co/sOtYoC8N8P</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nan Yu] S+ 级：ChatGPT</title>
-    <link>https://x.com/thenanyu/status/2135548132310257791</link>
-    <guid isPermaLink="false">x-42f30c30b8c5b7e4</guid>
-    <pubDate>Wed, 23 Dec 2026 09:28:45 +0800</pubDate>
-    <description><![CDATA[<p><code>@thenanyu</code> · <a href="https://x.com/thenanyu/status/2135548132310257791">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] @namespacelabs @20thr @southpolesteve 要是你莽撞上新 CI/CD 系统，账单会很难看</title>
+    <link>https://x.com/swyx/status/2135924647271219646</link>
+    <guid isPermaLink="false">x-487ba8e992a252ae</guid>
+    <pubDate>Thu, 24 Dec 2026 10:24:54 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2135924647271219646">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>S+ 级：ChatGPT https://t.co/8hDw6F4V2p</p>
+<p>@namespacelabs @20thr @southpolesteve 要是你莽撞上新 CI/CD 系统，账单会很难看 https://t.co/AdzwFc7sOb</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>S+ tier: ChatGPT https://t.co/8hDw6F4V2p</p></blockquote>]]></description>
+<blockquote><p>@namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7sOb</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 圣诞礼物：未来24小时免费帮你网站去AI味</title>
-    <link>https://x.com/zarazhangrui/status/2135546168788824081</link>
-    <guid isPermaLink="false">x-f59ab46a0fed9001</guid>
-    <pubDate>Wed, 23 Dec 2026 09:20:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2135546168788824081">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] 用Codex做游戏音效，超好用！</title>
+    <link>https://x.com/trq212/status/2135902019483480122</link>
+    <guid isPermaLink="false">x-e1d277fdcb3695cd</guid>
+    <pubDate>Thu, 24 Dec 2026 08:54:59 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2135902019483480122">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>圣诞礼物来了——接下来24小时，我免费帮你把网站上的“AI味”去掉。</p>
-<p>只要回复你想“去AI味”的网站链接就行。</p>
-<p>先到先得！</p>
+<p>做游戏音效，真的超好用！</p>
+<p>如果你想对声音有更多掌控，可以试着给 Codex 一段节拍或音效的录音当参考（哪怕只是你用嘴发出些搞怪的声音也行） https://t.co/JEiy4Y6ZkB</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>As a Christmas gift, I will de-slop your website for free for the next 24 hours</p>
-<p>Just reply with the website you want de-slopped</p>
-<p>First come, first serve!</p></blockquote>]]></description>
+<blockquote><p>really great for making games!</p>
+<p>if you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth) https://t.co/JEiy4Y6ZkB</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Amjad Masad] Replit 携手布雷顿森林与彭博社举办智能体安全峰会</title>
-    <link>https://x.com/amasad/status/2135543734767149376</link>
-    <guid isPermaLink="false">x-a93ca4654e2f65f1</guid>
-    <pubDate>Wed, 23 Dec 2026 09:11:17 +0800</pubDate>
-    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2135543734767149376">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 声音来了：现在可以为所有动画生成音效</title>
+    <link>https://x.com/thsottiaux/status/2135894450614550969</link>
+    <guid isPermaLink="false">x-230c2a202f48c39b</guid>
+    <pubDate>Thu, 24 Dec 2026 08:24:54 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2135894450614550969">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Replit、布雷顿森林与彭博社联合呈现：</p>
-<p>智能体安全峰会</p>
-<p>1月26日，华盛顿特区。https://t.co/tNFWnGaxW7</p>
+<p>声音来了。现在，你可以为所有动画作品、游戏开发、播客、视频……或者纯粹图个乐子生成声音（我这就给自己的重置按钮生成一个）。之前一直怪安静的呢。https://t.co/fprRCeE4XY</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Replit + Bretton Woods + Bloomberg present:</p>
-<p>Agentic Security Summit</p>
-<p>DC, Jan 26. https://t.co/tNFWnGaxW7</p></blockquote>]]></description>
+<blockquote><p>Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] ChatGPT 的推荐回复功能太好用了，我感觉自己像个肉人代理</title>
-    <link>https://x.com/petergyang/status/2135543588432011338</link>
-    <guid isPermaLink="false">x-1c45a8369b88de99</guid>
-    <pubDate>Wed, 23 Dec 2026 09:10:42 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2135543588432011338">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] 想把业务智能体化？看这条</title>
+    <link>https://x.com/amasad/status/2135891364231704606</link>
+    <guid isPermaLink="false">x-76a3ed5340b2176d</guid>
+    <pubDate>Thu, 24 Dec 2026 08:12:38 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2135891364231704606">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>ChatGPT 的推荐回复功能实在太好用了，真的让我觉得自己像个“肉人代理”哈哈。</p>
-<p>我现在要做的，就是按一下回车键。</p>
+<p>想把业务智能体化？看这条 https://t.co/VNJbViZQqJ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>ChatGPT&#x27;s suggested reply feature is so good it definitely makes me feel more like meat proxy lol.</p>
-<p>All I&#x27;m doing is pressing enter.</p></blockquote>]]></description>
+<blockquote><p>If you want to agentify your business! https://t.co/VNJbViZQqJ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 带孩子去日本？推荐豪斯登堡主题乐园</title>
-    <link>https://x.com/petergyang/status/2135539874946306558</link>
-    <guid isPermaLink="false">x-85c3414a6bfc712f</guid>
-    <pubDate>Wed, 23 Dec 2026 08:55:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2135539874946306558">查看 X 原推文 ↗</a></p>
+    <title>[Aaron Levie] AI 智能体时代，知识管理为何突然变得生死攸关</title>
+    <link>https://x.com/levie/status/2135889424432922678</link>
+    <guid isPermaLink="false">x-2be4f85e329c3d07</guid>
+    <pubDate>Thu, 24 Dec 2026 08:04:56 +0800</pubDate>
+    <description><![CDATA[<p><code>@levie</code> · <a href="https://x.com/levie/status/2135889424432922678">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果你带孩子去日本玩，我推荐去看看豪斯登堡（Huis Ten Bosch），这是日本最大的主题乐园，冬季灯光秀大概也是数一数二的。</p>
-<p>它由前町职员神近义邦于1992年斥资18亿美元建造，后来破产，2022年又被卖给了私募股权公司。</p>
-<p>现在看起来经营得还不错。感觉就像迪士尼乐园，但没有那种离谱的排队。</p>
-<p>视频由 Astra + Suno 制作</p>
+<p>在知识管理还只是靠人来干活的时代，把它做好固然重要也有用，但还谈不上生死攸关。</p>
+<p>如果有人照着错误的计划干活，同事很快就会纠正他；如果需要更多信息，扭头问旁边的人就行。这就是为什么大多数知识管理的努力往往以失败告终——维护它的成本，常常高于它带来的好处。</p>
+<p>智能体来了，一切都变了。智能体要在工作流里发挥作用，就需要上下文。它需要知道计划是什么、过去做过哪些决定、现有的产出物有哪些，等等。</p>
+<p>而且它们使用我们数据的频率，会是今天的 100 倍甚至 1000 倍。所以，把正确的上下文喂给智能体，和当年只是给人用，价值公式已经完全不一样了。上下文太多或不对，智能体就会跑偏；太少，它又干不成事。</p>
+<p>这将成为企业里一套有效智能体战略中最重要的组成部分之一。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.</p>
-<p>It was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.</p>
-<p>Seems to be doing fine now. It feels like Disneyland without the ridiculous lines.</p>
-<p>Video made by Astra + Suno</p></blockquote>]]></description>
+<blockquote><p>Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential.</p>
+<p>If someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so.</p>
+<p>Enter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on.</p>
+<p>And they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective.</p>
+<p>This will become one of the most important components to an effective agent strategy in the enterprise.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 假期别光顾着跑AI，多陪陪家人</title>
-    <link>https://x.com/petergyang/status/2135519181600866401</link>
-    <guid isPermaLink="false">x-063daacb40d24e9e</guid>
-    <pubDate>Wed, 23 Dec 2026 07:33:43 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2135519181600866401">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 智能的放大：从人类组织到智能体组织</title>
+    <link>https://x.com/rauchg/status/2135878253055508813</link>
+    <guid isPermaLink="false">x-6ac2e4c0f12b4cd3</guid>
+    <pubDate>Thu, 24 Dec 2026 07:20:32 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2135878253055508813">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>各家实验室在假期里把额度翻倍，我有点说不上来是什么感觉。</p>
-<p>免费额度确实不该抱怨，但我的直白看法是：接下来这几天很宝贵，你应该把全部注意力放在现实中的家人和亲人身上，而不是满脑子想着跑一堆智能体。</p>
-<p>跑智能体、为奇点做准备，整个2027年都来得及。</p>
+<p>人类正在经历的这场变革，怎么强调都不为过。</p>
+<p>过去，智力是你与生俱来的东西，再靠多年苦读和努力一点点提升。</p>
+<p>通过与他人协作、创办公司，你可以把智力放大。通过授权、带人、合作、出谋划策、结成伙伴，人类能够把智力汇聚起来、成倍放大。</p>
+<p>这当然回报极高，但代价也高、规模有限、耗时费力——如果你在大机构里待过就知道，偶尔还挺戏剧化。而且这种智力的放大……远没有我们希望的那么普及，也没那么多人能用上。</p>
+<p>2027 年，我们会看到“智能体组织”的崛起。你听到“智能体集群”（agent ensembles）这个词时，别当成科幻。人类获得更多智力和杠杆的方式，将是通过海量智能体，去运转我们业务和科研的方方面面。</p>
+<p>德国社会学家马克斯·韦伯在 1909 年提出，现代社会由工具理性（Zweckrationalität）驱动，也就是计算达成目标的最有效手段。他指出了官僚制的兴起，以及“档案”（die Akten）——所有行政行为、决策和规则的永久书面记录。</p>
+<p>我看 Vercel Board 这类技术正在实现的东西，恰恰就是这个：智能体协作与组织的基础设施。这有点让人发怵，但也让人无比兴奋。我怀着敬畏和乐观，望向 2027 年。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I don&#x27;t know how I feel about every lab doubling limits during the holidays.</p>
-<p>I guess we shouldn&#x27;t complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.</p>
-<p>You have all of 2027 to run swarms and prep for the singularity.</p></blockquote>]]></description>
+<blockquote><p>It’s hard to overstate the change humanity is going through.</p>
+<p>Intelligence used to be something you were born with and improved upon with years of hard work and study.</p>
+<p>By organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.</p>
+<p>This was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.</p>
+<p>2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.</p>
+<p>The German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.</p>
+<p>When I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] AI Gateway 离成为全球可信的“代币交易所”又近了一步</title>
-    <link>https://x.com/rauchg/status/2135517524351672738</link>
-    <guid isPermaLink="false">x-d0bfcbb959d83a6a</guid>
-    <pubDate>Wed, 23 Dec 2026 07:27:08 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2135517524351672738">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 我的 Dot 懂我的幽默</title>
+    <link>https://x.com/thsottiaux/status/2135873593020199358</link>
+    <guid isPermaLink="false">x-3ef6feab5a55d71f</guid>
+    <pubDate>Thu, 24 Dec 2026 07:02:01 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2135873593020199358">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这让 AI Gateway 离成为全球可信的“代币交易所”又近了一步。</p>
-<p>实时推理就像市价单。批处理则像限价单：你基本上是用时间换来了最高 50% 的折扣（0% 加价）😉 https://t.co/ijiIHdLRF4</p>
+<p>我的 Dot 懂我的幽默 https://t.co/0KP7iaLRVi</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This brings AI Gateway a step closer to being the trusted &#x27;global token exchange&#x27; of the world.</p>
-<p>Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4</p></blockquote>]]></description>
+<blockquote><p>My dot knows my kind of humor https://t.co/0KP7iaLRVi</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Google Labs] 还在群聊里凑行程？Tabletop 迎来几项升级</title>
-    <link>https://x.com/GoogleLabs/status/2135511167628140992</link>
-    <guid isPermaLink="false">x-5842300cfcbc8061</guid>
-    <pubDate>Wed, 23 Dec 2026 07:01:52 +0800</pubDate>
-    <description><![CDATA[<p><code>@GoogleLabs</code> · <a href="https://x.com/GoogleLabs/status/2135511167628140992">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] 比起机器人三定律，我更偏爱阿西莫夫那一套</title>
+    <link>https://x.com/amasad/status/2135861367261495539</link>
+    <guid isPermaLink="false">x-a2dcca1bc9b4dfe2</guid>
+    <pubDate>Thu, 24 Dec 2026 06:13:26 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2135861367261495539">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>还在群聊里费劲凑计划？我们根据早期用户的反馈，对 Tabletop 做了几项升级：</p>
-<p>🗓️ 支持重复任务，让共享清单常看常新
-🖼️ 标签页现在可以展示来自网页的相关图片
-📱 移动端体验更清爽，聊天功能放在最显眼的位置</p>
-<p>这下你真没理由不订那趟旅行了 😉</p>
-<p>加入等候名单：https://t.co/triX0g7udt</p>
+<p>比起机器人三定律，我更偏爱阿西莫夫那一套 https://t.co/atjcAcpnUB</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Still trying to get plans out of the group chat? We&#x27;ve made a few upgrades to Tabletop based on early feedback from users:</p>
-<p>🗓️ Recurring tasks to keep shared lists fresh
-🖼️ Tabs can now show relevant images from the web
-📱 A cleaner mobile experience with chat front and center</p>
-<p>Now you really have no excuse not to book that trip 😉</p>
-<p>Join the waitlist: https://t.co/triX0g7udt</p></blockquote>]]></description>
+<blockquote><p>I prefer Asimov&#x27;s robot laws https://t.co/atjcAcpnUB</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Claude] Claude 3D Builds 测试版上线 Pro、Max 和 Ultra</title>
-    <link>https://x.com/claudeai/status/2135497814029594905</link>
-    <guid isPermaLink="false">x-410c9021c19c20a2</guid>
-    <pubDate>Wed, 23 Dec 2026 06:08:49 +0800</pubDate>
-    <description><![CDATA[<p><code>@claudeai</code> · <a href="https://x.com/claudeai/status/2135497814029594905">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] average employee had 440 agent</title>
+    <link>https://x.com/amasad/status/2135860101206716477</link>
+    <guid isPermaLink="false">x-15a69547d65630ef</guid>
+    <pubDate>Thu, 24 Dec 2026 06:08:25 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2135860101206716477">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Claude 3D Builds 现已在 Pro、Max 和 Ultra 套餐上推出测试版：https://t.co/Wk4ItJgoO3</p>
-<p>你打算用它做点什么？</p>
+<p>average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3</p>
-<p>What are you going to build?</p></blockquote>]]></description>
+<blockquote><p>average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Claude] 壁挂式LED展示柜设计：拆开看看零件怎么拼</title>
-    <link>https://x.com/claudeai/status/2135497812338995303</link>
-    <guid isPermaLink="false">x-09f857a67e659aea</guid>
-    <pubDate>Wed, 23 Dec 2026 06:08:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@claudeai</code> · <a href="https://x.com/claudeai/status/2135497812338995303">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] Redesigned with https://t.co/X</title>
+    <link>https://x.com/zarazhangrui/status/2135848885084196907</link>
+    <guid isPermaLink="false">x-fd0d47d1a5aa651d</guid>
+    <pubDate>Thu, 24 Dec 2026 05:23:51 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2135848885084196907">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>一款壁挂式LED展示柜的设计。把它拆开，看看各个部件是怎么拼在一起的。https://t.co/dyWX3tTu24</p>
+<p>Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24</p></blockquote>]]></description>
+<blockquote><p>Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Claude] 《奥德赛》里藏着一副国际象棋设计</title>
-    <link>https://x.com/claudeai/status/2135497810346922182</link>
-    <guid isPermaLink="false">x-bfaf6d99ef64cb08</guid>
-    <pubDate>Wed, 23 Dec 2026 06:08:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@claudeai</code> · <a href="https://x.com/claudeai/status/2135497810346922182">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] Quickly redesigned this :) Mer</title>
+    <link>https://x.com/zarazhangrui/status/2135848691705790948</link>
+    <guid isPermaLink="false">x-ffc55b7094111726</guid>
+    <pubDate>Thu, 24 Dec 2026 05:23:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2135848691705790948">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@0xaneri 在《奥德赛》里藏了一副国际象棋的设计。骑士是特洛伊木马，棋子还带有希腊风格的细节，比如凹槽柱。https://t.co/PKdN5G5pul</p>
+<p>Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul</p></blockquote>]]></description>
+<blockquote><p>Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

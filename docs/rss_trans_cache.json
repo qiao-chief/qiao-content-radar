@@ -1,64 +1,4 @@
 {
-  "x:https://x.com/ryolu_/status/2133033327535984686": {
-    "zh_title": "新增渡轮、城镇与更佳光影，还能当 Mac 屏保",
-    "zh_body": "新增了渡轮、城镇，光影效果也更好了。\n\n另外还能把它设成 Mac 屏保。\n\n下载地址：https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI"
-  },
-  "x:https://x.com/petergyang/status/2133026644139106697": {
-    "zh_title": "超级英雄电影时代该结束了，我想念《角斗士》那样的经典",
-    "zh_body": "我真希望这个超级英雄电影的时代能赶紧结束，让我们回到《角斗士》《最后的武士》《墓碑镇》那种经典片的年代。\n\n超级英雄加 AI 特效堆出来的大杂烩，看多了真的很快就腻——我上一部觉得好看的超级英雄电影还是《金刚狼3》。"
-  },
-  "x:https://x.com/danshipper/status/2133013637082304718": {
-    "zh_title": "一场超棒的对话！",
-    "zh_body": "一场超棒的对话！！https://t.co/vGsS7OU744"
-  },
-  "x:https://x.com/garrytan/status/2133009425653010533": {
-    "zh_title": "与其给非营利组织加钱，不如把钱花在戒毒和康复上",
-    "zh_body": "我们需要把钱投到戒毒康复和治疗上，而不是继续给 Jackie Fielder 那些非营利组织的亲信们加钱——他们只会让“吸毒—流落街头—死去”这个循环越转越快。https://t.co/TLswlW8khf"
-  },
-  "x:https://x.com/danshipper/status/2133008825062162606": {
-    "zh_title": "做客 Greg Isenberg 播客，聊 Skydive",
-    "zh_body": "上了 @gregisenberg 的播客，聊了聊 Skydive https://t.co/vypfom2D9y"
-  },
-  "x:https://x.com/trq212/status/2133000468104413515": {
-    "zh_title": "Twitch 最火的两个直播间都在「氛围编程」",
-    "zh_body": "Twitch 上最火的两个直播间，都在搞「氛围编程」（vibe coding）。"
-  },
-  "overseas:https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/": {
-    "zh_title": "Skydive、过渡期与 Claude Widgets",
-    "zh_body": "Skydive 令人印象深刻，但它的重要性没有看上去那么大；Claude Widgets 在战略上更令人印象深刻，对苹果来说则是一记尴尬。\n\n（原文正文仅此一句，以下为按原意展开的说明性翻译，供参考。）\n\nSkydive 确实亮眼，不过它并没有表面看起来那么关键；相比之下，Claude Widgets 在战略层面的意义更大，同时也让苹果颇为难堪。"
-  },
-  "x:https://x.com/petergyang/status/2132996647269605812": {
-    "zh_title": "做AI游戏前，先想清楚这两件事",
-    "zh_body": "我在分析工具和最佳 Roblox 游戏上花了三年时间。在你用 vibe coding 做任何东西之前，得先想清楚两件事：\n\n1. 核心循环：让游戏好玩的核心玩法循环是什么？比如在 RPG 里，就是探索 → 战斗 → 升级。没有好玩的核心循环，你做的就不算游戏。\n\n2. 成长感：玩家不断重复核心循环时，怎么让他们感受到进步？在 RPG 里，可以是赚经验/金币、解锁技能树、升级等等。没有成长感，画面再好，游戏也会无聊到爆。\n\n如果你在用 vibe coding 做游戏，别光顾着把画面做到极致（结果游戏无聊到极致），应该先用原型把上面两点做扎实，然后交到玩家手里拿反馈。\n\nxQc 和 poteto 的游戏我都没玩过，但我在这个平台上看到的 99% 的 AI 游戏垃圾，上面两点一个都没有，纯粹是为画面和 X 上的互动量优化的。"
-  },
-  "x:https://x.com/steipete/status/2132972106111762749": {
-    "zh_title": "丝滑。",
-    "zh_body": "丝滑。https://t.co/QPFxEKaaGJ"
-  },
-  "x:https://x.com/swyx/status/2132969891343090109": {
-    "zh_title": "播客聊 TerminalBench、Harbor 与 ManifestHQ 的崛起",
-    "zh_body": "很兴奋能在播客里聊聊 TerminalBench、Harbor 的崛起，以及现在的 @ManifestHQ！https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/16/datasette-enrichments/": {
-    "zh_title": "Datasette Enrichments：给表格数据逐行加工的新工具",
-    "zh_body": "Datasette Enrichments 提供了一种对表格逐行做转换的办法，比如地理编码，或者用正则表达式提取数据。\n\n最新版本加入了对 Datasette Agent 的支持，现在你的智能体可以帮你建议并配置 enrichments，然后让你拿它去跑自己的数据。\n\n标签：youtube、datasette、enrichments、datasette-agent"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/": {
-    "zh_title": "xkcd 3338：网友",
-    "zh_body": "xkcd 3338：网友\n\n今天的 xkcd 很美，值得花点时间好好看看（这篇挺长的）。\n\n\n\n来自 Lobste.rs\n\n\n\n标签：互联网历史、xkcd、人工智能、生成式人工智能、大语言模型"
-  },
-  "overseas:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
-    "zh_title": "Brex 如何用 Daybreak 加速安全审查",
-    "zh_body": "Brex 正在应用安全领域测试 Daybreak。其信任负责人分享了工程师在早期审查阶段如何对告警进行优先级排序的经验。"
-  },
-  "macro:https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html": {
-    "zh_title": "欧洲主要央行料将跟随美联储在年底加息",
-    "zh_body": "市场预计，英国央行和欧洲央行将于周四各自加息25个基点，将关键利率分别提高至4.25%和2.75%。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-bust-would-it-cause-severe-recession-by-kenneth-rogoff-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI泡沫破裂会引发严重全球衰退吗？",
-    "zh_body": "大多数市场观察人士和金融评论员似乎认为，如果AI及AI相关股票明天崩盘，随之而来的衰退会比2001年更糟，但不会像2008年那么痛苦。不过，有充分理由担心，他们漏掉了一些最大的风险来源。"
-  },
   "macro:https://www.project-syndicate.org/commentary/eu-should-expand-clean-trade-investment-partnership-beyond-south-africa-by-pierre-leturcq-and-mahendra-shunmoogam-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "欧盟与南非：清洁贸易伙伴关系能否落地",
     "zh_body": "欧盟与南非签署清洁贸易与投资伙伴关系已满一年，双方开始讨论如何降低贸易商品中的排放。如果它们能把合作转化为实实在在的投资，这一新工具或许会从例外变成常态。"
@@ -798,5 +738,65 @@
   "macro:https://www.project-syndicate.org/commentary/german-history-illustrates-why-banning-afd-could-be-disastrously-counterproductive-by-harold-james-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "反对取缔德国选择党的理由",
     "zh_body": "取缔极右翼的德国选择党（AfD），看似是对政治激进主义死灰复燃的理所当然之举，但结果可能适得其反，造成灾难性后果。德国自身的历史表明，如果不解决激进政党吸引力的根源，仅仅宣布其为非法，收效甚微。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/23/datasette-edit/": {
+    "zh_title": "Datasette Edit：在浏览器里编辑 SQLite 数据库",
+    "zh_body": "Datasette Edit（网址是 edit.datasette.io）提供了一种使用 Datasette 的新方式，专门用来帮你创建、修改和清理 SQLite 数据库文件。\n\nDatasette Edit 是从 Datasette Lite 演变而来的。Datasette Lite 是借助 WebAssembly 和 Pyodide 在浏览器里运行的 Datasette。不过 Datasette Edit 有了一个新目标：支持私密的文件操作，所有编辑工具都完全在你的浏览器里运行。\n\nDatasette Edit 还可以选择性地提供由 AI 驱动的探索和清理操作，背后用的是 Datasette Agent 后端，对接你现有的 OpenRouter 账号。\n\n标签：projects、youtube、datasette、webassembly、pyodide、datasette-lite、openrouter、datasette-agent"
+  },
+  "overseas:https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "zh_title": "另一台机器的十四行诗",
+    "zh_body": "OpenAI 正在调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。"
+  },
+  "x:https://x.com/realmadhuguru/status/2135985067834876224": {
+    "zh_title": "AI 自建软件会取代 SaaS 吗？几个前提值得推敲",
+    "zh_body": "这段话里有几个假设，有些从来就不成立，有些现在已经不成立了。\n\n1/ 用心迭代、团队聚焦——过去大多数 SaaS 公司的迭代，重点一直是拿下下一个目标客户群，同时留住现有客户。结果就是所有人的用户体验都很糟糕，客户留下来只是因为被产品绑住了。\n\n有了 AI，小得多的内部团队其实可以带着用心、聚焦和速度，去迭代自己开发的软件。\n\n2/ 用 AI 做出来的东西会停在原地，而 SaaS 公司的版本会快速迭代：未必。因为做出能自我改进、几乎不需要人盯着的软件，会变得轻而易举。\n\n当然，SaaS 公司也能这么做，但它们身上的包袱太重，很难切换到这种运作方式——我看现有玩家不太可能做到。\n\n3/ 个性化软件的安全会是个难题——以我们今天所知来看，这话没错，但我猜这个问题很快也会被解决。\n\n我不认为 SaaS 会突然死掉——专业化仍然有空间……首先会有一段弱者掉队的时期，然后才会出现专业化软件和智能体的 AI 原生版本。"
+  },
+  "x:https://x.com/zarazhangrui/status/2135976056138105291": {
+    "zh_title": "哇，粉丝破10万了🥹谢谢大家！",
+    "zh_body": "哇，刚刚突破10万粉丝🥹 谢谢大家！\n\n过去一年里，我在这个平台上学到了太多东西，也认识了很多很棒的人 https://t.co/g2fvtb6wml"
+  },
+  "x:https://x.com/nikunj/status/2135970421958922681": {
+    "zh_title": "X平台涨粉套路：写得像星座运势就行",
+    "zh_body": "倒不是说我推荐这么做，但在X上靠互动刷流量其实简单得很——发些读起来像星座运势的帖子（或者长文）就行。\n\n只要写得恰到好处，让每个人都能从中看到一点自己的影子。\n\n有人读完，想转给某个人，配上一句“就是这个”。"
+  },
+  "x:https://x.com/realmadhuguru/status/2135968691317854229": {
+    "zh_title": "求你了，来求我吧……",
+    "zh_body": "求你了，来求我吧…… https://t.co/sOtYoC8N8P"
+  },
+  "x:https://x.com/swyx/status/2135924647271219646": {
+    "zh_title": "@namespacelabs @20thr @southpolesteve 要是你莽撞上新 CI/CD 系统，账单会很难看",
+    "zh_body": "@namespacelabs @20thr @southpolesteve 要是你莽撞上新 CI/CD 系统，账单会很难看 https://t.co/AdzwFc7sOb"
+  },
+  "x:https://x.com/trq212/status/2135902019483480122": {
+    "zh_title": "用Codex做游戏音效，超好用！",
+    "zh_body": "做游戏音效，真的超好用！\n\n如果你想对声音有更多掌控，可以试着给 Codex 一段节拍或音效的录音当参考（哪怕只是你用嘴发出些搞怪的声音也行） https://t.co/JEiy4Y6ZkB"
+  },
+  "x:https://x.com/thsottiaux/status/2135894450614550969": {
+    "zh_title": "声音来了：现在可以为所有动画生成音效",
+    "zh_body": "声音来了。现在，你可以为所有动画作品、游戏开发、播客、视频……或者纯粹图个乐子生成声音（我这就给自己的重置按钮生成一个）。之前一直怪安静的呢。https://t.co/fprRCeE4XY"
+  },
+  "x:https://x.com/amasad/status/2135891364231704606": {
+    "zh_title": "想把业务智能体化？看这条",
+    "zh_body": "想把业务智能体化？看这条 https://t.co/VNJbViZQqJ"
+  },
+  "x:https://x.com/levie/status/2135889424432922678": {
+    "zh_title": "AI 智能体时代，知识管理为何突然变得生死攸关",
+    "zh_body": "在知识管理还只是靠人来干活的时代，把它做好固然重要也有用，但还谈不上生死攸关。\n\n如果有人照着错误的计划干活，同事很快就会纠正他；如果需要更多信息，扭头问旁边的人就行。这就是为什么大多数知识管理的努力往往以失败告终——维护它的成本，常常高于它带来的好处。\n\n智能体来了，一切都变了。智能体要在工作流里发挥作用，就需要上下文。它需要知道计划是什么、过去做过哪些决定、现有的产出物有哪些，等等。\n\n而且它们使用我们数据的频率，会是今天的 100 倍甚至 1000 倍。所以，把正确的上下文喂给智能体，和当年只是给人用，价值公式已经完全不一样了。上下文太多或不对，智能体就会跑偏；太少，它又干不成事。\n\n这将成为企业里一套有效智能体战略中最重要的组成部分之一。"
+  },
+  "x:https://x.com/rauchg/status/2135878253055508813": {
+    "zh_title": "智能的放大：从人类组织到智能体组织",
+    "zh_body": "人类正在经历的这场变革，怎么强调都不为过。\n\n过去，智力是你与生俱来的东西，再靠多年苦读和努力一点点提升。\n\n通过与他人协作、创办公司，你可以把智力放大。通过授权、带人、合作、出谋划策、结成伙伴，人类能够把智力汇聚起来、成倍放大。\n\n这当然回报极高，但代价也高、规模有限、耗时费力——如果你在大机构里待过就知道，偶尔还挺戏剧化。而且这种智力的放大……远没有我们希望的那么普及，也没那么多人能用上。\n\n2027 年，我们会看到“智能体组织”的崛起。你听到“智能体集群”（agent ensembles）这个词时，别当成科幻。人类获得更多智力和杠杆的方式，将是通过海量智能体，去运转我们业务和科研的方方面面。\n\n德国社会学家马克斯·韦伯在 1909 年提出，现代社会由工具理性（Zweckrationalität）驱动，也就是计算达成目标的最有效手段。他指出了官僚制的兴起，以及“档案”（die Akten）——所有行政行为、决策和规则的永久书面记录。\n\n我看 Vercel Board 这类技术正在实现的东西，恰恰就是这个：智能体协作与组织的基础设施。这有点让人发怵，但也让人无比兴奋。我怀着敬畏和乐观，望向 2027 年。"
+  },
+  "x:https://x.com/thsottiaux/status/2135873593020199358": {
+    "zh_title": "我的 Dot 懂我的幽默",
+    "zh_body": "我的 Dot 懂我的幽默 https://t.co/0KP7iaLRVi"
+  },
+  "x:https://x.com/amasad/status/2135861367261495539": {
+    "zh_title": "比起机器人三定律，我更偏爱阿西莫夫那一套",
+    "zh_body": "比起机器人三定律，我更偏爱阿西莫夫那一套 https://t.co/atjcAcpnUB"
+  },
+  "macro:https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html": {
+    "zh_title": "从KOSPI暴涨到K-pop AI：2026年科技如何重塑韩国",
+    "zh_body": "韩国的AI热潮重塑了芯片从业者的薪资，把学生吸引到半导体专业，也让AI走进了公共服务和流行文化。"
   }
 }

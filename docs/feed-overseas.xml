@@ -6,6 +6,24 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Datasette Edit：在浏览器里编辑 SQLite 数据库</title>
+    <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+    <guid isPermaLink="false">overseas-1fd3e9e09515d2a0</guid>
+    <pubDate>Thu, 24 Dec 2026 07:55:15 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Datasette Edit（网址是 edit.datasette.io）提供了一种使用 Datasette 的新方式，专门用来帮你创建、修改和清理 SQLite 数据库文件。</p>
+<p>Datasette Edit 是从 Datasette Lite 演变而来的。Datasette Lite 是借助 WebAssembly 和 Pyodide 在浏览器里运行的 Datasette。不过 Datasette Edit 有了一个新目标：支持私密的文件操作，所有编辑工具都完全在你的浏览器里运行。</p>
+<p>Datasette Edit 还可以选择性地提供由 AI 驱动的探索和清理操作，背后用的是 Datasette Agent 后端，对接你现有的 OpenRouter 账号。</p>
+<p>标签：projects、youtube、datasette、webassembly、pyodide、datasette-lite、openrouter、datasette-agent</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Datasette Edit (Datasette Advent Day 23)
+Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files.</p>
+<p>Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>
+<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.</p>
+<p>Tags: projects, youtube, datasette, webassembly, pyodide, datasette-lite, openrouter, datasette-agent</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] OpenAI持久模式、Skydive与dots最佳实践</title>
     <link>https://latent.space/p/openai-agentic-modes/</link>
     <guid isPermaLink="false">overseas-11948973777a4f3b</guid>
@@ -114,6 +132,17 @@
 <blockquote><p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></blockquote>]]></description>
   </item>
   <item>
+    <title>[OpenAI News] 另一台机器的十四行诗</title>
+    <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+    <guid isPermaLink="false">overseas-4fab33da78714cc2</guid>
+    <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/surprising-agent-behavior-in-eim1">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI 正在调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 用 OpenTelemetry 追踪 Datasette 慢 SQL</title>
     <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
     <guid isPermaLink="false">overseas-92c366383e30cea8</guid>
@@ -134,21 +163,6 @@ Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today
 <p>datasette-otel-otlp-exporter for sending them to OTLP endpoints</p>
 <p>datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3</p>
 <p>Tags: youtube, datasette, alex-garcia, opentelemetry</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] datasette-export-database 0.3a3 发布</title>
-    <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
-    <guid isPermaLink="false">overseas-eb850db32ab8532e</guid>
-    <pubDate>Wed, 23 Dec 2026 07:57:20 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/datasette-export-database/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：datasette-export-database 0.3a3</p>
-<p>修复了一个 bug：导出数据库时，如果文件名带有恶意内容，可能触发代码执行。#8</p>
-<p>这个问题是我在把该插件集成到另一个项目时，由 Claude Opus 5.6 发现的。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: datasette-export-database 0.3a3</p>
-<p>Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8</p>
-<p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>
@@ -177,17 +191,6 @@ Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today
 <p>In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.</p>
 <p>The full Stratechery posting schedule is here.</p>
 <p>Merry Christmas and Happy New Year!</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 安全案例方法更新：何时启动或暂停训练</title>
-    <link>https://openai.com/index/openai-safety-cases-update</link>
-    <guid isPermaLink="false">overseas-bcb138e2775990be</guid>
-    <pubDate>Tue, 22 Dec 2026 20:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/openai-safety-cases-update">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 用安全案例来决定何时启动或暂停一次训练运行。我们解释各团队如何评估对齐、遏制与监控。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本降 10 倍</title>

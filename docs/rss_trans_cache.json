@@ -1,44 +1,4 @@
 {
-  "overseas:https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/": {
-    "zh_title": "GPT-6.3 拼回碎纸，也拼碎认知",
-    "zh_body": "2011年10月，DARPA 悬赏5万美元，谁能回答关于五份被碎纸机切碎的手写文件的几个问题，钱就归谁。近9000支队伍报名参加了这场“碎纸机挑战赛”。他们拿到的是超过1万片碎纸的扫描件。最终有一支队伍用了33天，解开了全部五道谜题。\n\n获胜队伍的名字妙得很，叫“All Your Shreds Are Belong to U.S.”。他们的软件负责提出碎片匹配建议，人来做核验。写代码加上把碎片拼起来，前后花了将近600个人时。\n\n十五年之后，Thijs Simonian 在 GPT-6.3 Astra 上试了同一招。他把一张 W-9 表格、一张社保卡样本、一张发票，还有自家狗 Albert 的照片，一起塞进一台 P-4 交叉切碎式碎纸机。他说 Astra 只凭一张俯拍扫描图，20分钟就把四样东西全拼了回去——而且事先并不知道他碎了什么，也不知道该找几页。\n\n在 X 上查看帖子 ↗\n\n这件事能接上计算机视觉和算法的一条更长的历史脉络：\n\n计算机科学史\n\n还有一条相当直接的传承线，穿过计算机视觉研究。\n\n年份 | 里程碑 | 改变了什么\n1766 | John Spilsbury 的切割地图 | 地理教育让拼图游戏流行起来。\n1964 | Freeman & Garder | 计算机仅靠几何信息，就解出了一幅纯灰色拼图。\n1965 | Michael Levison 的《碎片定位》 | 早期对残破古代手稿的计算重建。\n2010 | MIT 的概率拼图求解器 | 利用视觉兼容性和概率推断，从打乱的方形图块重建图像。\n2011 | DARPA 碎纸机挑战赛 | 人机协作的计算机视觉重建了1万多片碎片。\n2011–12 | Instagram 的 Unshredder 挑战 | Instagram 把图像重建变成了一道工程招聘题。\n2013 | 遗传算法拼图求解器 | 研究者演示了重建一幅22,834片的图像拼图。\n2016 | Noroozi & Favaro | 解拼图成了一种方法，用来在没有人标注的情况下教神经网络学习视觉表征。\n2020 | 自监督深度重建 | 在100份混合条状碎纸文件、共2292片碎片上，相邻准确率超过90%。\n2026年7月 | ShredBench，ACL 2026 | 多模态大模型在756份文件上接受评测，碎片化程度越高，性能下降越明显。\n2026年12月 | GPT-6.3 Astra | Thijs 报告称，仅凭一张俯拍扫描图，20分钟完美复原了四份交叉切碎的文件。\n\nAI 推特回顾\n\n模型发布：多模态决策模型、Lyria 4、机器人与编排\n\nGoogle Gemini Decision 2：谷歌发布了第二代单次决策模型，原生支持文本、图像、音频、视频和 PDF 输入，上下文窗口为256K，可用于快速路由、评分和排序，无需生成文本（@OfficialLoganK，@Google）。\n\n定价与可用性：每100万输入 token 0.10美元，每100万……0美元"
-  },
-  "overseas:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
-    "zh_title": "德国电信如何用AI把对话变成连接",
-    "zh_body": "来看看德国电信是怎么用 OpenAI 的模型和 Codex，把实时 AI 翻译做进电话通话里的——打破语言障碍，也让创新跑得更快。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/": {
-    "zh_title": "用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境",
-    "zh_body": "用 Fly Sprites 为 Datasette Agent 打造沙箱代码执行环境（Advent 第 15 天）\n\nFly.io 今天发布了 Sprites 2.0——这是他们沙箱产品的升级版，我早在今年 1 月就写过关于它的文章。\n\n我一直在寻找给 Datasette Agent 加上沙箱代码执行能力的办法，用来支持诸如导入任意数据、执行那些光靠 SQL 查询表达不了的数据清理操作等场景。\n\n今天的视频演示了全新的 datasette-agent-sandbox-sprites 插件，它是我计划中的通用 datasette-agent-sandbox 抽象层的第一个后端。\n\n免责声明：Fly.io 过去曾赞助过我的工作，但我对 Sprites 的兴奋是独立的，这个视频没有收取任何报酬。我不做赞助内容。\n\n标签：sandboxing、datasette、fly、datasette-agent"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/": {
-    "zh_title": "Datasette Agent 沙箱插件 Sprites 0.1a0 发布",
-    "zh_body": "发布：datasette-agent-sandbox-sprites 0.1a0\n\n这是 Datasette Agent 的一个新插件，能让你的 agent 会话在由 Fly 新推出的 Sprites 2.0 驱动的沙箱里执行代码。详情请看今天的视频演示。\n\n标签：datasette-agent、datasette、fly、sandboxing"
-  },
-  "x:https://x.com/levie/status/2133084083085312409": {
-    "zh_title": "AI 的下一个拐点：为智能体而生的工具",
-    "zh_body": "关键点在这里。眼下我们看到的几乎所有 AI 应用，本质上还是智能体在调用我们已经在用的那些工具。而且它们的生产力已经高得离谱。但卡顿、低效、变慢的问题依然存在，因为人只能一件一件地串行做事，而智能体在很大程度上不得不继承这些缺陷。\n\n真正会变得疯狂的时刻，是新一代工具开始为这样一个世界而建：在这个世界里，智能体是某项服务的主要用户，甚至是唯一的用户。当一大群智能体使用工具的速度比人快 100 倍（或者并行使用）时，一切都需要改变。\n\n我们已经在搜索、金融、基础设施、编程、3D 建模等类别里看到了这种迹象，但这份清单最终会长得多。网络安全、制造业、生命科学、商业、知识工作者工具，等等等等。\n\n基本上，凡是智能体能够有效地把工作并行化、而这种并行吞吐量又因为人类所需的工具摩擦而被拖慢的领域，都会被为智能体重新打造一遍。这个过程可能缓慢而隐蔽，但智能体最终会偏好那些为它们而建的工具，而这些工具会越来越好，直到把历史上的老工具掀翻。\n\n随着时间推移，互联网和软件将主要围绕让智能体高效运转来构建。"
-  },
-  "x:https://x.com/garrytan/status/2133080111771713882": {
-    "zh_title": "用这个分析视频，效果相当惊艳",
-    "zh_body": "用这个来分析视频，效果相当惊艳 https://t.co/z0aLZrEGZj"
-  },
-  "x:https://x.com/petergyang/status/2133052013672091845": {
-    "zh_title": "可疑的 Gmail，可疑的链接",
-    "zh_body": "可疑的 Gmail，可疑的链接 https://t.co/UQfpl5xwPy"
-  },
-  "x:https://x.com/nikunj/status/2133047400021565891": {
-    "zh_title": "拒绝当扩音器：玩无限游戏，守住声誉",
-    "zh_body": "说实话，只要我接下收件箱里每一条引用推文的报价，我今年的收入就能超过年薪。\n\n可如果只是当个扩音器、替人打打嘴仗，那又有什么乐趣可言？\n\n太多人都在玩短期游戏，尤其是在这个平台上。到最后，你唯一能留下的就是自己的声誉。去玩无限游戏吧！"
-  },
-  "x:https://x.com/garrytan/status/2133040192802226534": {
-    "zh_title": "这已经成了一种模式 😞",
-    "zh_body": "这已经成了一种模式 😞 https://t.co/iuTmSIpIOs"
-  },
-  "x:https://x.com/joshwoodward/status/2133035614996185445": {
-    "zh_title": "夜间修复两个 bug，目前仍在 50% 以下灰度发布",
-    "zh_body": "昨晚在保持灰度发布比例低于 50% 的情况下修好了两个 bug，现在正全速推进，感谢大家的耐心！https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08"
-  },
   "x:https://x.com/ryolu_/status/2133033327535984686": {
     "zh_title": "新增渡轮、城镇与更佳光影，还能当 Mac 屏保",
     "zh_body": "新增了渡轮、城镇，光影效果也更好了。\n\n另外还能把它设成 Mac 屏保。\n\n下载地址：https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI"
@@ -798,5 +758,45 @@
   "x:https://x.com/GoogleLabs/status/2135511167628140992": {
     "zh_title": "还在群聊里凑行程？Tabletop 迎来几项升级",
     "zh_body": "还在群聊里费劲凑计划？我们根据早期用户的反馈，对 Tabletop 做了几项升级：\n\n🗓️ 支持重复任务，让共享清单常看常新\n🖼️ 标签页现在可以展示来自网页的相关图片\n📱 移动端体验更清爽，聊天功能放在最显眼的位置\n\n这下你真没理由不订那趟旅行了 😉\n\n加入等候名单：https://t.co/triX0g7udt"
+  },
+  "overseas:https://latent.space/p/openai-agentic-modes/": {
+    "zh_title": "OpenAI持久模式、Skydive与dots最佳实践",
+    "zh_body": "OpenAI这个月动作不少：GPT-6.3 Astra发布（其中包含面向长时间运行智能体的“持久模式”），一款针对语音优化的新Computer Use产品Skydive，以及个人智能体dots的全球推广。在这些产品上，OpenAI都为开发者提供了更多改变工作流的方式。\n\n所以我们想，还有谁比OpenAI欧洲、中东和非洲地区开发者体验与社区负责人Vaibhav“VB”Srivastav更适合聊这些呢？我们讨论了GPT-6.3中长时间运行智能体工作负载的最佳实践、Skydive可能如何改变2027年开发者创建应用的方式，以及VB每天怎么用自己的dot。\n\n由Union.ai赞助\n\n2027年将是主权AI之年。你准备好了吗？\n\n在你自己的云里搭建主权AI工厂，智能体、模型和数据都由你掌控。在你拥有的基础设施上处理数据、训练模型、评估性能。\n\nUnion.ai的基础设施感知运行时能自适应可用计算资源，并让工作流在失败后恢复，而无需重跑已完成的工作。\n\n通过Google Cloud或AWS Marketplace免费试用Union.ai 30天。\n\n如何用好持久模式\n\nGPT-6.3 Astra最有趣的功能是Codex里新的“持久模式”（Responses API里也有）。它让开发者可以启动一个单一任务，这个任务能“独立工作数小时，有时超过一天”，并在工作过程中对任务进展进行推理。\n\nSrivastav认为，“持久模式”代表了迄今为止智能体编程方式的一次重大演进。\n\n“一年前，模型有个问题：不管你给它什么任务，它最多花半小时或45分钟在某个任务上，然后就放弃了……或者干脆提前停下，”他说。\n\n他接着说，之前的“权宜之计”是智能体编程里的目标模式，也就是让智能体通过多轮交互朝着预先定义的结果推进。\n\n但正如Srivastav所解释的，这种做法“损耗很大”，因为轮次之间会丢失上下文。持久模式的目标就是通过去掉频繁的小轮次来解决这个问题。\n\n“持久模式本质上做的是把整个任务放进一个单一的超大轮次里，”他解释道。\n\n说到用例，我们都熟悉AI网红在X上每有新模型发布就拿出来秀的3D视频生成例子。\n\n在X上查看帖子↗\n\nSrivastav也提到了持久模式的这些用例，但他补充说，“我们也看到很多变化发生在更无聊的任务上——比如代码迁移、升级代码库、确保你对……遗留代码库[或]你正在考虑的新代码库做一次像样的安全审计。”\n\n作为他自己如何使用的一个例子"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/23/boris-cherny/": {
+    "zh_title": "Boris Cherny：我们正在进入软件奇点",
+    "zh_body": "2025年2月Claude Code发布时，Anthropic合并的代码里，由Claude写的只占个位数百分比。十五个月后，这个比例超过了80%。今天已经接近100%，而我自己有一年多没手写过一行代码了。[...]\n\n我刚组建Claude Code团队时，我们会制定六个月的路线图，规划产品要往哪儿走。第一份路线图花了4到6个月才完成；下一份用了2到3个月；再下一份只用了一个月；后来我们干脆放弃了长期路线图，转而专注于改进迭代流程，以及想清楚下一步该做什么。\n\n——Boris Cherny，《我们正在进入软件奇点》\n\n标签：coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming"
+  },
+  "overseas:https://openai.com/index/animating-worlds": {
+    "zh_title": "用 AI 让世界动起来：艺术家如何创作可编辑动画",
+    "zh_body": "更深入地预览艺术家如何借助 AI 创作并打磨完全可编辑的动画。"
+  },
+  "x:https://x.com/claudeai/status/2135497814029594905": {
+    "zh_title": "Claude 3D Builds 测试版上线 Pro、Max 和 Ultra",
+    "zh_body": "Claude 3D Builds 现已在 Pro、Max 和 Ultra 套餐上推出测试版：https://t.co/Wk4ItJgoO3\n\n你打算用它做点什么？"
+  },
+  "x:https://x.com/claudeai/status/2135497812338995303": {
+    "zh_title": "壁挂式LED展示柜设计：拆开看看零件怎么拼",
+    "zh_body": "一款壁挂式LED展示柜的设计。把它拆开，看看各个部件是怎么拼在一起的。https://t.co/dyWX3tTu24"
+  },
+  "x:https://x.com/claudeai/status/2135497810346922182": {
+    "zh_title": "《奥德赛》里藏着一副国际象棋设计",
+    "zh_body": "@0xaneri 在《奥德赛》里藏了一副国际象棋的设计。骑士是特洛伊木马，棋子还带有希腊风格的细节，比如凹槽柱。https://t.co/PKdN5G5pul"
+  },
+  "macro:https://www.project-syndicate.org/commentary/efforts-to-build-better-global-economy-must-go-beyond-g20-by-danny-sriskandarajah-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "世界等不起G20了",
+    "zh_body": "全球最大的几个经济体似乎既拿不出答案，也没有手段来应对当下的全球经济挑战。随着G20日渐乏力，巴巴多斯的“希望峰会”等替代性聚会正在寻找切实可行的办法，以减轻债务负担、建设能抵御气候变化的经济体。"
+  },
+  "macro:https://www.cnbc.com/2026/12/23/pce-inflation-november.html": {
+    "zh_title": "美联储看重的核心通胀指标升至三年新高",
+    "zh_body": "美联储偏好的通胀指标显示，核心通胀加速升至三年来的最高水平。\n\n道琼斯调查的经济学家此前预计，11月PCE通胀环比持平，但同比上涨3.7%。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/regulation-is-needed-to-discipline-ai-firms-as-tort-law-is-insufficient-by-katharina-pistor-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "网络空间永远不会独立",
+    "zh_body": "人工智能似乎正在扰乱、甚至规避现有的大多数治理机制——从技术手段到监管法规，再到司法诉讼，无一例外。唯一的选择是政府出手干预，限制这项技术的发展，并落实有效的安全检查。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/german-history-illustrates-why-banning-afd-could-be-disastrously-counterproductive-by-harold-james-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "反对取缔德国选择党的理由",
+    "zh_body": "取缔极右翼的德国选择党（AfD），看似是对政治激进主义死灰复燃的理所当然之举，但结果可能适得其反，造成灾难性后果。德国自身的历史表明，如果不解决激进政党吸引力的根源，仅仅宣布其为非法，收效甚微。"
   }
 }

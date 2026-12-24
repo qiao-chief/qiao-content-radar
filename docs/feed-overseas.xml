@@ -6,6 +6,67 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] OpenAI持久模式、Skydive与dots最佳实践</title>
+    <link>https://latent.space/p/openai-agentic-modes/</link>
+    <guid isPermaLink="false">overseas-11948973777a4f3b</guid>
+    <pubDate>Wed, 23 Dec 2026 23:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/openai-agentic-modes/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>OpenAI这个月动作不少：GPT-6.3 Astra发布（其中包含面向长时间运行智能体的“持久模式”），一款针对语音优化的新Computer Use产品Skydive，以及个人智能体dots的全球推广。在这些产品上，OpenAI都为开发者提供了更多改变工作流的方式。</p>
+<p>所以我们想，还有谁比OpenAI欧洲、中东和非洲地区开发者体验与社区负责人Vaibhav“VB”Srivastav更适合聊这些呢？我们讨论了GPT-6.3中长时间运行智能体工作负载的最佳实践、Skydive可能如何改变2027年开发者创建应用的方式，以及VB每天怎么用自己的dot。</p>
+<p>由Union.ai赞助</p>
+<p>2027年将是主权AI之年。你准备好了吗？</p>
+<p>在你自己的云里搭建主权AI工厂，智能体、模型和数据都由你掌控。在你拥有的基础设施上处理数据、训练模型、评估性能。</p>
+<p>Union.ai的基础设施感知运行时能自适应可用计算资源，并让工作流在失败后恢复，而无需重跑已完成的工作。</p>
+<p>通过Google Cloud或AWS Marketplace免费试用Union.ai 30天。</p>
+<p>如何用好持久模式</p>
+<p>GPT-6.3 Astra最有趣的功能是Codex里新的“持久模式”（Responses API里也有）。它让开发者可以启动一个单一任务，这个任务能“独立工作数小时，有时超过一天”，并在工作过程中对任务进展进行推理。</p>
+<p>Srivastav认为，“持久模式”代表了迄今为止智能体编程方式的一次重大演进。</p>
+<p>“一年前，模型有个问题：不管你给它什么任务，它最多花半小时或45分钟在某个任务上，然后就放弃了……或者干脆提前停下，”他说。</p>
+<p>他接着说，之前的“权宜之计”是智能体编程里的目标模式，也就是让智能体通过多轮交互朝着预先定义的结果推进。</p>
+<p>但正如Srivastav所解释的，这种做法“损耗很大”，因为轮次之间会丢失上下文。持久模式的目标就是通过去掉频繁的小轮次来解决这个问题。</p>
+<p>“持久模式本质上做的是把整个任务放进一个单一的超大轮次里，”他解释道。</p>
+<p>说到用例，我们都熟悉AI网红在X上每有新模型发布就拿出来秀的3D视频生成例子。</p>
+<p>在X上查看帖子↗</p>
+<p>Srivastav也提到了持久模式的这些用例，但他补充说，“我们也看到很多变化发生在更无聊的任务上——比如代码迁移、升级代码库、确保你对……遗留代码库[或]你正在考虑的新代码库做一次像样的安全审计。”</p>
+<p>作为他自己如何使用的一个例子</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive, and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows.</p>
+<p>So we thought who better to talk to than Vaibhav “VB” Srivastav, OpenAI’s Developer Experience and Community Lead for EMEA. We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how VB uses his dot every day.</p>
+<p>Sponsored by Union.ai</p>
+<p>2027 will be the year of sovereign AI. Are you ready?</p>
+<p>Build a sovereign AI factory in your own cloud, where you control your agents, models and data. Process data, train models and evaluate performance on infrastructure you own</p>
+<p>Union.ai’s infrastructure-aware runtime adapts to available compute resources and enables workflows to recover from failures without re-running completed work.</p>
+<p>Try Union.ai free for 30 days through Google Cloud or AWS Marketplace.</p>
+<p>How best to use Persistent Mode</p>
+<p>The most interesting feature in GPT-6.3 Astra was the new ‘persistent mode’ in Codex (also available in the Responses API). It allows developers to spin up a single task that can “work independently for hours, sometimes for more than a day,” reasoning about the task’s progress while it works.</p>
+<p>Srivastav argued that ‘persistent mode’ represents a substantial evolution in how agentic coding has been done up till now.</p>
+<p>“A year back, models had this issue wherein they would — no matter what task you give to them — they would at best spend like half an hour, or 45 minutes, on a particular task, and then just give up…or just sort of early stop,” he said.</p>
+<p>The “bandaid solution,” he continued, had been goal mode in agentic coding, which involved an agent working towards a pre-defined outcome through turns.</p>
+<p>But as Srivastav explained, this approach “is quite lossy,” because you lose context between turns. Persistent mode aims to solve that by removing the need to do regular small turns.</p>
+<p>“What persistent mode essentially does is it spans the entire task into one singular gigantic turn,” he explained.</p>
+<p>In terms of use cases, we’re all familiar with the 3D video generation examples that AI influencers on X trot out with each new model release.&amp;nbsp;</p>
+<p>View post on X ↗</p>
+<p>Srivastav also mentioned those use cases for persistent mode</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Boris Cherny：我们正在进入软件奇点</title>
+    <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+    <guid isPermaLink="false">overseas-772401b2d9abb155</guid>
+    <pubDate>Wed, 23 Dec 2026 18:29:47 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2025年2月Claude Code发布时，Anthropic合并的代码里，由Claude写的只占个位数百分比。十五个月后，这个比例超过了80%。今天已经接近100%，而我自己有一年多没手写过一行代码了。[...]</p>
+<p>我刚组建Claude Code团队时，我们会制定六个月的路线图，规划产品要往哪儿走。第一份路线图花了4到6个月才完成；下一份用了2到3个月；再下一份只用了一个月；后来我们干脆放弃了长期路线图，转而专注于改进迭代流程，以及想清楚下一步该做什么。</p>
+<p>——Boris Cherny，《我们正在进入软件奇点》</p>
+<p>标签：coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]</p>
+<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.</p>
+<p>&amp;mdash; Boris Cherny, We are entering the software singularity</p>
+<p>Tags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 你的公司数据值1亿美元？AI训练数据市场正火热</title>
     <link>https://latent.space/p/ainews-openhands-micro1/</link>
     <guid isPermaLink="false">overseas-5dc8b1370dd4dec2</guid>
@@ -40,6 +101,17 @@
 <p>Up to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records.</p>
 <p>$10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections.</p>
 <p>micro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[OpenAI News] 用 AI 让世界动起来：艺术家如何创作可编辑动画</title>
+    <link>https://openai.com/index/animating-worlds</link>
+    <guid isPermaLink="false">overseas-7c825765ca7384c2</guid>
+    <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/animating-worlds">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>更深入地预览艺术家如何借助 AI 创作并打磨完全可编辑的动画。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Simon Willison] 用 OpenTelemetry 追踪 Datasette 慢 SQL</title>
@@ -77,21 +149,6 @@ Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today
 <blockquote><p>Release: datasette-export-database 0.3a3</p>
 <p>Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8</p>
 <p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] llm-anthropic 0.32 版本发布</title>
-    <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
-    <guid isPermaLink="false">overseas-9a919a35cbf83acc</guid>
-    <pubDate>Wed, 23 Dec 2026 07:53:09 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/llm-anthropic/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>发布：llm-anthropic 0.32</p>
-<p>新增模型 claude-opus-5.6 和 claude-sonnet-5.6 #110</p>
-<p>标签：llm、anthropic、claude</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Release: llm-anthropic 0.32</p>
-<p>Added models claude-opus-5.6 and claude-sonnet-5.6 #110</p>
-<p>Tags: llm, anthropic, claude</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>
@@ -173,43 +230,6 @@ Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today
 <p>Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on December 21—delivering major gains in coding, 3D simulation, and cost-efficiency—directly into the teeth of a developer boycott over its new restrictions on AI pretraining research.</p>
 <p>Models released at unchanged list prices: Following sightings of claude-opus-5-6 and claude-sonnet-5-6 in Claude Code 2.1.354 @synthwavedd and a Verge report @kimmonismus, Anthropic officially launched both models with a 1M-token context window and identical per-token pricing to the 5.5 generation @claudeai, @AnthropicAI, @mikeyk.</p>
 <p>Internal Model 6 ships publicly: According to the newly published system card @AndrewCurran_, Opus 5.6 corresponds to Anthropic’s int</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] OpenAI 在多伦多开设办公室，本地招人</title>
-    <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-    <guid isPermaLink="false">overseas-f0d10c2831494cc6</guid>
-    <pubDate>Tue, 22 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/opening-an-openai-office-in-canada">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 正在多伦多开设办公室，并在当地招聘。看看加拿大公司如何用 AI 管理库存、审阅财务文件。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] YC如何为AI重塑自己：代码量九个月翻四倍</title>
-    <link>https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/</link>
-    <guid isPermaLink="false">overseas-78f3911c9a1c2dc6</guid>
-    <pubDate>Tue, 22 Dec 2026 03:58:55 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在YouTube上打开视频 ↗</p>
-<p>如今，Y Combinator 的创业公司常常能在三个月的孵化期内，从零做到 200 万美元的年度经常性收入（ARR）。Jared Friedman 认为，在 AI 出现之前，没有哪家公司做到过这一点。本期节目，我们与 Jared 聊了聊——他是 YC 的合伙人，也是 Scribd 的联合创始人——话题是编程智能体如何改变了创业公司乃至 YC 自身开发软件的方式。</p>
-<p>YC 自 2007 年 Paul Graham 写出 Hacker News 起就一直在写软件，但到 2025 年底，它的整个代码库还不到一百万行。然后，Claude Code 在圣诞假期期间变得好用了，YC 在九个月内就突破了 400 万行。一路走来，YC 还为创始人打造了一套 AI 工具，包括一个销售 CRM、一个自动化的法务与财务后台，以及一个用五家 YC 公司工具搭建的 AI 版 YC 办公时间。</p>
-<p>有几件事让我们很意外。一些 YC 公司只靠四个人就做到了 1000 万美元的 ARR。还有一些早期团队，每招一个工程师就配两个销售。Jared 认为，大语言模型写文章的能力反而变差了，因为各家实验室几乎把全部精力都押在了编程上。他还改变了对在太空建数据中心的看法——鉴于各国政府在地球上建数据中心有多难，他现在觉得这主意挺靠谱。</p>
-<p>Jared 还告诉我们，Boom Supersonic 是怎么靠测试喷气发动机赚钱的，以及为什么 YC 的 GPU 集群一上线就卖光了。我们还聊到，为什么怀疑论者总是低估强化学习环境的需求，以及为什么后训练正在回潮。几十年来头一回，软件公司得操心每服务一个新用户要花多少钱。我们讨论了这种变化的原因、为什么下一个大市场是给智能体用的软件，以及为什么创始人对护城河太过执念。</p>
-<p>那张被全网嘲笑的 400 万行代码图</p>
-<p>在我们录制前几周，Jared 发了一张展示 YC 代码库规模的图表。人们嘲笑它是 AI 生成的垃圾。Jared 并不在意。他认为这种反应很快就会过时，因为几乎所有软件很快都会由 AI 来写。更值得问的问题是：一个创业孵化器为什么需要那么多代码？</p>
-<p>答案是，YC 在大部分历史里一直悄悄是一家软件公司。Paul Graham 在 2007 年写出了 Hacker News，还用 Lisp 做了第一个审核申请的工具。后来 Garry Tan 做了 Bookface，这是大多数 YC 创始人每天都在用的私密社交网络。再后来是 Work at a Startup、Startup School 和联合创始人匹配。Jared 把 YC 比作谷歌：投资 Airbnb、Coinbase 和 Stripe 这样的公司赚来的钱，支付了其他所有开销，所以 YC 可以把有用的软件免费送出去。</p>
-<p>限制始终在于一个小团队能写多少代码。YC 的软件团队大约每年增加一个人，到 2025 年底也就十来个人。然后，所有人都在圣诞假期里用……（原文在此处截断）</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Open video on YouTube ↗</p>
-<p>Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software.</p>
-<p>YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a million lines. Then Claude Code got good over Christmas break, and YC passed 4 million lines in nine months. Along the way, it built a set of AI tools for its founders, including a sales CRM, an automated legal and finance back office, and an AI version of YC office hours built with tools from five YC companies.</p>
-<p>A few things surprised us. Some YC companies are hitting $10 million in ARR with just four people. And some early teams are hiring two salespeople for every engineer. Jared thinks LLMs have gotten worse at writing because the labs are optimizing almost entirely for coding. He’s also come around on the idea of putting data centers in space, given how hard governments are making it to build them on Earth.</p>
-<p>Jared also tells us how Boom Supersonic gets paid to test its jet engines and why YC’s GPU cluster sold out right away. We get into why skeptics keep underestimating demand for reinforcement learning environments and why post-training is making a comeback. For the first time in decades, software companies have to worry about what it costs to serve each new user. We talk about why that’s changed, why the next big market is software for agents, and why founders are way too obsessed with moats.</p>
-<p>The 4-million-line chart the internet made fun of</p>
-<p>A few weeks before we recorded, Jared tweeted a chart showing the size of YC’s codebase. People mocked it as AI-generated slop. Jared doesn’t mind. He thinks that reaction will age badly, since almost all software will soon be written by AI. The better question is why a startup accelerator needs that much code at all.</p>
-<p>The answer is that YC has quietly been a software company for most of its history. Paul Graham wrote Hacker News in 2007 and built the first tool for reviewing applications in Lisp. Garry Tan later built Bookface, the private social network that most YC founders use every day. Then came Work at a Startup, Startup School and cofounder matching. Jared compares YC to Google. Funding companies like A</p></blockquote>]]></description>
   </item>
   <item>
     <title>[One Useful Thing] 我在睡梦中造出的机器</title>
@@ -298,32 +318,6 @@ Through the next few years, AI models will rapidly evolve, making progress in nu
 Share
 Anthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv &amp;#8212; a startup building tools for better understanding and following AI research &amp;#8212; Anthropic says &amp;#8220;Much of the danger [in AI risks] comes from the risk of discoveries spreading,&amp;#8221; which deserves to be interrogated right next to a quote from George Orwell&amp;#8217;s dystopian 1984: &amp;#8220;It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be.&amp;#8221;
 So many advancements in AI make it so AI can be trained more efficiently, becoming smarter or cheaper. These advancements allow the models to solve harder problems, but also make it easier to scale more ambitious AI safety research agendas. Anthropic thinks we should have neither of these. The path forward for op</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 2026.51：小组件与工作台</title>
-    <link>https://stratechery.com/2026/widgets-and-workbenches/</link>
-    <guid isPermaLink="false">overseas-851411666dbdf072</guid>
-    <pubDate>Sat, 19 Dec 2026 02:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/widgets-and-workbenches/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>欢迎回到《本周 Stratechery》！</p>
-<p>提醒一下：每周五我们都会发送这份 Stratechery 内容合集概览；加粗的链接对所有人免费。另外，你完全可以控制我们发给你的内容。如果你不想收到《本周 Stratechery》的邮件（没有播客），请在投递设置里取消勾选。</p>
-<p>言归正传，以下是本周我们最喜欢的几篇。</p>
-<p>AI 世界里的设备未来。科技史的一个主线，就是个人计算机越来越“个人化”：从终端到 PC，再到手机。如今科技圈出现了一道越来越明显的分歧：一派认为手机永远是一个人计算生活的中心；另一派——包括我在内——认为手机只是众多设备之一。为了解释我为什么这么想，我亮出了我的最新电脑：不，我并没有把一张 300 磅的工作台塞进口袋；重点是，我想要的不是一部包办一切的手机，而是我的 AI 无处不在（包括在我的手机上）。——Ben Thompson</p>
-<p>你好，Widgets 和 Skydive。说到新范式！就在 Ben 的文章发布同一天，OpenAI 推出了 Skydive，一个用于语音激活电脑操作的新界面；而 Anthropic 和 Claude 则推出了 Widgets——面向 iOS 和 MacOS 主屏幕的按需、定制、可交互小组件。周三的 Update 覆盖了这两项变化，包括 Ben 对 Widgets 出人意料的热情，以及为什么 Skydive 感觉像是为一个可能比任何人意识到的都更快被改造的计算时代打造的一款不可思议的产品。——Andrew Sharp</p>
-<p>Andy Jassy 谈亚马逊、AWS 与智能体。本周的 Stratechery 访谈对象是亚马逊 CEO Andy Jassy，这算是对过去两个月 Stratechery 和 Sharp Tech 关于智能体与电商未来（以及亚马逊在其中的角色）讨论的一个收尾。不过我要加两点限定。第一，撇开电商不谈，和往常一样，我最喜欢的部分是背景介绍环节，我们听到了 Jassy 的商业起步（以及他在 2021 年从贝索斯手中接棒）。第二，虽然 Jassy 为过去几个月的报道提供了一个不错的收束，但我毫不怀疑，关于智能体电商（以及广告业务未来）的热烈争论会一直持续到 2027 年。——AS</p>
-<p>由……呈现</p>
-<p>进入 2026 年时，一个大问题是：智能会不会变成一种大宗商品。当然，当时的假设是，这对那些卖最贵智能的公司来说会是坏消息。</p>
-<p>嗯，OpenRouter 有一些非常有趣的数据。因为 OpenRouter 让开发者通过一个 API 就能访问数百个模型，它对智能市场如何演变有着独特的视角。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Welcome back to This Week in Stratechery!</p>
-<p>As a reminder, each week, every Friday, we&amp;#8217;re sending out this overview of content in the Stratechery bundle; highlighted links are free for everyone. Additionally, you have complete control over what we send to you. If you don&amp;#8217;t want to receive This Week in Stratechery emails (there is no podcast), please uncheck the box in your delivery settings.</p>
-<p>On that note, here were a few of our favorites this week.</p>
-<p>The Future of Devices in an AI World. Tech history is defined by the ever more personal nature of an individual&amp;#8217;s computer, from a terminal to a PC to a phone. Now there is an increasing divide in the tech world between those who believe the phone will always be the center of a person&amp;#8217;s computing life, and others — including me — who think that the phone will be one device amongst many. To explain why I think that, I unveiled my latest computer: no, I&amp;#8217;m not fitting a 300 pound workbench in my pocket; the point is that what I want is not a phone for everything, but my AI to be everywhere (including on my phone). — Ben Thompson</p>
-<p>Say Hello to Widgets and Skydive. Speaking of new paradigms! On the same day Ben’s article ran, OpenAI released Skydive, a new interface for voice-activated computer use, while Anthropic and Claude released Widgets—on-demand, customized, and interactive widgets for the iOS and MacOS Home Screen. Wednesday’s Update covered both changes, including Ben&amp;#8217;s surprising enthusiasm for Widgets, and why Skydive feels like a incredible product for an era of computing that may be transformed faster than anyone realizes. — Andrew Sharp</p>
-<p>Andy Jassy on Amazon, AWS, and Agents. This week’s Stratechery Interview with Amazon CEO Andy Jassy provides a capstone of sorts to two months of Stratechery and Sharp Tech conversations on the future of agents and e-commerce (and Amazon&amp;#8217;s role in it), but I’ll add two qualifiers here. First, e-commerce aside, as usual my favorite part of the interview was the background section where we heard about Jassy’s beginnings in business (and his takeover from Bezos in 2021). Second, while Jassy provides a nice bookend to the past few months of coverage, I have no doubt the lively debates over agentic commerce (and the future of advertising businesses) will continue throughout 2027. — AS</p>
-<p>Presented by</p>
-<p>One of the big questions coming 2026 was whether intelligence would become a commodity. The assumption, of course, was that this would</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

@@ -9,35 +9,35 @@
     <title>☀️ 乔帮主高管早报 · 12月25日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-25</link>
     <guid isPermaLink="false">qiao-brief-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 14:46:00 +0800</pubDate>
+    <pubDate>Fri, 25 Dec 2026 18:20:15 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 给AI视频加一句话，解说更清楚</h3>
+<h3>1. 一句提示词让AI讲解视频更好懂</h3>
 <p><code>Alex Albert</code> · 2026-12-24 · <a href="https://x.com/alexalbert__/status/2136114693060313461">看推文 ↗</a></p>
-<blockquote><p>Alex Albert 分享了一个提示词技巧：让 Claude 生成解说视频时，加一句“假设观众没有背景、只会快速看一遍，只讲2-3个要点，像跟朋友聊天一样”。他说这能显著提升模型对观众的理解，视频更易懂。做培训、汇报、内容的人可以直接套用。</p></blockquote>
-<h3>2. YC掌门人：165个AI代理砍到24个</h3>
-<p><code>Garry Tan</code> · 2026-12-24 · <a href="https://x.com/garrytan/status/2136219911873855935">看推文 ↗</a></p>
-<blockquote><p>Garry Tan 分享多代理并行实操：昨天同时跑165个编码代理线程，今天只留24个，合并的改动量几乎不变（87 vs 86），测试运行却少了69%。他的结论是代理团队也要“慢就是快”，别堆数量，要精简流程。适合想用AI代理做项目的人参考。</p></blockquote>
-<h3>3. Replit手机App：随时用AI改项目</h3>
+<blockquote><p>Anthropic 的 Alex Albert 分享：在提示词里加一句「假设观众毫无背景、只会快速看一遍，只讲2-3个点，像跟朋友聊天一样说，金句留到关键时刻」，AI 生成的讲解视频会明显更易理解。适合做培训、汇报、课程视频的人直接抄。</p></blockquote>
+<h3>2. Replit 手机App：随时把想法变应用</h3>
 <p><code>Amjad Masad</code> · 2026-12-24 · <a href="https://x.com/amasad/status/2136051043624751147">看推文 ↗</a></p>
-<blockquote><p>Replit CEO Amjad Masad 推荐自家 iOS 应用，称在支持 Replit 的公司里，它像“生产力喷气背包”。非技术背景的人可以用手机直接让 AI 生成、修改和部署应用，不用开电脑。适合想随时把想法变成可用小工具的管理者和创作者。</p></blockquote>
+<blockquote><p>Replit CEO 说，如果你公司用 Replit，iOS App 就是生产力神器。手机上直接描述需求就能生成、修改、部署应用，不用开电脑。适合管理者、咨询师把临时想法当场做成小工具或演示原型，验证完再交给技术同事。</p></blockquote>
+<h3>3. YC掌门人：165个AI代理砍到24个</h3>
+<p><code>Garry Tan</code> · 2026-12-24 · <a href="https://x.com/garrytan/status/2136219911873855935">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 实测：同时跑165个编程代理反而乱，砍到24个后同样17小时合并了87处改动，测试次数少了69%。他的经验是别堆代理数量，要像管团队一样分层、减少流程内耗。给想用AI批量干活的人一个反直觉提醒。</p></blockquote>
 <hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. AI越来越聪明你的提示词反而应该越来越短</h3>
-<p><code>清华姜学长</code> · 12-24 20:32 · <a href="https://www.iesdouyin.com/share/video/7722847404672828089/">看视频 ↗</a></p>
-<blockquote><p>模型变强后应删掉提示词里“请仔细思考”等冗余要求，旧提示词需逐条清理。</p></blockquote>
-<h3>2. 别让AI替你判断</h3>
-<p><code>姜胡说</code> · 12-24 20:30 · <a href="https://www.iesdouyin.com/share/video/7722812675717205275/">看视频 ↗</a></p>
-<blockquote><p>AI顺着你的问题给答案，容易困在原有框架里，要主动让它质疑前提。</p></blockquote>
-<h3>3. AIVA定义造车新范式：先有AI再有车</h3>
-<p><code>清华姜学长</code> · 12-24 20:26 · <a href="https://www.iesdouyin.com/share/video/7722813647731690682/">看视频 ↗</a></p>
-<blockquote><p>车企以豆包为原点从里往外设计AI座舱，属产品发布信息。</p></blockquote>
+<h3>1. 订了13个AI会员，明年我要停掉5个</h3>
+<p><code>FredTalk</code> · 12-24 08:54 · <a href="https://www.iesdouyin.com/share/video/7722667497782136073/">看视频 ↗</a></p>
+<blockquote><p>一年花4万订十几个AI会员，按实际需求停掉5个，给出取舍逻辑。</p></blockquote>
+<h3>2. 自费1500元，短剧制作平台年终大横评</h3>
+<p><code>柱子哥TzFilm</code> · 12-24 18:19 · <a href="https://www.iesdouyin.com/share/video/7722813273598463259/">看视频 ↗</a></p>
+<blockquote><p>四家AI短剧平台按七个环节横评，统一考题、只跑一遍不重抽。</p></blockquote>
+<h3>3. 【正片】如何做出世界第一的视频模型？</h3>
+<p><code>Koji杨远骋</code> · 12-24 00:40 · <a href="https://www.iesdouyin.com/share/video/7722509074733993267/">看视频 ↗</a></p>
+<blockquote><p>视频模型团队谈发布前内部评测与榜单策略，偏技术幕后。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3568.34</code></td><td>🟢 ▼ -0.43%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3914.72</code></td><td>🟢 ▼ -0.38%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.61</code></td><td>🟢 ▼ -0.11%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.408</code></td><td>🟢 ▼ -0.84%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3646.7</code></td><td>🔴 ▲ +0.78%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6854</code></td><td>🔴 ▲ +0.09%</td></tr></tbody></table>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3557.74</code></td><td>🟢 ▼ -0.73%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3902.84</code></td><td>🟢 ▼ -0.68%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.65</code></td><td>🟢 ▼ -0.08%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.407</code></td><td>🟢 ▼ -0.86%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3646.7</code></td><td>🔴 ▲ +0.78%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6841</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
 <h3>1. 核心通胀创三年新高，美联储降息更难</h3>
 <p><code>CNBC Economy</code> · 2026-12-23 · <a href="https://www.cnbc.com/2026/12/23/pce-inflation-november.html">看原文 ↗</a></p>
-<blockquote><p>美联储最看重的通胀指标11月核心PCE同比涨3.7%，创三年新高，环比也没降。这说明物价压力没退，美联储想降息会更谨慎，美元可能继续偏强。对国内来说，人民币汇率和外资流向承压，A股和债市短期波动可能加大，要留意资金外流风险。</p></blockquote>
-<h3>2. 日本大银行重金押注印度信贷扩张</h3>
+<blockquote><p>美联储最看重的通胀指标11月核心PCE同比涨3.7%，创三年新高，环比也没降温。这说明美国物价压力比预想顽固，市场对明年降息的押注要往后推。对国内投资者来说，美元可能继续偏强，人民币和外资流向承压，黄金、美债等资产波动会加大，做资产配置要留出缓冲。</p></blockquote>
+<h3>2. 日本大行重金押注印度信贷扩张</h3>
 <p><code>CNBC Economy</code> · 2026-12-23 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
-<blockquote><p>日本几家大银行正砸数十亿美元押注印度信贷增长，趁欧美银行还在观望抢先布局。这反映全球资金在找高增长市场，印度成了新热点。对中国投资者来说，说明资金正从传统市场分流，要关注印度资产和亚洲资金流向变化，别只盯着欧美。</p></blockquote>]]></description>
+<blockquote><p>日本几家大银行正砸数十亿美元布局印度信贷市场，趁欧美银行谨慎观望抢先卡位。背后逻辑是印度经济增速快、信贷需求旺，资金正从成熟市场往高增长市场挪。对国内投资者提示：全球资金在重新找方向，美元资产之外，印度等新兴市场的机会和风险都在放大，别只盯着单一市场。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月24日</title>

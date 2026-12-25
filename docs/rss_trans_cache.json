@@ -1,16 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/": {
-    "zh_title": "把英国山脉塞进大峡谷",
-    "zh_body": "工具：把英国山脉塞进大峡谷\n\n几年前我去亚利桑那州的大峡谷，站在南缘往下看时，脑子里冒出的第一个念头是：我从小在格洛斯特郡长大，附近最大的山脉是威尔士的布雷肯比肯斯山，它能不能塞进这个大坑里？\n\n多亏了 GPT-6.3 Astra 和一大堆提示词，我现在有答案了！能塞进去……前提是先把山翻个底朝天。\n\n下载视频（MP4）\n\n标签：gpt、氛围编程、工具、地理空间、ai、大语言模型、生成式 AI"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/17/datasette-paper/": {
-    "zh_title": "Datasette Paper：在 Datasette 里协作编辑 Markdown 文档",
-    "zh_body": "今天的 Datasette Advent 视频第一次请来了客座主讲人：常驻合作者 Alex Garcia 演示他为 Datasette 开发的协作文档编辑插件——Datasette Paper。\n\n这个插件真的很妙！你可以编辑 Markdown 文档（支持多人同时在线协作），还能把自定义的 Datasette 小组件直接塞进文档里。粘贴一个带筛选条件的表格 URL，这张表就会嵌入到文档中；也可以用斜杠命令添加自定义 SQL 查询。\n\n视频最后展示了一个自定义嵌入插件，它为 earthquakes 表里的一行数据加上了基于 Leaflet 的自定义视图。\n\n标签：youtube、markdown、datasette、alex-garcia"
-  },
-  "overseas:https://openai.com/index/global-post-election-report": {
-    "zh_title": "OpenAI 发布全球选举后报告：ChatGPT 如何帮选民找可靠信息",
-    "zh_body": "OpenAI 回顾了 ChatGPT 在 2026 年如何帮助选民找到可靠信息。这份报告涵盖了他们为遏制 AI 滥用、保护选举系统所做的努力。"
-  },
   "overseas:https://latent.space/p/top-5-ai-dev-trends-2026/": {
     "zh_title": "2026年AI软件开发的五大趋势",
     "zh_body": "自2023年我们开始记录AI工程师的崛起以来，软件开发一直在经历剧烈变革。大致概括一下：2023年我们还在给大模型写提示词，2024年用上了Cursor、Windsurf这类AI编程工具，2025年则进入了终端里的智能体开发阶段。\n\n今年，Claude Code、Codex这类智能体框架接管了大量编程中枯燥的后台苦力活，把AI工程师的注意力转向了规划、代码审查和评测。我们还看到了“软件工厂”的兴起，让单个开发者能同时操控多个智能体。\n\n2026年智能体自主性的提升让工程师们野心更大，甚至尝试从零重建某些SaaS产品。但这也导致了“烧token”的风气，最终让企业在今年下半年开始收紧AI开支——尽管每位工程师的净支出仍在攀升。\n\n下面我们来看看今年最值得关注的五大AI开发趋势。也欢迎大家在社交媒体上提名你心中的趋势。\n\n1. 编程智能体搬进了后台的“昏暗工厂”\n\n你敢信吗，就在几个月前，我们大多数人还随身带着笔记本电脑、把屏幕半开着，就为了趁休息时让智能体继续跑任务？\n\n而现在，我们可以把整个工作负载甩给一个智能体，它会在自己独立的电脑上运行，而不是占用你的电脑。换句话说，再也不用一直开着笔记本了。这很大程度上要归功于OpenAI在2025年5月推出云端Codex，以及Anthropic在2025年10月把Claude Code搬上了网页端。\n\n当这种做法扩展到多个智能体时，“软件工厂”这个词就派上用场了——它成了今年的流行语之一。一个几乎不需要或完全不需要人工介入的自主软件工厂被称为“黑暗工厂”，但2026年下来大家看得很清楚：我们还到不了那一步。对许多组织来说，当下的现实是所谓的“昏暗工厂”，也就是有选择地引入人工输入。\n\n在7月的AI Engineer World's Fair上，Tessl的Patrick Debois（也是DevOps的创始人之一）解释说，昏暗工厂的核心是管理风险。“不是所有功能都会变成自主的，”他说。“但你可以加大对审计的投入——比如溯源（谁改了代码）、验证器（检查代码是否有用、何时失败），同时也要投入情境感知能力。”\n\n领先工程组织的生产数据展示了今年后台智能体扩展到了什么程度：Ramp的Inspect（其编程智能体）承担了约75%的已合并PR，Uber把超过70%的拉取请求归功于本地或云端智能体，而SpaceXSI的Grok Bot团队交付了约11000个PR。"
@@ -798,5 +786,17 @@
   "x:https://x.com/garrytan/status/2136217885584617934": {
     "zh_title": "天啊，这折磨了我一整周……现在发给我的代理，希望这就是我一直在找的！",
     "zh_body": "天啊，这折磨了我一整周……现在发给我的代理，希望这就是我一直在找的！https://t.co/UAVZVE184l"
+  },
+  "x:https://x.com/garrytan/status/2136214048333259074": {
+    "zh_title": "Capy 让我真正见识了智能体集群的威力与风险",
+    "zh_body": "Capy 才是真正让我见识到智能体集群威力（以及危险！）的东西。\n\nConductor 教会了我如何使用多个工作树。\n\nCapy Captains 让我能够搭建一个分层组织，由相互咬合的智能体团队协同工作 https://t.co/sMyifIYjE8"
+  },
+  "x:https://x.com/zarazhangrui/status/2136210713744138434": {
+    "zh_title": "2027新年决心：拉长注意力，活在当下，内心安宁",
+    "zh_body": "我2027年的新年决心：\n\n- 把注意力持续时间拉长\n- 能专注在当下\n- 内心安宁"
+  },
+  "x:https://x.com/trq212/status/2136201139758444925": {
+    "zh_title": "简直跟我一模一样",
+    "zh_body": "简直跟我一模一样 https://t.co/aWqAjE8j8y"
   }
 }

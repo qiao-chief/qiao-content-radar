@@ -9,25 +9,35 @@
     <title>☀️ 乔帮主高管早报 · 12月25日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-25</link>
     <guid isPermaLink="false">qiao-brief-2026-12-25</guid>
-    <pubDate>Fri, 25 Dec 2026 08:29:14 +0800</pubDate>
+    <pubDate>Fri, 25 Dec 2026 14:46:00 +0800</pubDate>
     <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Claude Code 作者：让 AI 生成讲解视频</h3>
-<p><code>Boris Cherny</code> · 2026-12-23 · <a href="https://x.com/bcherny/status/2135821803000156538">看推文 ↗</a></p>
-<blockquote><p>Boris Cherny 分享用法：接手陌生代码库或复杂系统时，让 Claude 生成可交互的 artifact 和讲解视频，像和同事在白板前讨论一样，随时追问设计取舍和关键决策。非技术背景的人也能快速看懂系统全貌。</p></blockquote>
-<h3>2. Google 新功能：动画视频一键配音效</h3>
-<p><code>Thibault Sottiaux</code> · 2026-12-24 · <a href="https://x.com/thsottiaux/status/2135894450614550969">看推文 ↗</a></p>
-<blockquote><p>Google Labs 的 Thibault 宣布，现在可以给动画、游戏开发、播客、视频直接生成音效，之前这些作品都是「哑巴」的。做内容的人不用再找素材库或付费音效，描述一下就能配上声音。</p></blockquote>
-<h3>3. 做游戏音效新技巧：用嘴录参考音</h3>
-<p><code>Thariq</code> · 2026-12-24 · <a href="https://x.com/trq212/status/2135902019483480122">看推文 ↗</a></p>
-<blockquote><p>Thariq 分享实操：想让 AI 生成的音效更可控，可以给 Codex 一段参考录音，哪怕只是自己用嘴模仿的节拍或音效。AI 会照着这个感觉生成，比纯文字描述精准得多，做游戏和短视频都能用。</p></blockquote>
+<h3>1. 给AI视频加一句话，解说更清楚</h3>
+<p><code>Alex Albert</code> · 2026-12-24 · <a href="https://x.com/alexalbert__/status/2136114693060313461">看推文 ↗</a></p>
+<blockquote><p>Alex Albert 分享了一个提示词技巧：让 Claude 生成解说视频时，加一句“假设观众没有背景、只会快速看一遍，只讲2-3个要点，像跟朋友聊天一样”。他说这能显著提升模型对观众的理解，视频更易懂。做培训、汇报、内容的人可以直接套用。</p></blockquote>
+<h3>2. YC掌门人：165个AI代理砍到24个</h3>
+<p><code>Garry Tan</code> · 2026-12-24 · <a href="https://x.com/garrytan/status/2136219911873855935">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 分享多代理并行实操：昨天同时跑165个编码代理线程，今天只留24个，合并的改动量几乎不变（87 vs 86），测试运行却少了69%。他的结论是代理团队也要“慢就是快”，别堆数量，要精简流程。适合想用AI代理做项目的人参考。</p></blockquote>
+<h3>3. Replit手机App：随时用AI改项目</h3>
+<p><code>Amjad Masad</code> · 2026-12-24 · <a href="https://x.com/amasad/status/2136051043624751147">看推文 ↗</a></p>
+<blockquote><p>Replit CEO Amjad Masad 推荐自家 iOS 应用，称在支持 Replit 的公司里，它像“生产力喷气背包”。非技术背景的人可以用手机直接让 AI 生成、修改和部署应用，不用开电脑。适合想随时把想法变成可用小工具的管理者和创作者。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. AI越来越聪明你的提示词反而应该越来越短</h3>
+<p><code>清华姜学长</code> · 12-24 20:32 · <a href="https://www.iesdouyin.com/share/video/7722847404672828089/">看视频 ↗</a></p>
+<blockquote><p>模型变强后应删掉提示词里“请仔细思考”等冗余要求，旧提示词需逐条清理。</p></blockquote>
+<h3>2. 别让AI替你判断</h3>
+<p><code>姜胡说</code> · 12-24 20:30 · <a href="https://www.iesdouyin.com/share/video/7722812675717205275/">看视频 ↗</a></p>
+<blockquote><p>AI顺着你的问题给答案，容易困在原有框架里，要主动让它质疑前提。</p></blockquote>
+<h3>3. AIVA定义造车新范式：先有AI再有车</h3>
+<p><code>清华姜学长</code> · 12-24 20:26 · <a href="https://www.iesdouyin.com/share/video/7722813647731690682/">看视频 ↗</a></p>
+<blockquote><p>车企以豆包为原点从里往外设计AI座舱，属产品发布信息。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3583.72</code></td><td>🔴 ▲ +0.14%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3929.50</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.76</code></td><td>🟢 ▼ -0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.471</code></td><td>🔴 ▲ +1.30%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3646.7</code></td><td>🔴 ▲ +0.78%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6806</code></td><td>🔴 ▲ +0.01%</td></tr></tbody></table>
-<h3>1. 美国核心通胀创三年新高，降息预期再受挫</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3568.34</code></td><td>🟢 ▼ -0.43%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3914.72</code></td><td>🟢 ▼ -0.38%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.61</code></td><td>🟢 ▼ -0.11%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.03%</code></td><td>🔴 ▲ +0.00%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.408</code></td><td>🟢 ▼ -0.84%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3646.7</code></td><td>🔴 ▲ +0.78%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6854</code></td><td>🔴 ▲ +0.09%</td></tr></tbody></table>
+<h3>1. 核心通胀创三年新高，美联储降息更难</h3>
 <p><code>CNBC Economy</code> · 2026-12-23 · <a href="https://www.cnbc.com/2026/12/23/pce-inflation-november.html">看原文 ↗</a></p>
-<blockquote><p>美联储最看重的通胀指标11月核心PCE同比涨3.7%，创三年新高，环比也没降。这说明美国物价压力比预想顽固，美联储短期难降息，美元利率可能在高位停留更久。对国内投资者来说，美元资产吸引力仍在，人民币汇率和外资流向会继续受牵制，别急着押注美元走弱。</p></blockquote>
-<h3>2. 中国国债收益率创新低，警惕日本式停滞</h3>
-<p><code>CNBC Economy</code> · 2026-12-22 · <a href="https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html">看原文 ↗</a></p>
-<blockquote><p>中国国债收益率跌到历史低位，背后是居民只存钱不花钱、企业不愿借钱，多余资金全涌进债市。专家担心这像日本当年的长期停滞：需求不足、信心偏弱。对资金流向的启示是，钱在金融体系里空转而非进入实体，股市和消费短期难获增量资金，理财收益也会被压低。</p></blockquote>]]></description>
+<blockquote><p>美联储最看重的通胀指标11月核心PCE同比涨3.7%，创三年新高，环比也没降。这说明物价压力没退，美联储想降息会更谨慎，美元可能继续偏强。对国内来说，人民币汇率和外资流向承压，A股和债市短期波动可能加大，要留意资金外流风险。</p></blockquote>
+<h3>2. 日本大银行重金押注印度信贷扩张</h3>
+<p><code>CNBC Economy</code> · 2026-12-23 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
+<blockquote><p>日本几家大银行正砸数十亿美元押注印度信贷增长，趁欧美银行还在观望抢先布局。这反映全球资金在找高增长市场，印度成了新热点。对中国投资者来说，说明资金正从传统市场分流，要关注印度资产和亚洲资金流向变化，别只盯着欧美。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月24日</title>

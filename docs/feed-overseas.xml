@@ -6,6 +6,119 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 用 dbshare.town 分享 SQLite 数据库</title>
+    <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+    <guid isPermaLink="false">overseas-4cbfdd8eeca26412</guid>
+    <pubDate>Fri, 25 Dec 2026 06:58:15 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/24/dbshare-town/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>用 dbshare.town 分享 SQLite 数据库（Datasette 圣诞倒数第 24 天）</p>
+<p>dbshare.town 是 Alex Garcia 的一个项目，它支持借助 Bluesky 背后的 AT Protocol 来发布 SQLite 数据库。</p>
+<p>在今天的 Datasette 圣诞倒数视频里，Alex 演示了它是怎么运作的、它和 Datasette Lite 的集成，以及使用 AT Protocol 带来的好处：尽管 dbshare.town 这项服务由 Alex 自己运营，但他并不需要亲自托管任何被分享的文件。</p>
+<p>标签：sqlite、youtube、datasette、datasette-lite、alex-garcia、bluesky</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+dbshare.town is Alex Garcia&#x27;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.</p>
+<p>In today&#x27;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn&#x27;t have to host any of the shared files himself despite operating the dbshare.town service.</p>
+<p>Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 人类代码审查已死？Greptile CEO 谈AI审查的信任与边界</title>
+    <link>https://latent.space/p/greptile/</link>
+    <guid isPermaLink="false">overseas-2b51e2467cd0b50b</guid>
+    <pubDate>Fri, 25 Dec 2026 03:22:22 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/greptile/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Greptile 的客户比 Greptile 自己还早一步，给了机器人合并拉取请求的权限。而打造这个机器人的团队，清楚它可能出错的每一种方式。</p>
+<p>如果条件允许，不妨去 YouTube 上看带注释的那一期，里面有 Daksh 的幻灯片、审查评论，以及 Greptile 在 AI Engineer World&#x27;s Fair 上的快闪活动。</p>
+<p>我们和 Greptile 的联合创始人兼 CEO Daksh Gupta（@dakshgup）坐下来聊了聊：今天他会放行哪些代码改动？他的答案很大程度上取决于这次改动是否涉及计费。</p>
+<p>第一个审查机器人来自客户项目</p>
+<p>2024 年夏天，伦敦一家医疗科技公司的开发者用 Greptile 的 API 来审查 PR。到了年底，审查机器人已经占了 API 用量的大头。接着，客户开始把审查器接回他们的编码代理。Greptile 标记出一个 bug，代理就推送一个修复，然后 Greptile 再检查一遍。看到客户搭出这个循环后，团队把它做成了产品，叫 Grep Loop。</p>
+<p>一条糟糕的评论代价有多大？</p>
+<p>人类看到吹毛求疵的评论，翻个白眼就过去了。但代理可能会老老实实地重写本来能跑的代码。这就改变了你给审查器打分的方式。</p>
+<p>精确率：这些建议里有多少是值得照做的？</p>
+<p>召回率：如果你为了把一次 8 美元的审查降到 50 美分而调低推理强度，哪些 bug 会漏过去？</p>
+<p>独立性：第二个代理能抓住第一个代理犯的错吗？</p>
+<p>自我们录制以来，Greptile 发布了 v6。在其自家的 Validation Bench 上，Greptile 报告说，1 美元的 Base 审查抓住了 69.8% 的严重和关键 bug。我们在开头部分介绍了这些新数字。</p>
+<p>延伸阅读 · 如何构建代码审查代理 · Greptile 的 5000 万美元 B 轮融资 · 如何干掉代码审查</p>
+<p>感谢我们的赞助商 GiveDirectly，他们直接把现金送到贫困家庭手中，让他们自己决定怎么用。</p>
+<p>章节</p>
+<p>00:00 冷开场
+00:44 Greptile v6 与 Validation Bench
+02:25 GiveDirectly · 赞助商
+03:57 Daksh Gupta 谈验证代码
+05:23 独立审查
+08:11 精确率与成本
+10:28 什么算 bug？
+12:01 第一个原型
+14:36 客户转向
+18:14 找到拉力
+22:48 基准测试的赌注
+27:57 挑选赢家
+32:29 代理重写
+37:40 代码库上下文
+40:44 语义缓存
+44:08 给代理的工具
+46:20 自建还是购买
+49:39 衡量质量
+53:06 与实验室竞争
+55:43 购买推理
+58:51 定价与自动合并
+1:01:34 作者意图
+1:04:21 B 轮融资
+1:06:41 扩展工程团队
+1:10:36 代理团队
+1:13:28 Grep Loop
+1:15:21 软件工厂
+1:17:33 安全检查
+1:19:02 让工作有趣
+1:21:46 超越编码</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.    
+If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.    
+We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.    
+The first review bot was a customer project    
+In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop.    
+What does a bad comment cost?    
+A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer.</p>
+<p>Precision. How many of those suggestions were worth acting on?</p>
+<p>Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through?</p>
+<p>Independence. Will a second agent catch the mistake the first one made?
+    
+Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro.    
+Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review    
+Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it.    
+Chapters    
+00:00 Cold open
+00:44 Greptile v6 and Validation Bench
+02:25 GiveDirectly · sponsor
+03:57 Daksh Gupta on validating code
+05:23 Independent review
+08:11 Precision &amp;amp; cost
+10:28 What counts as a bug?
+12:01 The first prototype
+14:36 The customer pivot
+18:14 Finding pull
+22:48 Benchmark’s bet
+27:57 Picking a winner
+32:29 The agent rewrite
+37:40 Codebase context
+40:44 A semantic cache
+44:08 Tools for agents
+46:20 Build vs. buy
+49:39 Measuring quality
+53:06 Competing with labs
+55:43 Buying inference
+58:51 Pricing &amp;amp; auto-merge
+1:01:34 Author intent
+1:04:21 Series B
+1:06:41 Scaling engineering
+1:10:36 Teams of agents
+1:13:28 Grep Loop
+1:15:21 Software factories
+1:17:33 Se</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] AI智能体监管：OpenAI、Anthropic与Thinking Machines的三起事件</title>
     <link>https://latent.space/p/ainews-agent-oversight/</link>
     <guid isPermaLink="false">overseas-596f56aa1ad51f98</guid>
@@ -124,42 +237,6 @@ Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that&#
 <p>Tags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Latent Space] 你的公司数据值1亿美元？AI训练数据市场正火热</title>
-    <link>https://latent.space/p/ainews-openhands-micro1/</link>
-    <guid isPermaLink="false">overseas-5dc8b1370dd4dec2</guid>
-    <pubDate>Wed, 23 Dec 2026 15:44:11 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-openhands-micro1/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>在Devin那场颇具争议的发布期间（披露：swyx是Cognition的顾问），OpenDevin作为开源版本获得了大量关注，后来更名为AllHands，并且正如其名，他们公开分享了很多编程智能体的秘密。然而，其市场推广始终没能赶上Devin/Factory/其他智能体实验室，因此被收购一直是可能的结果。</p>
-<p>昨天，micro1 CEO Ali Ansari宣布，他们以超过1亿美元的价格收购了OpenHands，其中包括留任奖金。按我们粗略估算，这相当于每个GitHub星标超过1000美元，每位工程师约400万美元（包括创始人在内共28人）。</p>
-<p>micro1表示，他们已经是OpenHands最大的客户之一，使用OpenHands的真实智能体运行记录来为实验室构建训练环境和评估。但为什么要买下这家公司？</p>
-<p>一家创业公司的历史值多少钱？</p>
-<p>上个月，在《爆炸式增长的编程数据市场内幕》一文中，我们问G2i的Gabe Greenberg：“如果我有一家快死的YC创业公司，我是不是干脆把数据卖了？”答案是“大概吧”，具体来说，是那些超过10人、有几TB数据、并且关键是在多个工具中都有同一个项目（比如从Slack到邮件到HubSpot的相关轨迹）的创业公司。</p>
-<p>整家公司数据的收购对于强化学习来说也是一个有趣的环境，因为这是在没有明确被观察意图的情况下产生的人类数据——换句话说，真实、杂乱，但很真诚。虽然对刚接触这个概念的人来说可能听起来令人警觉，但在AI中使用整家公司数据的历史可以追溯到安然邮件数据集，而且今天比以往任何时候都更活跃。</p>
-<p>换句话说，实时数据恰好不受“海森堡原理”的影响——即创建强化学习任务这件事本身会因为知道这些工作专门是为了创建强化学习任务而改变……而当然，没有真实用户会这样做。</p>
-<p>其他近期关于创业公司数据的类似数据点：</p>
-<p>Keelan Miskell的创业公司代码库约2.5万美元。其Google、Notion、Figma和Slack记录另约1.5万美元。</p>
-<p>最高30万美元。Warmly同意卖给HubSpot八天后，有消息披露Mercor是四家提出购买其代码和工作记录的公司之一。</p>
-<p>批准1000万美元。上个月，一名破产法官批准了Google收购Spirit Airlines内部业务数据的交易，此前Google同意增加隐私保护措施。</p>
-<p>micro1还获得了AllHands客户数据方面一个有趣的附加条件——类似于今年秋天的Muse Spark，你可以选择共享智能体运行记录，以换取大幅折扣的token。</p>
-<p>从今天的AINews赞助商（❤️）可以看出，数据市场非常活跃，只要你确信有足够的先例来保护你和你的客户，这基本上就是“白来的钱”……</p>
-<p>赞助链接——Mercor
-你的sta</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quite matched up to Devin/Factory/other agent labs, and so an acquisition was always on the radar as a possible outcome.</p>
-<p>Yesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages. By our back-of-the-envelope math, that’s over $1,000 per GitHub star and ~$4M per engineer (28 people including the founders).</p>
-<p>micro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?</p>
-<p>What’s a startup’s history worth?</p>
-<p>Last month, in Inside the exploding Coding Data Market, we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot).</p>
-<p>Whole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today.</p>
-<p>In other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does.</p>
-<p>Other similar recent datapoints on startup data:</p>
-<p>~$25K for&amp;nbsp;Keelan Miskell’s startup codebase. Another ~$15K for its Google, Notion, Figma and Slack records.</p>
-<p>Up to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records.</p>
-<p>$10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections.</p>
-<p>micro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[OpenAI News] 用 AI 让世界动起来：艺术家如何创作可编辑动画</title>
     <link>https://openai.com/index/animating-worlds</link>
     <guid isPermaLink="false">overseas-7c825765ca7384c2</guid>
@@ -180,28 +257,6 @@ Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that&#
 <p>OpenAI 正在调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。</p>
 <hr/><h2>英文原文（Original）</h2>
 <blockquote><p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 用 OpenTelemetry 追踪 Datasette 慢 SQL</title>
-    <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
-    <guid isPermaLink="false">overseas-92c366383e30cea8</guid>
-    <pubDate>Wed, 23 Dec 2026 07:58:27 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Alex Garcia 今年早些时候给 Datasette 加上了 OpenTelemetry 支持。在今天的 Datasette Advent 视频里，他用这套功能在一个基于 700 万条航班数据的仪表盘上揪出了一条慢 SQL 查询，然后用索引把它修好了。</p>
-<p>视频里用到了下面这几个插件，全都是 Alex 做的：</p>
-<p>datasette-otel-viewer：在本地调试 trace</p>
-<p>datasette-otel-otlp-exporter：把 trace 发到 OTLP 端点
-datasette-otel-file-exporter：把 trace 导出成 JSON 或 Parquet，可以存本地，也可以存到 S3</p>
-<p>标签：youtube、datasette、alex-garcia、opentelemetry</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
-Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.</p>
-<p>The video features these plugins, all created by Alex:</p>
-<p>datasette-otel-viewer for debugging traces locally</p>
-<p>datasette-otel-otlp-exporter for sending them to OTLP endpoints</p>
-<p>datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3</p>
-<p>Tags: youtube, datasette, alex-garcia, opentelemetry</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>
@@ -296,28 +351,6 @@ If AIs are helping build the next AI, I wondered what one would build with almos
 <p>Microsoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.</p>
 <p>Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.</p>
 <p>Write Things Down — Writing things down is powerful, for humans and for AI; what comes</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Interconnects] Anthropic 的护栏挡不住 AI 风险</title>
-    <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
-    <guid isPermaLink="false">overseas-6cca9118be0c4ecd</guid>
-    <pubDate>Sat, 19 Dec 2026 22:24:43 +0800</pubDate>
-    <description><![CDATA[<p><code>Interconnects</code> · <a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>昨天，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 发布了一则更新，进一步阐述了他们对 AI 研究的防护措施。这是今年我们看到 Anthropic 试图控制 AI 前沿知识这一系列动作中的一大步。我们来梳理一下这篇文章，以及它背后隐含的对未来的世界观——那是一种狭隘的安全观，归根结底就是“只有我们才值得信任去构建和理解 AI”。</p>
-<p>要理解这一步有多早、多狠，这一点非常重要。我们整个行业都很清楚，AI 的扩散是个难题，需要很长时间才能解决。这个假期，我们很多家人第一次接触到 Meta 的 Muse、Instinct 或 Claude Code，并被追问为什么这就是未来。与此同时，语言模型的研发正在起飞——AI 辅助让我们能够监督更复杂的配方，并从更广泛的文献中汲取养分。这些 AI 智能体正深度嵌入我们个人的工作流，但更重要的是，嵌入我们社会处理信息和创造价值的方式。</p>
-<p>未来几年，AI 模型将快速演进，在众多领域取得进展，很可能与我们四年前开始用的 ChatGPT 模型相比面目全非。Anthropic 希望我们积累的集体知识就停在这里，或者至少大幅放缓，这样他们就能用自己先进的能力来“拯救世界”，抵御 AI 的风险。</p>
-<p>Anthropic 已经认定，对这些 AI 系统的理解太危险了，除了他们自己，谁都不该掌握。借用 alphaXiv（一家为更好理解和跟进 AI 研究而构建工具的初创公司）的一条帖子来放大——Anthropic 说“（AI 风险中的）大部分危险来自发现被传播的风险”，这句话值得和乔治·奥威尔反乌托邦小说《1984》里的一句话放在一起审视：“我们无法容忍世界上任何地方存在错误的思想，无论它多么隐秘、多么无力。”</p>
-<p>AI 领域的许多进步让 AI 训练更高效，变得更聪明或更便宜。这些进步让模型能解决更难的问题，但也让扩展更有雄心的 AI 安全研究议程变得更容易。Anthropic 认为这两样我们都不该有。开放模型的出路就是反其道而行之，证明我们能做出有影响力的研究，而且我们使用的开放技术平台能比前沿实验室能想象的任何“可信访问”计划更快地扩散安全与安保方面的进展。</p>
-<p>知识就是力量，我相信社会可以用它来做好事，而</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research. This is a major step in the story we&amp;#8217;ve seen unfold this year in Anthropic&amp;#8217;s attempts to control knowledge at the frontier of AI. We&amp;#8217;ll walk through the post, and its inferred world model for the future, which is a narrow-minded notion of safety that reduces to &amp;#8220;only we can be trusted to build and understand AI.&amp;#8221; 
-Subscribe now
-It is very important to grapple with how early of a kneecapping this is. We, as an industry, are well aware that AI&amp;#8217;s diffusion is a hard puzzle that will take a long time. Over this holiday season, many of our family members are getting introduced to Meta&amp;#8217;s Muse, Instinct, or Claude Code for the first time and prodded at why it&amp;#8217;s the future. At this same time, progress in developing language models is taking off &amp;#8212; AI assistance enables us to supervise more complex recipes and draw from a broader literature. These AI agents are becoming deeply embedded in our individual workflows, but more importantly, in how our society processes information and builds value. 
-Through the next few years, AI models will rapidly evolve, making progress in numerous domains, and quite possibly become unrecognizable next to the ChatGPT models we started using 4 years ago. Anthropic hopes that the collective knowledge we have stops here, or is at least slowed dramatically, so they can use their advanced capabilities to &amp;#8220;save the world&amp;#8221; from AI&amp;#8217;s risks.
-Share
-Anthropic has decided that the understanding of these AI systems is too dangerous for anyone but themselves to hold. To amplify a post from alphaXiv &amp;#8212; a startup building tools for better understanding and following AI research &amp;#8212; Anthropic says &amp;#8220;Much of the danger [in AI risks] comes from the risk of discoveries spreading,&amp;#8221; which deserves to be interrogated right next to a quote from George Orwell&amp;#8217;s dystopian 1984: &amp;#8220;It is intolerable to us that an erroneous thought should exist anywhere in the world, however secret and powerless it may be.&amp;#8221;
-So many advancements in AI make it so AI can be trained more efficiently, becoming smarter or cheaper. These advancements allow the models to solve harder problems, but also make it easier to scale more ambitious AI safety research agendas. Anthropic thinks we should have neither of these. The path forward for op</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

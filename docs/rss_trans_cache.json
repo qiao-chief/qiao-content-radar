@@ -1,24 +1,4 @@
 {
-  "macro:https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html": {
-    "zh_title": "新加坡11月非石油出口增速骤降，远低于预期",
-    "zh_body": "这一增幅低于路透社调查经济学家给出的51.1%中值预期，也较10月创下的数十年纪录79.8%有所回落。"
-  },
-  "overseas:https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/": {
-    "zh_title": "Gemini Titanium：谷歌联手Wiz推出前沿网络安全模型",
-    "zh_body": "谷歌最近势头正猛，继 Neon 和 Nano Banana 3 之后，虽然 Live 1、Duplex 1、Transcribe 1 和 Lyria 4 也都在近期发布，但今天这款产品在受欢迎程度、商业潜力和关键重要性上都盖过了它们。\n\n先交代一下背景：\n\n去年，谷歌以 320 亿美元收购了成立仅 5 年的云安全初创公司 Wiz，震惊了整个创业圈。考虑到今年网络安全压力这么大，这笔收购现在看起来极具先见之明。\n\n今年 4 月，我们报道过 Claude Mythos Preview 和 Project Glasswing，以及 OpenAI 的 Patch the Planet 和 Daybreak。谷歌这边的对应项目叫 Fairwind，让防御方提前用上了 Gemini 4 Argon 和 Carbon。\n\n继上个月 Neon 大获成功之后，谷歌这次又上了一个台阶，推出 Gemini Titanium——一款与 Wiz 联合开发的网络安全模型，能发现软件漏洞、评估漏洞是否可被利用、执行授权渗透测试，还能提出修复补丁。谷歌称，这是首个专门针对恶意软件分析、安全事件调查和 AI 系统防御测试训练的 Gemini 模型，而且特意没有把它归入 Gemini 4 系列。\n\n谷歌的评估报告从七个方面拆解了 Titanium 的表现。\n\n发现和修复软件漏洞\n\n1. 漏洞发现。Chrome 团队用 CodeMender 配合 Titanium，在 Chromium 中发现了 140 个此前未知的漏洞，其中包括横跨多个组件的 bug。\n\n2. 可利用性。在 ExploitBench PLUS 上，Titanium 证明 Chrome JavaScript 引擎中 52 个已知 bug 里有 33 个可导致代码执行，占比 63.5%，而 Gemini 4 Neon 只有 7.7%。\n\n3. 渗透测试。在 WebExploitBench v1.2 的 15 个 Web 应用测试中，Titanium 平均发现 65.9% 的漏洞，Neon 为 51.3%。\n\n4. 打补丁。Titanium 在 CWE-Bench v2 上拿到 77.1% 的 pass@1。补丁不仅要修好漏洞，还得让项目原有测试全部通过。\n\nGemini 新增的三个训练领域\n\n5. 逆向工程。Titanium 在 SRE-Bench 上得分 99.2%，这项测试考察模型在不看源码的情况下判断编译后程序行为的能力。\n\n6. 安全运营。谷歌报告称，Titanium 在真实客户告警上的准确率为 85.2%，在模拟事件根因定位上为 79.9%。\n\n7. AI 红队测试。在谷歌内部测试中，Titanium 有 65.3% 的尝试成功让其他 AI 系统执行藏在不可信内容里的指令。\n\n获取方式与推广\n\n谷歌通过 Fairwind Beacon 向获批的关键基础设施运营商、盟国政府和安全测试机构提供 Titanium，这是一个准入门槛更严格的新层级。API 定价为每百万输入 token 6 美元、每百万输出 token 30 美元。面向合作伙伴的 CodeMender 访问权限将在未来几周内跟进。"
-  },
-  "overseas:https://openai.com/business/customer-stories/perfectted": {
-    "zh_title": "PerfectTed：让AI成为每个人的优势",
-    "zh_body": "了解PerfectTed如何借助ChatGPT、Codex和OpenAI API释放创造力、自动化工作流程，并赋能团队，推动一个全球抹茶品牌的规模化发展。"
-  },
-  "x:https://x.com/joshwoodward/status/2133435077417943283": {
-    "zh_title": "Gemini 智能体上线不到一天，用户就要求设为默认",
-    "zh_body": "昨天，大家拿到了 Gemini 智能体，结果马上就开始问怎么把它设成默认——因为实在太喜欢了。不到 24 小时，愿望就实现了！好好享受吧！https://t.co/ijNA16ptBA"
-  },
-  "x:https://x.com/garrytan/status/2133403410716312054": {
-    "zh_title": "当前模型格局：我的看法",
-    "zh_body": "当前模型格局：我的看法\n\nAstra 6.3：CEO 兼科研人员\nGemini Neon：软件工程师\nOpus 5.5：脾气古怪的工程经理，外加一个爱挑刺的杠精极客"
-  },
   "x:https://x.com/joshwoodward/status/2133398421965017184": {
     "zh_title": "太棒了！https://t.co/PnSP4zGU1y",
     "zh_body": "太棒了！https://t.co/PnSP4zGU1y"
@@ -798,5 +778,25 @@
   "x:https://x.com/zarazhangrui/status/2135848691705790948": {
     "zh_title": "快速重新设计了一下 :) 圣诞快乐！",
     "zh_body": "快速重新设计了一下 :) 圣诞快乐！https://t.co/paakAkiv12 https://t.co/NWzntqNLBV"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/24/dbshare-town/": {
+    "zh_title": "用 dbshare.town 分享 SQLite 数据库",
+    "zh_body": "用 dbshare.town 分享 SQLite 数据库（Datasette 圣诞倒数第 24 天）\n\ndbshare.town 是 Alex Garcia 的一个项目，它支持借助 Bluesky 背后的 AT Protocol 来发布 SQLite 数据库。\n\n在今天的 Datasette 圣诞倒数视频里，Alex 演示了它是怎么运作的、它和 Datasette Lite 的集成，以及使用 AT Protocol 带来的好处：尽管 dbshare.town 这项服务由 Alex 自己运营，但他并不需要亲自托管任何被分享的文件。\n\n标签：sqlite、youtube、datasette、datasette-lite、alex-garcia、bluesky"
+  },
+  "overseas:https://latent.space/p/greptile/": {
+    "zh_title": "人类代码审查已死？Greptile CEO 谈AI审查的信任与边界",
+    "zh_body": "Greptile 的客户比 Greptile 自己还早一步，给了机器人合并拉取请求的权限。而打造这个机器人的团队，清楚它可能出错的每一种方式。\n\n如果条件允许，不妨去 YouTube 上看带注释的那一期，里面有 Daksh 的幻灯片、审查评论，以及 Greptile 在 AI Engineer World's Fair 上的快闪活动。\n\n我们和 Greptile 的联合创始人兼 CEO Daksh Gupta（@dakshgup）坐下来聊了聊：今天他会放行哪些代码改动？他的答案很大程度上取决于这次改动是否涉及计费。\n\n第一个审查机器人来自客户项目\n\n2024 年夏天，伦敦一家医疗科技公司的开发者用 Greptile 的 API 来审查 PR。到了年底，审查机器人已经占了 API 用量的大头。接着，客户开始把审查器接回他们的编码代理。Greptile 标记出一个 bug，代理就推送一个修复，然后 Greptile 再检查一遍。看到客户搭出这个循环后，团队把它做成了产品，叫 Grep Loop。\n\n一条糟糕的评论代价有多大？\n\n人类看到吹毛求疵的评论，翻个白眼就过去了。但代理可能会老老实实地重写本来能跑的代码。这就改变了你给审查器打分的方式。\n\n精确率：这些建议里有多少是值得照做的？\n\n召回率：如果你为了把一次 8 美元的审查降到 50 美分而调低推理强度，哪些 bug 会漏过去？\n\n独立性：第二个代理能抓住第一个代理犯的错吗？\n\n自我们录制以来，Greptile 发布了 v6。在其自家的 Validation Bench 上，Greptile 报告说，1 美元的 Base 审查抓住了 69.8% 的严重和关键 bug。我们在开头部分介绍了这些新数字。\n\n延伸阅读 · 如何构建代码审查代理 · Greptile 的 5000 万美元 B 轮融资 · 如何干掉代码审查\n\n感谢我们的赞助商 GiveDirectly，他们直接把现金送到贫困家庭手中，让他们自己决定怎么用。\n\n章节\n\n00:00 冷开场\n00:44 Greptile v6 与 Validation Bench\n02:25 GiveDirectly · 赞助商\n03:57 Daksh Gupta 谈验证代码\n05:23 独立审查\n08:11 精确率与成本\n10:28 什么算 bug？\n12:01 第一个原型\n14:36 客户转向\n18:14 找到拉力\n22:48 基准测试的赌注\n27:57 挑选赢家\n32:29 代理重写\n37:40 代码库上下文\n40:44 语义缓存\n44:08 给代理的工具\n46:20 自建还是购买\n49:39 衡量质量\n53:06 与实验室竞争\n55:43 购买推理\n58:51 定价与自动合并\n1:01:34 作者意图\n1:04:21 B 轮融资\n1:06:41 扩展工程团队\n1:10:36 代理团队\n1:13:28 Grep Loop\n1:15:21 软件工厂\n1:17:33 安全检查\n1:19:02 让工作有趣\n1:21:46 超越编码"
+  },
+  "macro:https://www.project-syndicate.org/commentary/meaning-of-christmas-in-a-world-devoid-of-hope-by-botrus-mansour-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "圣诞故事里那份不肯低头的希望",
+    "zh_body": "当压迫与不公让世界各地的人们失去乐观时，人们很容易把“摆脱悲伤的暴政、过上自由生活”的承诺，当作浪漫或天真的幻想一笑置之。然而，贯穿耶稣诞生故事的那份希望，应当激励我们每一个人把生命活得淋漓尽致。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/trump-uses-authoritarian-visual-language-to-manipulate-perceptions-by-vanessa-badre-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "特朗普的威权符号：民主国家为何挂巨幅领袖画像",
+    "zh_body": "在公共空间悬挂领袖的巨幅画像，历来是威权国家的专利——比如法西斯独裁者墨索里尼治下的意大利，以及毛泽东时代的中华人民共和国。当这种景象出现在一个民主国家，究竟意味着什么？"
+  },
+  "macro:https://www.project-syndicate.org/commentary/concrete-steps-that-can-be-taken-to-mitigate-the-ai-threat-by-anne-marie-slaughter-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "别让AI狂热冲昏头脑",
+    "zh_body": "关于“AI末日”的警告总带着一种模糊、超现实甚至电影般的质感，这种质感反而让政府、企业、国际组织和前沿实验室迟迟不动。但有一些具体可行的步骤，可以打破这种宿命般的麻木，在还为时不晚之前，在AI安全上取得真正的进展。"
   }
 }

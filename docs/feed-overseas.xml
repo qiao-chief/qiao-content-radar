@@ -6,6 +6,21 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Anthropic 的 5.6 模型太“守规矩”了</title>
+    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+    <guid isPermaLink="false">overseas-421042f0916d81e4</guid>
+    <pubDate>Sat, 26 Dec 2026 13:10:47 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>5.6 有点“刺儿头”——它是最聪明的模型，但也对规则、法律和护栏过度疑神疑鬼。这种执念是拖累我们内部生产力的头号问题（见图 2）——我们正在改进，但还没修好。想让它发挥最大价值，你得定期清理它给自己定的规矩，还要让它检查一下，是不是在过度遵守你随口提过的某个约束。</p>
+<p>—— Anthropic 的 Sholto Douglas，回应 Fang Wu 的抱怨：Opus 5.6“悄悄把完整蛋白质序列从我们的突变 SFT 数据里删掉了”</p>
+<p>标签：ai-ethics, anthropic, claude, generative-ai, ai, llms</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven&#x27;t fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn&#x27;t over-complying with some random constraint you mentioned in passing.</p>
+<p>&amp;mdash; Sholto Douglas, Anthropic, in response to Fang Wu&#x27;s complaint that Opus 5.6 had &quot;silently removed full protein sequences from our mutation SFT data&quot;</p>
+<p>Tags: ai-ethics, anthropic, claude, generative-ai, ai, llms</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 鹈鹕铜管乐队唱圣诞颂歌</title>
     <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
     <guid isPermaLink="false">overseas-249103414a4ff87b</guid>
@@ -36,23 +51,6 @@
 My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.</p>
 <p>The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It&#x27;s on PyPI and you can try it in Datasette Lite.</p>
 <p>Tags: youtube, datasette</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 用 dbshare.town 分享 SQLite 数据库</title>
-    <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
-    <guid isPermaLink="false">overseas-4cbfdd8eeca26412</guid>
-    <pubDate>Fri, 25 Dec 2026 06:58:15 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/24/dbshare-town/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>用 dbshare.town 分享 SQLite 数据库（Datasette 圣诞倒数第 24 天）</p>
-<p>dbshare.town 是 Alex Garcia 的一个项目，它支持借助 Bluesky 背后的 AT Protocol 来发布 SQLite 数据库。</p>
-<p>在今天的 Datasette 圣诞倒数视频里，Alex 演示了它是怎么运作的、它和 Datasette Lite 的集成，以及使用 AT Protocol 带来的好处：尽管 dbshare.town 这项服务由 Alex 自己运营，但他并不需要亲自托管任何被分享的文件。</p>
-<p>标签：sqlite、youtube、datasette、datasette-lite、alex-garcia、bluesky</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
-dbshare.town is Alex Garcia&#x27;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.</p>
-<p>In today&#x27;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn&#x27;t have to host any of the shared files himself despite operating the dbshare.town service.</p>
-<p>Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 人类代码审查已死？Greptile CEO 谈AI审查的信任与边界</title>

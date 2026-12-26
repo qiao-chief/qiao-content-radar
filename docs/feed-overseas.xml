@@ -6,6 +6,38 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 鹈鹕铜管乐队唱圣诞颂歌</title>
+    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+    <guid isPermaLink="false">overseas-249103414a4ff87b</guid>
+    <pubDate>Fri, 25 Dec 2026 23:45:33 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>圣诞节这天，我让 Claude（Opus 5.6）做了这个动画场景：一支鹈鹕铜管乐队正在为台下舔着棒棒糖的港海豹观众演奏经典圣诞颂歌。</p>
+<p>别忘了找找藏在场景后方礼盒里的那只天后鹈鹕！</p>
+<p>标签：claude</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>
+<p>Don&#x27;t miss the diva pelican hidden in the gift box at the back of the scene!</p>
+<p>Tags: claude</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 我如何开发和发布 Datasette 插件</title>
+    <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+    <guid isPermaLink="false">overseas-4bb83deed9165c19</guid>
+    <pubDate>Fri, 25 Dec 2026 19:31:54 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我如何开发和发布 Datasette 插件（Datasette Advent Day 25）</p>
+<p>这是我构建和发布一个全新 Datasette 插件的完整流程，用到了 datasette-plugin cookiecutter 模板、GitHub Actions，还有 Claude Code 的一点帮忙。</p>
+<p>视频里做的插件是 datasette-sparklines，它能把 JSON 数字数组变成小小的内联图表。这个插件已经发布到 PyPI，你也可以在 Datasette Lite 里试试。</p>
+<p>标签：youtube、datasette</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>How I build and release Datasette plugins (Datasette Advent Day 25)
+My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.</p>
+<p>The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It&#x27;s on PyPI and you can try it in Datasette Lite.</p>
+<p>Tags: youtube, datasette</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 用 dbshare.town 分享 SQLite 数据库</title>
     <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
     <guid isPermaLink="false">overseas-4cbfdd8eeca26412</guid>
@@ -158,24 +190,6 @@ Chapters
 <p>The lab added a check before each tool call and penalized rule violations during training. On TML-Honeypot, where finishing a task requires bre</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Simon Willison] Datasette Edit：在浏览器里编辑 SQLite 数据库</title>
-    <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
-    <guid isPermaLink="false">overseas-1fd3e9e09515d2a0</guid>
-    <pubDate>Thu, 24 Dec 2026 07:55:15 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/23/datasette-edit/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Datasette Edit（网址是 edit.datasette.io）提供了一种使用 Datasette 的新方式，专门用来帮你创建、修改和清理 SQLite 数据库文件。</p>
-<p>Datasette Edit 是从 Datasette Lite 演变而来的。Datasette Lite 是借助 WebAssembly 和 Pyodide 在浏览器里运行的 Datasette。不过 Datasette Edit 有了一个新目标：支持私密的文件操作，所有编辑工具都完全在你的浏览器里运行。</p>
-<p>Datasette Edit 还可以选择性地提供由 AI 驱动的探索和清理操作，背后用的是 Datasette Agent 后端，对接你现有的 OpenRouter 账号。</p>
-<p>标签：projects、youtube、datasette、webassembly、pyodide、datasette-lite、openrouter、datasette-agent</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Datasette Edit (Datasette Advent Day 23)
-Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files.</p>
-<p>Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>
-<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.</p>
-<p>Tags: projects, youtube, datasette, webassembly, pyodide, datasette-lite, openrouter, datasette-agent</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[Latent Space] OpenAI持久模式、Skydive与dots最佳实践</title>
     <link>https://latent.space/p/openai-agentic-modes/</link>
     <guid isPermaLink="false">overseas-11948973777a4f3b</guid>
@@ -218,23 +232,6 @@ Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that&#
 <p>In terms of use cases, we’re all familiar with the 3D video generation examples that AI influencers on X trot out with each new model release.&amp;nbsp;</p>
 <p>View post on X ↗</p>
 <p>Srivastav also mentioned those use cases for persistent mode</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Boris Cherny：我们正在进入软件奇点</title>
-    <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
-    <guid isPermaLink="false">overseas-772401b2d9abb155</guid>
-    <pubDate>Wed, 23 Dec 2026 18:29:47 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/23/boris-cherny/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>2025年2月Claude Code发布时，Anthropic合并的代码里，由Claude写的只占个位数百分比。十五个月后，这个比例超过了80%。今天已经接近100%，而我自己有一年多没手写过一行代码了。[...]</p>
-<p>我刚组建Claude Code团队时，我们会制定六个月的路线图，规划产品要往哪儿走。第一份路线图花了4到6个月才完成；下一份用了2到3个月；再下一份只用了一个月；后来我们干脆放弃了长期路线图，转而专注于改进迭代流程，以及想清楚下一步该做什么。</p>
-<p>——Boris Cherny，《我们正在进入软件奇点》</p>
-<p>标签：coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]</p>
-<p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.</p>
-<p>&amp;mdash; Boris Cherny, We are entering the software singularity</p>
-<p>Tags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming</p></blockquote>]]></description>
   </item>
   <item>
     <title>[OpenAI News] 用 AI 让世界动起来：艺术家如何创作可编辑动画</title>

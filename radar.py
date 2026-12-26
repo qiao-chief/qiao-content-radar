@@ -6,6 +6,7 @@
 """
 from __future__ import annotations
 
+import gzip
 import json
 import os
 import re
@@ -105,7 +106,10 @@ def http_json(method: str, url: str, body: dict | None = None, headers: dict | N
                                  headers={"Content-Type": "application/json; charset=utf-8", **(headers or {})})
     try:
         with OPENER.open(req, timeout=timeout) as resp:
-            return json.loads(resp.read().decode())
+            raw = resp.read()
+            if resp.headers.get("Content-Encoding", "").lower() == "gzip" or raw[:2] == b"\x1f\x8b":
+                raw = gzip.decompress(raw)
+            return json.loads(raw.decode())
     except urllib.error.HTTPError as e:
         raise RuntimeError(f"HTTP {e.code} {url.split('?')[0]}：{e.read().decode(errors='ignore')[:300]}") from e
 
@@ -282,7 +286,12 @@ def fetch_new_posts(existing_ids: set[str], since: datetime) -> tuple[list[Post]
 # ---------- AIHOT ----------
 
 def fetch_aihot() -> list[dict]:
-    r = http_json("GET", AIHOT_URL, headers={"User-Agent": "qiao-content-radar/1.0"}, timeout=30)
+    r = http_json(
+        "GET",
+        AIHOT_URL,
+        headers={"User-Agent": "qiao-content-radar/1.0", "Accept-Encoding": "gzip"},
+        timeout=30,
+    )
     items = r.get("items") or []
     for it in items:
         it.setdefault("_source_tag", "AIHOT")

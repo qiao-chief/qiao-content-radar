@@ -6,197 +6,195 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Thibault Sottiaux] 用AI搞定了一顿圣诞大餐</title>
-    <link>https://x.com/thsottiaux/status/2136700390423064813</link>
-    <guid isPermaLink="false">x-3ddf34e59b38b137</guid>
-    <pubDate>Sat, 26 Dec 2026 13:47:25 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2136700390423064813">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 新版《哈利·波特》太棒了，才看两集就爱上</title>
+    <link>https://x.com/petergyang/status/2137042084158906650</link>
+    <guid isPermaLink="false">x-33bf0e9d3048b385</guid>
+    <pubDate>Sun, 27 Dec 2026 12:25:11 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2137042084158906650">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用AI搞定了一顿圣诞大餐。</p>
+<p>新版《哈利·波特》太棒了，才看了两集，我就比第一部电影更喜欢它了。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Megacooked a christmas dinner</p></blockquote>]]></description>
+<blockquote><p>The new Harry Potter is super great, just 2 episodes in and I like it much more than the first movie</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 新年决心：少开新坑，把几个项目持续迭代做深</title>
-    <link>https://x.com/petergyang/status/2136690975393407070</link>
-    <guid isPermaLink="false">x-882f46e2f8d9c316</guid>
-    <pubDate>Sat, 26 Dec 2026 13:10:00 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2136690975393407070">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 假期把我们的GPU集群压到极限，没想到大家这么忙</title>
+    <link>https://x.com/thsottiaux/status/2137032230476333092</link>
+    <guid isPermaLink="false">x-164211ae66f4d76e</guid>
+    <pubDate>Sun, 27 Dec 2026 11:46:02 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2137032230476333092">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我的新年决心是：把少数几个项目持续迭代、不断打磨，而不是一口气开 50 多个用不了多久就搁置的一次性项目。</p>
-<p>我觉得，凡是已经深度用上 AI 智能体的人，都该这么干。</p>
+<p>假期正在考验我们的GPU集群。没想到大家有这么多事要做。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>My New Year&#x27;s resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.</p>
-<p>I think anyone who&#x27;s agent pilled should do this.</p></blockquote>]]></description>
+<blockquote><p>The holidays is putting our GPU fleet to the test. Didn&#x27;t expect you all to have so much to do</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Nikunj Kothari] 来自乌代布尔的问候 👋</title>
-    <link>https://x.com/nikunj/status/2136654275124334762</link>
-    <guid isPermaLink="false">x-f6c3fbbfe75eedfe</guid>
-    <pubDate>Sat, 26 Dec 2026 10:44:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2136654275124334762">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 我挺喜欢 Claude 应用里的一个功能</title>
+    <link>https://x.com/petergyang/status/2137030602838958093</link>
+    <guid isPermaLink="false">x-d42796937840e030</guid>
+    <pubDate>Sun, 27 Dec 2026 11:39:34 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2137030602838958093">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>来自乌代布尔的问候 👋 https://t.co/V3BorMFiaP</p>
+<p>我真的很喜欢 Claude 应用里的一个功能——@nateparrott 做的 Claude Design 画布（输入 /design 就能调出来）。</p>
+<p>我大部分迭代都是在画布里完成的，然后再让 Claude 去搭建应用或功能（现在搭建这部分已经很简单了）。</p>
+<p>有点意外的是，Codex 和 Antigravity 都没有内置这种设计功能。</p>
+<p>我在这个视频里聊得更多：https://t.co/qU0QXBxwtd</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Hello from Udaipur 👋 https://t.co/V3BorMFiaP</p></blockquote>]]></description>
+<blockquote><p>I do really like one thing in the Claude app - @nateparrott&#x27;s Claude Design canvas (you can trigger it with /design).</p>
+<p>I do most of my iterations in the canvas before telling Claude to build the app or feature (the building part is easy now!)</p>
+<p>Kinda surprising neither Codex nor Antigravity have this built-in design functionality.</p>
+<p>I talk more about it in this video: https://t.co/qU0QXBxwtd</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 我的免费 Claude Code 视频课：35 条实用技巧全汇总</title>
-    <link>https://x.com/petergyang/status/2136628100087882236</link>
-    <guid isPermaLink="false">x-8a9efb248f53f2ed</guid>
-    <pubDate>Sat, 26 Dec 2026 09:00:10 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2136628100087882236">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 给VC的榜单，给前沿实验室的基准，给开发工具创业公司的GitHub星标</title>
+    <link>https://x.com/nikunj/status/2137027994065731837</link>
+    <guid isPermaLink="false">x-dbd481af1415c942</guid>
+    <pubDate>Sun, 27 Dec 2026 11:29:12 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2137027994065731837">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这是我免费 Claude Code 视频课里的全部 35 条技巧。</p>
-<p>我最大的体会是：验证工作成果、把“做完”的标准说清楚，这两步最关键。做好它们，你就不用没完没了地反复提示了。</p>
-<p>📌 想看我用这 35 条技巧亲手做出一个真实应用，可以看我的免费 30 分钟课程：https://t.co/qU0QXBxwtd</p>
+<p>给VC的榜单 🤝 给前沿实验室的基准测试 🤝 给开发工具创业公司的GitHub星标 🤝 给AI创业公司的CARR 🤝 给苦苦挣扎的创业公司的市场地图 🤝 给还没关门的融资轮次的&quot;超额认购&quot;</p>
+<p>还有什么？</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Here are all 35 tips from my free Claude Code video course.</p>
-<p>My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They&#x27;ll save you from endless prompting.</p>
-<p>📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd</p></blockquote>]]></description>
+<blockquote><p>Lists to a VC 🤝 Benchmarks to a frontier lab 🤝 GitHub stars to a devtools startup 🤝 CARR to an AI startup 🤝 Market maps to a struggling startup 🤝 &quot;Oversubscribed&quot; to a round that&#x27;s still open</p>
+<p>What else?</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Aditya Agarwal] AI 推动数学进步，这种态度太赞了</title>
-    <link>https://x.com/adityaag/status/2136624967940997292</link>
-    <guid isPermaLink="false">x-544164be342a6458</guid>
-    <pubDate>Sat, 26 Dec 2026 08:47:43 +0800</pubDate>
-    <description><![CDATA[<p><code>@adityaag</code> · <a href="https://x.com/adityaag/status/2136624967940997292">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] Plus 额度重置卡了一下，现已完成；明天还有一次节日重置</title>
+    <link>https://x.com/thsottiaux/status/2136995950824673692</link>
+    <guid isPermaLink="false">x-56c29243b52ee02b</guid>
+    <pubDate>Sun, 27 Dec 2026 09:21:52 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2136995950824673692">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这种看待 AI 推动数学进步的态度，真是太棒了。</p>
-<p>我希望所有顶尖科学家都能这么想。</p>
-<p>https://t.co/gSs41TTaFA</p>
+<p>Plus 的额度重置刚才卡了一下，不过现在已经搞定了。明天还会再来一次，算是庆祝节日。太平洋时间下午 4 点前到位。https://t.co/kNRVie2zPr</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>This is such an amazing attitude towards the Math progress via AI.</p>
-<p>I hope all the leading scientists feel this way.</p>
-<p>https://t.co/gSs41TTaFA</p></blockquote>]]></description>
+<blockquote><p>Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Dan Shipper] 这种情况太多了</title>
-    <link>https://x.com/danshipper/status/2136600021432992253</link>
-    <guid isPermaLink="false">x-c6b91656e3f4acbe</guid>
-    <pubDate>Sat, 26 Dec 2026 07:08:35 +0800</pubDate>
-    <description><![CDATA[<p><code>@danshipper</code> · <a href="https://x.com/danshipper/status/2136600021432992253">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 2026最佳模型与智能体：Gemini 4 Neon 和 Grok</title>
+    <link>https://x.com/petergyang/status/2136993938712174894</link>
+    <guid isPermaLink="false">x-5f22c7babe67b44f</guid>
+    <pubDate>Sun, 27 Dec 2026 09:13:53 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2136993938712174894">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>这种情况太多了 https://t.co/3TAO8hXEXK</p>
+<p>2026 年最佳模型：Gemini 4 Neon</p>
+<p>2026 年最佳智能体：Grok @bot</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>many such cases https://t.co/3TAO8hXEXK</p></blockquote>]]></description>
+<blockquote><p>Best model of 2026: Gemini 4 Neon
+Best agent of 2026: Grok @bot</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] 基本已生效，第二次重置明天下午4点前到位</title>
-    <link>https://x.com/thsottiaux/status/2136595292728484104</link>
-    <guid isPermaLink="false">x-397c61ab088f63bf</guid>
-    <pubDate>Sat, 26 Dec 2026 06:49:48 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2136595292728484104">查看 X 原推文 ↗</a></p>
+    <title>[Zara Zhang] 2027年打算多用日语发声，开了个新账号！</title>
+    <link>https://x.com/zarazhangrui/status/2136992046368121249</link>
+    <guid isPermaLink="false">x-2479c6f0103e2b72</guid>
+    <pubDate>Sun, 27 Dec 2026 09:06:21 +0800</pubDate>
+    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2136992046368121249">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>基本已生效。第二次重置将在明天太平洋时间下午4点前到位。祝假期愉快。https://t.co/eERjrvivMD</p>
+<p>2027年打算多用日语发声，所以开了个新账号！</p>
+<p>接下来会写写AI的用法，还有硅谷眼下正在发生的事。感兴趣的话欢迎关注，请多关照！@zarazhangjp</p>
+<p>👇 https://t.co/i9YVAmovU2</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD</p></blockquote>]]></description>
+<blockquote><p>2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！</p>
+<p>AIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp</p>
+<p>👇 https://t.co/i9YVAmovU2</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 用ChatGPT清理iPhone相册的简单方法</title>
-    <link>https://x.com/petergyang/status/2136588060007833946</link>
-    <guid isPermaLink="false">x-6d02dc905659a87a</guid>
-    <pubDate>Sat, 26 Dec 2026 06:21:04 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2136588060007833946">查看 X 原推文 ↗</a></p>
+    <title>[Boris Cherny] 大型遗留代码库上值得一试的有趣提示词</title>
+    <link>https://x.com/bcherny/status/2136982002243101156</link>
+    <guid isPermaLink="false">x-701ef229ed63548a</guid>
+    <pubDate>Sun, 27 Dec 2026 08:26:27 +0800</pubDate>
+    <description><![CDATA[<p><code>@bcherny</code> · <a href="https://x.com/bcherny/status/2136982002243101156">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我摸索出了一个办法，让ChatGPT（或者其他任何大语言模型）帮我清理iPhone相册：</p>
-<p>1. 用数据线把手机连到笔记本电脑上
-2. 确保手机处于解锁状态
-3. 粘贴下面这段提示词：https://t.co/DsGxTrtiVt</p>
+<p>在大型遗留代码库上值得一试的有趣提示词 https://t.co/CpayFN10kW</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:</p>
-<p>1. Connect your phone via cable to your laptop
-2. Make sure it&#x27;s unlocked
-3. Paste the prompt below: https://t.co/DsGxTrtiVt</p></blockquote>]]></description>
+<blockquote><p>A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 用 Pomelo 快速重做了一版设计，清爽多了？</title>
-    <link>https://x.com/zarazhangrui/status/2136572171413786818</link>
-    <guid isPermaLink="false">x-eec75c2519e37655</guid>
-    <pubDate>Sat, 26 Dec 2026 05:17:55 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2136572171413786818">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] 模型变聪明的方式，从来不是线性的</title>
+    <link>https://x.com/trq212/status/2136965333894443166</link>
+    <guid isPermaLink="false">x-979fa30d13f40326</guid>
+    <pubDate>Sun, 27 Dec 2026 07:20:13 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2136965333894443166">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用 Pomelo 快速重做了一版设计！是不是清爽多了？https://t.co/2J454HQK94 https://t.co/k1xXAlQxha</p>
+<p>这就是模型变聪明的方式——非线性地变聪明。它们现在可以轻松地同时做多件事。</p>
+<p>我记得大概六到八个月前，我还试着用工具调用让模型做到这一点，但它就是做不到。它只能盯着眼前这一个任务想。https://t.co/nvyWl7a3XQ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Gave it a quick redesign in Pomelo! Much cleaner? https://t.co/2J454HQK94 https://t.co/k1xXAlQxha</p></blockquote>]]></description>
+<blockquote><p>this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once</p>
+<p>I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn&#x27;t. It could only think about the task in front of it. https://t.co/nvyWl7a3XQ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 用 Pomelo 给作品来了个快速焕新 :)</title>
-    <link>https://x.com/zarazhangrui/status/2136570383969173978</link>
-    <guid isPermaLink="false">x-b20fb8d2dbc53366</guid>
-    <pubDate>Sat, 26 Dec 2026 05:10:49 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2136570383969173978">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] 补缴三千年税款，还得算上利息</title>
+    <link>https://x.com/amasad/status/2136965250339737744</link>
+    <guid isPermaLink="false">x-1b0865ffc363f814</guid>
+    <pubDate>Sun, 27 Dec 2026 07:19:53 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2136965250339737744">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用 Pomelo 给它来了个快速焕新 :) https://t.co/Mp2xiYtob3 https://t.co/pgUuMiB71j</p>
+<p>补缴三千年税款，还得算上利息。https://t.co/Ppn9ZH3qIv</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Gave it a quick glow-up using Pomelo :) https://t.co/Mp2xiYtob3 https://t.co/pgUuMiB71j</p></blockquote>]]></description>
+<blockquote><p>Pay 3,000 years worth of taxes with interest. https://t.co/Ppn9ZH3qIv</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 用 Pomelo 快速重做了一版设计！圣诞快乐 🎄</title>
-    <link>https://x.com/zarazhangrui/status/2136569067909869642</link>
-    <guid isPermaLink="false">x-5344c5aebe4ed73e</guid>
-    <pubDate>Sat, 26 Dec 2026 05:05:35 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2136569067909869642">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 给它15分钟，应该就搞定了</title>
+    <link>https://x.com/thsottiaux/status/2136950577896870018</link>
+    <guid isPermaLink="false">x-1f7d402cf7e02aee</guid>
+    <pubDate>Sun, 27 Dec 2026 06:21:35 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2136950577896870018">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>用 Pomelo 快速重做了一版设计！圣诞快乐 🎄 https://t.co/R1l7RPLelO https://t.co/3Ajy9IxuMG</p>
+<p>给它15分钟，应该就搞定了。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Quickly redesigned this in Pomelo! Merry Christmas 🎄 https://t.co/R1l7RPLelO https://t.co/3Ajy9IxuMG</p></blockquote>]]></description>
+<blockquote><p>Give it 15 mins, should be all set</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 圣诞快乐🎄：旧金山街头的未来感</title>
-    <link>https://x.com/rauchg/status/2136559869088117084</link>
-    <guid isPermaLink="false">x-7e3b2a5b3b86a776</guid>
-    <pubDate>Sat, 26 Dec 2026 04:29:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2136559869088117084">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] 一个输出示例</title>
+    <link>https://x.com/trq212/status/2136923893533376975</link>
+    <guid isPermaLink="false">x-ec39d35d4a22599b</guid>
+    <pubDate>Sun, 27 Dec 2026 04:35:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2136923893533376975">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>圣诞快乐🎄</p>
-<p>出去跑了个步，又一次被旧金山的美震撼到了。</p>
-<p>还有圣诞节这天，自动驾驶汽车和普通汽车的比例。我爱未来。https://t.co/ReVTVyWVAK</p>
+<p>一个输出示例 https://t.co/Ersf44EmxP</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Merry Christmas 🎄</p>
-<p>Went on a run and was awestruck again by the beauty of San Francisco.</p>
-<p>And by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK</p></blockquote>]]></description>
+<blockquote><p>an example output https://t.co/Ersf44EmxP</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 有点像这个：https://t.co/DgD9IE2pST</title>
-    <link>https://x.com/garrytan/status/2136542648873943269</link>
-    <guid isPermaLink="false">x-b955e11c9692e39a</guid>
-    <pubDate>Sat, 26 Dec 2026 03:20:37 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2136542648873943269">查看 X 原推文 ↗</a></p>
+    <title>[Thariq] a prompt I&#x27;ve been liking to a</title>
+    <link>https://x.com/trq212/status/2136923689232855137</link>
+    <guid isPermaLink="false">x-74472238710da9ab</guid>
+    <pubDate>Sun, 27 Dec 2026 04:34:44 +0800</pubDate>
+    <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2136923689232855137">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>有点像这个：https://t.co/DgD9IE2pST</p>
+<p>a prompt I&#x27;ve been liking to avoid slop:</p>
+<p>while implementing this, keep a running list of the taste and design decisions you run into that weren&#x27;t in my prompt. Output them for me at the end, along with the other options you considered for each one.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Kind of like this one https://t.co/DgD9IE2pST</p></blockquote>]]></description>
+<blockquote><p>a prompt I&#x27;ve been liking to avoid slop:</p>
+<p>while implementing this, keep a running list of the taste and design decisions you run into that weren&#x27;t in my prompt. Output them for me at the end, along with the other options you considered for each one.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 提示词用对了，智能体集群能自己修好自己</title>
-    <link>https://x.com/garrytan/status/2136540637625475343</link>
-    <guid isPermaLink="false">x-51776fb918478818</guid>
-    <pubDate>Sat, 26 Dec 2026 03:12:37 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2136540637625475343">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] Most people will produce mirac</title>
+    <link>https://x.com/rauchg/status/2136922186317496670</link>
+    <guid isPermaLink="false">x-5948a1ce1ceadb69</guid>
+    <pubDate>Sun, 27 Dec 2026 04:28:45 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2136922186317496670">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>提示词用对了，智能体集群能自己修好自己</p>
-<p>https://t.co/LRRYMapGFZ</p>
+<p>Most people will produce miracles with AI, that they&#x27;ll quickly forget about and get bored of.</p>
+<p>What no one is advertising is that software is still extraordinarily difficult to &#x27;sign off on&#x27;. Meaning, you ship it to production, maintain, and sweat the details of.</p>
+<p>Even the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface.</p>
+<p>Each thing you &#x27;release&#x27; or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.</p>
+<p>The alpha seems to be in producing one of these miracles and seeing them all the way through.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The agent swarm *can* fix itself with the right prompting</p>
-<p>https://t.co/LRRYMapGFZ</p></blockquote>]]></description>
+<blockquote><p>Most people will produce miracles with AI, that they&#x27;ll quickly forget about and get bored of.</p>
+<p>What no one is advertising is that software is still extraordinarily difficult to &#x27;sign off on&#x27;. Meaning, you ship it to production, maintain, and sweat the details of.</p>
+<p>Even the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface.</p>
+<p>Each thing you &#x27;release&#x27; or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.</p>
+<p>The alpha seems to be in producing one of these miracles and seeing them all the way through.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Garry Tan] 给你的智能体集群一句简单提示词</title>
-    <link>https://x.com/garrytan/status/2136540370943246390</link>
-    <guid isPermaLink="false">x-2207ad5d6b48a8f7</guid>
-    <pubDate>Sat, 26 Dec 2026 03:11:34 +0800</pubDate>
-    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2136540370943246390">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] &quot;You should not own a brain, i</title>
+    <link>https://x.com/rauchg/status/2136913902185402858</link>
+    <guid isPermaLink="false">x-e1e1ade34718488e</guid>
+    <pubDate>Sun, 27 Dec 2026 03:55:50 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2136913902185402858">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>给你的智能体集群一句简单提示词：</p>
-<p>给我们的集群按1到10打分，10分代表世界上最好、最快的初创公司，0分代表那种有成千上万员工、什么都做不对的最官僚的大科技公司。</p>
-<p>如果不是10分，为什么不是10分？我们能做些什么？</p>
-<p>下面是我的集群刚刚给出的回答</p>
+<p>&quot;You should not own a brain, it&#x27;s too dangerous! Imagine what it could do.&quot;</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Simple prompt for your agent swarm:</p>
-<p>Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can&#x27;t do anything right.</p>
-<p>If it&#x27;s not a 10, why is it not a 10 and what can we do about it?</p>
-<p>Here&#x27;s what mine just said</p></blockquote>]]></description>
+<blockquote><p>&quot;You should not own a brain, it&#x27;s too dangerous! Imagine what it could do.&quot;</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

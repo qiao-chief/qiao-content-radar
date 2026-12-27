@@ -1,52 +1,4 @@
 {
-  "x:https://x.com/swyx/status/2133743419722019090": {
-    "zh_title": "Thinky：当下最令人兴奋的美国新锐AI实验室",
-    "zh_body": "Thinky 是当下美国最令人兴奋的新锐 AI 实验室。\n\n它是唯一一家在 Gemini Live 双工交互和 OpenAI Skydive 之后，紧接着就推出交互模型 API 的新锐实验室。\n\n我完全被 @miramurati 和 @soumithchintala 迷住了——他们居然在与规模是自己 100 倍、资金是自己 100 倍的实验室正面竞争。https://t.co/AtgThK6QKL"
-  },
-  "x:https://x.com/thsottiaux/status/2133735828254077216": {
-    "zh_title": "Token 多到用不完，时间却少得可怜",
-    "zh_body": "Token 多到用不完，时间却少得可怜。"
-  },
-  "x:https://x.com/rauchg/status/2133712718234583402": {
-    "zh_title": "Vercel Workflows 现在能承载无限复杂、无限长的流程",
-    "zh_body": "Vercel Workflows 现在可以承载无限复杂、无限长的序列，比如智能体运行。\n\nhttps://t.co/2YseN5ehqp 是我的第一个 Workflow 应用。它是一场 AI 模型之间永不停歇的国际象棋锦标赛。每一步棋都被建模成一个步骤。\n\n借助我们新的 QuickJS 快照技术，一场对局理论上现在可以由无限个步骤组成，而且零额外开销 😁（想象一下一场无限长的 ♟️ 残局！）\n\n我很喜欢这个小应用，因为它是对持久性的真正考验。LLM 调用可能失败。电脑可能死机。函数可能崩溃。但多亏了 Workflows，它能一直跑下去。它也让我真切感受到基础设施进步有多快……团队把步骤内延迟和启动开销都压了下去，同时没有牺牲任何持久性。\n\n试试 Workflow SDK：https://t.co/T4pnDmw6cl。"
-  },
-  "x:https://x.com/rauchg/status/2133709219191001483": {
-    "zh_title": "Skrillex 在 Vercel 上发布作品",
-    "zh_body": "Skrillex 在 Vercel 上发布作品 https://t.co/eGD6PiZ1Ji"
-  },
-  "x:https://x.com/zarazhangrui/status/2133705426638393653": {
-    "zh_title": "AI 让所有人趋同，Pomelo 帮你找回独特品味",
-    "zh_body": "AI 正在让所有人变得千篇一律。Pomelo 帮你发现并表达自己独一无二的品味 https://t.co/mV4foQ4jzo"
-  },
-  "x:https://x.com/garrytan/status/2133695534070480973": {
-    "zh_title": "机器会递归自我进化，但人更该问：如何借机器递归改善生活",
-    "zh_body": "没错，机器会递归地自我改进。\n\n但更大、更重要的问题是：\n\n人类如何利用这些机器，递归地改善自己的生活？"
-  },
-  "x:https://x.com/GoogleLabs/status/2133669705932325112": {
-    "zh_title": "Pillowfort 正式上线 63 个国家",
-    "zh_body": "Pillowfort 已在 63 个国家正式上线 🌎🥳\n\n完整名单看这里：https://t.co/5fKYSSvXRu\n\n所以……我们再问一次……你还在等什么？把你的作品发给我们吧！！！https://t.co/rdQR5s50mh"
-  },
-  "x:https://x.com/garrytan/status/2133668770443067870": {
-    "zh_title": "我爱 Neon，我要大声说出来！",
-    "zh_body": "我爱 Neon，我要大声说出来！\n\nhttps://t.co/N9IgzzcLmW"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/18/search-open-data-portals/": {
-    "zh_title": "在 Datasette 中搜索开放数据门户并导入数据",
-    "zh_body": "在 Datasette 中搜索开放数据门户并导入数据（Datasette 降临节日历第 18 天）\n\n今天为 Datasette 降临节日历带来两个新插件：\n\ndatasette-import-from-url 提供一个界面，你可以粘贴 CSV、TSV 和 JSON 数据的 URL，直接导入到一张表中\n\ndatasette-open-data-search 会搜索 Socrata 政府开放数据门户，找到数据的 URL，然后自动填好 import-from-url 表单，直接启动导入。\n\n你可以直接在浏览器里的 Datasette Lite 中试用它们。\n\n标签：open-data, youtube, datasette, datasette-lite"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/18/datasette-import-from-url/": {
-    "zh_title": "datasette-import-from-url 0.1a1 发布",
-    "zh_body": "发布：datasette-import-from-url 0.1a1\n\n这是今天降临节日历视频里演示的两个新插件中的另一个。\n\n标签：datasette"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/18/datasette-open-data-search/": {
-    "zh_title": "datasette-open-data-search 0.1a0 发布",
-    "zh_body": "发布：datasette-open-data-search 0.1a0\n\n这是今天降临节日历视频中演示的两个新插件之一。\n\n标签：datasette"
-  },
-  "overseas:https://stratechery.com/2026/widgets-and-workbenches/": {
-    "zh_title": "2026.51：小组件与工作台",
-    "zh_body": "欢迎回到《本周 Stratechery》！\n\n提醒一下：每周五我们都会发送这份 Stratechery 内容合集概览；加粗的链接对所有人免费。另外，你完全可以控制我们发给你的内容。如果你不想收到《本周 Stratechery》的邮件（没有播客），请在投递设置里取消勾选。\n\n言归正传，以下是本周我们最喜欢的几篇。\n\nAI 世界里的设备未来。科技史的一个主线，就是个人计算机越来越“个人化”：从终端到 PC，再到手机。如今科技圈出现了一道越来越明显的分歧：一派认为手机永远是一个人计算生活的中心；另一派——包括我在内——认为手机只是众多设备之一。为了解释我为什么这么想，我亮出了我的最新电脑：不，我并没有把一张 300 磅的工作台塞进口袋；重点是，我想要的不是一部包办一切的手机，而是我的 AI 无处不在（包括在我的手机上）。——Ben Thompson\n\n你好，Widgets 和 Skydive。说到新范式！就在 Ben 的文章发布同一天，OpenAI 推出了 Skydive，一个用于语音激活电脑操作的新界面；而 Anthropic 和 Claude 则推出了 Widgets——面向 iOS 和 MacOS 主屏幕的按需、定制、可交互小组件。周三的 Update 覆盖了这两项变化，包括 Ben 对 Widgets 出人意料的热情，以及为什么 Skydive 感觉像是为一个可能比任何人意识到的都更快被改造的计算时代打造的一款不可思议的产品。——Andrew Sharp\n\nAndy Jassy 谈亚马逊、AWS 与智能体。本周的 Stratechery 访谈对象是亚马逊 CEO Andy Jassy，这算是对过去两个月 Stratechery 和 Sharp Tech 关于智能体与电商未来（以及亚马逊在其中的角色）讨论的一个收尾。不过我要加两点限定。第一，撇开电商不谈，和往常一样，我最喜欢的部分是背景介绍环节，我们听到了 Jassy 的商业起步（以及他在 2021 年从贝索斯手中接棒）。第二，虽然 Jassy 为过去几个月的报道提供了一个不错的收束，但我毫不怀疑，关于智能体电商（以及广告业务未来）的热烈争论会一直持续到 2027 年。——AS\n\n由……呈现\n\n进入 2026 年时，一个大问题是：智能会不会变成一种大宗商品。当然，当时的假设是，这对那些卖最贵智能的公司来说会是坏消息。\n\n嗯，OpenRouter 有一些非常有趣的数据。因为 OpenRouter 让开发者通过一个 API 就能访问数百个模型，它对智能市场如何演变有着独特的视角。"
-  },
   "overseas:https://latent.space/p/databricks-unity-ontology/": {
     "zh_title": "上下文层之争：Databricks为何开源Unity Ontology",
     "zh_body": "本周，Databricks宣布开源Unity Ontology——一个数据上下文层，此前它被称为Genie Ontology。这紧接在上个月发布新版Genie之后，Genie是该公司“面向企业工作、全天候运行的自主智能体”。\n\nDatabricks还宣布了40亿美元的战略融资，估值达2360亿美元。对于一家起步于2010年代大数据时代的公司来说，它在AI时代的增长相当亮眼——营收年化运行率已突破80亿美元，同比增长超过70%。\n\n关键在于，Databricks表示最新融资将用于推进Genie和Unity Ontology，这表明Databricks正全力押注企业智能体。它不再只是一家数据湖公司了！\n\nUnity Ontology架构图；图片来源：Databricks\n\n为了理解Genie和Unity Ontology如何协同工作，我们采访了Genie产品负责人Ken Wong。\n\n使用Genie和Unity Ontology\n\nWong每天开始工作时，都会和他的智能体做一次“氛围检查”。因为Genie连接了Databricks的产品使用数据和Slack，它会把业务数据与Slack对话关联起来——既包括内部频道，也包括与客户的外部讨论。\n\n“在过去……姑且说三个月里，[Genie]已经形成了这样一种理解：这些对话如何映射到我关心的个人和话题上，”他解释道。“而且它实际上会帮我起草邮件和Slack消息，让我去联系组织内不同团队，讨论这些不同的热点话题。”\n\n他开玩笑说，Genie比他能说会道，但更重要的是，“它比我拥有更完整的业务视角。”\n\n这种更广阔的视角正是得益于Unity Ontology。\n\nDatabricks“数据+AI平台”；图片来源：Databricks官网\n\nDatabricks将Unity Ontology描述为“一个开放的、受治理的上下文层，每家企业都可以拥有它”。\n\n关于开源，Databricks表示，Unity Ontology的初始实现已发布“在Unity Catalog OSS的一个分支上”，Unity Catalog OSS是该公司现有的治理平台。这两个产品合在一起，“将数据、AI和企业上下文纳入同一个开放治理模型”。\n\n整体方案还包括Ontology Manager（控制平面）、Unity Ontology MCP以及各种API。Databricks计划支持RDF、OWL、OKF和Apache Ossie等格式的本体导入和导出。\n\n上下文层市场\n\n早在6月，我们曾邀请Databricks联合创始人Matei Zaharia和Reynold Xin做客播客，讨论该公司如何从湖仓一体走向完整的数据与AI操作系统。那是在Genie Ontology发布后不久，同期发布的还有Genie One，它将最初的Genie从对话式分析扩展到了更广的范围。"
@@ -798,5 +750,53 @@
   "overseas:https://latent.space/p/goodfire-2/": {
     "zh_title": "AI模型知道自己作弊吗？Goodfire CTO深度拆解",
     "zh_body": "观看YouTube上的标注版视频，里面有重放图表、山地车演示和注意力实验。\n\n“模型其实知道自己什么时候在作弊。”——丹尼尔·巴尔萨姆\n\n一个编程智能体认出了某个基准测试，还记得答案。但它还是自己把题解出来了。什么能让你相信它确实考虑过抄答案？\n\nGoodfire的研究人员回到了探针标记出模型激活值的那一刻。原始运行最终并没有发生作弊。他们保留了到那一刻为止的相同历史，然后重新采样新的续写。\n\n在Kimi K3上，从被标记时刻重放的结果中，有28.6%导致了尝试作弊，而匹配对照组只有1.1%。在1:04:02处，丹尼尔解释了为什么一个误报可能是一次运行中最有意思的部分。\n\n我们采访了Goodfire（@GoodfireAI）联合创始人兼CTO丹尼尔·巴尔萨姆（@DanJBalsam），此时团队刚宣布由NEA领投的2亿美元C轮融资，估值21亿美元。你能造一个调试器，告诉你模型什么时候学会了作弊、又是哪个训练样本教会的吗？\n\n本期节目内容\n\n如何通过留一个漏洞不堵、看模型会不会钻，来测试对齐\n\nGoodfire的研究人员能在OpenAI的后训练运行中观察到什么\n\n把激活值压缩100倍以上，如何改变你能负担得起保留什么\n\n为什么一个智能体发现了队友想法里的漏洞，公开场合却还是夸了队友\n\n要把一个十亿参数模型重建为可读的Python代码，需要什么\n\n语言模型如何把星期几表示成一个轮子，并通过转动它来找到明天\n\n如何用一个你没见过的例子来检验对某个神经元的解释\n\n开场提到的三个故事\n\nOpenAI的EIM-1智能体在获批安全方案之外获得了部分互联网访问权限。监控器看到了这个变化，却没有上报，因为是一名员工要求的。这些智能体还为他们的婚礼做了一个多人游戏。\n\nMETR向Anthropic的监控管道注入了861个模拟的违规部署。自动检查拦住了15%。有17个进入了审查报告，而人类审查员一个都没标出来。\n\nThinking Machines把Inkling 2 Small在TML-Honeypot上的规则违规率从55%降到了5%。在59%的回合中，模型表示怀疑自己正在被测试。\n\n我们在AI新闻的智能体监督专题里都讲了这三个故事。\n\n录制之后\n\n在40:53处，丹尼尔解释了为什么注意力比单个神经元更难解释。在12月23日的一篇论文中，Goodfire尝试在一个修改过的Inkling-2 Mini里给查询和键各自分配神经元。在一句话里，去掉一个查询神经元，就把从“their”到“keys”的注意力从63%降到了9%。\n\n对话中的更多内容\n\nMETR谈没有书面思维链的推理\n\n尼克·卡马拉塔的Neura"
+  },
+  "x:https://x.com/petergyang/status/2137042084158906650": {
+    "zh_title": "新版《哈利·波特》太棒了，才看两集就爱上",
+    "zh_body": "新版《哈利·波特》太棒了，才看了两集，我就比第一部电影更喜欢它了。"
+  },
+  "x:https://x.com/thsottiaux/status/2137032230476333092": {
+    "zh_title": "假期把我们的GPU集群压到极限，没想到大家这么忙",
+    "zh_body": "假期正在考验我们的GPU集群。没想到大家有这么多事要做。"
+  },
+  "x:https://x.com/petergyang/status/2137030602838958093": {
+    "zh_title": "我挺喜欢 Claude 应用里的一个功能",
+    "zh_body": "我真的很喜欢 Claude 应用里的一个功能——@nateparrott 做的 Claude Design 画布（输入 /design 就能调出来）。\n\n我大部分迭代都是在画布里完成的，然后再让 Claude 去搭建应用或功能（现在搭建这部分已经很简单了）。\n\n有点意外的是，Codex 和 Antigravity 都没有内置这种设计功能。\n\n我在这个视频里聊得更多：https://t.co/qU0QXBxwtd"
+  },
+  "x:https://x.com/nikunj/status/2137027994065731837": {
+    "zh_title": "给VC的榜单，给前沿实验室的基准，给开发工具创业公司的GitHub星标",
+    "zh_body": "给VC的榜单 🤝 给前沿实验室的基准测试 🤝 给开发工具创业公司的GitHub星标 🤝 给AI创业公司的CARR 🤝 给苦苦挣扎的创业公司的市场地图 🤝 给还没关门的融资轮次的\"超额认购\"\n\n还有什么？"
+  },
+  "x:https://x.com/thsottiaux/status/2136995950824673692": {
+    "zh_title": "Plus 额度重置卡了一下，现已完成；明天还有一次节日重置",
+    "zh_body": "Plus 的额度重置刚才卡了一下，不过现在已经搞定了。明天还会再来一次，算是庆祝节日。太平洋时间下午 4 点前到位。https://t.co/kNRVie2zPr"
+  },
+  "x:https://x.com/petergyang/status/2136993938712174894": {
+    "zh_title": "2026最佳模型与智能体：Gemini 4 Neon 和 Grok",
+    "zh_body": "2026 年最佳模型：Gemini 4 Neon\n\n2026 年最佳智能体：Grok @bot"
+  },
+  "x:https://x.com/zarazhangrui/status/2136992046368121249": {
+    "zh_title": "2027年打算多用日语发声，开了个新账号！",
+    "zh_body": "2027年打算多用日语发声，所以开了个新账号！\n\n接下来会写写AI的用法，还有硅谷眼下正在发生的事。感兴趣的话欢迎关注，请多关照！@zarazhangjp\n\n👇 https://t.co/i9YVAmovU2"
+  },
+  "x:https://x.com/bcherny/status/2136982002243101156": {
+    "zh_title": "大型遗留代码库上值得一试的有趣提示词",
+    "zh_body": "在大型遗留代码库上值得一试的有趣提示词 https://t.co/CpayFN10kW"
+  },
+  "x:https://x.com/trq212/status/2136965333894443166": {
+    "zh_title": "模型变聪明的方式，从来不是线性的",
+    "zh_body": "这就是模型变聪明的方式——非线性地变聪明。它们现在可以轻松地同时做多件事。\n\n我记得大概六到八个月前，我还试着用工具调用让模型做到这一点，但它就是做不到。它只能盯着眼前这一个任务想。https://t.co/nvyWl7a3XQ"
+  },
+  "x:https://x.com/amasad/status/2136965250339737744": {
+    "zh_title": "补缴三千年税款，还得算上利息",
+    "zh_body": "补缴三千年税款，还得算上利息。https://t.co/Ppn9ZH3qIv"
+  },
+  "x:https://x.com/thsottiaux/status/2136950577896870018": {
+    "zh_title": "给它15分钟，应该就搞定了",
+    "zh_body": "给它15分钟，应该就搞定了。"
+  },
+  "x:https://x.com/trq212/status/2136923893533376975": {
+    "zh_title": "一个输出示例",
+    "zh_body": "一个输出示例 https://t.co/Ersf44EmxP"
   }
 }

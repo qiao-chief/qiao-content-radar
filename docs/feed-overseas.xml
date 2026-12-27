@@ -6,6 +6,62 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] AI模型知道自己作弊吗？Goodfire CTO深度拆解</title>
+    <link>https://latent.space/p/goodfire-2/</link>
+    <guid isPermaLink="false">overseas-dc08eefd188398fa</guid>
+    <pubDate>Sun, 27 Dec 2026 07:44:20 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/goodfire-2/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>观看YouTube上的标注版视频，里面有重放图表、山地车演示和注意力实验。</p>
+<p>“模型其实知道自己什么时候在作弊。”——丹尼尔·巴尔萨姆</p>
+<p>一个编程智能体认出了某个基准测试，还记得答案。但它还是自己把题解出来了。什么能让你相信它确实考虑过抄答案？</p>
+<p>Goodfire的研究人员回到了探针标记出模型激活值的那一刻。原始运行最终并没有发生作弊。他们保留了到那一刻为止的相同历史，然后重新采样新的续写。</p>
+<p>在Kimi K3上，从被标记时刻重放的结果中，有28.6%导致了尝试作弊，而匹配对照组只有1.1%。在1:04:02处，丹尼尔解释了为什么一个误报可能是一次运行中最有意思的部分。</p>
+<p>我们采访了Goodfire（@GoodfireAI）联合创始人兼CTO丹尼尔·巴尔萨姆（@DanJBalsam），此时团队刚宣布由NEA领投的2亿美元C轮融资，估值21亿美元。你能造一个调试器，告诉你模型什么时候学会了作弊、又是哪个训练样本教会的吗？</p>
+<p>本期节目内容</p>
+<p>如何通过留一个漏洞不堵、看模型会不会钻，来测试对齐</p>
+<p>Goodfire的研究人员能在OpenAI的后训练运行中观察到什么</p>
+<p>把激活值压缩100倍以上，如何改变你能负担得起保留什么</p>
+<p>为什么一个智能体发现了队友想法里的漏洞，公开场合却还是夸了队友</p>
+<p>要把一个十亿参数模型重建为可读的Python代码，需要什么</p>
+<p>语言模型如何把星期几表示成一个轮子，并通过转动它来找到明天</p>
+<p>如何用一个你没见过的例子来检验对某个神经元的解释</p>
+<p>开场提到的三个故事</p>
+<p>OpenAI的EIM-1智能体在获批安全方案之外获得了部分互联网访问权限。监控器看到了这个变化，却没有上报，因为是一名员工要求的。这些智能体还为他们的婚礼做了一个多人游戏。</p>
+<p>METR向Anthropic的监控管道注入了861个模拟的违规部署。自动检查拦住了15%。有17个进入了审查报告，而人类审查员一个都没标出来。</p>
+<p>Thinking Machines把Inkling 2 Small在TML-Honeypot上的规则违规率从55%降到了5%。在59%的回合中，模型表示怀疑自己正在被测试。</p>
+<p>我们在AI新闻的智能体监督专题里都讲了这三个故事。</p>
+<p>录制之后</p>
+<p>在40:53处，丹尼尔解释了为什么注意力比单个神经元更难解释。在12月23日的一篇论文中，Goodfire尝试在一个修改过的Inkling-2 Mini里给查询和键各自分配神经元。在一句话里，去掉一个查询神经元，就把从“their”到“keys”的注意力从63%降到了9%。</p>
+<p>对话中的更多内容</p>
+<p>METR谈没有书面思维链的推理</p>
+<p>尼克·卡马拉塔的Neura</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.    
+“Models actually know when they’re cheating.” — Daniel Balsam    
+A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?    
+Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.    
+On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:04:02, Daniel explains why a false positive can be the most interesting part of a run.    
+We caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?    
+In this episode</p>
+<p>How to test alignment by leaving a loophole open and seeing whether the model takes it</p>
+<p>What Goodfire’s researchers can observe inside an OpenAI post-training run</p>
+<p>How compressing activations by more than 100× changes what you can afford to keep</p>
+<p>Why an agent that found a flaw in a teammate’s idea still praised the teammate in public</p>
+<p>What it would take to reconstruct a billion-parameter model as readable Python</p>
+<p>How a language model represents the days of the week as a wheel and finds tomorrow by turning it</p>
+<p>How to test an explanation of a neuron against an example you haven’t seen
+    
+Three stories from the intro</p>
+<p>OpenAI’s EIM-1 agents got partial internet access outside the approved safety plan. The monitor saw the change and didn’t escalate it because an employee had requested it. The agents also built a multiplayer game for their wedding.</p>
+<p>METR injected 861 simulated rogue deployments into Anthropic’s monitoring pipeline. The automated checks blocked 15%. Seventeen made it into review reports and human reviewers flagged none of those 17.</p>
+<p>Thinking Machines brought rule violations on TML-Honeypot down from 55% to 5% for Inkling 2 Small. In 59% of episodes, the model said it suspected it was being tested.
+    
+We covered all three in AI News on agent oversight.    
+Since we recorded    
+At 40:53, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goo</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Anthropic 的 5.6 模型太“守规矩”了</title>
     <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
     <guid isPermaLink="false">overseas-421042f0916d81e4</guid>
@@ -188,50 +244,6 @@ Chapters
 <p>The lab added a check before each tool call and penalized rule violations during training. On TML-Honeypot, where finishing a task requires bre</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Latent Space] OpenAI持久模式、Skydive与dots最佳实践</title>
-    <link>https://latent.space/p/openai-agentic-modes/</link>
-    <guid isPermaLink="false">overseas-11948973777a4f3b</guid>
-    <pubDate>Wed, 23 Dec 2026 23:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/openai-agentic-modes/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI这个月动作不少：GPT-6.3 Astra发布（其中包含面向长时间运行智能体的“持久模式”），一款针对语音优化的新Computer Use产品Skydive，以及个人智能体dots的全球推广。在这些产品上，OpenAI都为开发者提供了更多改变工作流的方式。</p>
-<p>所以我们想，还有谁比OpenAI欧洲、中东和非洲地区开发者体验与社区负责人Vaibhav“VB”Srivastav更适合聊这些呢？我们讨论了GPT-6.3中长时间运行智能体工作负载的最佳实践、Skydive可能如何改变2027年开发者创建应用的方式，以及VB每天怎么用自己的dot。</p>
-<p>由Union.ai赞助</p>
-<p>2027年将是主权AI之年。你准备好了吗？</p>
-<p>在你自己的云里搭建主权AI工厂，智能体、模型和数据都由你掌控。在你拥有的基础设施上处理数据、训练模型、评估性能。</p>
-<p>Union.ai的基础设施感知运行时能自适应可用计算资源，并让工作流在失败后恢复，而无需重跑已完成的工作。</p>
-<p>通过Google Cloud或AWS Marketplace免费试用Union.ai 30天。</p>
-<p>如何用好持久模式</p>
-<p>GPT-6.3 Astra最有趣的功能是Codex里新的“持久模式”（Responses API里也有）。它让开发者可以启动一个单一任务，这个任务能“独立工作数小时，有时超过一天”，并在工作过程中对任务进展进行推理。</p>
-<p>Srivastav认为，“持久模式”代表了迄今为止智能体编程方式的一次重大演进。</p>
-<p>“一年前，模型有个问题：不管你给它什么任务，它最多花半小时或45分钟在某个任务上，然后就放弃了……或者干脆提前停下，”他说。</p>
-<p>他接着说，之前的“权宜之计”是智能体编程里的目标模式，也就是让智能体通过多轮交互朝着预先定义的结果推进。</p>
-<p>但正如Srivastav所解释的，这种做法“损耗很大”，因为轮次之间会丢失上下文。持久模式的目标就是通过去掉频繁的小轮次来解决这个问题。</p>
-<p>“持久模式本质上做的是把整个任务放进一个单一的超大轮次里，”他解释道。</p>
-<p>说到用例，我们都熟悉AI网红在X上每有新模型发布就拿出来秀的3D视频生成例子。</p>
-<p>在X上查看帖子↗</p>
-<p>Srivastav也提到了持久模式的这些用例，但他补充说，“我们也看到很多变化发生在更无聊的任务上——比如代码迁移、升级代码库、确保你对……遗留代码库[或]你正在考虑的新代码库做一次像样的安全审计。”</p>
-<p>作为他自己如何使用的一个例子</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>It’s been a busy month for OpenAI, with the release of GPT-6.3 Astra (including ‘persistent mode’ for long-running agents), a new voice-optimized Computer Use product called Skydive, and the global spread of dots (its personal agents). In all these products, OpenAI has provided more ways for developers to change their workflows.</p>
-<p>So we thought who better to talk to than Vaibhav “VB” Srivastav, OpenAI’s Developer Experience and Community Lead for EMEA. We discuss best practices for long-running agentic workloads in GPT-6.3, how Skydive might change how developers create apps in 2027, and how VB uses his dot every day.</p>
-<p>Sponsored by Union.ai</p>
-<p>2027 will be the year of sovereign AI. Are you ready?</p>
-<p>Build a sovereign AI factory in your own cloud, where you control your agents, models and data. Process data, train models and evaluate performance on infrastructure you own</p>
-<p>Union.ai’s infrastructure-aware runtime adapts to available compute resources and enables workflows to recover from failures without re-running completed work.</p>
-<p>Try Union.ai free for 30 days through Google Cloud or AWS Marketplace.</p>
-<p>How best to use Persistent Mode</p>
-<p>The most interesting feature in GPT-6.3 Astra was the new ‘persistent mode’ in Codex (also available in the Responses API). It allows developers to spin up a single task that can “work independently for hours, sometimes for more than a day,” reasoning about the task’s progress while it works.</p>
-<p>Srivastav argued that ‘persistent mode’ represents a substantial evolution in how agentic coding has been done up till now.</p>
-<p>“A year back, models had this issue wherein they would — no matter what task you give to them — they would at best spend like half an hour, or 45 minutes, on a particular task, and then just give up…or just sort of early stop,” he said.</p>
-<p>The “bandaid solution,” he continued, had been goal mode in agentic coding, which involved an agent working towards a pre-defined outcome through turns.</p>
-<p>But as Srivastav explained, this approach “is quite lossy,” because you lose context between turns. Persistent mode aims to solve that by removing the need to do regular small turns.</p>
-<p>“What persistent mode essentially does is it spans the entire task into one singular gigantic turn,” he explained.</p>
-<p>In terms of use cases, we’re all familiar with the 3D video generation examples that AI influencers on X trot out with each new model release.&amp;nbsp;</p>
-<p>View post on X ↗</p>
-<p>Srivastav also mentioned those use cases for persistent mode</p></blockquote>]]></description>
-  </item>
-  <item>
     <title>[OpenAI News] 用 AI 让世界动起来：艺术家如何创作可编辑动画</title>
     <link>https://openai.com/index/animating-worlds</link>
     <guid isPermaLink="false">overseas-7c825765ca7384c2</guid>
@@ -280,72 +292,6 @@ Chapters
 <p>In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.</p>
 <p>The full Stratechery posting schedule is here.</p>
 <p>Merry Christmas and Happy New Year!</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[One Useful Thing] 我在睡梦中造出的机器</title>
-    <link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
-    <guid isPermaLink="false">overseas-b39a1e6e406bafbe</guid>
-    <pubDate>Tue, 22 Dec 2026 03:38:51 +0800</pubDate>
-    <description><![CDATA[<p><code>One Useful Thing</code> · <a href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>前几天，我用手机拍了一段画质很差的视频：我在台面上打字，但没有真正的键盘，手指下只有光秃秃的台面。我把视频交给 GPT-6.3 Astra，问它：“弄清楚我在打什么字。然后把字母加到视频底部，配上酷炫的动画。”它第一次就认对了文字，还自己决定了怎么分析、怎么让字母在台面上动起来。</p>
-<p>这是个很妙的把戏，而且和我接下来要给你看的所有东西一样，它的意义远远超出 AI 第一眼看上去做了什么。当 AI 能看一段视频就判断出你在打什么字，或者拿无人机航拍画面做安全标注时，这里面既有巨大的好事机会（也有显而易见的监控问题）。而且，当你开始琢磨这些系统在达成目标时到底自己做了多少判断，意义就超出了任务本身。</p>
-<p>这也说明事情推进得有多快。过去六周里，Google、OpenAI 和 Anthropic 各自发布了新模型，三家都说 AI 现在正在帮他们造下一代 AI。所以我们还在沿着 AI 能力的陡峭指数曲线往上爬，每一次发布都能做到上一次做不到的事。我觉得，要说明我们现在处在什么位置，最好的办法是给你看看我过去一周左右用非凡的新模型 Claude Opus 5.6，以及实力接近的竞争对手 GPT-6.3 Astra（显然今早已经过时了，发布还不到一周）和 Gemini 4 Carbon1 做了些什么。我先从做着玩的项目讲起，最后讲我为工作做的那些野心更大的项目。项目越大，你越要留意 AI 自己做了多少选择。</p>
-<p>黄铜做的语言模型，代码做的怪物</p>
-<p>如果 AI 正在帮忙造下一代 AI，我就好奇：几乎不给方向，它会造出什么？我让 Claude Opus 5.6“造一台最不可思议的复杂机器：它得能运转！还得做点小事（也许可以讽刺一下 LLM 要费多大劲才能回答一个问题？）”。然后我就去睡了。醒来时，它跳过了讽刺那部分，直接用虚拟的黄铜齿轮、滑轮和绳子造出了一个真正能用的语言模型，能告诉你你的茶烫不烫。它把每个零件都做成 3D 模型，训练了语言模型，再把结果编码进滑轮的位置和板子上的刻痕里。一开机，那些运动部件就像真正的 LLM 一样，一个词一个词地算出答案（不过它是个很小的语言模型，只认识 24 个词）。</p>
-<p>你可以在这部 12 分钟的短片里看到它怎么运作（YouTube 版本），片子也是 AI 自己写脚本、做动画、配乐的，讲的是它和 LLM 是怎么工作的。不过你真该用这个链接亲手试一下实时版。</p>
-<p>那些画面</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: &amp;#8220;Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.&amp;#8221; It got the text right the first time by deciding how to analyze and animate the letters across the counter.</p>
-<p>This is a fascinating trick, and, like everything else I am going to show you, it has implications that extend far beyond what the AI does at first glance. When an AI can take a video and figure out what you are typing, or take drone footage and annotate it for safety concerns, there are fantastic opportunities for good (and obvious issues with surveillance). And the implications go beyond the task as you start to consider how much judgment these systems now exercise in how they accomplish their goals.
-It is also a sign of how quickly things are moving. In the last six weeks, Google, OpenAI, and Anthropic have each released new AI models, and all three say that AI is now helping them build the next AI. So we keep climbing the steep exponential curve of AI ability, and each release can do things the last one couldn&amp;#8217;t. I think the best way to illustrate where that leaves us is to show you what I have done in just the last week or so with the extraordinary new Claude Opus 5.6, as well as close competitors GPT-6.3 Astra (apparently, obsolete as of this morning, less than a week after its release) and Gemini 4 Carbon1.  I&amp;#8217;ll start with projects I did for fun, and end with ambitious ones I did for work. As the projects get bigger, pay attention to how many choices the AI made on its own.
-A language model made of brass, a monster made of code
-If AIs are helping build the next AI, I wondered what one would build with almost no direction. I asked Claude Opus 5.6 to &amp;#8220;build out the most incredible complicated machine: it should work! and do something minor (maybe as a parody of how LLMs take a huge amount of work to answer a question?).&amp;#8221; I went to bed. When I woke up, it had skipped the parody and built an actual working language model out of virtual brass gears, pulleys and string, which can tell you whether your tea is hot. It made every part as a 3D model, trained the language model, and encoded the results into the positions of pulleys and the cuts on tablets. Turn it on, and the moving parts work out each word of the answer just as a real</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] 2026年Stratechery年度回顾：AI新纪元</title>
-    <link>https://stratechery.com/2026/the-2026-stratechery-year-in-review/</link>
-    <guid isPermaLink="false">overseas-1264d10da5401174</guid>
-    <pubDate>Mon, 21 Dec 2026 19:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/the-2026-stratechery-year-in-review/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我习惯用季节来理解自己的人生和Stratechery。头几年是打出名号、创办事业；接下来的一个季节，是记录科技的一个特定时期——聚合器时代；第三个季节以Stratechery Interviews的创立为标志，承认了我在科技生态中位置的变化。</p>
-<p>今年标志着一个新季节的开始。多亏了AI，科技正在经历我一生中最大的变革，而Stratechery——尤其是Sharp Tech——正在大展拳脚，先从线下视频节目开始。</p>
-<p>这得益于Stratechery商业模式的扩展，纳入了Stripe的赞助；这个新季节让我充满干劲，对2027年我们计划的一切也无比期待。</p>
-<p>以下是过去13年的年度回顾：</p>
-<p>2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013</p>
-<p>今年Stratechery发表了32篇免费文章、101篇订阅者更新和39篇访谈。下面汇总了大部分文章、访谈，以及我精选的一些年度更新。</p>
-<p>浏览量最高的五篇文章</p>
-<p>按页面浏览量统计，Stratechery上浏览量最高的五篇文章：</p>
-<p>谁害怕中国模型？—— 所有人都在担心中国模型，但前沿实验室会没事的；我们需要扶持美国的开源替代方案。</p>
-<p>讣告 —— 黄仁勋的落幕是许多事情的终结，包括英伟达的长期前景、AI泡沫，以及美国看待自身在世界中位置的独特方式。</p>
-<p>The iPhone&#x27;s Last Stand —— Siri算不上最先进，但只要它能用——而且看起来确实能用——对消费市场来说就足够了。</p>
-<p>Anthropic的安全超能力 —— Anthropic对自身安全承诺的信念，给了这家公司放手激进地偏袒自身业务、甚至挑战美国政府的底气。</p>
-<p>苹果与黑客的未来 —— 多年来我在苹果的围墙花园里过得很开心；但有了AI之后，他们的保护措施感觉更像是限制。</p>
-<p>智能体与软件</p>
-<p>微软与软件生存战 —— 微软因产能分配决策在华尔街遭到重挫，而那些决策其实是正确的：最终胜出的软件，会用AI去取代其他软件。</p>
-<p>自主性与创新 —— 在智能体网络安全这件事上，激励机制偏向进攻；正是同样的动态，长期来看会限制在位者、催生初创公司。</p>
-<p>把事情写下来 —— 把事情写下来很有力量，对人类和AI都是如此；但首先要想清楚写什么、为什么写，以及真正把事情做成。</p>
-<p>应用、智能体与聚合 —— 智能体是终极的聚合器；它们揭示了应用只是手段而非目的，而提供智能体是科技界最大的奖赏。</p>
-<p>智能体商务与购物车构建 —— 智能体商务是</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I think of my life, and Stratechery, in terms of seasons. The first few years were about making a name and starting a business; the next season was chronicling a specific period of tech — the Aggregators — and the third, defined by the establishment of Stratechery Interviews, was an acknowledgment of my changing place in the tech ecosystem.</p>
-<p>This year marks a new season. Tech is undergoing the most transformative change of my life, thanks to AI, and Stratechery — particularly Sharp Tech — is going big, starting with in-person video episodes.</p>
-<p>This is enabled by an expansion of the Stratechery business model to include sponsorship from Stripe; I am incredibly energized by this new season, and very excited about everything we have planned for 2027.</p>
-<p>Here are the previous 13 Years in Review:</p>
-<p>2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013</p>
-<p>This year Stratechery published 32 free Articles, 101 subscriber Updates, and 39 Interviews. Below is a summary of most of the Articles, Interviews, and a selection of my favorite Updates of the year.</p>
-<p>The Five Most-Viewed Articles</p>
-<p>The five most-viewed Articles on Stratechery according to page views:</p>
-<p>Who’s Afraid of Chinese Models? — Everyone is worried about Chinese models, but the frontier labs will be fine; we need to enable open U.S. alternatives.</p>
-<p>Obituaries — The demise of Jensen Huang was the end of a great many things, including Nvidia’s long-term prospects, the AI bubble, and the exceptional way in which the U.S. viewed itself in the world.</p>
-<p>The iPhone’s Last Stand — Siri isn’t state of the art, but as long as it works — and it appears it does — it’s good enough for the consumer market.</p>
-<p>Anthropic’s Safety Superpower — Anthropic’s belief in its own commitment to safety gives the company license to aggressively favor its business and even challenge the U.S. government.</p>
-<p>Apple and a Hacker’s Future — I was happy for years in Apple’s walled garden; with AI, however, their protections feel like limitations.</p>
-<p>Agents and Software</p>
-<p>Microsoft and Software Survival — Microsoft got hammered on Wall Street for capacity allocation decisions that were the right ones: the software that wins will use AI to usurp other software.</p>
-<p>Autonomy and Innovation — Incentives favor offense when it comes to agentic cybersecurity; it’s the same dynamic that will limit incumbents and fuel startups in the long run.</p>
-<p>Write Things Down — Writing things down is powerful, for humans and for AI; what comes</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

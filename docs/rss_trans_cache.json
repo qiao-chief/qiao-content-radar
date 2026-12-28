@@ -1,28 +1,4 @@
 {
-  "overseas:https://latent.space/p/databricks-unity-ontology/": {
-    "zh_title": "上下文层之争：Databricks为何开源Unity Ontology",
-    "zh_body": "本周，Databricks宣布开源Unity Ontology——一个数据上下文层，此前它被称为Genie Ontology。这紧接在上个月发布新版Genie之后，Genie是该公司“面向企业工作、全天候运行的自主智能体”。\n\nDatabricks还宣布了40亿美元的战略融资，估值达2360亿美元。对于一家起步于2010年代大数据时代的公司来说，它在AI时代的增长相当亮眼——营收年化运行率已突破80亿美元，同比增长超过70%。\n\n关键在于，Databricks表示最新融资将用于推进Genie和Unity Ontology，这表明Databricks正全力押注企业智能体。它不再只是一家数据湖公司了！\n\nUnity Ontology架构图；图片来源：Databricks\n\n为了理解Genie和Unity Ontology如何协同工作，我们采访了Genie产品负责人Ken Wong。\n\n使用Genie和Unity Ontology\n\nWong每天开始工作时，都会和他的智能体做一次“氛围检查”。因为Genie连接了Databricks的产品使用数据和Slack，它会把业务数据与Slack对话关联起来——既包括内部频道，也包括与客户的外部讨论。\n\n“在过去……姑且说三个月里，[Genie]已经形成了这样一种理解：这些对话如何映射到我关心的个人和话题上，”他解释道。“而且它实际上会帮我起草邮件和Slack消息，让我去联系组织内不同团队，讨论这些不同的热点话题。”\n\n他开玩笑说，Genie比他能说会道，但更重要的是，“它比我拥有更完整的业务视角。”\n\n这种更广阔的视角正是得益于Unity Ontology。\n\nDatabricks“数据+AI平台”；图片来源：Databricks官网\n\nDatabricks将Unity Ontology描述为“一个开放的、受治理的上下文层，每家企业都可以拥有它”。\n\n关于开源，Databricks表示，Unity Ontology的初始实现已发布“在Unity Catalog OSS的一个分支上”，Unity Catalog OSS是该公司现有的治理平台。这两个产品合在一起，“将数据、AI和企业上下文纳入同一个开放治理模型”。\n\n整体方案还包括Ontology Manager（控制平面）、Unity Ontology MCP以及各种API。Databricks计划支持RDF、OWL、OKF和Apache Ossie等格式的本体导入和导出。\n\n上下文层市场\n\n早在6月，我们曾邀请Databricks联合创始人Matei Zaharia和Reynold Xin做客播客，讨论该公司如何从湖仓一体走向完整的数据与AI操作系统。那是在Genie Ontology发布后不久，同期发布的还有Genie One，它将最初的Genie从对话式分析扩展到了更广的范围。"
-  },
-  "overseas:https://latent.space/p/atlassian/": {
-    "zh_title": "“黑灯工厂”纯属扯淡——Atlassian CEO Mike Cannon-Brookes",
-    "zh_body": "在 YouTube 上观看带注释的完整节目：\n📺 https://youtu.be/5AC_gIAjrtg\n\n2015 年 $TEAM 上市时，swyx 写过一篇看多它的文章，当时 Atlassian 的年收入大约是 3 亿美元。十年后，ARR 到了 70 亿美元，核心问题依然没变：怎么给团队足够的上下文，让他们围绕最重要的工作协作？（这一次，还要加上智能体！）\n\n本期内容\n\n走进 Eduardo Sonnino 和 David Hoang 的 Story Factory，以及那个像素级还原的 Loom 复刻版（16:05）\n\n把智能体带进会议，和派它替你去开会，是两回事\n\nJira 如何把规格说明和团队决策接到 Claude Code、Codex 和 Cursor 上\n\nTeamwork Graph 如何为单个 Jira 议题挑选上下文，Rovo 又如何让它跨应用可搜索\n\nDX 从 500 多家组织的 34 万多名工程师身上学到了什么\n\n10 月份，AI 生成的代码占合并代码的 70%。其中有多少真正留了下来？\n\n如何把你最优秀的 AI 工程师从“巫师塔”里请出来，带到“市政广场”上\n\nDex Horthy 的《No AI Slop Manifesto》，以及哪些改动可以放心跳过人工审查\n\n如果你按故事点付费，那谁来估算工作量？\n\nAtlassian 内部如何使用 Dia，以及为什么一个浏览器要跑 Linux 虚拟机才能玩井字棋\n\n想了解软件开发生命周期如何演进的最新 DX 数据，可以看看 Atlassian 的 AI SDLC Index。\n想了解开发者工具和 Atlassian 创新的最新动态，请访问 jira.dev。\n\n章节\n00:00 冷开场\n00:57 报道 Atlassian 的 IPO\n03:31 为什么股票代码是 TEAM\n07:37 结对、委派与自主\n09:30 从 AI 新手到 AI 原生\n11:00 从提示词到软件工厂\n13:03 打造 Story Factory\n15:12 从 PR 到可编程资产\n16:05 Loom 演示与 Swift 复刻版\n19:31 Atlassian 为什么开始做 Teamwork Graph\n23:12 一个任务需要多少上下文？\n25:26 把会话变成记忆\n27:29 超越 token 排行榜\n30:30 比较团队与公司\n32:52 有多少 AI 代码能活下来？\n37:01 代码审查与产出的成本\n38:19 按故事点付费\n40:52 巫师塔\n42:19 《No AI Slop Manifesto》\n45:18 一座活的软件工厂\n49:37 一次昂贵的通宵运行\n51:20 The Browser Company、Arc 与 Dia\n54:29 结语\n\n延伸阅读\n\nTeamwork Graph CLI\n\nAtlassian AI SDLC Index\n\nDX 2026 年 4 月至 10 月的分析\n\nNo AI Slop Manifesto\n\n敏捷宣言\n\nThe Browser Company 加入 Atlassian\n\nDia\n\n感谢 Atlassian 赞助 Latent Space 并安排本次采访！"
-  },
-  "overseas:https://openai.com/index/human-oversight-of-ai-research": {
-    "zh_title": "OpenAI 如何衡量人类对 AI 代理研究过程的监督",
-    "zh_body": "OpenAI 正在衡量 AI 研究过程中的人类监督情况，追踪 Codex 在设计实验时做出的决策，以及研究人员能识别出这些决策的频率。"
-  },
-  "overseas:https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/": {
-    "zh_title": "Sharp Tech视频上线：造新电脑、OpenAI跳水与Claude小组件、物理世界护城河",
-    "zh_body": "Sharp Tech首次推出视频版。你有两种观看方式：YouTube 或 Spotify。\n\nYouTube\n\nSpotify\n\n此外，周日将在订阅者专属频道上线一期订阅者专享节目；本周话题包括软件调试、智能体与个人理财、“Why Not?”时代、体育方面的担忧、手表、电影等等。\n\n如果你还没有把订阅源添加到播客播放器，可以到 sharptech.fm 添加。\n\n我们每周都会发送这类新视频通知邮件；如果你不想收到，可以在 Passport 上更新你的邮件偏好设置：\n\n周末愉快！"
-  },
-  "overseas:https://openai.com/index/how-we-built-intelligent-ui": {
-    "zh_title": "ChatGPT 智能界面是怎么做出来的",
-    "zh_body": "了解 OpenAI 如何用全新的响应格式、服务端编译器、客户端运行时和平台原生渲染器，在 ChatGPT 中打造出智能界面。"
-  },
-  "overseas:https://openai.com/index/introducing-gpt-live-1-2": {
-    "zh_title": "OpenAI 发布 GPT-Live-1.2：支持全双工视频",
-    "zh_body": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频能力。它能在你分享画面时“看见”内容，同时实时听你说话并作出回应。"
-  },
   "x:https://x.com/zarazhangrui/status/2133664453384421863": {
     "zh_title": "去 YouTube 看演示：https://t.co/t4rn17gVI2",
     "zh_body": "去 YouTube 看演示：https://t.co/t4rn17gVI2"
@@ -798,5 +774,29 @@
   "x:https://x.com/trq212/status/2136923893533376975": {
     "zh_title": "一个输出示例",
     "zh_body": "一个输出示例 https://t.co/Ersf44EmxP"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/27/git-repos-static/": {
+    "zh_title": "用静态站点生成器发布 Git 仓库",
+    "zh_body": "用静态站点生成器发布 Git 仓库\n\nAlex Chan 做了一件很漂亮的工作：他们利用 Git 的“哑协议”（dumb protocol），把公开项目从 GitHub 迁移到了自己的静态托管上。这个协议支持通过 HTTP 提供静态文件，来对外提供一份只读的仓库副本。\n\n来自 Lobste.rs\n\n标签：git、开源"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/27/endings-and-beginnings/": {
+    "zh_title": "终结与开端：AI 编程代理的现状与未来",
+    "zh_body": "Armin Ronacher 对当前「代理式工程」（agentic engineering）现状以及下一步需要什么的年终回顾。这篇文章里有很多值得琢磨的东西。\n\n我和 Armin 一样担心：那些选择退出这个新世界的人，恰恰是我们最需要的声音和经验，来帮大家找准方向。\n\n我共事过、学习过、相处过的很多人，做出了相反的选择。在我不少前同事眼里，我已经跑偏了，我写的一些东西在他们看来可能很可笑。但我还是要写，因为这项技术即将对我称之为家的那些社区产生痛苦的冲击。不管是 Python、Rust 还是 JavaScript，全都躲不掉。[...]\n\n开源和自由软件社区为自由许可下的软件而战，那是一场重要的战斗。我们赢了。现在我们的视角必须转向一个截然不同的环境：大语言模型是在公开信息上训练出来的，但最先入场的那些公司正在把身后的门关上。\n\n我们很多社区把这种变化视为生存威胁，他们对风险的判断并没有错。但正在发生的很多事情，其实也和我们当初为之奋斗的价值观是一致的。\n\n正因为存在道德上的挑战，也因为我们可能看到劳动格局的彻底重构，我希望那些目前选择退出这场对话的人，也能参与进来。\n\n标签：armin-ronacher、开源、ai、生成式 AI、大语言模型、编程代理"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/27/hn-51072289/": {
+    "zh_title": "别指望逼人修东西：科林·珀西瓦尔访谈",
+    "zh_body": "这是我针对《别指望逼人修东西：科林·珀西瓦尔访谈》一文在 Hacker News 上发表的评论。\n\n自从我开始重度使用编程智能体以来，我发现自己对技术债的容忍度已经大幅下降。\n\n过去，承担技术债是一种开发时间上的权衡：积累技术债的全部意义，就是用短期的便利换取日后偿还。\n\n现在，让智能体“把那个方法重构到一个新类里，然后更新测试、文档以及所有用到它的地方”，只需要一句提示词；它可以作为支线任务在后台跑，几分钟后我就能审阅结果。\n\n标签：技术债、Hacker News、编程智能体"
+  },
+  "x:https://x.com/trq212/status/2136923689232855137": {
+    "zh_title": "一个我常用的提示词：避免AI味",
+    "zh_body": "一个我常用的提示词，用来避免AI味：\n\n在实现这个功能的过程中，把你遇到的、我提示词里没提到的品味和设计决策，随时记成一份清单。最后把这些决策输出给我，并附上每一项你考虑过的其他选项。"
+  },
+  "x:https://x.com/rauchg/status/2136922186317496670": {
+    "zh_title": "AI 造奇迹容易，交付才是真功夫",
+    "zh_body": "大多数人用 AI 都能造出奇迹，但很快就会忘掉，然后觉得没意思。\n\n没人告诉你的是，软件依然极难「签字验收」——也就是说，把它发布上线、长期维护，还要死磕每一个细节。\n\n哪怕是你写出来的最无害、最小的命令行程序，它的安全和正确性「表面积」也大得惊人。\n\n你「发布」的每一样东西、替换掉的每一个依赖，都是一个小潘多拉魔盒。从保障程序的供应链安全，到走完整个发布生命周期，再到跟上史上变化最快的安全格局（想想后量子密码），最后还要把它的不变量讲清楚、证明出来。\n\n真正的优势，似乎在于造出这样的奇迹，并且一路把它送到终点。"
+  },
+  "x:https://x.com/rauchg/status/2136913902185402858": {
+    "zh_title": "“你不该拥有大脑，太危险了！想想它能干什么。”",
+    "zh_body": "“你不该拥有大脑，太危险了！想想它能干什么。”"
   }
 }

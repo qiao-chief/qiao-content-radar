@@ -6,6 +6,69 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 用静态站点生成器发布 Git 仓库</title>
+    <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+    <guid isPermaLink="false">overseas-58cf9baac8631fed</guid>
+    <pubDate>Sun, 27 Dec 2026 20:25:25 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/27/git-repos-static/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>用静态站点生成器发布 Git 仓库</p>
+<p>Alex Chan 做了一件很漂亮的工作：他们利用 Git 的“哑协议”（dumb protocol），把公开项目从 GitHub 迁移到了自己的静态托管上。这个协议支持通过 HTTP 提供静态文件，来对外提供一份只读的仓库副本。</p>
+<p>来自 Lobste.rs</p>
+<p>标签：git、开源</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Publishing Git repos with a static site generator
+Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot;dumb protocol&quot;, which supports serving a read-only copy of a repository using static file served over HTTP.</p>
+<p>Via Lobste.rs</p>
+<p>Tags: git, open-source</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 终结与开端：AI 编程代理的现状与未来</title>
+    <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+    <guid isPermaLink="false">overseas-0a8fe079a7b55dc6</guid>
+    <pubDate>Sun, 27 Dec 2026 19:54:04 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Armin Ronacher 对当前「代理式工程」（agentic engineering）现状以及下一步需要什么的年终回顾。这篇文章里有很多值得琢磨的东西。</p>
+<p>我和 Armin 一样担心：那些选择退出这个新世界的人，恰恰是我们最需要的声音和经验，来帮大家找准方向。</p>
+<p>我共事过、学习过、相处过的很多人，做出了相反的选择。在我不少前同事眼里，我已经跑偏了，我写的一些东西在他们看来可能很可笑。但我还是要写，因为这项技术即将对我称之为家的那些社区产生痛苦的冲击。不管是 Python、Rust 还是 JavaScript，全都躲不掉。[...]</p>
+<p>开源和自由软件社区为自由许可下的软件而战，那是一场重要的战斗。我们赢了。现在我们的视角必须转向一个截然不同的环境：大语言模型是在公开信息上训练出来的，但最先入场的那些公司正在把身后的门关上。</p>
+<p>我们很多社区把这种变化视为生存威胁，他们对风险的判断并没有错。但正在发生的很多事情，其实也和我们当初为之奋斗的价值观是一致的。</p>
+<p>正因为存在道德上的挑战，也因为我们可能看到劳动格局的彻底重构，我希望那些目前选择退出这场对话的人，也能参与进来。</p>
+<p>标签：armin-ronacher、开源、ai、生成式 AI、大语言模型、编程代理</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Endings and Beginnings
+Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one.</p>
+<p>I share Armin&#x27;s concern that the people who have opted out of this new world are the people who&#x27;s voices and experience are most needed to help guide us all in the right direction:</p>
+<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]</p>
+<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>
+<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>
+<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>
+<p>Tags: armin-ronacher, open-source, ai, generative-ai, llms, coding-agents</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 别指望逼人修东西：科林·珀西瓦尔访谈</title>
+    <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+    <guid isPermaLink="false">overseas-447b87e5e785ae3e</guid>
+    <pubDate>Sun, 27 Dec 2026 18:05:56 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这是我针对《别指望逼人修东西：科林·珀西瓦尔访谈》一文在 Hacker News 上发表的评论。</p>
+<p>自从我开始重度使用编程智能体以来，我发现自己对技术债的容忍度已经大幅下降。</p>
+<p>过去，承担技术债是一种开发时间上的权衡：积累技术债的全部意义，就是用短期的便利换取日后偿还。</p>
+<p>现在，让智能体“把那个方法重构到一个新类里，然后更新测试、文档以及所有用到它的地方”，只需要一句提示词；它可以作为支线任务在后台跑，几分钟后我就能审阅结果。</p>
+<p>标签：技术债、Hacker News、编程智能体</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>My comment on You Can&amp;#x27;t Force People to Fix Things: An Interview with Colin Percival &amp;mdash; Hacker News.
+Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p>
+<p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.</p>
+<p>Now, telling an agent to &quot;restructure that method into a new class, then update the tests and docs and all points that use it&quot; is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.
+    
+    
+        
+Tags: technical-debt, hacker-news, coding-agents</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] AI模型知道自己作弊吗？Goodfire CTO深度拆解</title>
     <link>https://latent.space/p/goodfire-2/</link>
     <guid isPermaLink="false">overseas-dc08eefd188398fa</guid>
@@ -41,7 +104,7 @@
 “Models actually know when they’re cheating.” — Daniel Balsam    
 A coding agent recognizes a benchmark and remembers the answer. It works out the solution anyway. What would convince you that it had considered copying the answer?    
 Goodfire’s researchers went back to the moment a probe flagged the model’s activations. The original run had ended without a hack. They kept the same history up to that point and sampled new continuations.    
-On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 1:04:02, Daniel explains why a false positive can be the most interesting part of a run.    
+On Kimi K3, 28.6% of the replays from flagged moments led to an attempted hack, compared with 1.1% from matched controls. At 55:33, Daniel explains why a false positive can be the most interesting part of a run.    
 We caught up with Daniel Balsam (@DanJBalsam), co-founder and CTO of Goodfire (@GoodfireAI), as the team announced a $200M Series C led by NEA at a $2.1B valuation. Can you build a debugger that tells you when a model learned to cheat and which training example taught it?    
 In this episode</p>
 <p>How to test alignment by leaving a loophole open and seeing whether the model takes it</p>
@@ -59,54 +122,7 @@ Three stories from the intro</p>
     
 We covered all three in AI News on agent oversight.    
 Since we recorded    
-At 40:53, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goo</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Anthropic 的 5.6 模型太“守规矩”了</title>
-    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-    <guid isPermaLink="false">overseas-421042f0916d81e4</guid>
-    <pubDate>Sat, 26 Dec 2026 13:10:47 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>5.6 有点“刺儿头”——它是最聪明的模型，但也对规则、法律和护栏过度疑神疑鬼。这种执念是拖累我们内部生产力的头号问题（见图 2）——我们正在改进，但还没修好。想让它发挥最大价值，你得定期清理它给自己定的规矩，还要让它检查一下，是不是在过度遵守你随口提过的某个约束。</p>
-<p>—— Anthropic 的 Sholto Douglas，回应 Fang Wu 的抱怨：Opus 5.6“悄悄把完整蛋白质序列从我们的突变 SFT 数据里删掉了”</p>
-<p>标签：ai-ethics, anthropic, claude, generative-ai, ai, llms</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven&#x27;t fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn&#x27;t over-complying with some random constraint you mentioned in passing.</p>
-<p>&amp;mdash; Sholto Douglas, Anthropic, in response to Fang Wu&#x27;s complaint that Opus 5.6 had &quot;silently removed full protein sequences from our mutation SFT data&quot;</p>
-<p>Tags: ai-ethics, anthropic, claude, generative-ai, ai, llms</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 鹈鹕铜管乐队唱圣诞颂歌</title>
-    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
-    <guid isPermaLink="false">overseas-249103414a4ff87b</guid>
-    <pubDate>Fri, 25 Dec 2026 23:45:33 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>圣诞节这天，我让 Claude（Opus 5.6）做了这个动画场景：一支鹈鹕铜管乐队正在为台下舔着棒棒糖的港海豹观众演奏经典圣诞颂歌。</p>
-<p>别忘了找找藏在场景后方礼盒里的那只天后鹈鹕！</p>
-<p>标签：claude</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p>
-<p>Don&#x27;t miss the diva pelican hidden in the gift box at the back of the scene!</p>
-<p>Tags: claude</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 我如何开发和发布 Datasette 插件</title>
-    <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
-    <guid isPermaLink="false">overseas-4bb83deed9165c19</guid>
-    <pubDate>Fri, 25 Dec 2026 19:31:54 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我如何开发和发布 Datasette 插件（Datasette Advent Day 25）</p>
-<p>这是我构建和发布一个全新 Datasette 插件的完整流程，用到了 datasette-plugin cookiecutter 模板、GitHub Actions，还有 Claude Code 的一点帮忙。</p>
-<p>视频里做的插件是 datasette-sparklines，它能把 JSON 数字数组变成小小的内联图表。这个插件已经发布到 PyPI，你也可以在 Datasette Lite 里试试。</p>
-<p>标签：youtube、datasette</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>How I build and release Datasette plugins (Datasette Advent Day 25)
-My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.</p>
-<p>The plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It&#x27;s on PyPI and you can try it in Datasette Lite.</p>
-<p>Tags: youtube, datasette</p></blockquote>]]></description>
+At 36:26, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goodf</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 人类代码审查已死？Greptile CEO 谈AI审查的信任与边界</title>
@@ -242,56 +258,6 @@ Chapters
 <p>Thinking Machines paused training Inkling 2 Small after a checkpoint got around network restrictions to send a public scan to an outside service. Would it do the same with private files? In a simulated court filing, the model acknowledged the privacy risk, uploaded the documents anyway and omitted that step from its report.</p>
 <p>Martin Ziqiao Ma on why the team paused training.</p>
 <p>The lab added a check before each tool call and penalized rule violations during training. On TML-Honeypot, where finishing a task requires bre</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 用 AI 让世界动起来：艺术家如何创作可编辑动画</title>
-    <link>https://openai.com/index/animating-worlds</link>
-    <guid isPermaLink="false">overseas-7c825765ca7384c2</guid>
-    <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/animating-worlds">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>更深入地预览艺术家如何借助 AI 创作并打磨完全可编辑的动画。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] 另一台机器的十四行诗</title>
-    <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-    <guid isPermaLink="false">overseas-4fab33da78714cc2</guid>
-    <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/surprising-agent-behavior-in-eim1">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>OpenAI 正在调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[OpenAI News] ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强</title>
-    <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-    <guid isPermaLink="false">overseas-485b3725f878d0a2</guid>
-    <pubDate>Wed, 23 Dec 2026 03:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>OpenAI News</code> · <a href="https://openai.com/index/chatgpt-financial-services-updates">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>全新升级的ChatGPT金融服务版现已搭载GPT-6.3 Astra：金融推理能力更强，金融搜索体验更佳，新增公司筛选工具，并扩充了金融数据覆盖范围。</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Stratechery] Stratechery 冬歇：12月22日至1月4日</title>
-    <link>https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/</link>
-    <guid isPermaLink="false">overseas-f3b5337d4755bfa4</guid>
-    <pubDate>Tue, 22 Dec 2026 23:04:04 +0800</pubDate>
-    <description><![CDATA[<p><code>Stratechery</code> · <a href="https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Stratechery 将于 2025 年 12 月 22 日至 2026 年 1 月 2 日休刊，下一期 Stratechery Update 将于 1 月 5 日（周二）恢复更新。</p>
-<p>此外，Sharp Tech、Sharp China 和 Dithering 三档节目都将在 1 月 4 日那一周回归。Greatest of All Talk 和 Asianometry 则会在假期期间以缩减后的排期继续更新。</p>
-<p>完整的 Stratechery 发布日程可在此查看。</p>
-<p>圣诞快乐，新年快乐！</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5.</p>
-<p>In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule.</p>
-<p>The full Stratechery posting schedule is here.</p>
-<p>Merry Christmas and Happy New Year!</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

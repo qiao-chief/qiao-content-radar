@@ -154,30 +154,30 @@ Best agent of 2026: Grok @bot</p></blockquote>]]></description>
 <blockquote><p>an example output https://t.co/Ersf44EmxP</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thariq] a prompt I&#x27;ve been liking to a</title>
+    <title>[Thariq] 一个我常用的提示词：避免AI味</title>
     <link>https://x.com/trq212/status/2136923689232855137</link>
     <guid isPermaLink="false">x-74472238710da9ab</guid>
     <pubDate>Sun, 27 Dec 2026 04:34:44 +0800</pubDate>
     <description><![CDATA[<p><code>@trq212</code> · <a href="https://x.com/trq212/status/2136923689232855137">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>a prompt I&#x27;ve been liking to avoid slop:</p>
-<p>while implementing this, keep a running list of the taste and design decisions you run into that weren&#x27;t in my prompt. Output them for me at the end, along with the other options you considered for each one.</p>
+<p>一个我常用的提示词，用来避免AI味：</p>
+<p>在实现这个功能的过程中，把你遇到的、我提示词里没提到的品味和设计决策，随时记成一份清单。最后把这些决策输出给我，并附上每一项你考虑过的其他选项。</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>a prompt I&#x27;ve been liking to avoid slop:</p>
 <p>while implementing this, keep a running list of the taste and design decisions you run into that weren&#x27;t in my prompt. Output them for me at the end, along with the other options you considered for each one.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Most people will produce mirac</title>
+    <title>[Guillermo Rauch] AI 造奇迹容易，交付才是真功夫</title>
     <link>https://x.com/rauchg/status/2136922186317496670</link>
     <guid isPermaLink="false">x-5948a1ce1ceadb69</guid>
     <pubDate>Sun, 27 Dec 2026 04:28:45 +0800</pubDate>
     <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2136922186317496670">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Most people will produce miracles with AI, that they&#x27;ll quickly forget about and get bored of.</p>
-<p>What no one is advertising is that software is still extraordinarily difficult to &#x27;sign off on&#x27;. Meaning, you ship it to production, maintain, and sweat the details of.</p>
-<p>Even the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface.</p>
-<p>Each thing you &#x27;release&#x27; or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.</p>
-<p>The alpha seems to be in producing one of these miracles and seeing them all the way through.</p>
+<p>大多数人用 AI 都能造出奇迹，但很快就会忘掉，然后觉得没意思。</p>
+<p>没人告诉你的是，软件依然极难「签字验收」——也就是说，把它发布上线、长期维护，还要死磕每一个细节。</p>
+<p>哪怕是你写出来的最无害、最小的命令行程序，它的安全和正确性「表面积」也大得惊人。</p>
+<p>你「发布」的每一样东西、替换掉的每一个依赖，都是一个小潘多拉魔盒。从保障程序的供应链安全，到走完整个发布生命周期，再到跟上史上变化最快的安全格局（想想后量子密码），最后还要把它的不变量讲清楚、证明出来。</p>
+<p>真正的优势，似乎在于造出这样的奇迹，并且一路把它送到终点。</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>Most people will produce miracles with AI, that they&#x27;ll quickly forget about and get bored of.</p>
 <p>What no one is advertising is that software is still extraordinarily difficult to &#x27;sign off on&#x27;. Meaning, you ship it to production, maintain, and sweat the details of.</p>
@@ -186,13 +186,13 @@ Best agent of 2026: Grok @bot</p></blockquote>]]></description>
 <p>The alpha seems to be in producing one of these miracles and seeing them all the way through.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] &quot;You should not own a brain, i</title>
+    <title>[Guillermo Rauch] “你不该拥有大脑，太危险了！想想它能干什么。”</title>
     <link>https://x.com/rauchg/status/2136913902185402858</link>
     <guid isPermaLink="false">x-e1e1ade34718488e</guid>
     <pubDate>Sun, 27 Dec 2026 03:55:50 +0800</pubDate>
     <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2136913902185402858">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>&quot;You should not own a brain, it&#x27;s too dangerous! Imagine what it could do.&quot;</p>
+<p>“你不该拥有大脑，太危险了！想想它能干什么。”</p>
 <hr/><h2>英文原推文</h2>
 <blockquote><p>&quot;You should not own a brain, it&#x27;s too dangerous! Imagine what it could do.&quot;</p></blockquote>]]></description>
   </item>

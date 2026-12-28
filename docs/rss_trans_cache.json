@@ -1,52 +1,4 @@
 {
-  "x:https://x.com/zarazhangrui/status/2133664453384421863": {
-    "zh_title": "去 YouTube 看演示：https://t.co/t4rn17gVI2",
-    "zh_body": "去 YouTube 看演示：https://t.co/t4rn17gVI2"
-  },
-  "x:https://x.com/rauchg/status/2133662464789360780": {
-    "zh_title": "Vercel 上有个部署狂人，一个人干翻所有人",
-    "zh_body": "Vercel 上有个部署次数遥遥领先的人。没错，真有这么一个人，部署量比所有人都多。"
-  },
-  "x:https://x.com/zarazhangrui/status/2133658336545632574": {
-    "zh_title": "免费试用：轻松搭建你的第一个网站",
-    "zh_body": "免费试用请访问 https://t.co/q7quagXJyq\n（免费版就足够你做出至少一个像样的网站，而且连托管和域名也一并免费送！）"
-  },
-  "macro:https://www.project-syndicate.org/commentary/governments-must-put-ai-safeguards-in-place-before-it-is-too-late-by-brianna-rosen-and-ngaire-woods-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI寒冬已经到来",
-    "zh_body": "随着公众对AI公司管理其技术所带来风险的能力逐渐失去信心，各国政府将面临越来越大的干预压力。为了鼓励AI的应用，政策制定者必须在重大危机发生之前，建立起切实可行的保障措施，并就应急响应协议达成一致。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "焦虑会引发美国经济衰退吗？",
-    "zh_body": "迈入新的一年，在通胀持续、利率高企以及AI相关资本投资放缓的背景下，人们有理由担心美国消费者的韧性。尽管这些经济风险并不像一些人担心的那样严峻，但2027年出现衰退的可能性可能高达四分之一。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/ai-cybersecurity-risks-productivity-drag-by-brian-judge-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "AI生产力拖累：安全风险正在吞噬红利",
-    "zh_body": "AI非但没有引发生产力爆发，反而在中期内拖累了生产力。由于AI驱动的黑客攻击和破解加密的风险，那些原本负责将AI整合进现有业务流程的人，如今不得不把时间和精力花在保护现有系统上。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/russia-war-baltic-risk-is-low-by-carl-bildt-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "理性看待波罗的海战争风险",
-    "zh_body": "眼下，俄罗斯在波罗的海的关键利益仍得到尊重，其他国家也继续维护航行自由——而这正是俄罗斯经济所依赖的。随着乌克兰战争遭遇惨败，就连弗拉基米尔·普京也不至于蠢到再挑起一场俄罗斯赢不了的冲突。"
-  },
-  "overseas:https://latent.space/p/ainews-gpt-live-1-2/": {
-    "zh_title": "OpenAI、谷歌、Thinking Machines 齐推实时双工 AI，最低工资水平就能用上",
-    "zh_body": "四天前，我们报道了 Skydive 从截图转向连续屏幕视频和音频来做电脑操作。竞争对手的模型在过去三天里纷纷发布……结果在基准测试上被 GPT-Live-1.2 比了下去，这大概就是 Skydive 那个以 API 形式提供的模型。\n\n12 月 2 日——Gemini 4 Live 和 Live Translate。谷歌报告首段音频延迟 0.39 秒，比 3.8 Live 快 3 倍多，支持主动视频和可选的高推理强度。Live Translate 把初始翻译延迟几乎砍了一半。[AINews 12 月 2 日]\n\n12 月 16 日——Gemini Live Duplex 1 和 Live 1。谷歌首个全双工音视频模型在 Artificial Analysis 语音到语音指数上以 90.9 分登顶第一。生产版模型 Live 1 同步上线，支持 70 多种语言和 2000 多种音色。[AINews 12 月 16 日]\n\n12 月 17 日——Inkling Interaction。Thinking Machines 的模型总参数 410B、激活参数 11.6B，能在对话的同时协调工具调用和后端任务。目前以免费美国区 playground 预览形式提供，API 访问初期仅限设计合作伙伴。[AINews 12 月 17 日]\n\n实时模型负责对话\n\nGPT-Live-1.2 把 GPT-Live-1 的全双工音频架构扩展到了视频。系统卡描述了一个能看、能听、能说的前端，可以把请求转交给后端推理模型。前端本身没有直接的工具访问权限。对开发者来说，新增的 speech_eagerness 设置控制模型多积极地插话。\n\nOpenAI 的 8 节 GPT-Live 课程很好地解释了来龙去脉：最初的语音转文字 → 大模型 → 文字转语音流水线，被 GPT-Realtime（原生音频、离散轮次）取代，现在又进化到 GPT-Live（连续音视频、异步委派）。实时模型每秒会多次决定是说话、继续听还是暂停。\n\n新 API 文档里有几个细节值得划重点：\n\n自带智能体。OpenAI 可以通过 Responses 管理委派，你也可以接入现有的智能体框架。后端会在对话被打断时继续工作。是否取消任务由你的应用决定。\n\n多模态委派。在 Responses 模式下，一个请求最多可以包含 8 帧采样视频和用户最近 15 秒的音频（后者需主动开启）。用户沉默时，实时模型也可以根据自己看到的内容发起委派。委派文档\n\n语音上下文压缩。当 128K 上下文窗口用到 90% 时，GPT-Live 会在同一会话中启动一个替换语音引擎，保留最多 8192 个 token 的对话历史。之前的视频帧会在摘要中丢失。会话文档\n\n决策即触发器。训练内容展示了如何持续监控输入或输出转录文本，用于界面更新、护栏，或者判断何时强制委派。同一门课还涵盖了从提示词生成语音的内容。"
-  },
-  "x:https://x.com/amasad/status/2134167242871042178": {
-    "zh_title": "我们把“精神分裂式分析”民主化了",
-    "zh_body": "我们把“精神分裂式分析”民主化了。https://t.co/AkhpMXQMUd"
-  },
-  "x:https://x.com/thsottiaux/status/2134162240869916889": {
-    "zh_title": "行吧，重置明天下午4点上线，GPT-6.3 Astra 圣诞快乐",
-    "zh_body": "行吧，重置明天下午4点（太平洋时间）上线。圣诞快乐，GPT-6.3 Astra。https://t.co/iOBNi47gWr"
-  },
-  "x:https://x.com/thsottiaux/status/2134161957360218387": {
-    "zh_title": "微软 Windows",
-    "zh_body": "微软 Windows https://t.co/lswlEP6ypm"
-  },
-  "x:https://x.com/swyx/status/2134158944625111167": {
-    "zh_title": "至今仍是我心中第一的KPI",
-    "zh_body": "至今仍是我心中第一的KPI https://t.co/t2zwZe0Xvz"
-  },
   "x:https://x.com/danshipper/status/2134118494547726536": {
     "zh_title": "这也太离谱了",
     "zh_body": "这也太离谱了 https://t.co/N8WO7Wdgzh"
@@ -798,5 +750,53 @@
   "x:https://x.com/rauchg/status/2136913902185402858": {
     "zh_title": "“你不该拥有大脑，太危险了！想想它能干什么。”",
     "zh_body": "“你不该拥有大脑，太危险了！想想它能干什么。”"
+  },
+  "x:https://x.com/rauchg/status/2137429404385182045": {
+    "zh_title": "Vercel 2027 产品阵容曝光，让人垂涎",
+    "zh_body": "Vercel 2027 年的产品阵容真是让人垂涎欲滴。有些是你一直盼着的东西，有些则会给你惊喜。开工吧 ▲"
+  },
+  "x:https://x.com/zarazhangrui/status/2137427358621786331": {
+    "zh_title": "链接分享",
+    "zh_body": "https://t.co/mW6XdffqHk"
+  },
+  "x:https://x.com/petergyang/status/2137414598060114172": {
+    "zh_title": "在日本，边旅行边打造京都关卡",
+    "zh_body": "在日本，边旅行边打造京都关卡 https://t.co/aoNoZQiWj2"
+  },
+  "x:https://x.com/levie/status/2137398295471509893": {
+    "zh_title": "智能体的苦涩教训：脚手架半衰期极短",
+    "zh_body": "智能体的“苦涩教训”是真实存在的。你为了让智能体有效运转而搭建的那套脚手架，其半衰期跟我们在科技领域见过的任何东西都不一样。\n\n你的智能体架构很可能每 3 到 6 个月就会发生非常根本性的变化，因为模型最新的能力会直接让很多你当初为了让它跑起来而加的“拐杖”变得多余。\n\n两年前，你大部分时间都花在约束智能体、让它精确地做你想让它做的事，而且做成了。但基于今天模型的进展，现在目标通常恰恰相反。大幅扩展智能体能安全做的事情，基本上成了大多数智能体团队的新课题。\n\n最好的解决方案是：架构要高度灵活，并且对之前的设计选择绝对不要有感情。一旦模型让某些东西变得不必要，你就得立刻丢掉那些花了几个季度甚至几年才建起来的东西。留着它们，几乎总会拖累智能体的表现。"
+  },
+  "x:https://x.com/petergyang/status/2137393998381953215": {
+    "zh_title": "Claude Projects 写代码做游戏很香，知识工作却未必",
+    "zh_body": "用 Claude Projects 来写应用和做游戏特别顺手，因为它能让你同时推进多个功能。\n\n不过，拿它来做知识工作，我就不太确定了——因为这类场景里，我常常想沿着某一条线索深挖下去。"
+  },
+  "x:https://x.com/rauchg/status/2137359316642562251": {
+    "zh_title": "激浪汽水解决了P vs NP？这大概是他们Lean证明的zk-SNARK",
+    "zh_body": "激浪汽水解决了P vs NP。这一定是他们Lean证明的zk-SNARK https://t.co/fTE6mCveTX"
+  },
+  "x:https://x.com/zarazhangrui/status/2137347308090184089": {
+    "zh_title": "用 Muse 做的可爱又实用的仪表盘，我用日语录了段介绍视频",
+    "zh_body": "我用日语录了一段视频，介绍用 Muse 做出来的可爱又实用的仪表盘 @zarazhangjp https://t.co/CAZZcLCi78"
+  },
+  "x:https://x.com/petergyang/status/2137339572547883505": {
+    "zh_title": "Reddit 玩家说 AI 做不出好东西，真让人翻白眼",
+    "zh_body": "看到 Reddit 上一群玩家说 AI 做不出任何好东西，我真是忍不住翻白眼。得有多抗拒新技术、多自欺欺人，才能说出这种话。"
+  },
+  "x:https://x.com/thsottiaux/status/2137338978378641753": {
+    "zh_title": "今天下午4点，有人按下了按钮",
+    "zh_body": "今天太平洋标准时间下午4点，有人按下了按钮。世界要过10到15分钟才会注意到。"
+  },
+  "x:https://x.com/swyx/status/2137315027711643712": {
+    "zh_title": "Hacker News 十年不变的“单机架构”，如今扛住每天 7000 万访问",
+    "zh_body": "Hacker News 的单机架构在过去十年里完全没有变过，如今每天要处理来自人类和 AI 智能体的 7000 万次访问。\n\nCPU：Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz（3500.07-MHz K8 级 CPU）\n\nFreeBSD/SMP：2 个封装 × 4 核 × 2 个硬件线程\n\n数据用镜像 SSD，日志用镜像机械硬盘（UFS）"
+  },
+  "x:https://x.com/swyx/status/2137314285634339068": {
+    "zh_title": "这个太赞了！！",
+    "zh_body": "这个太赞了！！https://t.co/xOftu66eck"
+  },
+  "x:https://x.com/swyx/status/2137264037499129965": {
+    "zh_title": "求2000万美元买酒店",
+    "zh_body": "求2000万美元买酒店\n\n（我心里已经有非常明确的目标酒店了，想从高端市场做起）https://t.co/te6co46mQa https://t.co/V1n2CgJvdm"
   }
 }

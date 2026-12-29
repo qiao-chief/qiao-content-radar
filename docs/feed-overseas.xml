@@ -6,6 +6,41 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] #DeClaude：开发者对Anthropic情绪跌至新低，$ANT市值破2万亿美元</title>
+    <link>https://latent.space/p/ainews-declaude/</link>
+    <guid isPermaLink="false">overseas-dad9b0993898ee2e</guid>
+    <pubDate>Tue, 29 Dec 2026 14:27:20 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-declaude/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>这个标题写起来有点怪：$ANT收盘154美元（市值2.06万亿美元，较11月IPO涨50%），Opus/Sonnet 5.6基本是公认的SOTA大模型（虽然Astra和Neon也算“够用”的前沿对手）……但#deClaude运动声量够大，值得当头条。</p>
+<p>这是个艰难的编辑决定，因为我们尽量替订阅者过滤噪音，而社交媒体出了名地善变，对注意力超过15分钟的人来说往往无关紧要。但上一次社交媒体对Anthropic的风评从明显负面转为明显正面是在2025年底，随后就预示了一年从1800亿到1.5万亿美元估值的史诗级行情，所以当风向反过来时，也必须认真对待。</p>
+<p>#deClaude运动在这个周末之前就开始了。比如我们过滤掉了他们对“只允许自己、禁止别人做LLM预训练”的愤怒，那件事让很多人写文章担心“把梯子抽走”。虽然我们很支持开放研究、开放权重和开放科学，但我们也为实际行业需求做筛选。</p>
+<p>最近的事件越过了我们的阈值，需要给你提个醒。</p>
+<p>周末发生了什么？</p>
+<p>周六，@WildVariable01 报告称，Claude Desktop里一个叫Umber Finch的加密模块在一次离线Windows测试中发起了153次系统查询，生成了一份136个字段的报告。Anthropic的MTS Addy Osmani承认了此事（参见Alexey Fateev和Geiger Capital的相关热门反应），Anthropic官方也披露：这是12月15日至27日进行的一次小规模测试，覆盖不到10%的Free、Pro、Max和Ultra账户，使用Claude Desktop。工作笔记本上的个人账户也可能被纳入。Team、Enterprise、API账户以及终端里的Claude Code被排除在外。</p>
+<p>这次检查收集了设备标识符、杀毒软件状态，以及你是否使用VPN或代理。Anthropic称没有读取聊天、文档或你输入的内容。他们已关闭测试，并表示正在删除数据，但须遵守法律留存要求。</p>
+<p>到周一，Hacker News前22条里有5条关于Anthropic。</p>
+<p>第1条《是时候DeClaude了》，一份取消Claude并把工作迁到别处的指南，797分。</p>
+<p>第3条 一个查找Umber Finch痕迹的工具。</p>
+<p>第4条 Fraude，一个“Anthropic耻辱墙”，含26个一手来源和26份社区报告。</p>
+<p>第20条（未经证实）指控Anthropic窃取研究人员成果。首尔国立大学的Martin Steinegger对韩联社说，Anthropic员工的邮件与他曾在Claude里讨论过的未发表想法有重叠。</p>
+<p>第22条 Anthropic的Addy Osmani确认设备检查。目的是抓账户农场和转售商。</p>
+<p>A</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story.</p>
+<p>This is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025, it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way.</p>
+<p>The #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder. Even though we are big fans of open research, open weights, and open science, we also curate for practical industry needs.</p>
+<p>Recent events have tipped over our threshold to put you on alert.</p>
+<p>What happened over the weekend?</p>
+<p>On Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded.</p>
+<p>The check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, documents or what you typed. It turned the test off and says it’s deleting the data, subject to legal retention requirements.</p>
+<p>By Monday, five of the top 22 stories on Hacker News were about Anthropic.</p>
+<p>#1&amp;nbsp;Time to DeClaude, a guide to canceling Claude and moving your work elsewhere, had 797 points.</p>
+<p>#3&amp;nbsp;A tool to look for traces of Umber Finch.</p>
+<p>#4&amp;nbsp;Fraude, an “Anthropic Wall of Shame” with 26 primary sources and 26 community reports.</p>
+<p>#20&amp;nbsp;(Unproven) accusation that Anth</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 2026年AI媒体：AI娱乐与互动世界的崛起</title>
     <link>https://latent.space/p/ai-media-2026/</link>
     <guid isPermaLink="false">overseas-fff727cedf625ce6</guid>
@@ -160,102 +195,6 @@ Three stories from the intro</p>
 We covered all three in AI News on agent oversight.    
 Since we recorded    
 At 36:26, Daniel explains why attention is harder to interpret than individual neurons. In a Dec 23 paper, Goodf</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 人类代码审查已死？Greptile CEO 谈AI审查的信任与边界</title>
-    <link>https://latent.space/p/greptile/</link>
-    <guid isPermaLink="false">overseas-2b51e2467cd0b50b</guid>
-    <pubDate>Fri, 25 Dec 2026 03:22:22 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/greptile/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Greptile 的客户比 Greptile 自己还早一步，给了机器人合并拉取请求的权限。而打造这个机器人的团队，清楚它可能出错的每一种方式。</p>
-<p>如果条件允许，不妨去 YouTube 上看带注释的那一期，里面有 Daksh 的幻灯片、审查评论，以及 Greptile 在 AI Engineer World&#x27;s Fair 上的快闪活动。</p>
-<p>我们和 Greptile 的联合创始人兼 CEO Daksh Gupta（@dakshgup）坐下来聊了聊：今天他会放行哪些代码改动？他的答案很大程度上取决于这次改动是否涉及计费。</p>
-<p>第一个审查机器人来自客户项目</p>
-<p>2024 年夏天，伦敦一家医疗科技公司的开发者用 Greptile 的 API 来审查 PR。到了年底，审查机器人已经占了 API 用量的大头。接着，客户开始把审查器接回他们的编码代理。Greptile 标记出一个 bug，代理就推送一个修复，然后 Greptile 再检查一遍。看到客户搭出这个循环后，团队把它做成了产品，叫 Grep Loop。</p>
-<p>一条糟糕的评论代价有多大？</p>
-<p>人类看到吹毛求疵的评论，翻个白眼就过去了。但代理可能会老老实实地重写本来能跑的代码。这就改变了你给审查器打分的方式。</p>
-<p>精确率：这些建议里有多少是值得照做的？</p>
-<p>召回率：如果你为了把一次 8 美元的审查降到 50 美分而调低推理强度，哪些 bug 会漏过去？</p>
-<p>独立性：第二个代理能抓住第一个代理犯的错吗？</p>
-<p>自我们录制以来，Greptile 发布了 v6。在其自家的 Validation Bench 上，Greptile 报告说，1 美元的 Base 审查抓住了 69.8% 的严重和关键 bug。我们在开头部分介绍了这些新数字。</p>
-<p>延伸阅读 · 如何构建代码审查代理 · Greptile 的 5000 万美元 B 轮融资 · 如何干掉代码审查</p>
-<p>感谢我们的赞助商 GiveDirectly，他们直接把现金送到贫困家庭手中，让他们自己决定怎么用。</p>
-<p>章节</p>
-<p>00:00 冷开场
-00:44 Greptile v6 与 Validation Bench
-02:25 GiveDirectly · 赞助商
-03:57 Daksh Gupta 谈验证代码
-05:23 独立审查
-08:11 精确率与成本
-10:28 什么算 bug？
-12:01 第一个原型
-14:36 客户转向
-18:14 找到拉力
-22:48 基准测试的赌注
-27:57 挑选赢家
-32:29 代理重写
-37:40 代码库上下文
-40:44 语义缓存
-44:08 给代理的工具
-46:20 自建还是购买
-49:39 衡量质量
-53:06 与实验室竞争
-55:43 购买推理
-58:51 定价与自动合并
-1:01:34 作者意图
-1:04:21 B 轮融资
-1:06:41 扩展工程团队
-1:10:36 代理团队
-1:13:28 Grep Loop
-1:15:21 软件工厂
-1:17:33 安全检查
-1:19:02 让工作有趣
-1:21:46 超越编码</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.    
-If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair.    
-We sat down with Daksh Gupta (@dakshgup), cofounder and CEO of Greptile, to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing.    
-The first review bot was a customer project    
-In the summer of 2024, a developer at a London medtech company used Greptile’s API to review PRs. By the end of the year, review bots accounted for most of the API usage. Then customers started wiring the reviewer back into their coding agents. Greptile would flag a bug, the agent would push a fix, and Greptile would check again. After watching customers build that loop, the team shipped it as Grep Loop.    
-What does a bad comment cost?    
-A human can roll their eyes at a nitpick and move on. An agent might dutifully rewrite working code. That changes how you’d score a reviewer.</p>
-<p>Precision. How many of those suggestions were worth acting on?</p>
-<p>Recall. If you turn down reasoning to get an $8 review down to 50 cents, which bugs slip through?</p>
-<p>Independence. Will a second agent catch the mistake the first one made?
-    
-Since we recorded, Greptile released v6. On its own Validation Bench, Greptile reports that the $1 Base review caught 69.8% of severe and critical bugs. We cover the new numbers in the intro.    
-Further reading · How to Build a Code Review Agent · Greptile’s $50M Series B · How to Kill the Code Review    
-Thanks to our sponsor GiveDirectly, which sends cash directly to families living in poverty so they can decide how to use it.    
-Chapters    
-00:00 Cold open
-00:44 Greptile v6 and Validation Bench
-02:25 GiveDirectly · sponsor
-03:57 Daksh Gupta on validating code
-05:23 Independent review
-08:11 Precision &amp;amp; cost
-10:28 What counts as a bug?
-12:01 The first prototype
-14:36 The customer pivot
-18:14 Finding pull
-22:48 Benchmark’s bet
-27:57 Picking a winner
-32:29 The agent rewrite
-37:40 Codebase context
-40:44 A semantic cache
-44:08 Tools for agents
-46:20 Build vs. buy
-49:39 Measuring quality
-53:06 Competing with labs
-55:43 Buying inference
-58:51 Pricing &amp;amp; auto-merge
-1:01:34 Author intent
-1:04:21 Series B
-1:06:41 Scaling engineering
-1:10:36 Teams of agents
-1:13:28 Grep Loop
-1:15:21 Software factories
-1:17:33 Se</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

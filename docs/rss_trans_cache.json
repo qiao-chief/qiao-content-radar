@@ -1,56 +1,4 @@
 {
-  "overseas:https://simonwillison.net/2026/Dec/19/datasette-io/": {
-    "zh_title": "datasette.io 和 Datasette 降临节日历是怎么搭在 Datasette 上的（降临节第 19 天）",
-    "zh_body": "datasette.io（以及 Datasette 降临节日历）是怎么搭在 Datasette 上的（降临节第 19 天）\n\n这篇文章带你看看 datasette.io 是怎么跑在 Datasette 之上的，新的降临节日历是怎么运作的，以及视频文字稿页面是怎么用 MacWhisper 和 Claude Code 做出来的。另请参阅「烘焙数据」架构模式（The Baked Data architectural pattern）以及 GitHub 上的 simonw/datasette.io 仓库。\n\n标签：youtube、datasette、baked-data"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/19/maciej-ceglowski/": {
-    "zh_title": "AI峰会上的“代码/文本鸿沟”：用AI写代码的人与只聊AI的人",
-    "zh_body": "在工作中用过 AI 编程助手的人，和只在聊天框里跟 AI 打过交道的人，之间有一道明显的分界线。凡是借助 AI 写过代码、整理过数据的人，都完全相信 AI 是一种颠覆性技术；而人文社科领域的参与者则更倾向于认为，AI 不过是个被吹过头的引擎，专门把大规模版权侵权变成糟糕的学生作业。\n\n想跨越这道“代码/文本”的分界线去争论，很难不显得居高临下，或者像个邪教成员。\n\n—— Maciej Cegłowski，《AI 峰会山顶笔记》\n\n标签：maciej-cegłowski、编程智能体、生成式 AI、人工智能、大语言模型"
-  },
-  "overseas:https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
-    "zh_title": "Anthropic 的护栏挡不住 AI 风险",
-    "zh_body": "昨天，Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 发布了一则更新，进一步阐述了他们对 AI 研究的防护措施。这是今年我们看到 Anthropic 试图控制 AI 前沿知识这一系列动作中的一大步。我们来梳理一下这篇文章，以及它背后隐含的对未来的世界观——那是一种狭隘的安全观，归根结底就是“只有我们才值得信任去构建和理解 AI”。\n\n要理解这一步有多早、多狠，这一点非常重要。我们整个行业都很清楚，AI 的扩散是个难题，需要很长时间才能解决。这个假期，我们很多家人第一次接触到 Meta 的 Muse、Instinct 或 Claude Code，并被追问为什么这就是未来。与此同时，语言模型的研发正在起飞——AI 辅助让我们能够监督更复杂的配方，并从更广泛的文献中汲取养分。这些 AI 智能体正深度嵌入我们个人的工作流，但更重要的是，嵌入我们社会处理信息和创造价值的方式。\n\n未来几年，AI 模型将快速演进，在众多领域取得进展，很可能与我们四年前开始用的 ChatGPT 模型相比面目全非。Anthropic 希望我们积累的集体知识就停在这里，或者至少大幅放缓，这样他们就能用自己先进的能力来“拯救世界”，抵御 AI 的风险。\n\nAnthropic 已经认定，对这些 AI 系统的理解太危险了，除了他们自己，谁都不该掌握。借用 alphaXiv（一家为更好理解和跟进 AI 研究而构建工具的初创公司）的一条帖子来放大——Anthropic 说“（AI 风险中的）大部分危险来自发现被传播的风险”，这句话值得和乔治·奥威尔反乌托邦小说《1984》里的一句话放在一起审视：“我们无法容忍世界上任何地方存在错误的思想，无论它多么隐秘、多么无力。”\n\nAI 领域的许多进步让 AI 训练更高效，变得更聪明或更便宜。这些进步让模型能解决更难的问题，但也让扩展更有雄心的 AI 安全研究议程变得更容易。Anthropic 认为这两样我们都不该有。开放模型的出路就是反其道而行之，证明我们能做出有影响力的研究，而且我们使用的开放技术平台能比前沿实验室能想象的任何“可信访问”计划更快地扩散安全与安保方面的进展。\n\n知识就是力量，我相信社会可以用它来做好事，而"
-  },
-  "x:https://x.com/petergyang/status/2134078960518762551": {
-    "zh_title": "我对AI很乐观，但2027年全球岗位替代将非常真实",
-    "zh_body": "我对AI非常乐观，但到2027年前后，全球范围内的岗位替代会变得非常真实。\n\n现实是，大多数公司里的大部分白领工作，AI都能端到端地处理；或者也许你只需要十分之一的人手就能搞定。\n\n长期来看，我希望这能让我们所有人都拥有更有成就感的工作。但短期来看，遗憾的是，阵痛在所难免。"
-  },
-  "x:https://x.com/amasad/status/2134077116895658399": {
-    "zh_title": "Replit 的安全性，连安全公司都信得过",
-    "zh_body": "没有什么比得到那些为所有人守护软件安全的公司的信任，更能证明 Replit 的安全性了。https://t.co/3YK97pkW4W"
-  },
-  "x:https://x.com/rauchg/status/2134063735912460781": {
-    "zh_title": "传说中的5美元Vercel套餐终于来了，尽情享用！",
-    "zh_body": "传说中的5美元Vercel套餐终于来了，尽情享用！🎅 https://t.co/CxSZPwp6dZ"
-  },
-  "x:https://x.com/garrytan/status/2134507027468845080": {
-    "zh_title": "奇点若在私域发生，绝非好事",
-    "zh_body": "奇点若在私域发生，绝非好事\n\nhttps://t.co/YUhBUC3MOz"
-  },
-  "x:https://x.com/ryolu_/status/2134499860426732031": {
-    "zh_title": "来玩吧，单人或组队都行",
-    "zh_body": "来玩吧，单人或组队都行：\n\nhttps://t.co/8utjl19Zi0"
-  },
-  "x:https://x.com/ryolu_/status/2134499713105920390": {
-    "zh_title": "现在，你可以走进我的屏保了",
-    "zh_body": "现在，你可以走进我的屏保了\n\n日月潭现在成了一款开放世界的多人游戏，里面有汽车、船只、实时天气、配音、支线任务、一个电台，还有一部装了 9 个应用的手机\n\n全部都在浏览器里运行\n用 gpt-6.3 astra 做的\n\nhttps://t.co/8utjl19Zi0 https://t.co/kPqLWGLp7o https://t.co/ROnW1ZGeyQ"
-  },
-  "x:https://x.com/rauchg/status/2134495279487549595": {
-    "zh_title": "Vercel 已修复全部 Node.js 26.x 函数，覆盖 19 个区域",
-    "zh_body": "我们已修复 Vercel 上所有 Node.js 26.x 函数，覆盖 19 个区域。无需重新部署。\n\n非常感谢 Vercel 各团队全天候守护平台安全。\n\n关于 Sandbox、Builds、Containers（Dockerfile）的缓解措施详情，请往下看 ↓ https://t.co/k1DJN4QN1a"
-  },
-  "x:https://x.com/levie/status/2134492217263935788": {
-    "zh_title": "AI原生团队与老牌企业的差距正在拉大",
-    "zh_body": "看到那些深度拥抱AI的团队或初创公司，和现有大企业改造复杂工作流之间的差距，真的挺震撼的。我们看到的AI影响力差异，很大程度上就是由这个差距造成的。\n\n当AI不需要改变任何工作流程、采用AI只是向聊天工具问几个问题时，这种生产力差异微乎其微。但在一个智能体或智能体集群能在后台自主完成大量工作的世界里，这种杠杆效应就完全不同了。\n\n也许两三年前，一个顶尖团队用AI和一个普通团队用AI，生产力差距也就10%到20%。今天这个差距可能接近10到20倍。这正在导致那些能从零开始用AI设计工作流的团队和其他所有人之间的鸿沟越来越大。\n\n这一点在没有历史包袱的初创公司身上看得最清楚。小公司和大公司采用AI的最大区别之一在于：大公司的工作流必然跨越多个部门和团队，而初创公司可以从零开始设计这些工作流，把智能体放在核心位置。\n\n当你从零设计工作流时，你可以在一开始就决定哪些人（或者不需要人）对流程的哪些环节负责，以及如何在流程中尽可能驱动自动化。当你把智能体嫁接在现有工作流上（尤其是跨越多个组织的那种），你往往保留了所有原班人马和步骤，只是把每个环节单独加速。你还得面对一个事实：没有任何一个组织完全拥有这个流程、能端到端地推动它，这进一步增加了把智能体融入其中的难度。\n\n后一种做法可能带来2倍的产出提升，但不太可能让工作流提升10倍。最重要的是，它可能无法以AI整体进步的速度持续复合改进，因为流程中的瓶颈最终不会随着模型进步而改善。而AI原生的工作流或团队几乎能捕获AI进步带来的所有红利。当计算机使用能力或领域智能变得更好时，整个流程都能得到改进。\n\n随着时间推移，这将在AI原生团队和采用较慢的公司之间造成更大的分化，产出的差距会变得非常明显。未来几年会很有意思。"
-  },
-  "x:https://x.com/rauchg/status/2134489649657852221": {
-    "zh_title": "评论区抽送一批 Pro 会员和 Token 通行证",
-    "zh_body": "我会在评论区给一批人送这些东西。免费 Pro 会员 + Token 通行证，一个月。\n\n告诉我你想做出什么产品 ↓ https://t.co/OM6VjcHMAw"
-  },
-  "x:https://x.com/garrytan/status/2134474546413744295": {
-    "zh_title": "如果创始人和科学家能用上 Model 7，世界会有多酷",
-    "zh_body": "想象一下，如果创始人和科学家都能用上 Model 7，这个世界会有多酷。https://t.co/Q5fUpKI0uk"
-  },
   "x:https://x.com/nikunj/status/2134464306989441529": {
     "zh_title": "哪些App你只在手机上用？",
     "zh_body": "有哪些App是你只在手机上用的？"
@@ -798,5 +746,57 @@
   "macro:https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "沃什之道，正合时宜",
     "zh_body": "如果说美联储什么时候该保持谦逊，那就是现在。美联储主席凯文·沃什一方面承诺把通胀拉回2%的目标，另一方面也承认前瞻指引已无意义，在经济与政治不确定性加剧的时代，他选对了路子。"
+  },
+  "overseas:https://latent.space/p/ainews-declaude/": {
+    "zh_title": "#DeClaude：开发者对Anthropic情绪跌至新低，$ANT市值破2万亿美元",
+    "zh_body": "这个标题写起来有点怪：$ANT收盘154美元（市值2.06万亿美元，较11月IPO涨50%），Opus/Sonnet 5.6基本是公认的SOTA大模型（虽然Astra和Neon也算“够用”的前沿对手）……但#deClaude运动声量够大，值得当头条。\n\n这是个艰难的编辑决定，因为我们尽量替订阅者过滤噪音，而社交媒体出了名地善变，对注意力超过15分钟的人来说往往无关紧要。但上一次社交媒体对Anthropic的风评从明显负面转为明显正面是在2025年底，随后就预示了一年从1800亿到1.5万亿美元估值的史诗级行情，所以当风向反过来时，也必须认真对待。\n\n#deClaude运动在这个周末之前就开始了。比如我们过滤掉了他们对“只允许自己、禁止别人做LLM预训练”的愤怒，那件事让很多人写文章担心“把梯子抽走”。虽然我们很支持开放研究、开放权重和开放科学，但我们也为实际行业需求做筛选。\n\n最近的事件越过了我们的阈值，需要给你提个醒。\n\n周末发生了什么？\n\n周六，@WildVariable01 报告称，Claude Desktop里一个叫Umber Finch的加密模块在一次离线Windows测试中发起了153次系统查询，生成了一份136个字段的报告。Anthropic的MTS Addy Osmani承认了此事（参见Alexey Fateev和Geiger Capital的相关热门反应），Anthropic官方也披露：这是12月15日至27日进行的一次小规模测试，覆盖不到10%的Free、Pro、Max和Ultra账户，使用Claude Desktop。工作笔记本上的个人账户也可能被纳入。Team、Enterprise、API账户以及终端里的Claude Code被排除在外。\n\n这次检查收集了设备标识符、杀毒软件状态，以及你是否使用VPN或代理。Anthropic称没有读取聊天、文档或你输入的内容。他们已关闭测试，并表示正在删除数据，但须遵守法律留存要求。\n\n到周一，Hacker News前22条里有5条关于Anthropic。\n\n第1条《是时候DeClaude了》，一份取消Claude并把工作迁到别处的指南，797分。\n\n第3条 一个查找Umber Finch痕迹的工具。\n\n第4条 Fraude，一个“Anthropic耻辱墙”，含26个一手来源和26份社区报告。\n\n第20条（未经证实）指控Anthropic窃取研究人员成果。首尔国立大学的Martin Steinegger对韩联社说，Anthropic员工的邮件与他曾在Claude里讨论过的未发表想法有重叠。\n\n第22条 Anthropic的Addy Osmani确认设备检查。目的是抓账户农场和转售商。\n\nA"
+  },
+  "x:https://x.com/levie/status/2137792466636152922": {
+    "zh_title": "软件业25年，一年内彻底翻转",
+    "zh_body": "在软件行业干了25年，结果不到一年，整个行业就彻底翻了个个儿。\n\n从有软件开发那天起，一直以来的情况是：写代码有多难，你就被卡得多死。所以就算你拼了命，交付也永远跑不过设计和规划。最拖时间的，通常就是把你脑子里想的东西真正做出来。\n\n现在全反过来了。写代码正在变成整个流程里最快的一环，而规划和交付反而要拼命追赶。两个大瓶颈正在浮现：一是要在写代码之前几步，就想清楚该给客户做什么、而且要做对、要前后一致；二是要把产品安全、可靠地送到客户手里。\n\n那些能搭起系统、支撑软件以“智能体速度”推向市场的前端和后端的公司，将获得巨大的溢价。而这不可避免地会从根本上改变科技公司的大多数做法。\n\n产品管理（或类似职能）得比以前快上大约10倍，同时还要死死贴着客户的问题，想出一套前后连贯、能拼到一起的方案。设计系统会变成金子，因为你不能在用户体验上被卡住。\n\n你的测试、代码审查和安全基础设施都得大幅升级，确保代码智能体干完活之后你不会被拖慢。就连产品营销和用户采纳也 fundamentally 不一样了，因为过去那套发布规划周期已经不灵了。\n\n明年科技公司的样子会完全不同，基本上，是时候把一切都重新想一遍了。"
+  },
+  "x:https://x.com/zarazhangrui/status/2137782499719963108": {
+    "zh_title": "@catherineee_md 链接：https://t.co/aQlATzyJa0",
+    "zh_body": "@catherineee_md 链接：https://t.co/aQlATzyJa0"
+  },
+  "x:https://x.com/zarazhangrui/status/2137782433961726059": {
+    "zh_title": "把2026年度总结打印成小票，这个网站火了",
+    "zh_body": "哇，@catherineee_md 做了个超好看的网站，能把你 2026 年的年度总结打印成一张小票。\n\n它在 Instagram 上已经火了，浏览量 18 万！\n（用 Pomelo 做的，链接在下面）https://t.co/zKSvXgoQTD"
+  },
+  "x:https://x.com/swyx/status/2137778896179495277": {
+    "zh_title": "游戏品质清单不错，但我更爱协作型游戏",
+    "zh_body": "这份游戏品质清单挺不错：https://t.co/MsG8jZdKb4\n\n不过我个人更喜欢那种好玩的协作型游戏：https://t.co/393CQZj3Hu"
+  },
+  "x:https://x.com/thenanyu/status/2137770912275718454": {
+    "zh_title": "Skydive：最强反拖延神器，电脑杂活全交给它",
+    "zh_body": "Skydive 是史上最强的反拖延工具。不管是什么让你一直拖着没干的、无聊的电脑端行政杂活，直接让 Skydive 帮你搞定就行。"
+  },
+  "x:https://x.com/trq212/status/2137766204886409402": {
+    "zh_title": "浏览器里跑 iOS 兼容运行时，不用 Xcode 了，有点离谱",
+    "zh_body": "这用的是浏览器里的 iOS 兼容运行时，所以你根本不用开 Xcode——有点离谱 https://t.co/QWb6GJ0Lsd"
+  },
+  "x:https://x.com/thenanyu/status/2137764718588936513": {
+    "zh_title": "我就喜欢我的小圆点回我一句“说实话……”",
+    "zh_body": "我就喜欢我的小圆点用“说实话……”开头回答我的问题，然后给我来一记大实话。感觉特别对味。"
+  },
+  "x:https://x.com/swyx/status/2137760380344770781": {
+    "zh_title": "链接背后的故事：swyx 分享",
+    "zh_body": "https://t.co/PYdWSVaN8J"
+  },
+  "x:https://x.com/petergyang/status/2137745702688370805": {
+    "zh_title": "日本最后一餐，想到回去又要啃鸡胸肉就郁闷了",
+    "zh_body": "在日本吃的最后一餐，一想到回去又要啃鸡胸肉就郁闷了 🥲 https://t.co/fRFpJAb72e"
+  },
+  "x:https://x.com/rauchg/status/2137739150040383817": {
+    "zh_title": "晒晒你2026年最得意的作品",
+    "zh_body": "晒晒你2026年最得意的作品"
+  },
+  "x:https://x.com/zarazhangrui/status/2137733242610708827": {
+    "zh_title": "对！用 Pomelo 快速重新设计了一下 :)",
+    "zh_body": "对！用 Pomelo 快速重新设计了一下 :) https://t.co/W5LMFPMbxU https://t.co/3AVQlrQgi4"
+  },
+  "x:https://x.com/nikunj/status/2137720917497397300": {
+    "zh_title": "拉纳克普尔 🙏",
+    "zh_body": "拉纳克普尔 🙏 https://t.co/zITxMgCRyi"
   }
 }

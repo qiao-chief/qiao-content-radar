@@ -1,24 +1,4 @@
 {
-  "x:https://x.com/petergyang/status/2134097316382695785": {
-    "zh_title": "Tim Sweeney 这波发言，太硬核了",
-    "zh_body": "Tim Sweeney 这波发言，太硬核了。https://t.co/EAuHu6oJCB"
-  },
-  "x:https://x.com/rauchg/status/2134095581467529300": {
-    "zh_title": "快得离谱，效率拉满",
-    "zh_body": "快得离谱，效率拉满 https://t.co/l63Iewedn3"
-  },
-  "x:https://x.com/adityaag/status/2134088547909210272": {
-    "zh_title": "10岁儿子要解P=NP，我该高兴还是头疼？",
-    "zh_body": "上周，我10岁的儿子决定去解决P=NP问题（这不是开玩笑）。\n\n这事儿显然又疯又傻……但与此同时，又有点酷？\n\n我是发现浏览器老弹出一个叫“P = NP Relay”的新标签页，才知道这事的。\n\n我追问他，他说他需要访问“所有他能访问的账号”。\n\n他的动机是什么？如果那个“Anthropic的家伙”能解决黎曼猜想（他数学老师跟他讲过这个），那他为什么不能也解决一个大问题？\n\n这正是我希望孩子们明白的：这些AI系统可以和你一起，把你的野心撑得更大。你能做的事多得多。你没有被限制住。\n\n未来几年，我们所有人都会面对一个深刻的选择：要么为可能性带来的荣光而欣喜，要么为被夺走的东西而愤怒。\n\n一如既往，孩子们早就知道正确的路。"
-  },
-  "x:https://x.com/joshwoodward/status/2134088383207256338": {
-    "zh_title": "同意",
-    "zh_body": "同意 https://t.co/6V16XPwoWY"
-  },
-  "x:https://x.com/trq212/status/2134084249175404705": {
-    "zh_title": "假期直播预告：聊聊游戏设计",
-    "zh_body": "假期里我打算试着搞一场直播，拉上几位游戏设计圈的大神朋友，比如 @OdyLUNCHBOY（《云顶之弈》的创作者之一）https://t.co/9J1FpZoSRJ"
-  },
   "overseas:https://simonwillison.net/2026/Dec/19/datasette-io/": {
     "zh_title": "datasette.io 和 Datasette 降临节日历是怎么搭在 Datasette 上的（降临节第 19 天）",
     "zh_body": "datasette.io（以及 Datasette 降临节日历）是怎么搭在 Datasette 上的（降临节第 19 天）\n\n这篇文章带你看看 datasette.io 是怎么跑在 Datasette 之上的，新的降临节日历是怎么运作的，以及视频文字稿页面是怎么用 MacWhisper 和 Claude Code 做出来的。另请参阅「烘焙数据」架构模式（The Baked Data architectural pattern）以及 GitHub 上的 simonw/datasette.io 仓库。\n\n标签：youtube、datasette、baked-data"
@@ -798,5 +778,25 @@
   "x:https://x.com/danshipper/status/2137112234497323150": {
     "zh_title": "90后看新版《哈利·波特》演员：全是老面孔",
     "zh_body": "作为一个90后，新版《哈利·波特》里的演员在我眼里就是这副样子。https://t.co/sEkB7pNv5Y"
+  },
+  "overseas:https://latent.space/p/ai-media-2026/": {
+    "zh_title": "2026年AI媒体：AI娱乐与互动世界的崛起",
+    "zh_body": "2026年最火的音乐爆款之一，是一首AI生成的歌。到第三季度，付费微短剧应用上播放量最高的20部作品里，有18部是AI生成的。Netflix据报花了5.87亿美元收购了一家AI电影制作初创公司。生成式媒体正在开始成为一个独立的娱乐产业。\n\n借助Suno、Seedance、Nano Banana、Kling这类工具，我们开始看清哪些创意形式特别适合用AI来生产。短小精悍、连载化、以二次创作为驱动的娱乐内容，正在成为可能大受欢迎的应用方向——快速迭代和灵活的工作流，让创作者可以不断试水新形式，也能规模化地发布内容。\n\n与此同时，图像和视频模型的进步，正在娱乐之外的领域找到用武之地：那些起家于计算机视觉和生成式媒体的公司，正把业务拓展到互动世界模拟、空间智能和机器人领域。\n\n由Union.ai赞助\n\n2027年，掌控你自己的AI技术栈。\n\n搭建你的AI工厂，掌控你的智能体、模型和数据。\n\n通过Google Cloud或AWS Marketplace免费试用Union.ai 30天。\n\nAI生成的娱乐内容找到了自己的受众\n\n2026年最大的AI生成爆款之一，是日本创作者M.Sasuke的歌曲《GG EZ》，它后来演变成了一场病毒式传播的K-pop舞蹈挑战。光是BTS的田柾国，就在自己的社交媒体账号上带来了超过9100万次播放。这首歌最终位列Billboard日本年终Heatseekers榜第六名，随后由真人翻唱的版本本身也成了一个梗。\n\nAI音乐今年还取得了其他几项商业突破。4月，IngaRose的《Celebrate Me》登顶五个国家的iTunes榜单；Fenix Flexin的《RUBBERZ》则把AI辅助制作的音乐送上了Billboard Hot 100。\n\nSuno推出了Visuals，进军视频生成领域，用MiniMax的模型，根据歌词和歌曲结构生成音乐视频。\n\n图片来自Suno\n\n与此同时，音乐平台越来越不得不应对AI生成内容的庞大数量。到11月，Deezer每天收到大约9万首完全由AI生成的曲目。该公司投资了自己的AI检测技术，现在会把检测出的AI音乐排除在算法推荐之外，还为听众提供了AI过滤器。\n\nSpotify在4月推出了AI Credits，9月又推出了AI Persona徽章，默认把使用AI生成身份的艺人排除在推荐之外。到10月，它已从推荐中移除了超过5000万首被归类为低质量AI内容或垃圾内容的曲目。Apple Music推出了AI透明度标签，用来披露录音、作曲、封面图和音乐视频中的AI使用情况，依靠厂牌和发行商提供元数据。Bandcamp则采取了更强硬的立场，禁止"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-risk-of-human-extinction-must-be-treated-like-nuclear-threat-1950s-by-stephen-s-roach-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "AI：我们的核时刻",
+    "zh_body": "AI带来的人类灭绝风险，无论多么微小，现在都必须认真对待，这主要是因为这一曾经不可想象的终局背后有着可信的推理。美国和中国必须重新定义通用人工智能的竞赛，将其视为一项协作的当务之急，而非零和竞争。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/rush-for-critical-minerals-must-not-come-at-expense-of-indigenous-communities-by-galina-angarova-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "公正的气候转型，从原住民开始",
+    "zh_body": "随着全球对关键矿产的争夺愈演愈烈，原住民社区正承受着采矿带来的环境与社会代价的主要冲击。能源转型不仅要让采矿变得更可持续，还必须纠正一种失衡：从开采中获利的是企业，而承担代价的却是原住民。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/made-in-europe-rules-and-protectionist-policies-are-hampering-eu-ability-to-act-strategically-by-daniel-gros-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "欧洲要救经济，先得在地缘政治上出手",
+    "zh_body": "与其拥抱一个在经济上代价高昂、在地缘政治上又自拆台脚的“欧洲制造”原则，欧盟更需要一套连贯的大战略，去实现乌尔苏拉·冯德莱恩所构想的“全球民主联盟”。这样一套战略的核心，应当是一份《开放与韧性经济体公约》。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "沃什之道，正合时宜",
+    "zh_body": "如果说美联储什么时候该保持谦逊，那就是现在。美联储主席凯文·沃什一方面承诺把通胀拉回2%的目标，另一方面也承认前瞻指引已无意义，在经济与政治不确定性加剧的时代，他选对了路子。"
   }
 }

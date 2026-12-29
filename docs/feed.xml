@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月29日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-29</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-29</guid>
+    <pubDate>Tue, 29 Dec 2026 08:29:17 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Claude Projects 多线程并行，知识工作慎用</h3>
+<p><code>Peter Yang</code> · 2026-12-28 · <a href="https://x.com/petergyang/status/2137393998381953215">看推文 ↗</a></p>
+<blockquote><p>Peter Yang 实测：Claude Projects 适合同时开发多个功能，写代码做游戏很顺手；但做知识工作时，他更想在一个话题里深挖，多线程反而分散注意力。选工具要看任务类型。</p></blockquote>
+<h3>2. Agent 脚手架半年就过时，别死磕架构</h3>
+<p><code>Aaron Levie</code> · 2026-12-28 · <a href="https://x.com/levie/status/2137398295471509893">看推文 ↗</a></p>
+<blockquote><p>Aaron Levie 提醒：为让 Agent 好用搭的脚手架，半衰期极短。模型能力每 3-6 个月大升级，会直接废掉你之前加的很多拐杖。别把精力花在复杂架构上，跟着模型能力走。</p></blockquote>
+<h3>3. Zara 公开作品集制作全流程，可照抄</h3>
+<p><code>Zara Zhang</code> · 2026-12-27 · <a href="https://x.com/zarazhangrui/status/2137260966073315378">看推文 ↗</a></p>
+<blockquote><p>Zara Zhang 分享自己更新作品集的完整 walkthrough，从思路到落地一步步演示。假期想整理作品集、做个人展示页的知识工作者，可以直接照着流程走一遍。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3553.67</code></td><td>🟢 ▼ -0.11%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3899.96</code></td><td>🟢 ▼ -0.07%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.76</code></td><td>🔴 ▲ +0.08%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.04%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.372</code></td><td>🟢 ▼ -0.47%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3618.0</code></td><td>🔴 ▲ +0.41%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6804</code></td><td>🟢 ▼ -0.01%</td></tr></tbody></table>
+<h3>1. 美联储放弃前瞻指引，利率路径更不确定</h3>
+<p><code>Project Syndicate</code> · 2026-12-28 · <a href="https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>文章认为美联储现在该保持谦卑：坚持把通胀拉回2%，但不再提前承诺未来怎么加息降息，因为经济和政治变化太快，指引反而容易误导。对投资者来说，别再把美联储官员讲话当路线图，美元和利率波动会更大，中国资产和资金流向更受外部情绪扰动，要留好安全垫。</p></blockquote>
+<h3>2. 日本大银行重仓印度，资金流向生变</h3>
+<p><code>CNBC Economy</code> · 2026-12-28 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
+<blockquote><p>日本几家大银行正砸数十亿美元押注印度信贷扩张，趁欧美银行还在观望抢先布局。这说明全球资金在找新的增长出口，印度成了热门目的地。对中国投资者而言，要留意部分外资可能从中国周边市场分流，同时印度需求升温也会影响大宗商品和亚洲贸易格局。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月28日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-28</link>
     <guid isPermaLink="false">qiao-brief-2026-12-28</guid>
@@ -448,43 +472,6 @@
 <h3>2. 美国批发通胀降温，但核心压力仍在</h3>
 <p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html">看原文 ↗</a></p>
 <blockquote><p>美国11月批发价格环比下降0.1%，但剔除食品能源的核心价格仍涨0.4%，说明通胀只是表面缓和、底层压力没消。对非金融投资者来说，这会影响美联储降息节奏判断：美元利率若维持更久，全球资金回流美国，中国资产和新兴市场承压。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月15日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-15</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-15</guid>
-    <pubDate>Tue, 15 Dec 2026 18:20:15 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 谷歌新 Gemini 智能体上线，免费</h3>
-<p><code>Josh Woodward</code> · 2026-12-14 · <a href="https://x.com/joshwoodward/status/2132521071551402326">看推文 ↗</a></p>
-<blockquote><p>Google 发布新版 Gemini 智能体，像给靠谱助理发消息一样，一个对话线程里既能问问题，也能派它后台跑任务。目前免费，已在美国、加拿大、澳大利亚、韩国陆续开放，适合非技术用户直接上手体验。</p></blockquote>
-<h3>2. Vercel 接入 Bot，AI 团队可搭生意</h3>
-<p><code>Guillermo Rauch</code> · 2026-12-14 · <a href="https://x.com/rauchg/status/2132615010811851148">看推文 ↗</a></p>
-<blockquote><p>Vercel CEO 宣布支持 Bot 智能体：一组 AI 代理能端到端搭建并运营线上生意，从第一个访客到十亿规模都行。对不懂代码的创业者，这意味着把建站、部署、运营串成一条流水线，值得关注。</p></blockquote>
-<h3>3. Astra 原生懂音视频，用法变多</h3>
-<p><code>Peter Steinberger</code> · 2026-12-14 · <a href="https://x.com/steipete/status/2132570587646365909">看推文 ↗</a></p>
-<blockquote><p>Peter Steinberger 指出，Astra 原生理解音频和视频后，很多场景明显更快更便宜，不再靠转写或取巧。对做培训、内容、咨询的人，可直接丢会议录音、课程视频让它处理，省掉中间工具。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 【ai agent】豆包工作保姆级教程：老师零代码备好公开课 备一节公开课，教案</h3>
-<p><code>FredTalk</code> · 12-14 10:19 · <a href="https://www.iesdouyin.com/share/video/7718978757783997705/">看视频 ↗</a></p>
-<blockquote><p>用豆包教师工作台零代码做可点可拖的交互课件，附完整操作步骤。</p></blockquote>
-<h3>2. AI只用22分钟，解开218年的历史谜题</h3>
-<p><code>清华姜学长</code> · 12-14 23:36 · <a href="https://www.iesdouyin.com/share/video/7719183871014735158/">看视频 ↗</a></p>
-<blockquote><p>历史学家给错线索，AI仍用22分钟推翻猜测并锁定无名素描本作者。</p></blockquote>
-<h3>3. 生意卡住先拆问题</h3>
-<p><code>姜胡说</code> · 12-14 23:12 · <a href="https://www.iesdouyin.com/share/video/7719177963090892159/">看视频 ↗</a></p>
-<blockquote><p>小生意五步链路：让人看见、建立信任、成交、复购、转介绍。</p></blockquote>
-<h3>4. 关了Sora，GPT却会做视频了，字节该担心吗？</h3>
-<p><code>FredTalk</code> · 12-14 20:47 · <a href="https://www.iesdouyin.com/share/video/7719140457174895882/">看视频 ↗</a></p>
-<blockquote><p>自回归与扩散两条视频生成路线的差异，以及各自的算力代价。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3627.56</code></td><td>🟢 ▼ -0.14%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3991.33</code></td><td>🟢 ▼ -0.17%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.01</code></td><td>🔴 ▲ +0.04%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.86%</code></td><td>🟢 ▼ -0.49%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.563</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3728.2</code></td><td>🔴 ▲ +1.05%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7017</code></td><td>🔴 ▲ +0.07%</td></tr></tbody></table>
-<h3>1. 冲击频发，央行难救市，家庭企业先筑缓冲</h3>
-<p><code>Project Syndicate</code> · 2026-12-14 · <a href="https://www.project-syndicate.org/magazine/cost-of-living-in-age-of-shocks-by-minouche-shafik-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，连续冲击推高物价，央行已到能力边界，靠降息救不了生活成本危机。真正管用的是给家庭、企业、政府提前留出缓冲垫。对中国启示：别只等政策放水，个人和企业要留现金、控杠杆，应对输入性涨价和资金波动。</p></blockquote>
-<h3>2. 中国11月投资继续下滑，经济仍显疲弱</h3>
-<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
-<blockquote><p>数据显示中国11月投资继续下滑，多项关键指标低于预期，内需和地产拖累明显。对资金流向的启示：经济偏弱意味着宽松政策可能加码，人民币资产短期承压，资金更倾向避险和海外配置，投资者要盯紧政策拐点。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

@@ -1,44 +1,4 @@
 {
-  "x:https://x.com/nikunj/status/2134464306989441529": {
-    "zh_title": "哪些App你只在手机上用？",
-    "zh_body": "有哪些App是你只在手机上用的？"
-  },
-  "x:https://x.com/zarazhangrui/status/2134463806915101100": {
-    "zh_title": "最近用过最可爱的App，太治愈了😍",
-    "zh_body": "这是我最近用过最可爱的App，太让人开心了😍 https://t.co/aSzn01CaMf"
-  },
-  "x:https://x.com/sama/status/2134459705598894566": {
-    "zh_title": "Birch与Swinnerton-Dyer关于椭圆曲线秩的猜想",
-    "zh_body": "Birch与Swinnerton-Dyer关于Q上椭圆曲线秩的猜想：\n\nhttps://t.co/pm80XGnt8h"
-  },
-  "x:https://x.com/swyx/status/2134431836256469350": {
-    "zh_title": "ManifestHQ 与 Jason Wei 的推文链接",
-    "zh_body": "@ManifestHQ @_jasonwei https://t.co/8LlsQjDYdD"
-  },
-  "x:https://x.com/trq212/status/2134421595569709102": {
-    "zh_title": "真正好的vibecoded游戏内容都在Instagram上",
-    "zh_body": "真正好的 vibecoded 游戏内容都在 Instagram 上，而且他们压根不提 AI 或 agent。https://t.co/TWg4ODpeNE"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/": {
-    "zh_title": "datasette-lite Web 组件：把 Datasette 塞进网页",
-    "zh_body": "《datasette-lite》Web 组件（Datasette 降临节日历第 20 天）\n\nDatasette Lite 借助 Pyodide 和 WebAssembly，让 Datasette 完全跑在你的浏览器里——想了解具体原理，可以看之前那期视频。\n\n直到最近，想在自己的网站上自托管 Datasette Lite，还是个没文档、绕来绕去的麻烦事。我刚发布了一个 datasette-lite npm 包，把 Datasette Lite 变成了可复用的 Web 组件——你可以用 npm 安装，也可以直接从 CDN 加载。\n\n新的 Datasette Lite Web 组件配置工具提供了一个界面，用来配置 Datasette Lite，还会生成一段可复制粘贴的 HTML。你把这段 HTML 丢进任何应用里，就能从 UNPKG 加载它并展示你自己的数据。\n\n标签：youtube、datasette、web-components、datasette-lite"
-  },
-  "x:https://x.com/petergyang/status/2134413847683600843": {
-    "zh_title": "不敢相信我花了2000日元，就为这个GPT图像1级别的AI",
-    "zh_body": "不敢相信我花了2000日元，就为这个GPT图像1级别的AI 😂 https://t.co/HKmQNR9OmD"
-  },
-  "x:https://x.com/thsottiaux/status/2134413765903069224": {
-    "zh_title": "恢复满血100%！这个周末你打算干点啥？",
-    "zh_body": "恢复满血100%！这个周末你打算干点啥？ https://t.co/gjEoQM5ZWq"
-  },
-  "x:https://x.com/petergyang/status/2134410824852873335": {
-    "zh_title": "暴雪和星际争霸，AI 游戏这波你们注意到了吗？",
-    "zh_body": "嘿 @Blizzard_Ent @StarCraft，我猜你们应该也在关注 AI 和游戏领域正在发生的事吧。\n\n希望这回做《星际争霸》别再让我们等上 4 年了？https://t.co/9j3Vn9Sfxw"
-  },
-  "x:https://x.com/levie/status/2134856154924863991": {
-    "zh_title": "不能评估，就别谈自动化：企业AI落地的关键一步",
-    "zh_body": "你没法自动化你没法评估的东西。几乎所有企业级自动化，前提都是先把评估（evals）做对。\n\n在AI聊天工具只是给员工临时答疑的世界里，评估没那么重要，因为几乎没有稳定的工作流可以拿来对比，大多数交互都是一次性的、定制的。\n\n但当后台智能体（background agents）被嵌入业务流程中运行时，你就能真正看清智能体在你的工作流里长期表现如何。它处理贷款流程、保险理赔、客户入驻、营销活动自动化等等，到底做得怎么样。\n\n你会用评估来不断爬坡，优化智能体在各类工作流中的表现；也会用评估来确保在更换模型、框架或工具之后，效果不会倒退。\n\n眼下，评估似乎还只属于模型训练和大规模构建智能体的那批人。但很快，它就会成为任何采用智能体的企业都必须掌握的关键技能，而认真对待这件事的公司，在大规模自动化工作流上会占据巨大优势。"
-  },
   "x:https://x.com/petergyang/status/2134855654649307275": {
     "zh_title": "其貌不扬却美味无比的长崎什锦面",
     "zh_body": "这看起来不起眼，但味道真不错（长崎什锦面） https://t.co/DUcT8XPGyN"
@@ -798,5 +758,45 @@
   "x:https://x.com/nikunj/status/2137720917497397300": {
     "zh_title": "拉纳克普尔 🙏",
     "zh_body": "拉纳克普尔 🙏 https://t.co/zITxMgCRyi"
+  },
+  "overseas:https://latent.space/p/dailygram/": {
+    "zh_title": "计算的未来是一场对话：Deepgram 的 Kwindla 谈语音 AI",
+    "zh_body": "你问会议礼宾该去听哪场演讲。它找到合适的场次，告诉你正确的房间号。你花了多少时间听“死寂”？\n\nDaily 联合创始人、Deepgram 开源负责人 Kwindla Hultman Kramer 围绕 AI Engineer World’s Fair 的礼宾场景做了一套语音基准测试。他的目标是在 95 分位下，首个回答 token 在 1.5 秒内出现。一些最准确的模型达不到这个标准。而且打电话的人还得等第一个音频词出来。\n\n三个值得听的时刻\n\n31:48 如果按首个回答时间给排行榜排序，你会选哪个模型？\n\n46:00 编程智能体可以暂停下来压缩上下文。那如果在一句话说到一半时挂断电话，会发生什么？\n\n1:07:24 一辆救护车经过。转录文本看起来没问题。但打电话的人听到答案了吗？\n\nKwindla 的基准测试 · 他在 AI Engineer 的演讲 · Daily 的公告\n\n在开场部分，看 Skydive 玩 2048，并回顾我们与 Ari Weinstein 在 DevDay 的对话。\n\n我们的赞助商 · GiveDirectly 直接把现金送到贫困人群手中。\n\n章节\n\n00:00 Skydive 玩 2048\n02:30 Ari Weinstein 在 DevDay\n03:45 Kwindla 的演示\n05:42 GiveDirectly\n06:32 为什么人们不看好视频通话\n07:27 Daily 加入 Deepgram\n11:06 全球网络能给你带来什么\n14:44 客户支持找到了语音的用武之地\n19:44 打电话的人能等多久？\n22:15 在 Pipecat 里搭建一场对话\n25:54 为什么 GPT-4.1 留了下来\n27:43 语音到语音 vs. 流水线\n31:48 AI Engineer 礼宾基准测试\n37:12 转录文本里消失了什么？\n40:50 同一批 YC 的两位创始人\n43:47 早期互联网做对了什么\n46:00 为什么语音智能体不能停下来压缩上下文\n47:04 Kwindla 的五个软件原语\n50:55 当模拟来电者出错时\n55:13 Newton、PalmPilot 和 iPhone\n57:49 如何训练应对打断\n1:06:23 把第一句话说出口\n1:07:24 通话中途有救护车经过\n1:11:20 走进 Apriel Voice\n1:13:12 独立的 Pipecat 基金会"
+  },
+  "overseas:https://www.interconnects.ai/p/2026-interconnects-year-in-review": {
+    "zh_title": "2026年回顾：从Ai2到Trillium，慢下来的一年",
+    "zh_body": "对我来说，这是意料之外的过渡之年。我离开了Ai2——在那里，我们打造优秀的Olmo模型，感觉势头正劲——走上了Trillium Labs的新路。这件事比我预想的耗时久得多。我学到了不少教训：要推动一件有影响力的新事物，需要多长时间、需要多少苦功。从我知道自己注定要离开Ai2、开始新事业（大概是今年三月），到十月Trillium正式上线，前后将近七个月！\n\n从很多角度看，这可以讲成一个停滞的故事——花了很久才找到新的发力点。比如在Interconnects上，我今年写了73篇文章（去年是80篇），获得了380万页面浏览量（只比去年多了30万，尽管这里的关注者和各个社交平台上的粉丝都涨了不少！）。浏览量这个数字被Substack那边的一次工具调整压低了，邮件打开率的统计因此缩水了一些，所以我其实更愿意采信那个更准确的数字。\n\n这段时间里，Interconnects的各项数据常常是平平无奇、不值一提，甚至完全原地踏步，但影响力一直在增长。如果你的目标是真正改变AI的发展轨迹，那么并非所有读者都同等重要。没错，有很多随手看看的读者，是因为信息及时才来的，但我希望用能撬动世界走向的方式去呈现信息和故事。\n\n今年，比以往任何一年都更明显，我在这里和其他平台上的公开工作，是我对AI世界最主要的贡献。我的读者数量在数字上只是涓涓细流般增长，但被对的人读到的速度却在飞快提升。我很乐意继续做下去。感觉AI领域的独立声音，一年比一年少。\n\n写这篇文章时我有个反思：我觉得自己有责任在开源模型领域守住一个非常特定的位置——做那个可信、偏见较少的技术声音。这个角色我愿意扮演，但我也发现，在同一个圈子里反复打转，会让人更难改变想法。今年我改变想法的地方，大多是我预期AI会有更多进展的方向，只是这些领域可能不那么显眼。两个例子：我对中国实验室的怀疑减少了（更看重顶尖人才的价值），以及解释为什么RSI对缩小模型规模、降低价格会有如此大的影响。\n\nAI世界变化这么快，我希望自己能更多地改变想法，去探索还没机会专注的新领域（比如生物、机器人），并吸引更广泛的读者群体。如果能从AI安全社区吸引来更多评论者、付费订阅者、Discord成员等等，那就太好了。\n\n这个视角"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/": {
+    "zh_title": "Datasette 视频倒数日历：一次复盘",
+    "zh_body": "从 12 月 1 日到 25 日，我每天发布一个短视频，展示我们在 2026 年给 Datasette 工具生态新增的某个功能。其中 22 个视频由我录制，另外 3 个由 Alex Garcia 制作。下面是对这个 Datasette 倒数日历项目的复盘。\n\n项目目标\n\n重大功能发布\n\nAlex Garcia 的视频贡献\n\n视频的录制与剪辑\n\n用编码智能体剪视频\n\n制作带注释的文字稿\n\n抢救崩溃的 Descript 会话\n\n数据一览\n\n给明年的经验教训\n\n项目目标\n\n决定做这个项目时，我心里有两个目标。\n\n第一个是补上 Datasette 文档里一个不小的缺口：我们今年发布了很多东西，但大部分只体现在 README 更新、发布说明和偶尔的博客文章里。做软件的一部分工作，就是把你做出来的东西讲清楚，而视频演示是一个极好的平台，我们此前基本忽略了它。\n\n第二个目标更个人一些：一想到要发布视频，我还是会拖拖拉拉，我希望自己在制作这类内容上能主动得多。逼自己每天做一个，感觉是攒经验、练手艺、降低以后做视频整体摩擦的好办法。\n\n这招确实管用。我现在已经有一套很顺的流程，能做出可用的剪辑版视频，五分钟的内容最快半小时就能搞定。我预计以后会做多得多的录屏类视频内容。\n\n重大功能发布\n\n2024 年 12 月，OpenAI 搞了一个叫「12 days of OpenAI」的活动。效果参差不齐：他们把重大发布（o1、Sora、o3 预览版、ChatGPT Pro）和相对次要的更新（ChatGPT 搜索、圣诞老人模式、Apple Intelligence 里的 ChatGPT）混在一起。结果那些重大功能发布反而被淹没了。\n\n我在自己的 2026 年倒数日历里犯了完全一样的错误！我把十个重大新功能当作倒数日历视频发布了：\n\ndatasette-llama-server（第 9 天）——一个插件，把 llama.cpp 的 LLM 服务器作为由 Datasette 管理的子进程运行，还带一个用来搜索和安装模型的界面。\n\nsqlite-utils migrations --record（第 10 天）——sqlite-utils 里的新工具，通过命令行运行并记录单个 schema 变更，来构建迁移文件。\n\ndatasette-graphql 与 Datasette Agent 集成（第 11 天）——datasette-graphql 插件现在可以让 Datasette Agent 替你构造并预览 GraphQL 查询。\n\ndatasette-auth-atproto（第 12 天）——用 Bluesky 或其他 AT Protocol 账号登录 Datasette。\n\nDatasette 提取列（第 14 天）——Datasette 核心里的一个界面，可以把一列或多列提取到一个新的外键表中，随 Datasette 1.0a49 发布。\n\ndatasette-agent-sandbox-"
+  },
+  "x:https://x.com/petergyang/status/2137716606306504907": {
+    "zh_title": "Anthropic 该听听开发者怎么说",
+    "zh_body": "我觉得，Anthropic 负责推动这次改动的领导层，应该听听 @addyosmani 和 @edwinarbus 这类人的意见——他们整个职业生涯都建立在「开发者优先」上。\n\n我希望他们能明白，自己已经失去了很多开发者的信任（不只是 X 上的开发者），接下来推出任何东西都得小心，别再进一步伤害这份信任。\n\n品牌是非常重要、值得保护的资产，而保护它要从谦逊开始，从倾听和回应开始——不管你觉得自己有多聪明。\n\nhttps://t.co/0ZHtNhG4gd"
+  },
+  "x:https://x.com/thenanyu/status/2137715369255334260": {
+    "zh_title": "即将到来",
+    "zh_body": "即将到来 https://t.co/fr51RjO1VD https://t.co/uClFur2T5D"
+  },
+  "x:https://x.com/swyx/status/2137692204474978510": {
+    "zh_title": "Anthropic 2025与2026氛围转变：值得写进哈佛商学院案例",
+    "zh_body": "Anthropic 2025 与 2026 之间的氛围转变，必须被加进哈佛商学院未来十年的研究附录里。\n\n（声明一下：我觉得这里面有些反应过度了，但情绪就是这样，而且其中有些确实是自找的，正如 @lulumeservey 所指出的）https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP"
+  },
+  "macro:https://www.project-syndicate.org/commentary/outgoing-un-secretary-general-antonio-guterres-disappointing-legacy-by-adekeye-adebajo-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "古特雷斯令人失望的遗产",
+    "zh_body": "在塞浦路斯和利比亚的调解努力失败后，联合国秘书长安东尼奥·古特雷斯得出结论：联合国缺乏影响力，于是把注意力从缔造和平上移开了。但促进和平是联合国使命的核心，而外界认为古特雷斯放弃了这一角色，这将成为他任内最大的污点。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/possible-sheikh-hasina-reurn-bangladesh-political-turmoil-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "孟加拉国再度走到悬崖边",
+    "zh_body": "围绕前总理谢赫·哈西娜可能从印度回国一事引发的动荡，是这场旷日持久的政治复仇循环的最新一章。哈西娜于2024年被推翻。孟加拉国若把每一次政权更迭都当作惩罚失败者的机会，就永远无法实现稳定。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/trump-strikes-on-cuba-reflect-but-do-not-resolve-his-self-imposed-dilemma-by-jorge-g-castaneda-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "哈瓦那没有计划",
+    "zh_body": "特朗普对古巴的打击，反映出他想让人看到自己言出必行，同时又不想付出高昂代价。但有限的打击只能产生有限的影响，轰炸过后的第二天，古巴看上去和前一天几乎没什么两样——民主转型依然遥遥无期。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/incoherent-rationale-and-goals-of-trump-attack-on-cuba-by-richard-haass-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "古巴自由了？",
+    "zh_body": "特朗普政府为何偏偏选在此时对古巴动手，实在令人费解。没有任何证据表明，古巴的无人机和导弹对美国本土或地区内的重大安全利益构成了严重威胁，更谈不上迫在眉睫的威胁。无论这次军事行动还有什么别的名目，它都绝不是非打不可的一仗。"
   }
 }

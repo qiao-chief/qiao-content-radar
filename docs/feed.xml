@@ -6,6 +6,40 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月30日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-30</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 08:29:16 +0800</pubDate>
+    <description><![CDATA[<h2>🔵 海外深度洞察</h2>
+<h3>1. 写了四年 AI 周报，作者年终复盘</h3>
+<p><code>Interconnects</code> · 12-30 05:40 · <a href="https://www.interconnects.ai/p/2026-interconnects-year-in-review">阅读原文 ↗</a></p>
+<blockquote><p>Interconnects 作者连续四年每周写 AI 深度文章，这次年终复盘回顾了 2026 年模型格局、开源与闭源之争、智能体落地等主线，并给出对明年趋势的判断。适合想系统梳理一年 AI 变化的人。</p></blockquote>
+<h3>2. 未来计算是对话：语音智能体怎么用</h3>
+<p><code>Latent Space</code> · 12-30 05:57 · <a href="https://latent.space/p/dailygram/">阅读原文 ↗</a></p>
+<blockquote><p>Deepgram 联合创始人 Kwindla Hultman Kramer 谈语音智能体的未来：用户问一句，系统找到合适场次并给出房间号，全程几乎无等待。文章讨论实时语音交互的技术路径与体验设计，核心是让对话像真人一样自然。</p></blockquote>
+<h3>3. 25 天短视频日历，讲透工具新功能</h3>
+<p><code>Simon Willison</code> · 12-30 04:24 · <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">阅读原文 ↗</a></p>
+<blockquote><p>Simon Willison 在 12 月 1 日到 25 日每天发一条短视频，介绍 Datasette 生态在 2026 年新增的功能，共 22 条由他录制、3 条由同事完成。复盘了这种「每天一条小视频」的内容节奏如何持续产出并积累素材。</p></blockquote>
+<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Skydive：一句话让AI替你干杂活</h3>
+<p><code>Nan Yu</code> · 2026-12-29 · <a href="https://x.com/thenanyu/status/2137770912275718454">看推文 ↗</a></p>
+<blockquote><p>Nan Yu 称 Skydive 是“最强反拖延工具”：凡是让你一直拖着不做的电脑端行政杂活，直接让 Skydive 去做。对非技术工作者来说，这类“把琐事外包给 AI”的用法比学新工具更实用，值得关注。</p></blockquote>
+<h3>2. 边走边聊，AI 助手自动记笔记派活</h3>
+<p><code>Thariq</code> · 2026-12-28 · <a href="https://x.com/trq212/status/2137611137617400167">看推文 ↗</a></p>
+<blockquote><p>Thariq 分享新玩法：散步时用语音跟自己的 Dot 聊想法，聊完让它自动拆分任务、写笔记。适合咨询师、管理者把碎片灵感变成待办，不用坐下来专门整理，AI 直接接进日常动线。</p></blockquote>
+<h3>3. 用 Pomelo 做出刷屏的年度账单网页</h3>
+<p><code>Zara Zhang</code> · 2026-12-29 · <a href="https://x.com/zarazhangrui/status/2137782433961726059">看推文 ↗</a></p>
+<blockquote><p>Zara Zhang 转发：有人用 Pomelo 做了个把“2026 年度回顾”打印成小票的网页，在 Instagram 拿到 18 万浏览。Pomelo 让不懂代码的人也能快速做出可分享的小工具，适合内容创作者复制这种玩法。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3562.50</code></td><td>🔴 ▲ +0.25%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3912.01</code></td><td>🔴 ▲ +0.31%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.76</code></td><td>🟢 ▼ -0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.06%</code></td><td>🔴 ▲ +0.56%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.386</code></td><td>🔴 ▲ +0.19%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3554.4</code></td><td>🟢 ▼ -1.35%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6694</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
+<h3>1. 美联储新主席放弃前瞻指引，美元波动将加大</h3>
+<p><code>Project Syndicate</code> · 2026-12-28 · <a href="https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>文章认为美联储现在应保持谦逊：新主席沃什承诺把通胀拉回2%，但不再提前告诉市场下一步怎么走。这意味着利率路径更依赖数据、更难预测，美元和全球资金流向的波动会加大。对中国投资者来说，别押注美联储会提前“打招呼”，要留足汇率和利率波动的缓冲。</p></blockquote>
+<h3>2. 日本大银行重金押注印度信贷扩张</h3>
+<p><code>CNBC Economy</code> · 2026-12-28 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
+<blockquote><p>日本几家大银行正拿出数十亿美元押注印度信贷增长，而欧美银行还在谨慎观望。这说明全球资金在寻找新的高增长去处，印度正成为热门目的地。对中国投资者而言，这提示亚洲资金流向正在变化，印度资产和亚洲银行股值得关注，但也要留意新兴市场过热后的回调风险。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月29日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-29</link>
     <guid isPermaLink="false">qiao-brief-2026-12-29</guid>
@@ -471,30 +505,6 @@
 <h3>2. 中国11月数据再走弱，投资拖累明显</h3>
 <p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
 <blockquote><p>11月中国投资继续下滑，多项关键经济指标不及预期，内需修复仍偏慢。对普通人来说，这意味着经济复苏不是一条直线，政策加码的预期会升温。资金层面，弱数据会强化市场对降准降息的押注，人民币和A股短期承压，但也会让资金更关注政策受益方向，比如基建和消费刺激。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月16日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-16</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 19:52:45 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. 谷歌发布Gemini Decision 2：一次搞定文本音频PDF打分</h3>
-<p><code>Josh Woodward</code> · 2026-12-15 · <a href="https://x.com/joshwoodward/status/2132967719947633087">看推文 ↗</a></p>
-<blockquote><p>以前给文本、音频、PDF打分要拼一堆分类器和慢模型，现在一个模型一次过，支持25.6万字多模态上下文，输入每百万token只要0.1美元、输出免费。适合做内容审核、问卷归类、合同筛查这类重复判断工作。</p></blockquote>
-<h3>2. 谷歌Lyria 4：音乐生成能换音轨改歌词</h3>
-<p><code>Josh Woodward</code> · 2026-12-15 · <a href="https://x.com/joshwoodward/status/2132899782121365980">看推文 ↗</a></p>
-<blockquote><p>做音乐不用推倒重来：一段副歌不满意，可以只换音轨或曲风、重写歌词、翻译人声，还能围绕自己录的素材继续做。在Google Flow Music或Gemini API里就能用，适合做短视频配乐、培训课件背景音乐。</p></blockquote>
-<h3>3. Replit用AI任务优化自家计费，快9倍</h3>
-<p><code>Amjad Masad</code> · 2026-12-15 · <a href="https://x.com/amasad/status/2132894608556486732">看推文 ↗</a></p>
-<blockquote><p>Replit让自家的AI任务系统去改计费基础设施，结果大客户计费速度提升9倍，数据库写入减少77%，还用Lean形式化证明了计费数学正确。说明AI代理已经能接手真实的生产系统改造，不只是写写小脚本。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3622.14</code></td><td>🟢 ▼ -0.15%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3995.20</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.04</code></td><td>🔴 ▲ +0.02%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.84%</code></td><td>🟢 ▼ -0.41%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.546</code></td><td>🟢 ▼ -0.22%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3680.4</code></td><td>🟢 ▼ -1.54%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7170</code></td><td>🔴 ▲ +0.19%</td></tr></tbody></table>
-<h3>1. 中国11月数据走弱，投资拖累明显</h3>
-<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
-<blockquote><p>中国11月投资继续下滑，多项关键经济指标低于预期，说明内需和地产链仍在拖累增长。对投资者来说，这意味着政策加码预期升温，但短期经济修复偏慢，人民币资产和资金流向更依赖后续刺激力度，不宜把单月数据当成反转信号。</p></blockquote>
-<h3>2. 美国批发通胀降温，但核心压力仍在</h3>
-<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html">看原文 ↗</a></p>
-<blockquote><p>美国11月批发价格环比下降0.1%，但剔除食品能源的核心价格仍涨0.4%，说明通胀只是表面缓和、底层压力没消。对非金融投资者来说，这会影响美联储降息节奏判断：美元利率若维持更久，全球资金回流美国，中国资产和新兴市场承压。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

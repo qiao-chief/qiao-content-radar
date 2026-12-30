@@ -6,6 +6,40 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] Jarvis 时刻：用语音控制 3D 打印</title>
+    <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+    <guid isPermaLink="false">overseas-59c1b16195d77b68</guid>
+    <pubDate>Wed, 30 Dec 2026 09:28:11 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/jarvis/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，我只需口头描述一个简单的 3D 物体，它就会建模并发送到打印机——这是我体验过的最像托尼·斯塔克 Jarvis 的一次。</p>
+<p>标签：generative-ai、openai、3d-printing、ai、llms</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I&#x27;ve ever had.</p>
+<p>Tags: generative-ai, openai, 3d-printing, ai, llms</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] “我从未想当软件工程师，我想当发明家”</title>
+    <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+    <guid isPermaLink="false">overseas-dbb425f7bc498014</guid>
+    <pubDate>Wed, 30 Dec 2026 09:19:23 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我确实喜欢手写代码，就像我二十多岁时喜欢争论从零开始索引和从一开始索引哪个更好一样。每个人的情况可能不同：无论你多大年纪，都有权坚持自己深信不疑的观点。</p>
+<p>对我来说，这感觉像是升到了一个新的自主层级。</p>
+<p>我从来没想当软件工程师，也没想当手工匠人式的程序员。</p>
+<p>小时候？我想当发明家。</p>
+<p>—— Amos Wenger</p>
+<p>标签：ai-assisted-programming, llms, ai, generative-ai</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p>
+<p>For me, it feels like I’ve graduated to a new level of agency.</p>
+<p>I never wanted to be a software engineer, or an artisanal coder.</p>
+<p>As a kid? I wanted to be an inventor.</p>
+<p>&amp;mdash; Amos Wenger</p>
+<p>Tags: ai-assisted-programming, llms, ai, generative-ai</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 计算的未来是一场对话：Deepgram 的 Kwindla 谈语音 AI</title>
     <link>https://latent.space/p/dailygram/</link>
     <guid isPermaLink="false">overseas-58d7e626d571d4de</guid>
@@ -240,47 +274,6 @@ Lessons for next year</p>
 <p>Image via Suno</p>
 <p>Meanwhile, music platforms increasingly had to contend with the sheer volume of AI-generated content. By November, Deezer was receiving roughly 90,000 fully AI-generated tracks per day. The company has invested in its own AI detection technology and now excludes detected AI music from algorithmic recommendations, plus offers listener-facing AI filters.</p>
 <p>Spotify introduced AI Credits in April and AI Persona badges in September, excluding artists with AI-generated identities from recommendations by default. By October, it had removed more than 5</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 用静态站点生成器发布 Git 仓库</title>
-    <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
-    <guid isPermaLink="false">overseas-58cf9baac8631fed</guid>
-    <pubDate>Sun, 27 Dec 2026 20:25:25 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/27/git-repos-static/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>用静态站点生成器发布 Git 仓库</p>
-<p>Alex Chan 做了一件很漂亮的工作：他们利用 Git 的“哑协议”（dumb protocol），把公开项目从 GitHub 迁移到了自己的静态托管上。这个协议支持通过 HTTP 提供静态文件，来对外提供一份只读的仓库副本。</p>
-<p>来自 Lobste.rs</p>
-<p>标签：git、开源</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Publishing Git repos with a static site generator
-Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot;dumb protocol&quot;, which supports serving a read-only copy of a repository using static file served over HTTP.</p>
-<p>Via Lobste.rs</p>
-<p>Tags: git, open-source</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] 终结与开端：AI 编程代理的现状与未来</title>
-    <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-    <guid isPermaLink="false">overseas-0a8fe079a7b55dc6</guid>
-    <pubDate>Sun, 27 Dec 2026 19:54:04 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Armin Ronacher 对当前「代理式工程」（agentic engineering）现状以及下一步需要什么的年终回顾。这篇文章里有很多值得琢磨的东西。</p>
-<p>我和 Armin 一样担心：那些选择退出这个新世界的人，恰恰是我们最需要的声音和经验，来帮大家找准方向。</p>
-<p>我共事过、学习过、相处过的很多人，做出了相反的选择。在我不少前同事眼里，我已经跑偏了，我写的一些东西在他们看来可能很可笑。但我还是要写，因为这项技术即将对我称之为家的那些社区产生痛苦的冲击。不管是 Python、Rust 还是 JavaScript，全都躲不掉。[...]</p>
-<p>开源和自由软件社区为自由许可下的软件而战，那是一场重要的战斗。我们赢了。现在我们的视角必须转向一个截然不同的环境：大语言模型是在公开信息上训练出来的，但最先入场的那些公司正在把身后的门关上。</p>
-<p>我们很多社区把这种变化视为生存威胁，他们对风险的判断并没有错。但正在发生的很多事情，其实也和我们当初为之奋斗的价值观是一致的。</p>
-<p>正因为存在道德上的挑战，也因为我们可能看到劳动格局的彻底重构，我希望那些目前选择退出这场对话的人，也能参与进来。</p>
-<p>标签：armin-ronacher、开源、ai、生成式 AI、大语言模型、编程代理</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Endings and Beginnings
-Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one.</p>
-<p>I share Armin&#x27;s concern that the people who have opted out of this new world are the people who&#x27;s voices and experience are most needed to help guide us all in the right direction:</p>
-<p>Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]</p>
-<p>The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.</p>
-<p>Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.</p>
-<p>And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.</p>
-<p>Tags: armin-ronacher, open-source, ai, generative-ai, llms, coding-agents</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

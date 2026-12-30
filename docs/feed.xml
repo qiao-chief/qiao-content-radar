@@ -9,35 +9,38 @@
     <title>☀️ 乔帮主高管早报 · 12月30日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-30</link>
     <guid isPermaLink="false">qiao-brief-2026-12-30</guid>
-    <pubDate>Wed, 30 Dec 2026 08:29:16 +0800</pubDate>
-    <description><![CDATA[<h2>🔵 海外深度洞察</h2>
-<h3>1. 写了四年 AI 周报，作者年终复盘</h3>
-<p><code>Interconnects</code> · 12-30 05:40 · <a href="https://www.interconnects.ai/p/2026-interconnects-year-in-review">阅读原文 ↗</a></p>
-<blockquote><p>Interconnects 作者连续四年每周写 AI 深度文章，这次年终复盘回顾了 2026 年模型格局、开源与闭源之争、智能体落地等主线，并给出对明年趋势的判断。适合想系统梳理一年 AI 变化的人。</p></blockquote>
-<h3>2. 未来计算是对话：语音智能体怎么用</h3>
-<p><code>Latent Space</code> · 12-30 05:57 · <a href="https://latent.space/p/dailygram/">阅读原文 ↗</a></p>
-<blockquote><p>Deepgram 联合创始人 Kwindla Hultman Kramer 谈语音智能体的未来：用户问一句，系统找到合适场次并给出房间号，全程几乎无等待。文章讨论实时语音交互的技术路径与体验设计，核心是让对话像真人一样自然。</p></blockquote>
-<h3>3. 25 天短视频日历，讲透工具新功能</h3>
-<p><code>Simon Willison</code> · 12-30 04:24 · <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">阅读原文 ↗</a></p>
-<blockquote><p>Simon Willison 在 12 月 1 日到 25 日每天发一条短视频，介绍 Datasette 生态在 2026 年新增的功能，共 22 条由他录制、3 条由同事完成。复盘了这种「每天一条小视频」的内容节奏如何持续产出并积累素材。</p></blockquote>
-<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Skydive：一句话让AI替你干杂活</h3>
-<p><code>Nan Yu</code> · 2026-12-29 · <a href="https://x.com/thenanyu/status/2137770912275718454">看推文 ↗</a></p>
-<blockquote><p>Nan Yu 称 Skydive 是“最强反拖延工具”：凡是让你一直拖着不做的电脑端行政杂活，直接让 Skydive 去做。对非技术工作者来说，这类“把琐事外包给 AI”的用法比学新工具更实用，值得关注。</p></blockquote>
-<h3>2. 边走边聊，AI 助手自动记笔记派活</h3>
-<p><code>Thariq</code> · 2026-12-28 · <a href="https://x.com/trq212/status/2137611137617400167">看推文 ↗</a></p>
-<blockquote><p>Thariq 分享新玩法：散步时用语音跟自己的 Dot 聊想法，聊完让它自动拆分任务、写笔记。适合咨询师、管理者把碎片灵感变成待办，不用坐下来专门整理，AI 直接接进日常动线。</p></blockquote>
-<h3>3. 用 Pomelo 做出刷屏的年度账单网页</h3>
-<p><code>Zara Zhang</code> · 2026-12-29 · <a href="https://x.com/zarazhangrui/status/2137782433961726059">看推文 ↗</a></p>
-<blockquote><p>Zara Zhang 转发：有人用 Pomelo 做了个把“2026 年度回顾”打印成小票的网页，在 Instagram 拿到 18 万浏览。Pomelo 让不懂代码的人也能快速做出可分享的小工具，适合内容创作者复制这种玩法。</p></blockquote>
+    <pubDate>Wed, 30 Dec 2026 14:59:52 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Swyx：AI 实时智能与上下文压缩</h3>
+<p><code>Swyx</code> · 2026-12-29 · <a href="https://x.com/swyx/status/2138042198377803999">看推文 ↗</a></p>
+<blockquote><p>Swyx 提出 AGI 的必要条件是达到人类水平的实时智能，并批评 Claude Code、Codex 等工具在输入阻塞时压缩上下文是反模式，认为这种设计到 2027 年必须淘汰。对非技术用户来说，这提示选 AI 工具时要关注它能否实时响应、不打断你的工作流。</p></blockquote>
+<h3>2. Vercel CEO：AI 突破靠资深工程师</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-29 · <a href="https://x.com/rauchg/status/2138007487752372594">看推文 ↗</a></p>
+<blockquote><p>Guillermo Rauch 说，他印象深刻的 AI 突破几乎都来自每天钻研软件的资深工程师，从系统工程到网络安全都是如此。非技术背景的人不必焦虑自己不会写代码，重点是把 AI 用在懂业务、懂流程的地方，而不是跟工程师比技术深度。</p></blockquote>
+<h3>3. YC 总裁：AI 让创业者变多</h3>
+<p><code>Garry Tan</code> · 2026-12-29 · <a href="https://x.com/garrytan/status/2138039505995419876">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 认为 AI 会在建公司的很多工作上超过人类，所以未来创业者会更多。过去拦住大多数人的是凑不齐资源和智力，现在只要你在乎某个问题并愿意开始，就离解决它很近。对想转型或做副业的专业人士，这是把 AI 当杠杆的信号。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 学AI自己跟不上？3层过滤法告别信息过载</h3>
+<p><code>清华姜学长</code> · 12-29 21:37 · <a href="https://www.iesdouyin.com/share/video/7724719723611693306/">看视频 ↗</a></p>
+<blockquote><p>用三层过滤法区分AI底层知识、工具与资讯，缓解信息过载。</p></blockquote>
+<h3>2. 真演示低门槛给提示</h3>
+<p><code>姜胡说</code> · 12-29 22:34 · <a href="https://www.iesdouyin.com/share/video/7724734205242166538/">看视频 ↗</a></p>
+<blockquote><p>拍视频前用AI列出粉丝最常问的三个问题，先抓需求再讲干货。</p></blockquote>
+<h3>3. 年终总结PPT，还可以用豆包工作这样做！</h3>
+<p><code>大师的AI小灶</code> · 12-29 21:00 · <a href="https://www.iesdouyin.com/share/video/7724303872033901839/">看视频 ↗</a></p>
+<blockquote><p>用豆包做年终总结PPT，只把封面和关键数据页做出质感。</p></blockquote>
+<h3>4. 抖音精选知识年终盘点</h3>
+<p><code>木子不写代码</code> · 12-29 18:33 · <a href="https://www.iesdouyin.com/share/video/7724672078443498790/">看视频 ↗</a></p>
+<blockquote><p>一年44个更强模型及三家前沿模型各自擅长的领域。</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3562.50</code></td><td>🔴 ▲ +0.25%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3912.01</code></td><td>🔴 ▲ +0.31%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.76</code></td><td>🟢 ▼ -0.00%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.06%</code></td><td>🔴 ▲ +0.56%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.386</code></td><td>🔴 ▲ +0.19%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3554.4</code></td><td>🟢 ▼ -1.35%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6694</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
-<h3>1. 美联储新主席放弃前瞻指引，美元波动将加大</h3>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3586.41</code></td><td>🔴 ▲ +0.67%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3954.28</code></td><td>🔴 ▲ +1.08%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.90</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.06%</code></td><td>🔴 ▲ +0.56%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.276</code></td><td>🟢 ▼ -1.49%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3577.4</code></td><td>🔴 ▲ +0.37%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6623</code></td><td>🟢 ▼ -0.10%</td></tr></tbody></table>
+<h3>1. 美联储新主席放弃前瞻指引，利率路径更模糊</h3>
 <p><code>Project Syndicate</code> · 2026-12-28 · <a href="https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>文章认为美联储现在应保持谦逊：新主席沃什承诺把通胀拉回2%，但不再提前告诉市场下一步怎么走。这意味着利率路径更依赖数据、更难预测，美元和全球资金流向的波动会加大。对中国投资者来说，别押注美联储会提前“打招呼”，要留足汇率和利率波动的缓冲。</p></blockquote>
+<blockquote><p>文章认为美联储主席沃什坚持把通胀压回2%，但不再提前承诺利率怎么走。这意味着市场不能再靠“美联储会怎么说”来押注，美元和全球资金会更看实际数据。对中国来说，美元波动可能加大，人民币和跨境资金流向要盯紧美国通胀和就业数据。</p></blockquote>
 <h3>2. 日本大银行重金押注印度信贷扩张</h3>
 <p><code>CNBC Economy</code> · 2026-12-28 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
-<blockquote><p>日本几家大银行正拿出数十亿美元押注印度信贷增长，而欧美银行还在谨慎观望。这说明全球资金在寻找新的高增长去处，印度正成为热门目的地。对中国投资者而言，这提示亚洲资金流向正在变化，印度资产和亚洲银行股值得关注，但也要留意新兴市场过热后的回调风险。</p></blockquote>]]></description>
+<blockquote><p>日本几家大银行正投入数十亿美元布局印度贷款市场，而欧美银行还在谨慎观望。这说明全球资金在寻找增长更快的新去处，印度信贷扩张成为热点。对中国投资者而言，要留意资金从传统市场分流，以及亚洲金融格局变化对人民币资产和区域资金流向的影响。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 12月29日</title>

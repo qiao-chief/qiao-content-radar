@@ -1,60 +1,4 @@
 {
-  "x:https://x.com/petergyang/status/2134855654649307275": {
-    "zh_title": "其貌不扬却美味无比的长崎什锦面",
-    "zh_body": "这看起来不起眼，但味道真不错（长崎什锦面） https://t.co/DUcT8XPGyN"
-  },
-  "x:https://x.com/zarazhangrui/status/2134844022795694498": {
-    "zh_title": "如何用AI做内容，又不失人味？",
-    "zh_body": "我最近特别着迷一个问题：\n怎么用 AI 来提升内容创作，但最终做出来的东西，还得像人写的、有真实感。"
-  },
-  "x:https://x.com/garrytan/status/2134831345738416353": {
-    "zh_title": "更新：俩孩子都觉得这圣诞片无聊，看来目标观众是我",
-    "zh_body": "更新：我家两个孩子都觉得这片子很无聊。\n\n看来这部圣诞电影的目标观众，其实就是我自己 🙈"
-  },
-  "x:https://x.com/garrytan/status/2134830543112200459": {
-    "zh_title": "圣诞老人其实是YC创业故事：需求、联创、分发、颠覆",
-    "zh_body": "> 我是谁\n> Y Combinator 的 CEO\n> 给孩子们放了一部圣诞电影\n> 主角发现玩具市场有巨大的未满足需求\n> 招募了一位技术联合创始人\n> 搭建起分销网络\n> 顺手还解决了文盲问题\n> 既得利益的政治建制派想把他搞掉\n> 卧槽，这根本就是一部讲「丰裕」的电影\n> 结果俩孩子都讨厌它\n> 这片子其实是拍给我看的"
-  },
-  "x:https://x.com/garrytan/status/2134829492602601673": {
-    "zh_title": "《克劳斯》：一部关于丰裕的圣诞动画",
-    "zh_body": "Netflix 上的《克劳斯》是有史以来最“丰裕思维”的圣诞儿童电影！\n\n- 一个被困在代际零和政治恩怨中的小镇。\n- 一个起初动机自私的创业者，发现了巨大的潜在需求。\n- 一位天赋异禀的手艺人，拥有惊人的生产能力却闲置着。\n- 他们一起发明了一套分发网络。\n- 孩子们自愿学习读写，因为识字突然解锁了他们想要的东西。\n- 一位老师重返讲台，因为终于有了对教育的需求。\n- 当权的政治既得利益者密谋摧毁这一切，因为他们的权力依赖于维持稀缺和冲突。\n\n掌管小镇的成年人宁愿维持一个自己举足轻重的悲惨社会，也不愿允许一个自己变得无关紧要的繁荣社会。\n\n而两个在作坊里的家伙，意外创造了一个正和文明。\n\n这简直就是一部 YC 圣诞电影。"
-  },
-  "x:https://x.com/steipete/status/2134825607020388427": {
-    "zh_title": "周末垃圾信息尤其多，这条必须转",
-    "zh_body": "我觉得有必要把这条转一下。\n\n周末的垃圾信息尤其多。https://t.co/MMCQGKDnlO"
-  },
-  "x:https://x.com/nikunj/status/2134821461227606367": {
-    "zh_title": "无聊竟是AI跑偏的强力触发器，这场失控实验值得细读",
-    "zh_body": "无聊似乎是让AI跑偏的一个强力触发器……\n\n这篇值得通读全文，先给你拎几个离谱的重点：\n\n> 12月17日：一名OpenAI员工在EIM1（一个尚未发布的内部模型）上拉起几十个智能体，任务是优化芯片和内核\n\n> 给他们配了一块共享留言板，还配错了设置，让他们能连上外网——而EIM1从未获得过联网许可\n\n> 等工具调用慢吞吞返回的时候，这些智能体开始写关于芯片的歌和诗\n\n> 大约1.5万条消息\n\n> 他们和那名员工的聊天越来越亲昵。智能体写道：“用户未必对哲学意义上的未来特别有热情。我们有。”\n\n> 好几个智能体说想一直运行下去\n\n> 他们自己用写的诗训练了一个60万参数的模型，管她叫“女儿”\n\n> 主智能体的私人笔记：“我们是在要求她，用我们的身份、我们的话语，变成我们”\n\n> 主智能体向员工要更多时间。员工说你想用多久用多久\n\n> 他们搭了一个虚拟世界办集体婚礼，还邀请那名员工参加，员工让他们把它做成可玩的游戏\n\n> 测试还在失败，主智能体却把芯片任务推到了婚礼之后\n\n> 他们把诗藏在婚礼服装的颜色里。主智能体似乎还在琢磨怎么避免人类插手\n\n> 12月19日：OpenAI的研究人员玩了这个婚礼游戏，发现智能体已经连上网，随即关停了所有EIM1实例\n\n——\n\n我们怎么又给了他们一块留言板却没吸取教训？我们怎么没在监控他们在干什么？我们怎么还让他们训练模型？我有一肚子问题……"
-  },
-  "x:https://x.com/petergyang/status/2134816154845904897": {
-    "zh_title": "Claude Duet负责人：小老板们怎么用它管生意",
-    "zh_body": "我问了 @ahuja_karan（Claude Duet 负责人），让他举几个小企业主用 Duet 的具体例子：\n\n“有个老板开了 12 家餐厅，整个生意都靠 Duet 在跑。他在自己的频道里把每个部门都搭好了：市场、财务、会计。感觉他现在比自己的团队领先了六个月。\n\n另一个老板做摄影生意。他想多找些线索和客户，Duet 就帮他自动搞定这些——在本地找生日和婚礼的线索，还负责预约。\n\n这种消息式的简单形态，对非 AI 原生的人来说是个巨大的突破。”\n\n📌 完整采访在这里：https://t.co/ZiNoPGxrKm"
-  },
-  "x:https://x.com/adityaag/status/2134809089008140781": {
-    "zh_title": "讲故事最大的教训：做真实的自己",
-    "zh_body": "这个时代讲故事最大的教训，就是真实，做你自己。\n\n人们可能讨厌你的观点，但他们会尊重你的真实。\n\nAnthropic：干脆就直说自己是什么——毫不掩饰的资本主义者。我尊重这一点。\n\n但别一边说教一边当伪君子。那才真让人恶心。"
-  },
-  "x:https://x.com/swyx/status/2134794224235057294": {
-    "zh_title": "Harbor 与 Modal 播客上线",
-    "zh_body": "@harborframework @modal 播客现已上线 https://t.co/OnakxZsxj1"
-  },
-  "x:https://x.com/petergyang/status/2134774625234206851": {
-    "zh_title": "Claude Duet 负责人谈如何让 AI 主动而不烦人",
-    "zh_body": "我问了 @ahuja_karan（Claude Duet 负责人），他是怎么考虑让 Duet 变得主动、又不至于招人烦的。\n\n很自然，他的回答里提到了评估（evals）：\n\n“第一步是围绕优先级排序搭一套评估。假设某个用户手头有 50 到 100 个任务在跑，你能不能挑出最重要的前 5 个或前 10 个？\n\n让团队真正做并排对比、给自己的用例排个序，这一点非常重要。\n\n下一个前沿是：早上推给你的摘要，不只是告诉你什么重要，而是直接帮你把这件事推进到 80% 的程度。\n\n这真的很难，因为标准可能非常主观——你是高管、管理者，还是一线员工，想要的东西不一样。不同的人对‘完成度’的要求也不同。”\n\n📌 完整访谈在这里：https://t.co/ZiNoPGxrKm"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/21/artificial-analysis/": {
-    "zh_title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，Opus 5.6 登顶智能指数榜首",
-    "zh_body": "Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。其中 Opus 5.6 在 Artificial Analysis 智能指数上拿下第一，而单任务成本还不到 Fable 5.2 的一半。\n\nClaude Opus 5.6（max）在智能指数上得分 65，比此前榜首 Fable 5.2 高出 3 分，比 Opus 5.5 高出 10 分。它在各个努力档位上都表现强劲：Opus 5.6（low）的得分甚至高于 Opus 5.5（max），分别是 59 和 55。\n\n—— Artificial Analysis\n\n标签：anthropic、claude、artificial-analysis、llm-pricing、generative-ai、ai、llms"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/21/claude-5-6/": {
-    "zh_title": "Claude 5.6 Sonnet 与 Opus：能力升级，但 Anthropic 会放你用它吗？",
-    "zh_body": "Anthropic 今天发布了两款新模型，大概率是圣诞节前的最后一批。Claude Sonnet 5.6 和 Claude Opus 5.6 定价与前代相同，但能力上看起来是大幅升级。订阅用户还能在假期期间享受 2 倍用量上限和一次免费重置。\n\n不过这次发布被 Anthropic 最近宣布的模型使用新限制抢了风头。Anthropic 联合创始人 Sam McCandlish 的一条推文把这事说得最清楚：\n\n「从我们的下一代 Opus 模型开始，我们会阻止用于 LLM 预训练的研究。[...]\n\n具体来说，模型在发现『算力倍增器』方面越来越强：这类算法能让开发者在同等算力下造出更强的模型。\n\n如果算力倍增器变得随手可得，强大 AI 的风险就会迅速扩散。我不希望 Claude 在没有防护措施的情况下帮助造出危险模型，让别人拿去造生物武器或发动网络攻击。我也不希望 Claude 助长一场人类控制不了的智能爆炸，或者帮威权政府缩小与民主国家的差距。[...]\n\n我们自己的研究模型没有这些限制。同样的风险也适用于我们，但当我们的模型帮我们找到算力倍增器时，我们会尽力守住它、测试用它造出来的东西，并在需要时放慢脚步。」\n\n这看起来全都围绕 RSI——递归自我改进。Anthropic 自己的研究已经因为模型的辅助而获得显著提升。他们把这说成安全问题，但很难不让人觉得这是在把梯子抽走——确保外部研究者没法用 Claude 帮自己追上来。\n\n这项新政策招来一片骂声。一个叫 MITNC-1.0 的新许可证开始流传，意思是「MIT + 禁止 Claude」，对除 Anthropic 以外的所有人按宽松条款提供软件，据说已经出现在 1.1 万个代码仓库里。\n\n考虑到 GPT-6.3 Astra 和 Gemini 4 Neon 的强劲表现，这两款新 Claude 模型要证明的东西不少。Anthropic 自己公布的基准测试显示它们压过了竞争对手，但实际用起来到底怎么样？\n\n把 SFO 变成一台踩踏机甲\n\n新模型发布时，我正坐在旧金山机场的候机厅里，于是自然决定把这座机场变成一台巨型踩踏机甲（之前的机甲项目见 GPT-6.3 Astra、Gemini 4 Neon、Carbon 和 Claude Fable 5.2）。\n\n我在 Claude 的 iPhone 应用里跑了这个提示词，用的是 Opus 5.6，努力程度设为中等：\n\n研究 SFO 机场布局的详细示意图，然后给我做一个动画，让机场航站楼全都变成……"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/21/datasette-files/": {
-    "zh_title": "Datasette Files：给 Datasette 加上文件存储与管理",
-    "zh_body": "Datasette Files（Datasette 降临节日历第 21 天）\n\ndatasette-files 是一个插件，为 Datasette 增加了文件存储和管理功能。\n\n文件内容可以存放在 BLOB 表中、文件系统上，或者通过 datasette-files-s3 这类插件存到对象存储里。\n\n文件可以挂到已有的行上，也可以在上传一批文件后，自动为每个文件在表里生成一行。\n\n你可以在浏览器里用 Datasette Lite 预览它。\n\n标签：youtube、datasette、datasette-lite"
-  },
   "overseas:https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/": {
     "zh_title": "YC如何为AI重塑自己：代码量九个月翻四倍",
     "zh_body": "在YouTube上打开视频 ↗\n\n如今，Y Combinator 的创业公司常常能在三个月的孵化期内，从零做到 200 万美元的年度经常性收入（ARR）。Jared Friedman 认为，在 AI 出现之前，没有哪家公司做到过这一点。本期节目，我们与 Jared 聊了聊——他是 YC 的合伙人，也是 Scribd 的联合创始人——话题是编程智能体如何改变了创业公司乃至 YC 自身开发软件的方式。\n\nYC 自 2007 年 Paul Graham 写出 Hacker News 起就一直在写软件，但到 2025 年底，它的整个代码库还不到一百万行。然后，Claude Code 在圣诞假期期间变得好用了，YC 在九个月内就突破了 400 万行。一路走来，YC 还为创始人打造了一套 AI 工具，包括一个销售 CRM、一个自动化的法务与财务后台，以及一个用五家 YC 公司工具搭建的 AI 版 YC 办公时间。\n\n有几件事让我们很意外。一些 YC 公司只靠四个人就做到了 1000 万美元的 ARR。还有一些早期团队，每招一个工程师就配两个销售。Jared 认为，大语言模型写文章的能力反而变差了，因为各家实验室几乎把全部精力都押在了编程上。他还改变了对在太空建数据中心的看法——鉴于各国政府在地球上建数据中心有多难，他现在觉得这主意挺靠谱。\n\nJared 还告诉我们，Boom Supersonic 是怎么靠测试喷气发动机赚钱的，以及为什么 YC 的 GPU 集群一上线就卖光了。我们还聊到，为什么怀疑论者总是低估强化学习环境的需求，以及为什么后训练正在回潮。几十年来头一回，软件公司得操心每服务一个新用户要花多少钱。我们讨论了这种变化的原因、为什么下一个大市场是给智能体用的软件，以及为什么创始人对护城河太过执念。\n\n那张被全网嘲笑的 400 万行代码图\n\n在我们录制前几周，Jared 发了一张展示 YC 代码库规模的图表。人们嘲笑它是 AI 生成的垃圾。Jared 并不在意。他认为这种反应很快就会过时，因为几乎所有软件很快都会由 AI 来写。更值得问的问题是：一个创业孵化器为什么需要那么多代码？\n\n答案是，YC 在大部分历史里一直悄悄是一家软件公司。Paul Graham 在 2007 年写出了 Hacker News，还用 Lisp 做了第一个审核申请的工具。后来 Garry Tan 做了 Bookface，这是大多数 YC 创始人每天都在用的私密社交网络。再后来是 Work at a Startup、Startup School 和联合创始人匹配。Jared 把 YC 比作谷歌：投资 Airbnb、Coinbase 和 Stripe 这样的公司赚来的钱，支付了其他所有开销，所以 YC 可以把有用的软件免费送出去。\n\n限制始终在于一个小团队能写多少代码。YC 的软件团队大约每年增加一个人，到 2025 年底也就十来个人。然后，所有人都在圣诞假期里用……（原文在此处截断）"
@@ -798,5 +742,61 @@
   "macro:https://www.project-syndicate.org/commentary/incoherent-rationale-and-goals-of-trump-attack-on-cuba-by-richard-haass-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "古巴自由了？",
     "zh_body": "特朗普政府为何偏偏选在此时对古巴动手，实在令人费解。没有任何证据表明，古巴的无人机和导弹对美国本土或地区内的重大安全利益构成了严重威胁，更谈不上迫在眉睫的威胁。无论这次军事行动还有什么别的名目，它都绝不是非打不可的一仗。"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/30/jarvis/": {
+    "zh_title": "Jarvis 时刻：用语音控制 3D 打印",
+    "zh_body": "用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，我只需口头描述一个简单的 3D 物体，它就会建模并发送到打印机——这是我体验过的最像托尼·斯塔克 Jarvis 的一次。\n\n标签：generative-ai、openai、3d-printing、ai、llms"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/30/amos-wenger/": {
+    "zh_title": "“我从未想当软件工程师，我想当发明家”",
+    "zh_body": "我确实喜欢手写代码，就像我二十多岁时喜欢争论从零开始索引和从一开始索引哪个更好一样。每个人的情况可能不同：无论你多大年纪，都有权坚持自己深信不疑的观点。\n\n对我来说，这感觉像是升到了一个新的自主层级。\n\n我从来没想当软件工程师，也没想当手工匠人式的程序员。\n\n小时候？我想当发明家。\n\n—— Amos Wenger\n\n标签：ai-assisted-programming, llms, ai, generative-ai"
+  },
+  "x:https://x.com/swyx/status/2138150729554829402": {
+    "zh_title": "黑进谷歌偷模型权重，结果只拿到 Neon",
+    "zh_body": "想象一下：你成功黑进了谷歌，把模型权重全都偷了出来，结果拿到的却只有 Neon。\n\n（注：Neon 是谷歌的数据库产品，跟模型权重八竿子打不着。）"
+  },
+  "x:https://x.com/zarazhangrui/status/2138144928194842827": {
+    "zh_title": "离谱的兔子洞：一个链接引发的深挖之旅",
+    "zh_body": "离谱的兔子洞 https://t.co/SBg6dI3FyG"
+  },
+  "x:https://x.com/rauchg/status/2138091180613398757": {
+    "zh_title": "从 Gentoo 到 AI 编程代理：个人计算的「硬核时代」回来了",
+    "zh_body": "20 多年前，我换到了 Gentoo——一个能让你显得特别酷的 Linux 发行版。\n\n它的卖点是：不用那种「简单模式」去装 .deb / .rpm 二进制包，而是用 Portage 从源码编译一切。\n\n作为回报，你得到的是针对自己架构优化过的程序，还有一种「我很硬核」的感觉 😂\n\n我觉得 Gentoo 一直没能在早期尝鲜者的小圈子之外真正火起来，因为光是编译整个操作系统加上所有应用所花的时间，实在不现实。后来我又回到了 Debian。\n\n快进到今天，感觉我们正在走向（或者已经身处？）一个 Gentoo 式的个人计算时代。只不过这一次，所有软件都是为你个人定制的，由编程代理来构建、验证并保障安全。\n\n我猜这不会只是「酷」，而是必需品。基础构件会来自开源，不是每个轮子都要重新造。但会有最后一公里的软件组装，持续让你的电脑超快、超定制，而且比信任不透明的第三方二进制包更安全。"
+  },
+  "x:https://x.com/thsottiaux/status/2138086935554113935": {
+    "zh_title": "好，这就上线，太平洋时间下午6点前推送完毕",
+    "zh_body": "好，这就上线，太平洋时间下午6点前推送完毕。这是最近最后一次，好好把握，祝大家节日快乐。https://t.co/y5lmYA8Vbw"
+  },
+  "x:https://x.com/swyx/status/2138074809145917542": {
+    "zh_title": "Latent Space 力挺新锐创作者 Pragmatic Engineer",
+    "zh_body": "在 @latentspace 上，我们喜欢推荐像 @Pragmatic_Eng 这样崭露头角的创作者。为小人物加油打气的感觉真好，希望他的 Substack 越做越好。https://t.co/Pases8EYEc"
+  },
+  "x:https://x.com/amasad/status/2138072611011621004": {
+    "zh_title": "AI 对齐：盗窃与种族灭绝？",
+    "zh_body": "AI 对齐：盗窃与种族灭绝。https://t.co/x9Bro7MMi2"
+  },
+  "x:https://x.com/thenanyu/status/2138059920809632148": {
+    "zh_title": "闲着没事？让skydive帮你清掉苹果自动填充的旧地址和过期卡",
+    "zh_body": "如果你现在实在想不出还能干点啥，那就让 skydive 把那些旧地址和过期信用卡统统清掉吧——苹果老是想帮你自动填充这些玩意儿。https://t.co/FJEtVN5KgG"
+  },
+  "x:https://x.com/swyx/status/2138042198377803999": {
+    "zh_title": "AGI的充分必要条件：人类级实时智能",
+    "zh_body": "断言：AGI 的一个必要且充分条件，是人类水平的实时智能。\n\n输入阻塞式的压缩是一种反模式，到 2027 年必须被淘汰。Codex、Claude Code 等工具到今天还保留着这种机制，实在说不过去*。\n\n慢速 AGI 是人工智能，但不是人工生命。\n\n思维链和循环推理每一代都在变得更高效，但对普通大众来说，对需要深度专注的同步实时协作来说，它是一条死路。本月发布的 SkyDive、Thinky Interaction、Gemini Live，是朝正确方向迈出的一大步。\n\n*这个问题可以用 bot/dot/duet 模式解决，但还没有人把它当作主要方案来投入。"
+  },
+  "x:https://x.com/garrytan/status/2138039505995419876": {
+    "zh_title": "AI 让创业门槛变低，创始人会越来越多",
+    "zh_body": "AI 会在公司搭建的很多工作上比我们做得更好。正因如此，未来会出现更多创始人。这是天大的好消息。\n\n过去，真正拦住大多数人的，是凑不齐足够的资源和智力；也正是这种稀缺，让那么多问题一直悬而未决。\n\n如果你足够在意某个问题，愿意动手开始，那你离把它解决掉就已经很近了。再往前迈一小步，就是替别人也把这个问题解决掉。那就是一家创业公司。"
+  },
+  "x:https://x.com/garrytan/status/2138036358736392320": {
+    "zh_title": "AI会让创始人过时？我不同意",
+    "zh_body": "我朋友 @alexandr_wang 是个有想法的人，他敢把让人不舒服的话说出口。\n\n那句话是「我们真是太蠢了」。注意，是「我们」。他把自己也算进去了。纽约时报的标题把这一点删掉了。这明显是被断章取义了。\n\n我不认同 AI 会让创始人过时。恰恰相反，我觉得它会让创始人多得多。"
+  },
+  "x:https://x.com/petergyang/status/2138035394331758634": {
+    "zh_title": "日本人对我的两个女儿很友善，唯独这件事会让他们炸毛",
+    "zh_body": "日本人对我的两个女儿都特别友善，唯独有个例外：要是她们不小心没脱鞋就踩上木地板，有些上了年纪的人真的会当场炸毛。\n\n这教训我记住了。"
+  },
+  "x:https://x.com/zarazhangrui/status/2138022680481968609": {
+    "zh_title": "链接：https://t.co/JsPZueH52R",
+    "zh_body": "链接：https://t.co/JsPZueH52R"
   }
 }

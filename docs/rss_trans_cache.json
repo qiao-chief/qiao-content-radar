@@ -1,16 +1,4 @@
 {
-  "x:https://x.com/danshipper/status/2135195716100424133": {
-    "zh_title": "泰勒定律",
-    "zh_body": "泰勒定律 https://t.co/nEsKgH3n3b"
-  },
-  "x:https://x.com/danshipper/status/2135183769107640476": {
-    "zh_title": "看到 @TylerNishida 的作品登上热门推文，真不错！",
-    "zh_body": "看到 @TylerNishida 的作品出现在这里的头条推文里，真挺酷的！https://t.co/fIkfnO1Y4A"
-  },
-  "x:https://x.com/sama/status/2135179055028662577": {
-    "zh_title": "AI 能让互联网比今天安全得多，我们想和密码学界一起做",
-    "zh_body": "AI 可以帮助让互联网比今天安全得多，我们希望与密码学界合作来实现这一点：https://t.co/M0Yvtde1e0"
-  },
   "macro:https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": {
     "zh_title": "中国国债收益率创新低，引发日本式停滞担忧",
     "zh_body": "居民宁愿存钱也不愿花钱，企业也不愿借贷，投资者正越来越多地把过剩的流动性投入政府债券。"
@@ -798,5 +786,17 @@
   "macro:https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": {
     "zh_title": "中国制造业活动连续第三个月收缩",
     "zh_body": "非制造业PMI为50，高于11月的49.7，结束了连续两个月的收缩。"
+  },
+  "x:https://x.com/zarazhangrui/status/2138401350375633297": {
+    "zh_title": "我做了几款可爱的2027年可打印日历！",
+    "zh_body": "我做了几款可爱的2027年可打印日历！https://t.co/GKXQEaC0iN"
+  },
+  "x:https://x.com/swyx/status/2138376846370885756": {
+    "zh_title": "Latent Space 在 AI Engineer 悉尼站的演讲与完整幻灯片",
+    "zh_body": "@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal 在 @latentspace 上有完整的幻灯片，以及 AI Engineer 悉尼站的演讲：https://t.co/mi7xHpHYij"
+  },
+  "x:https://x.com/mattturck/status/2138332816811450601": {
+    "zh_title": "顶尖机构的自我强化循环",
+    "zh_body": "顶尖机构的自我强化循环：\n\n* 常春藤盟校录取的是最已经被验证过的孩子\n\n* 顶级风投挑选的是最容易看懂、最容易讲清楚的创始人\n\n* 顶级投行挑选的是最有可能被收购的公司\n\n早已注定的成功反过来强化了品牌\n\n周而复始，循环往复"
   }
 }

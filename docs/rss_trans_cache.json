@@ -1,60 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/samsung-approach-to-offshoring-benefits-south-korea-by-keun-lee-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "离岸生产但不外包：三星反超苹果的秘诀",
-    "zh_body": "苹果首款折叠屏手机 iPhone Duo 的发布，比三星率先开创这项技术晚了整整七年——这与 2007 年智能手机革命之初苹果领跑的局面正好相反。这一逆转的部分原因，在于三星选择了把生产放到海外，却没有把生产外包出去。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/canada-india-trade-deal-reflects-broader-effort-by-middle-powers-to-hedge-by-brahma-chellaney-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "中等强国正对冲美国风险",
-    "zh_body": "印度与加拿大新近宣布的贸易协定，反映出两国希望减少对一个奉行胁迫的美国之依赖。唐纳德·特朗普“美国优先”议程的悖论正在于此：他动用一切筹码来榨取让步，反而促使美国的盟友和伙伴联合起来削弱这些筹码。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/recent-wave-of-youth-led-protests-carries-a-stark-lesson-for-vladimir-putin-by-nina-l-khrushcheva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "反抗的幽灵正笼罩着世界的老一代",
-    "zh_body": "俄罗斯总统弗拉基米尔·普京没有从1968年吸取教训——甚至也没有从2026年吸取教训，那一年法国、塞尔维亚、阿尔巴尼亚、印度等地爆发了由年轻人主导的抗议活动。克里姆林宫竭力推行政治服从，包括通过“爱国”学校课程，但这只是在助长一种隐秘却日益壮大的异见。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/data-center-hyperscalers-demand-for-natural-gas-leverage-on-methane-emissions-by-georges-tijbosch-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "超大规模云厂商如何助力削减甲烷排放",
-    "zh_body": "得益于对人工智能基础设施的投资速度，超大规模云厂商有机会为应对气候变化作出重大贡献——并借此赢回一些公众信任。通过利用自身对电力的巨大需求，它们可以大幅减少一种全球“超级污染物”的排放。"
-  },
-  "overseas:https://latent.space/p/ainews-claude-opus-sonnet-5-6/": {
-    "zh_title": "Claude Opus 5.6 与 Sonnet 5.6 发布：智能成本降 10 倍",
-    "zh_body": "Anthropic 今天发布了 Claude Opus 5.6 和 Sonnet 5.6。三天前，它刚宣布限制外部大模型预训练研究，随后引发了 #DeClaude 的反弹。\n\n在 X 上查看帖子 ↗\n\n虽然 Fable 5.2 仍是全球第一的大模型，但 Gemini Neon 和广受好评的 GPT 6.3 Astra 已经大幅缩小了差距，所以是时候放出 Anthropic 一直暗示拥有的两个内部模型之一了：按 Anthropic 8 月和 12 月的风险更新，它们分别是 Model 6 和 Model 7。\n\n智能成本降 10 倍\n\n两个模型维持前代价格：Opus 每百万输入/输出 token 为 4/20 美元，Sonnet 为 2/10 美元，上下文窗口 100 万 token。在 Artificial Analysis 智能指数上，Opus 5.6 以 65 分（最高档）拿下第一。更有意思的是同等智能水平下的成本——相比前几个小版本，效率提升堪称巨大：\n\nOpus 5.6 在低档位得 59 分，每任务 1.42 美元；而 Opus 5.5 在最高档位才 55 分，每任务 12.22 美元！！！\n\nOpus 5.6 在高档位与 GPT-6.3 Astra 最高档位打平（61 分），每任务 2.20 美元对 8.06 美元。\n\nSonnet 5.6 在 xhigh 档位得 57 分，每任务 2.80 美元。在成本重叠的区间，低档位的 Opus 往往更划算。\n\nAnthropic 的一个演示正好接上上周 GPT 拆碎纸机的故事：Opus 5.6 用鼠标和键盘在 13–17 分钟内解开了拼图，五次运行全部成功；Opus 5.5 一次都没完成。另一个演示里，一块兼作电动机的模拟电路板在五次尝试中有三次通过了全部自动设计检查。\n\n总的来说，这是一个非常非常好的模型，只是被一小撮声音极大的研究者给拖累了——他们不认同新出台的、禁止用这些模型做预训练任务的禁令。\n\nAI 推特回顾\n\n头条：Claude Opus 5.6 和 Sonnet 5.6 在安全措施争议中发布\n\n发生了什么\n\nAnthropic 于 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，在编程、3D 模拟和成本效率上都有大幅提升——而发布时机正撞上开发者因新限制 AI 预训练研究而发起的抵制。\n\n模型按原价发布：在 Claude Code 2.1.354 中有人发现 claude-opus-5-6 和 claude-sonnet-5-6（@synthwavedd），加上 The Verge 的报道（@kimmonismus）之后，Anthropic 正式推出这两个模型，上下文窗口 100 万 token，每 token 定价与 5.5 代完全相同（@claudeai、@AnthropicAI、@mikeyk）。\n\n内部 Model 6 公开面世：根据新发布的系统卡（@AndrewCurran_），Opus 5.6 对应 Anthropic 内部的 Model 6（Model 7 暂时仍留在内部），而 Sonnet 5.6 的能力档位与 Opus 5.5 相当，token 价格却只有大约一半（@kimmonismus、@swyx）。\n\n重夺前沿基准第一：Opus 5.6 在 Artificial Analysis 智能指数上以 65 分拿下第一（@ArtificialAnlys），与 OpenAI 尚未发布的……"
-  },
-  "x:https://x.com/steipete/status/2135259805732491376": {
-    "zh_title": "品味过时了，这里越来越挤",
-    "zh_body": "品味过时了。这里越来越挤了。https://t.co/xvT3nKawlu"
-  },
-  "x:https://x.com/thsottiaux/status/2135244540336316427": {
-    "zh_title": "OpenAI 新模型发布：X 平台热议",
-    "zh_body": "https://t.co/rRzUsyFkV8"
-  },
-  "x:https://x.com/thsottiaux/status/2135243751832363451": {
-    "zh_title": "Daybreak 用户们，我们还能改进什么？大小都行",
-    "zh_body": "Daybreak 的用户们，我们还能改进什么？大事小事都可以说。"
-  },
-  "x:https://x.com/levie/status/2135220766698537062": {
-    "zh_title": "代码正在吞掉一切：AI 时代的生产力大爆发",
-    "zh_body": "今年一个重大的变化是，编程实际上正在变成大多数事情。这不是因为今天所有东西都是代码，而是因为 AI 在代码和类代码任务上的表现会好得多，以至于它们会吞并大多数其他工作——因为推动这些领域自动化的激励实在太强了。\n\n智能体在电脑操作、工具使用、自己写代码解决问题、或者利用开源工具完成任务方面已经变得非常强，所以你会看到这些领域相关的工作加速推进。\n\n因此，任何看起来像编程的领域，自动化都会更快起飞。结果是，模型在这些类型的任务上会越来越强。同时会有更多工具和软件被做出来，让这些领域的能力更强。\n\n会形成软件生态，让所有这些功能在智能体的加持下能力大幅提升，甚至可能让智能体使用的软件随着时间推移出现类似 RSI（递归自我改进）那样的提升速度。\n\n网络安全、科学研究、医疗健康、制造业、机器人、游戏、动画、电影、金融，以及数百个其他领域，都是与以下能力高度相关的工作领域：你能多快处理信息、在工作流中（常常是不假思索地）使用工具、以及生成新信息（代码、文档、视频等等）。\n\n所有这些领域都会因为靠近代码而迎来生产力的爆发。随着代码吃掉越来越多的任务，越来越多的领域会随着时间推移被加速。"
-  },
-  "x:https://x.com/garrytan/status/2135212958137589999": {
-    "zh_title": "如果ASI让百花齐放，而不是只开一朵？",
-    "zh_body": "如果ASI（超级智能）让百花齐放，而不是只开一朵，会怎样？\n\n要我说，这不仅可能，而且相当大概率——前提是我们争取开放权重、自由的市场准入和竞争。https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS"
-  },
-  "x:https://x.com/petergyang/status/2135208996432990707": {
-    "zh_title": "我们在日本发现了隐藏的荷兰RPG小镇，太惊艳了",
-    "zh_body": "我们在日本发现了隐藏的荷兰RPG小镇，太惊艳了。抄送 @BillyM2k https://t.co/qAbZKJUCNP"
-  },
-  "x:https://x.com/garrytan/status/2135198937200099395": {
-    "zh_title": "玩笑回应：让有这问题的人都去玩GTA6第二章",
-    "zh_body": "玩笑回应：让所有有这个问题的人至少去玩一下《GTA6》的第二章 https://t.co/rrBiS2cMM4"
-  },
-  "x:https://x.com/zarazhangrui/status/2135197012866093109": {
-    "zh_title": "想摆脱Claude味？试试这个去AI味工具",
-    "zh_body": "如果你想给内容去去Claude味，试试 https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn"
-  },
-  "x:https://x.com/garrytan/status/2135196815456899538": {
-    "zh_title": "是的，没错",
-    "zh_body": "是的 https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6"
-  },
   "x:https://x.com/danshipper/status/2135195716100424133": {
     "zh_title": "泰勒定律",
     "zh_body": "泰勒定律 https://t.co/nEsKgH3n3b"
@@ -798,5 +742,61 @@
   "macro:https://www.project-syndicate.org/commentary/making-pension-funds-more-democratic-could-strengthen-corporate-oversight-by-catherine-howarth-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "让储户在企业问责中拥有发言权",
     "zh_body": "当今的多边体系一直难以对企业权力实现有效的监管，这使得私营实体能够按照自己的意愿塑造跨境经济生活。但劳动人民的退休储蓄可以成为一种制衡力量，前提是储户能在养老基金治理中获得更多发言权。"
+  },
+  "overseas:https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/": {
+    "zh_title": "阿里发布全球第三图像模型与第一语音模型，但不再开源",
+    "zh_body": "老读者都知道，我们一直是 Qwen 的忠实粉丝，认为它是中国 AI 领域的头部力量之一。他们刚刚发布了全球最好的图像模型之一……以及目前最好的 TTS 语音模型。经历过去一年的人事变动后，未来一度不太确定，但这个团队持续证明自己能够稳定地在最前沿交付产品……只是不再默认开源权重了。训练细节方面没有公布任何信息，所以目前只知道这些。\n\n图像方面（推文、博客，Artificial Analysis 排名第三，仅次于 OpenAI 和 MAI）\n\n在 X 上查看帖子 ↗\n\n音频方面（推文，Artificial Analysis 将其评为全球第一的 TTS 模型，超过 Mistral Voxtral、Fish Audio 和 ElevenLabs v4！！）\n\n在 X 上查看帖子 ↗\n\nAI 推特回顾\n\nAnthropic 的企业与隐私争议：设备指纹、零数据保留回退与研究拒绝\n\nClaude Desktop 中发现更多设备指纹：在 Anthropic 移除 Umber Finch 之后，开发者检查了近期 macOS 版本（20.3155.2 和 20.10192.1），记录到另外两套指纹系统——第三方欺诈厂商 Sift，以及一个代号为 Glistening Summit 的疑似内部采集器（@gocacheme、@WildVariable01、@kimmonismus）。\n\n技术发现：据报道，Sift 会传输 77–78 个参数——包括持久音频和 GPU 指纹、CPU 线程数、设备内存、屏幕分辨率和会话 ID——在提交提示词之前，通过一个 1×1 GIF 请求发送到 s-cdn.anthropic.com；Anthropic 官网将 Sift 列为除 Claude for Government 之外所有产品使用（@WildVariable01、@kimmonismus）。Glistening Summit 与 Umber Finch 共用 device_check_token 端点，读取 23 个浏览器/设备属性，支持 WebGL 和 Canvas 指纹，并将部分采集逻辑嵌入加密的 WebAssembly 模块中（@gocacheme、@WildVariable01）。\n\n沙箱 HTTPS 检查：另外，@lahmish 警告称，Claude Chat 的代码沙箱会通过一个 Anthropic 代理解密出站 HTTPS 流量，即使企业版也无法禁用，导致 AWS 令牌等凭据以明文暴露。\n\nClaude Opus 5.6 的零数据保留（ZDR）被撤销：据报道，Anthropic 结束了 Opus 5.6 的广泛 ZDR 保证，直接 API 账户会返回 HTTP 400 错误，Google Cloud 上则返回 403 拦截，除非客户获得单独豁免或接受 30 天的提示词与输出日志记录——被安全标记的提示词最长可延长至 2 年，安全评分保存 7 年（@choblin29）。\n\n企业影响：据报道，Palantir 的平台会屏蔽任何缺少 ZDR 的 Anthropic 模型，因此 Opus 5.6 被挡在门外；而像 day.ai 这样与客户签有不存储合同的初创公司，如果没有逐客户豁免就无法上线该模型；Twin Sun 首席执行官 Dave Lane 称这一变化是“信任的侵蚀”（@choblin29）。\n\n竞争回应：OpenAI 正在推销……"
+  },
+  "x:https://x.com/petergyang/status/2138490568531669016": {
+    "zh_title": "喜欢这篇？免费订阅我的通讯，获取最佳 AI 与产品指南",
+    "zh_body": "如果这篇内容对你有帮助，欢迎免费订阅我的通讯，我会把最实用的 AI 和产品指南发给你。\n\n已有 11 万+ 订阅者，点这里加入：\nhttps://t.co/yz9xcsfrhF"
+  },
+  "x:https://x.com/thsottiaux/status/2138488687654748540": {
+    "zh_title": "OpenAI高管致歉：我们发布得太密集了",
+    "zh_body": "我想说一声：对不起。\n\n我们在12月发布的东西太多了，这件事本该更透明一些。GPT-6.3 Astra、原生音视频理解、Codex 的 Persistent 模式、Skydive、GPT-Live-1.2 和 GPT-Ada，全都在几周内上线，确实过于密集了。不管我们当时出于什么理由。\n\n我们给了你们 Astra 三倍的用量。后来我发现，随着你们使用，这个数字在往下掉，于是我好几次出手干预。\n\n你们不该为了搞清楚今晚睡前还能不能用，就得去开 X 的通知。我觉得这不对，你们值得更好的开发者体验。\n\n很多人问这是怎么发生的。在这里，什么时候重置你们的速率限制，是由人来决定的。而这一次，那个人就是我。\n\n我查过日志，可以确认：在我把它关掉之前，速率限制一直完全按设计运行。\n\n我知道，当我说“这是今年最后一次重置”时，有些人现在更不信我了。我理解，光靠一句道歉也补不回来。为了完全透明起见：我宣布今年最后一次重置的时候，其实已经排好了下一次。明天见。"
+  },
+  "x:https://x.com/rauchg/status/2138481898263556439": {
+    "zh_title": "Vercel 更新安全指南：P-256/Ed25519 正式弃用",
+    "zh_body": "已更新 https://t.co/HGcPB1iDyM，加入最新指南。P-256/Ed25519 现已正式弃用。"
+  },
+  "x:https://x.com/petergyang/status/2138460521330598397": {
+    "zh_title": "我预测HBO新版《哈利·波特》最终会比《权力的游戏》更火",
+    "zh_body": "我预测，等HBO新版《哈利·波特》全部播完时，它会比《权力的游戏》更受欢迎（而且他们也没法把结局搞砸，因为结局早就写好了）。\n\n而且，能有部HBO的剧可以跟孩子们一起看，也挺好的。"
+  },
+  "x:https://x.com/swyx/status/2138456364330443216": {
+    "zh_title": "Pangram误报率高得离谱，别被营销忽悠了",
+    "zh_body": "各位，Pangram 的误报率高得吓人。他们居然在宣传能精确到句子级别的检测！？？！你知道要积累多少信息熵，才能对一个文本“100% 确定”是 AI 写的吗？*\n\n我真是服了，你们就这么想相信这套说辞，以至于被这种鬼话忽悠，还把一个可怜人逼到低头认错，就为了一个不靠谱的工具**。你们有没有想过，有些人写得实在太多了，以至于 AI 反而像他们，而不是反过来？\n\n没错，确实有办法“写得像人”，我在自己的写作训练营里也教过。但很多人不会，这也没关系。都给我消停点，去解决真正造成的伤害，别像一群看热闹的闲人那样揪着措辞不放。\n\n*而且这还得是你提前知道用的是哪个模型。\n\n**a16z 觉得这是个好生意，可能确实如此，它甚至可能是业界最先进的。但你们也太把营销当回事了，哥们。"
+  },
+  "x:https://x.com/zarazhangrui/status/2138455042109985173": {
+    "zh_title": "圣诞礼物：48小时重设计20+人网站",
+    "zh_body": "我们给20多个人重新设计了网站，当作圣诞礼物！全部在短短48小时内完成 https://t.co/JGlHMfD2kq"
+  },
+  "x:https://x.com/rauchg/status/2138454083388518872": {
+    "zh_title": "Vercel 为你保驾护航 🔒",
+    "zh_body": "Vercel 为你保驾护航 🔒 https://t.co/iJljdYiky5"
+  },
+  "x:https://x.com/rauchg/status/2138451554386813098": {
+    "zh_title": "每一粒沙，都是一个合并的 PR",
+    "zh_body": "每一粒沙，都是一个合并的 PR。\n\n2026 年，我们见证了巨大的加速。\n\n2027 年，只会更快。https://t.co/iB97ZKO3Ls"
+  },
+  "x:https://x.com/petergyang/status/2138443332359700723": {
+    "zh_title": "对普通人来说，AI 的「性格」比智商更重要",
+    "zh_body": "对大多数普通人来说，我觉得「智能」这个模型属性其实没有大家想的那么重要。\n\n我认为大多数人更偏爱那种智能够用、但性格特别讨喜的 AI。"
+  },
+  "x:https://x.com/swyx/status/2138431656059109403": {
+    "zh_title": "2027年首届AIE大会分论坛主题敲定",
+    "zh_body": "2027年首届@AIE大会的分论坛主题已经敲定（https://t.co/DyS71jdVe3），涵盖：\n\n• 评估（Evals）\n• 图（Graphs）\n• 安全\n• 前沿AI\n• 主权AI\n• 上下文（MCP）\n• 结果引擎\n• 可验证系统\n• System One 模型\n• 产品工程\n• 技术领导力\n\n征稿（CFP）明天截止。\n订阅用户可享最后时刻折扣，详情见\n\n伦敦见！"
+  },
+  "x:https://x.com/realmadhuguru/status/2138414517575107061": {
+    "zh_title": "AI 对医疗的影响，可能先体现在患者提问的质量上",
+    "zh_body": "AI 对医疗健康领域的影响，一个领先指标可能是：患者用 AI 研究自己的病情后，带给医生的问题质量。\n\n我想知道，医生们是否已经注意到这类对话在深度、广度和严谨性上有所提升——尤其是在那些难以确诊的健康问题上。\n\n最近我分别看了两位不同的医生，都带上了我用 AI 做的研究。他们觉得其中一些意想不到的假设是合理的，也很欣赏我建议的检查项目所体现的创造力。两位医生都请我分享详细笔记，并后续跟进。\n\n考虑到我们才刚进入 AI 应用的早期阶段，它的很多影响可能还发生在医疗旅程的前段——患者研究、医患对话和诊断探索。\n\n对健康结果的大规模影响，还需要更长时间才能衡量。\n\n很好奇有没有人看到过这方面的数据，或者医生们是否在自己的诊疗实践中普遍观察到了这种现象。"
+  },
+  "x:https://x.com/zarazhangrui/status/2138401420961546547": {
+    "zh_title": "链接：https://t.co/YrV83bWo1K",
+    "zh_body": "链接：https://t.co/YrV83bWo1K"
+  },
+  "macro:https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": {
+    "zh_title": "中国制造业活动连续第三个月收缩",
+    "zh_body": "非制造业PMI为50，高于11月的49.7，结束了连续两个月的收缩。"
   }
 }

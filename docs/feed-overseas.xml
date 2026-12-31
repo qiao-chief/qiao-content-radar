@@ -6,6 +6,40 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] 阿里发布全球第三图像模型与第一语音模型，但不再开源</title>
+    <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
+    <guid isPermaLink="false">overseas-6304fdb78a9cc9b4</guid>
+    <pubDate>Thu, 31 Dec 2026 14:33:49 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>老读者都知道，我们一直是 Qwen 的忠实粉丝，认为它是中国 AI 领域的头部力量之一。他们刚刚发布了全球最好的图像模型之一……以及目前最好的 TTS 语音模型。经历过去一年的人事变动后，未来一度不太确定，但这个团队持续证明自己能够稳定地在最前沿交付产品……只是不再默认开源权重了。训练细节方面没有公布任何信息，所以目前只知道这些。</p>
+<p>图像方面（推文、博客，Artificial Analysis 排名第三，仅次于 OpenAI 和 MAI）</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>音频方面（推文，Artificial Analysis 将其评为全球第一的 TTS 模型，超过 Mistral Voxtral、Fish Audio 和 ElevenLabs v4！！）</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>AI 推特回顾</p>
+<p>Anthropic 的企业与隐私争议：设备指纹、零数据保留回退与研究拒绝</p>
+<p>Claude Desktop 中发现更多设备指纹：在 Anthropic 移除 Umber Finch 之后，开发者检查了近期 macOS 版本（20.3155.2 和 20.10192.1），记录到另外两套指纹系统——第三方欺诈厂商 Sift，以及一个代号为 Glistening Summit 的疑似内部采集器（@gocacheme、@WildVariable01、@kimmonismus）。</p>
+<p>技术发现：据报道，Sift 会传输 77–78 个参数——包括持久音频和 GPU 指纹、CPU 线程数、设备内存、屏幕分辨率和会话 ID——在提交提示词之前，通过一个 1×1 GIF 请求发送到 s-cdn.anthropic.com；Anthropic 官网将 Sift 列为除 Claude for Government 之外所有产品使用（@WildVariable01、@kimmonismus）。Glistening Summit 与 Umber Finch 共用 device_check_token 端点，读取 23 个浏览器/设备属性，支持 WebGL 和 Canvas 指纹，并将部分采集逻辑嵌入加密的 WebAssembly 模块中（@gocacheme、@WildVariable01）。</p>
+<p>沙箱 HTTPS 检查：另外，@lahmish 警告称，Claude Chat 的代码沙箱会通过一个 Anthropic 代理解密出站 HTTPS 流量，即使企业版也无法禁用，导致 AWS 令牌等凭据以明文暴露。</p>
+<p>Claude Opus 5.6 的零数据保留（ZDR）被撤销：据报道，Anthropic 结束了 Opus 5.6 的广泛 ZDR 保证，直接 API 账户会返回 HTTP 400 错误，Google Cloud 上则返回 403 拦截，除非客户获得单独豁免或接受 30 天的提示词与输出日志记录——被安全标记的提示词最长可延长至 2 年，安全评分保存 7 年（@choblin29）。</p>
+<p>企业影响：据报道，Palantir 的平台会屏蔽任何缺少 ZDR 的 Anthropic 模型，因此 Opus 5.6 被挡在门外；而像 day.ai 这样与客户签有不存储合同的初创公司，如果没有逐客户豁免就无法上线该模型；Twin Sun 首席执行官 Dave Lane 称这一变化是“信任的侵蚀”（@choblin29）。</p>
+<p>竞争回应：OpenAI 正在推销……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is</p>
+<p>Images (tweet, blog, AA ranks #3 imagen model after OAI and MAI)</p>
+<p>View post on X ↗</p>
+<p>Audio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!)</p>
+<p>View post on X ↗</p>
+<p>AI Twitter Recap</p>
+<p>Anthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals</p>
+<p>Additional device fingerprinting found in Claude Desktop: Following Anthropic&#x27;s removal of Umber Finch, developers inspected recent macOS builds (20.3155.2 and 20.10192.1) and documented two additional fingerprinting systems—third-party fraud vendor Sift and an apparently in-house collector codenamed Glistening Summit (@gocacheme, @WildVariable01, @kimmonismus).</p>
+<p>Technical findings: Sift reportedly transmits 77–78 parameters—including persistent audio and GPU fingerprints, CPU thread count, device memory, screen resolution, and session IDs—to s-cdn.anthropic.com via a 1×1 GIF request prior to prompt submission; Anthropic&#x27;s site lists Sift for all products except Claude for Government (@WildVariable01, @kimmonismus). Glistening Summit shares Umber Finch&#x27;s device_check_token endpoint, reads 23 browser/device attributes, supports WebGL and Canvas fingerprinting, and embeds part of its collection logic in an encrypted WebAssembly module (@gocacheme, @WildVariable01).</p>
+<p>Sandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat&#x27;s code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext.</p>
+<p>Zero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29).</p>
+<p>Enterprise impact: Palantir&#x27;s platform reportedly block</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] AI代理如何重塑美国医疗：从理赔申诉到保险回款</title>
     <link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link>
     <guid isPermaLink="false">overseas-64911b6546c7f297</guid>
@@ -113,86 +147,6 @@
 <p>As a kid? I wanted to be an inventor.</p>
 <p>&amp;mdash; Amos Wenger</p>
 <p>Tags: ai-assisted-programming, llms, ai, generative-ai</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 计算的未来是一场对话：Deepgram 的 Kwindla 谈语音 AI</title>
-    <link>https://latent.space/p/dailygram/</link>
-    <guid isPermaLink="false">overseas-58d7e626d571d4de</guid>
-    <pubDate>Wed, 30 Dec 2026 05:57:06 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/dailygram/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>你问会议礼宾该去听哪场演讲。它找到合适的场次，告诉你正确的房间号。你花了多少时间听“死寂”？</p>
-<p>Daily 联合创始人、Deepgram 开源负责人 Kwindla Hultman Kramer 围绕 AI Engineer World’s Fair 的礼宾场景做了一套语音基准测试。他的目标是在 95 分位下，首个回答 token 在 1.5 秒内出现。一些最准确的模型达不到这个标准。而且打电话的人还得等第一个音频词出来。</p>
-<p>三个值得听的时刻</p>
-<p>31:48 如果按首个回答时间给排行榜排序，你会选哪个模型？</p>
-<p>46:00 编程智能体可以暂停下来压缩上下文。那如果在一句话说到一半时挂断电话，会发生什么？</p>
-<p>1:07:24 一辆救护车经过。转录文本看起来没问题。但打电话的人听到答案了吗？</p>
-<p>Kwindla 的基准测试 · 他在 AI Engineer 的演讲 · Daily 的公告</p>
-<p>在开场部分，看 Skydive 玩 2048，并回顾我们与 Ari Weinstein 在 DevDay 的对话。</p>
-<p>我们的赞助商 · GiveDirectly 直接把现金送到贫困人群手中。</p>
-<p>章节</p>
-<p>00:00 Skydive 玩 2048
-02:30 Ari Weinstein 在 DevDay
-03:45 Kwindla 的演示
-05:42 GiveDirectly
-06:32 为什么人们不看好视频通话
-07:27 Daily 加入 Deepgram
-11:06 全球网络能给你带来什么
-14:44 客户支持找到了语音的用武之地
-19:44 打电话的人能等多久？
-22:15 在 Pipecat 里搭建一场对话
-25:54 为什么 GPT-4.1 留了下来
-27:43 语音到语音 vs. 流水线
-31:48 AI Engineer 礼宾基准测试
-37:12 转录文本里消失了什么？
-40:50 同一批 YC 的两位创始人
-43:47 早期互联网做对了什么
-46:00 为什么语音智能体不能停下来压缩上下文
-47:04 Kwindla 的五个软件原语
-50:55 当模拟来电者出错时
-55:13 Newton、PalmPilot 和 iPhone
-57:49 如何训练应对打断
-1:06:23 把第一句话说出口
-1:07:24 通话中途有救护车经过
-1:11:20 走进 Apriel Voice
-1:13:12 独立的 Pipecat 基金会</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air?    
-Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, built a voice benchmark around the AI Engineer World’s Fair concierge. His target is a first answer token within 1.5 seconds at the 95th percentile. Some of the most accurate models miss it. And the caller still has to wait for the first word of audio.    
-Three moments to listen for</p>
-<p>31:48 Which model would you pick if you sorted the leaderboard by time to first answer?</p>
-<p>46:00 A coding agent can pause to compact its context. What happens if you stop a phone call mid-sentence?</p>
-<p>1:07:24 An ambulance passes. The transcript looks fine. Did the caller hear the answer?
-    
-Kwindla’s benchmark · His AI Engineer talk · Daily’s announcement    
-In the intro, watch Skydive play 2048 and revisit our DevDay conversation with Ari Weinstein.    
-Our sponsor · GiveDirectly sends cash directly to people living in poverty.    
-Chapters    
-00:00 Skydive plays 2048
-02:30 Ari Weinstein at DevDay
-03:45 Kwindla’s demos
-05:42 GiveDirectly
-06:32 Why people bet against video calls
-07:27 Daily joins Deepgram
-11:06 What a global network buys you
-14:44 Customer support finds a use for voice
-19:44 How long can a caller wait?
-22:15 Building a conversation in Pipecat
-25:54 Why GPT-4.1 stuck around
-27:43 Speech-to-speech versus a pipeline
-31:48 The AI Engineer concierge benchmark
-37:12 What disappears from a transcript?
-40:50 Two founders from the same YC batch
-43:47 What the early web got right
-46:00 Why voice agents can’t stop to compact
-47:04 Kwindla’s five software primitives
-50:55 When a simulated caller gets it wrong
-55:13 The Newton, the PalmPilot and the iPhone
-57:49 How to train for interruptions
-1:06:23 Getting the first sentence out
-1:07:24 An ambulance goes by mid-call
-1:11:20 Inside Apriel Voice
-1:13:12 An independent Pipecat Foundation</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 2026年回顾：从Ai2到Trillium，慢下来的一年</title>

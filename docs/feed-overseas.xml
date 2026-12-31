@@ -6,6 +6,81 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] AI代理如何重塑美国医疗：从理赔申诉到保险回款</title>
+    <link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link>
+    <guid isPermaLink="false">overseas-64911b6546c7f297</guid>
+    <pubDate>Thu, 31 Dec 2026 06:45:31 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Commure 的 AI 代理现在撰写并发送了 70% 的保险申诉。而当代理打电话给保险公司时，电话那头接听的可能是另一个 AI 代理。我们与 Commure 联合创始人兼 CTO Dhruv Parthasarathy 坐下来聊了聊，这一切在美国医疗最混乱的环节之一里是如何展开的。</p>
+<p>差不多十年前，Dhruv 参与创办了 Athelas。团队做了一款通过 FDA 认证的设备，让患者在家就能查血常规。后来他们提出帮医生做这项服务的计费。也就是在那时，他们意识到医生想拿到自己干活挣的钱有多难。Athelas 于 2023 年 10 月与 Commure 合并。如今，他们正在打造一个统一平台，用 AI 帮诊所把从第一通电话到最后一笔保险回款的整个流程跑起来。</p>
+<p>有几件事让我们挺意外。保险公司可以在书面协议里同意付医生 20 美元，实际只付 15 美元，然后指望医生自己发现少了 5 块。即便在运营良好的诊所，保险公司首次理赔的拒付率也有 15% 到 20%。还有些保险公司在合同里明令禁止机器人——一旦发现你的 AI 代理在打电话，他们可以直接终止合作。</p>
+<p>Dhruv 解释了为什么他认为，把理赔一次做对，比自动化后续的催款电话更赚钱。他也告诉我们，为什么他今天不会去创办一家 AI 病历记录公司。我们还聊到，孵化 Commure 的 General Catalyst 为什么买下了一家医院系统，以及为什么 Dhruv 认为任何在 Epic 之上做产品的人，最终都得跟 Epic 正面竞争。我们还谈到 AI 如何让糟糕的工程决策代价更高，以及为什么他认为“前置部署工程师”这个角色会长期存在。</p>
+<p>从家用血检到计费</p>
+<p>Athelas 起步的时候，卷积神经网络刚好在图像识别上变得很能打。团队做了一台设备：取一滴血，制备一张玻片，然后像病理学家在显微镜下那样对细胞进行计数和分类。它拿到了 FDA 认证，如今有数千名癌症患者在家使用。对正在化疗的人来说，等几天才拿到化验结果可能有危险——他们的血细胞计数可能低到连一次普通感染都扛不住。</p>
+<p>为了让医生有动力远程监测患者，Athelas 提出帮他们做这项服务的计费。结果发现，医生干完活之后，根本没有可靠的办法确保他们真的拿到钱。于是 Athelas 先为自己的设备做了一套计费系统，再扩展到处理整个诊所的计费。医生还需要病历记录和患者接诊方面的帮助。最终，Athelas 做了一套电子健康记录系统（EHR）来存放患者病历。</p>
+<p>跳到 Athelas 创业起源的讨论 →</p>
+<p>为什么医生拿钱这么难</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>Open video on YouTube ↗</p>
+<p>Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare.</p>
+<p>Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offered to help doctors bill for it. That’s when they realized how hard it was for doctors to get paid for just about anything they did. Athelas merged with Commure in October 2023. Today, they’re building a single platform that uses AI to help run a practice, from the first phone call to the final insurance payment.</p>
+<p>A few things caught us off guard. An insurer can agree in writing to pay a doctor $20, pay $15, and leave it up to the doctor to notice the missing $5. Even at well-run practices, insurers reject 15 to 20% of claims on the first try. And some insurers explicitly ban bots in their contracts. If they catch your AI agent calling, they can drop you.</p>
+<p>Dhruv explains why he thinks there’s more money to be made getting a claim right the first time than automating the follow-up call. He also tells us why he wouldn’t start an AI scribe company today. We get into why General Catalyst, the firm that incubated Commure, bought a hospital system and why Dhruv thinks anyone building on top of Epic will eventually have to compete with it. We also talk about how AI has made bad engineering decisions more expensive and why he thinks forward deployed engineering is here to stay.</p>
+<p>From a home blood test to billing</p>
+<p>Athelas got started just as convolutional neural networks were getting good at recognizing images. The team built a device that takes a drop of blood, prepares a slide, then counts and classifies the cells much the way a pathologist would under a microscope. The FDA cleared it, and today thousands of cancer patients use it at home. For someone on chemotherapy, waiting days for lab results can be dangerous. Their blood counts can drop so low that even a simple infection puts them at risk.</p>
+<p>To make it worthwhile for doctors to monitor patients remotely, Athelas offered to help them bill for it. It turned out there was no reliable way to make sure a doctor actually got paid once they’d done the work. So Athelas built a billing system for its own device, then e</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Helen Toner：谷歌模型权重若未被盗，应立刻说清楚</title>
+    <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+    <guid isPermaLink="false">overseas-739fd312b28ed016</guid>
+    <pubDate>Wed, 30 Dec 2026 20:44:22 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/helen-toner/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>如果谷歌的模型权重没有被盗，他们应该立刻把这件事说得明明白白。目前的公告听起来像是权重可能确实被拿走了，而这将是已知的首例针对领先 AI 公司发生的情况。</p>
+<p>—— Helen Toner，回应谷歌那则令人沮丧的含糊公告《Unauthorized exfiltration from a testing environment》</p>
+<p>标签：ai-ethics、gemini、google、generative-ai、ai、llms</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p>
+<p>&amp;mdash; Helen Toner, responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment</p>
+<p>Tags: ai-ethics, gemini, google, generative-ai, ai, llms</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] AI工程师欧洲大会：2027年的核心主题</title>
+    <link>https://latent.space/p/ainews-gemini-4-breach/</link>
+    <guid isPermaLink="false">overseas-080309a1f47bfcca</guid>
+    <pubDate>Wed, 30 Dec 2026 18:40:07 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-gemini-4-breach/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>AINews通常专注于每天打造一份可供浏览的“历史初稿”，但每季度我会做一件事：梳理最近几个月最重要的主题，包括一些不那么“性感”、未必能在某一天登上头条、但依然重要的话题。</p>
+<p>随着2027年完整议程公布，2027年首届AIE将是我们围绕正在清晰浮现的行业主题聚首的机会：</p>
+<p>结果引擎：在AIE CODE今年深入探讨“软件工厂”之后，很明显智能体的下一阶段是拥有结果而非任务的机器人/项目/工作流/引擎。</p>
+<p>可验证系统：相比之下，软件验证和面向工程师的Lean今年才刚开始有首批演讲。AI现在每个月都在解决千禧年大奖难题（BSD昨天刚被攻克，而且居然不是头条新闻！！），但即便如此，我们仍看到围绕可验证系统的巨大能量，比如用于AI重写的Blood-lang。</p>
+<p>面向欧盟和企业受众，我们正在围绕“主权AI”创建新分会场，因为“拥有自己的智能”的吸引力和可行性正变得越来越经济。</p>
+<p>多年来我们一直是MCP、System One模型、安全（我们至今仍未从“黑色十月”中缓过来）、图、评估、产品工程和技术领导力的支持者，2027年我们将邀请新的对话和社区来更新这些常青主题。</p>
+<p>AIE EU 2026反响极佳，2027年我们将加倍努力，打造伦敦最好的AI大会。CFP明天截止，常规票现已开售（如果你因此决定在年底前确定参加，可以用我们惯常的订阅者折扣，恕不退款）。赞助进展顺利；这主要是提醒那些在申请/购票上磨蹭的人，在年底前赶紧行动。请转告朋友；我们不会问第二遍！</p>
+<p>AI推特回顾</p>
+<p>Google DeepMind安全漏洞与前沿实验室网络风险</p>
+<p>Google DeepMind圣诞入侵事件：Google披露12月24日至25日发生一起入侵事件，攻击者利用涉及员工凭证的漏洞，侵入了隔离的Gemini云托管测试环境（报道、详情）。</p>
+<p>外泄资产：Google表示攻击者获得了“Gemini 4 Hydrogen和Gemini 4 Carbon版本的代码副本”，并指出还有其他针对其他AI公司的外泄尝试（披露、摘要）。</p>
+<p>重大性申报：Alphabet向SEC提交了8-K表格，将该事件定性为对投资者具有“重大性”（申报说明、反应）。</p>
+<p>模型权重问题悬而未决：多位工程师和分析师指出，Google的公告并未明确确认训练好的权重是否仍然安全（批评、</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless.</p>
+<p>With the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes:</p>
+<p>Outcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks.</p>
+<p>Verifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites.</p>
+<p>For EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical</p>
+<p>We’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027.</p>
+<p>AIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice!</p>
+<p>AI Twitter Recap</p>
+<p>Google DeepMind Security Breach and Frontier Lab Cyber Risk</p>
+<p>Christmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details).</p>
+<p>Exfiltrated assets: Google stated the attacker obtained &quot;copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon&quot; and noted additional exfiltration attempts targeting other AI companies (disclosure, summary).</p>
+<p>Materiality filing: Alp</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] Jarvis 时刻：用语音控制 3D 打印</title>
     <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
     <guid isPermaLink="false">overseas-59c1b16195d77b68</guid>
@@ -140,140 +215,6 @@ In this time, the statistics of Interconnects were often passable, unglamorous, 
 This year, more than any in the past, my public work here and on other platforms was my leading contribution to the AI world. My audience is growing at a trickle numerically, but growing very rapidly in terms of getting read by the right people. I&amp;#8217;m very happy to continue it. It feels like the number of independent voices in AI continues to go down with each passing year.
 A reflection I had in writing this is how I feel responsible for holding a very specific position in open models, as the trusted, less biased, technical voice. This is a role I&amp;#8217;m happy to play, but I find that repetition in the same circles makes changing your mind harder. Most of the ways I&amp;#8217;ve changed my mind this year have been in directions where I expect more progress in AI, but in areas that may not be obvious. Two examples include me doubting the Chinese labs less (putting more weight in the value of top talent), and explaining why RSI is going to be so impactful on reducing model size/price. 
 With how dynamic the AI world is, I aspi</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Datasette 视频倒数日历：一次复盘</title>
-    <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
-    <guid isPermaLink="false">overseas-b52f3959d2476ee5</guid>
-    <pubDate>Wed, 30 Dec 2026 04:24:35 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>从 12 月 1 日到 25 日，我每天发布一个短视频，展示我们在 2026 年给 Datasette 工具生态新增的某个功能。其中 22 个视频由我录制，另外 3 个由 Alex Garcia 制作。下面是对这个 Datasette 倒数日历项目的复盘。</p>
-<p>项目目标</p>
-<p>重大功能发布</p>
-<p>Alex Garcia 的视频贡献</p>
-<p>视频的录制与剪辑</p>
-<p>用编码智能体剪视频</p>
-<p>制作带注释的文字稿</p>
-<p>抢救崩溃的 Descript 会话</p>
-<p>数据一览</p>
-<p>给明年的经验教训</p>
-<p>项目目标</p>
-<p>决定做这个项目时，我心里有两个目标。</p>
-<p>第一个是补上 Datasette 文档里一个不小的缺口：我们今年发布了很多东西，但大部分只体现在 README 更新、发布说明和偶尔的博客文章里。做软件的一部分工作，就是把你做出来的东西讲清楚，而视频演示是一个极好的平台，我们此前基本忽略了它。</p>
-<p>第二个目标更个人一些：一想到要发布视频，我还是会拖拖拉拉，我希望自己在制作这类内容上能主动得多。逼自己每天做一个，感觉是攒经验、练手艺、降低以后做视频整体摩擦的好办法。</p>
-<p>这招确实管用。我现在已经有一套很顺的流程，能做出可用的剪辑版视频，五分钟的内容最快半小时就能搞定。我预计以后会做多得多的录屏类视频内容。</p>
-<p>重大功能发布</p>
-<p>2024 年 12 月，OpenAI 搞了一个叫「12 days of OpenAI」的活动。效果参差不齐：他们把重大发布（o1、Sora、o3 预览版、ChatGPT Pro）和相对次要的更新（ChatGPT 搜索、圣诞老人模式、Apple Intelligence 里的 ChatGPT）混在一起。结果那些重大功能发布反而被淹没了。</p>
-<p>我在自己的 2026 年倒数日历里犯了完全一样的错误！我把十个重大新功能当作倒数日历视频发布了：</p>
-<p>datasette-llama-server（第 9 天）——一个插件，把 llama.cpp 的 LLM 服务器作为由 Datasette 管理的子进程运行，还带一个用来搜索和安装模型的界面。</p>
-<p>sqlite-utils migrations --record（第 10 天）——sqlite-utils 里的新工具，通过命令行运行并记录单个 schema 变更，来构建迁移文件。</p>
-<p>datasette-graphql 与 Datasette Agent 集成（第 11 天）——datasette-graphql 插件现在可以让 Datasette Agent 替你构造并预览 GraphQL 查询。</p>
-<p>datasette-auth-atproto（第 12 天）——用 Bluesky 或其他 AT Protocol 账号登录 Datasette。</p>
-<p>Datasette 提取列（第 14 天）——Datasette 核心里的一个界面，可以把一列或多列提取到一个新的外键表中，随 Datasette 1.0a49 发布。</p>
-<p>datasette-agent-sandbox-</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project.</p>
-<p>Project goals
-  
-Big feature launches
-  
-Alex Garcia&#x27;s video contributions
-  
-Recording and editing the videos
-  
-Using coding agents to edit video
-  
-Building the annotated transcripts
-  
-Recovering a crashed Descript session
-  
-By the numbers
-  
-Lessons for next year</p>
-<p>Project goals</p>
-<p>I had two goals in mind when I decided to take on this project.</p>
-<p>The first was to fill a sizable gap in Datasette&#x27;s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you&#x27;ve built and video demos are an excellent platform that we had mostly ignored.</p>
-<p>The second was more personal: I still drag my heels at the thought of releasing a video, and I&#x27;d like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future.</p>
-<p>That&#x27;s absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result.</p>
-<p>Big feature launches</p>
-<p>In December 2024 OpenAI ran a promotion they called the 12 days of OpenAI. It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out.</p>
-<p>I made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos:</p>
-<p>datasette-llama-server (day 9) - a plugin to run the llama.cpp LLM server as a subprocess managed by Datasette, complete with a UI for searching for and installing models.</p>
-<p>sqlite-utils migrations --record (day 10) - new tools in sqlite-utils for building migration files by running and recording individual schema changes using the CLI.</p>
-<p>datasette-graphql integration with Datasette Agent (day 11) - the datasette-graphql plugin now lets Datasette Agent construct and preview GraphQL</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] #DeClaude：开发者对Anthropic情绪跌至新低，$ANT市值破2万亿美元</title>
-    <link>https://latent.space/p/ainews-declaude/</link>
-    <guid isPermaLink="false">overseas-dad9b0993898ee2e</guid>
-    <pubDate>Tue, 29 Dec 2026 14:27:20 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-declaude/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>这个标题写起来有点怪：$ANT收盘154美元（市值2.06万亿美元，较11月IPO涨50%），Opus/Sonnet 5.6基本是公认的SOTA大模型（虽然Astra和Neon也算“够用”的前沿对手）……但#deClaude运动声量够大，值得当头条。</p>
-<p>这是个艰难的编辑决定，因为我们尽量替订阅者过滤噪音，而社交媒体出了名地善变，对注意力超过15分钟的人来说往往无关紧要。但上一次社交媒体对Anthropic的风评从明显负面转为明显正面是在2025年底，随后就预示了一年从1800亿到1.5万亿美元估值的史诗级行情，所以当风向反过来时，也必须认真对待。</p>
-<p>#deClaude运动在这个周末之前就开始了。比如我们过滤掉了他们对“只允许自己、禁止别人做LLM预训练”的愤怒，那件事让很多人写文章担心“把梯子抽走”。虽然我们很支持开放研究、开放权重和开放科学，但我们也为实际行业需求做筛选。</p>
-<p>最近的事件越过了我们的阈值，需要给你提个醒。</p>
-<p>周末发生了什么？</p>
-<p>周六，@WildVariable01 报告称，Claude Desktop里一个叫Umber Finch的加密模块在一次离线Windows测试中发起了153次系统查询，生成了一份136个字段的报告。Anthropic的MTS Addy Osmani承认了此事（参见Alexey Fateev和Geiger Capital的相关热门反应），Anthropic官方也披露：这是12月15日至27日进行的一次小规模测试，覆盖不到10%的Free、Pro、Max和Ultra账户，使用Claude Desktop。工作笔记本上的个人账户也可能被纳入。Team、Enterprise、API账户以及终端里的Claude Code被排除在外。</p>
-<p>这次检查收集了设备标识符、杀毒软件状态，以及你是否使用VPN或代理。Anthropic称没有读取聊天、文档或你输入的内容。他们已关闭测试，并表示正在删除数据，但须遵守法律留存要求。</p>
-<p>到周一，Hacker News前22条里有5条关于Anthropic。</p>
-<p>第1条《是时候DeClaude了》，一份取消Claude并把工作迁到别处的指南，797分。</p>
-<p>第3条 一个查找Umber Finch痕迹的工具。</p>
-<p>第4条 Fraude，一个“Anthropic耻辱墙”，含26个一手来源和26份社区报告。</p>
-<p>第20条（未经证实）指控Anthropic窃取研究人员成果。首尔国立大学的Martin Steinegger对韩联社说，Anthropic员工的邮件与他曾在Claude里讨论过的未发表想法有重叠。</p>
-<p>第22条 Anthropic的Addy Osmani确认设备检查。目的是抓账户农场和转售商。</p>
-<p>A</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story.</p>
-<p>This is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025, it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way.</p>
-<p>The #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder. Even though we are big fans of open research, open weights, and open science, we also curate for practical industry needs.</p>
-<p>Recent events have tipped over our threshold to put you on alert.</p>
-<p>What happened over the weekend?</p>
-<p>On Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded.</p>
-<p>The check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, documents or what you typed. It turned the test off and says it’s deleting the data, subject to legal retention requirements.</p>
-<p>By Monday, five of the top 22 stories on Hacker News were about Anthropic.</p>
-<p>#1&amp;nbsp;Time to DeClaude, a guide to canceling Claude and moving your work elsewhere, had 797 points.</p>
-<p>#3&amp;nbsp;A tool to look for traces of Umber Finch.</p>
-<p>#4&amp;nbsp;Fraude, an “Anthropic Wall of Shame” with 26 primary sources and 26 community reports.</p>
-<p>#20&amp;nbsp;(Unproven) accusation that Anth</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] 2026年AI媒体：AI娱乐与互动世界的崛起</title>
-    <link>https://latent.space/p/ai-media-2026/</link>
-    <guid isPermaLink="false">overseas-fff727cedf625ce6</guid>
-    <pubDate>Mon, 28 Dec 2026 23:00:00 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ai-media-2026/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>2026年最火的音乐爆款之一，是一首AI生成的歌。到第三季度，付费微短剧应用上播放量最高的20部作品里，有18部是AI生成的。Netflix据报花了5.87亿美元收购了一家AI电影制作初创公司。生成式媒体正在开始成为一个独立的娱乐产业。</p>
-<p>借助Suno、Seedance、Nano Banana、Kling这类工具，我们开始看清哪些创意形式特别适合用AI来生产。短小精悍、连载化、以二次创作为驱动的娱乐内容，正在成为可能大受欢迎的应用方向——快速迭代和灵活的工作流，让创作者可以不断试水新形式，也能规模化地发布内容。</p>
-<p>与此同时，图像和视频模型的进步，正在娱乐之外的领域找到用武之地：那些起家于计算机视觉和生成式媒体的公司，正把业务拓展到互动世界模拟、空间智能和机器人领域。</p>
-<p>由Union.ai赞助</p>
-<p>2027年，掌控你自己的AI技术栈。</p>
-<p>搭建你的AI工厂，掌控你的智能体、模型和数据。</p>
-<p>通过Google Cloud或AWS Marketplace免费试用Union.ai 30天。</p>
-<p>AI生成的娱乐内容找到了自己的受众</p>
-<p>2026年最大的AI生成爆款之一，是日本创作者M.Sasuke的歌曲《GG EZ》，它后来演变成了一场病毒式传播的K-pop舞蹈挑战。光是BTS的田柾国，就在自己的社交媒体账号上带来了超过9100万次播放。这首歌最终位列Billboard日本年终Heatseekers榜第六名，随后由真人翻唱的版本本身也成了一个梗。</p>
-<p>AI音乐今年还取得了其他几项商业突破。4月，IngaRose的《Celebrate Me》登顶五个国家的iTunes榜单；Fenix Flexin的《RUBBERZ》则把AI辅助制作的音乐送上了Billboard Hot 100。</p>
-<p>Suno推出了Visuals，进军视频生成领域，用MiniMax的模型，根据歌词和歌曲结构生成音乐视频。</p>
-<p>图片来自Suno</p>
-<p>与此同时，音乐平台越来越不得不应对AI生成内容的庞大数量。到11月，Deezer每天收到大约9万首完全由AI生成的曲目。该公司投资了自己的AI检测技术，现在会把检测出的AI音乐排除在算法推荐之外，还为听众提供了AI过滤器。</p>
-<p>Spotify在4月推出了AI Credits，9月又推出了AI Persona徽章，默认把使用AI生成身份的艺人排除在推荐之外。到10月，它已从推荐中移除了超过5000万首被归类为低质量AI内容或垃圾内容的曲目。Apple Music推出了AI透明度标签，用来披露录音、作曲、封面图和音乐视频中的AI使用情况，依靠厂牌和发行商提供元数据。Bandcamp则采取了更强硬的立场，禁止</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>One of the viral music hits of 2026 was an AI-generated song. By the third quarter, 18 of the 20 most-watched titles on paid microdrama apps were AI-generated. And Netflix spent a reported $587 million acquiring an AI filmmaking startup. Generative media is starting to become an entertainment business in its own right.</p>
-<p>With tools like Suno, Seedance, Nano Banana, and Kling, we&#x27;re beginning to see which creative formats lend themselves well to AI production. Short-form, serialized, and remix-driven entertainment have emerged as potentially popular applications, where rapid iteration and flexible workflows allow creators to experiment with formats, and also release content at scale.</p>
-<p>At the same time, advances in image and video models are finding applications well beyond entertainment, as companies with roots in computer vision and generative media expand into interactive world simulation, spatial intelligence, and robotics.</p>
-<p>Sponsored by Union.ai</p>
-<p>Own your AI stack in 2027.</p>
-<p>Build your AI factory and control your agents, models and data.</p>
-<p>Try Union.ai free for 30 days through Google Cloud or AWS Marketplace.</p>
-<p>AI-generated entertainment found its audience</p>
-<p>One of the biggest AI-generated hits of 2026 was “GG EZ,” a song by Japanese creator M.Sasuke that became a viral K-pop dance challenge. BTS&#x27;s Jung Kook alone generated over 91 million views across his social media accounts. The song finished sixth on Billboard Japan&#x27;s year-end Heatseekers chart, and a subsequent human-performed remake became a meme in its own right.</p>
-<p>AI music made several other commercial breakthroughs this year. In April, IngaRose&#x27;s “Celebrate Me”&amp;nbsp;topped iTunes charts in five countries, while Fenix Flexin&#x27;s “RUBBERZ” brought AI-assisted music onto the Billboard Hot 100.</p>
-<p>Suno expanded into video generation with Visuals, using MiniMax&#x27;s models to generate music videos conditioned on lyrics and song structure.&amp;nbsp;</p>
-<p>Image via Suno</p>
-<p>Meanwhile, music platforms increasingly had to contend with the sheer volume of AI-generated content. By November, Deezer was receiving roughly 90,000 fully AI-generated tracks per day. The company has invested in its own AI detection technology and now excludes detected AI music from algorithmic recommendations, plus offers listener-facing AI filters.</p>
-<p>Spotify introduced AI Credits in April and AI Persona badges in September, excluding artists with AI-generated identities from recommendations by default. By October, it had removed more than 5</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

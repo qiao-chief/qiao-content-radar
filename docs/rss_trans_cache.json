@@ -1,32 +1,4 @@
 {
-  "overseas:https://openai.com/index/voyager": {
-    "zh_title": "OpenAI 推出 Voyager 计划",
-    "zh_body": "OpenAI Voyager 是一项新计划，让企业和研究人员能够用上 AI 能力的下一次重大突破，去解决长期存在的问题，并取得此前不可能实现的结果。"
-  },
-  "overseas:https://stratechery.com/2026/the-2026-stratechery-year-in-review/": {
-    "zh_title": "2026年Stratechery年度回顾：AI新纪元",
-    "zh_body": "我习惯用季节来理解自己的人生和Stratechery。头几年是打出名号、创办事业；接下来的一个季节，是记录科技的一个特定时期——聚合器时代；第三个季节以Stratechery Interviews的创立为标志，承认了我在科技生态中位置的变化。\n\n今年标志着一个新季节的开始。多亏了AI，科技正在经历我一生中最大的变革，而Stratechery——尤其是Sharp Tech——正在大展拳脚，先从线下视频节目开始。\n\n这得益于Stratechery商业模式的扩展，纳入了Stripe的赞助；这个新季节让我充满干劲，对2027年我们计划的一切也无比期待。\n\n以下是过去13年的年度回顾：\n\n2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013\n\n今年Stratechery发表了32篇免费文章、101篇订阅者更新和39篇访谈。下面汇总了大部分文章、访谈，以及我精选的一些年度更新。\n\n浏览量最高的五篇文章\n\n按页面浏览量统计，Stratechery上浏览量最高的五篇文章：\n\n谁害怕中国模型？—— 所有人都在担心中国模型，但前沿实验室会没事的；我们需要扶持美国的开源替代方案。\n\n讣告 —— 黄仁勋的落幕是许多事情的终结，包括英伟达的长期前景、AI泡沫，以及美国看待自身在世界中位置的独特方式。\n\nThe iPhone's Last Stand —— Siri算不上最先进，但只要它能用——而且看起来确实能用——对消费市场来说就足够了。\n\nAnthropic的安全超能力 —— Anthropic对自身安全承诺的信念，给了这家公司放手激进地偏袒自身业务、甚至挑战美国政府的底气。\n\n苹果与黑客的未来 —— 多年来我在苹果的围墙花园里过得很开心；但有了AI之后，他们的保护措施感觉更像是限制。\n\n智能体与软件\n\n微软与软件生存战 —— 微软因产能分配决策在华尔街遭到重挫，而那些决策其实是正确的：最终胜出的软件，会用AI去取代其他软件。\n\n自主性与创新 —— 在智能体网络安全这件事上，激励机制偏向进攻；正是同样的动态，长期来看会限制在位者、催生初创公司。\n\n把事情写下来 —— 把事情写下来很有力量，对人类和AI都是如此；但首先要想清楚写什么、为什么写，以及真正把事情做成。\n\n应用、智能体与聚合 —— 智能体是终极的聚合器；它们揭示了应用只是手段而非目的，而提供智能体是科技界最大的奖赏。\n\n智能体商务与购物车构建 —— 智能体商务是"
-  },
-  "overseas:https://openai.com/index/gpt-ada-physics": {
-    "zh_title": "GPT-Ada 助物理学家攻克数十年难题",
-    "zh_body": "在两篇预印本论文中，物理学家描述了 GPT-Ada 如何帮助他们为加速膨胀的宇宙建模，并朝着实时模拟标准模型更近一步。"
-  },
-  "overseas:https://openai.com/index/next-generation-game-development": {
-    "zh_title": "游戏开发的下一代：OpenAI 用 GPT-Ada 两周做出两款游戏",
-    "zh_body": "OpenAI 用 GPT-Ada 在两周内做出了两款游戏。我们与电影制作人合作改编了 CRITTERZ，并从零开始打造了 Bite Size Town。"
-  },
-  "x:https://x.com/trq212/status/2134763663517200446": {
-    "zh_title": "今天完成了一轮完整的递归自我提升（卧推刷新个人纪录）",
-    "zh_body": "今天完成了一轮完整的递归自我提升（卧推刷新了个人纪录）。"
-  },
-  "x:https://x.com/rauchg/status/2134751224343982204": {
-    "zh_title": "开放已成定局：开源早已胜出",
-    "zh_body": "这看起来像是个悬而未决的问题，但开放早已赢了。https://t.co/iAfEynN07Y"
-  },
-  "x:https://x.com/zarazhangrui/status/2134708342622961925": {
-    "zh_title": "免费试用：https://t.co/oSAvFHum2Z",
-    "zh_body": "免费试用：https://t.co/oSAvFHum2Z"
-  },
   "macro:https://www.project-syndicate.org/commentary/samsung-approach-to-offshoring-benefits-south-korea-by-keun-lee-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "离岸生产但不外包：三星反超苹果的秘诀",
     "zh_body": "苹果首款折叠屏手机 iPhone Duo 的发布，比三星率先开创这项技术晚了整整七年——这与 2007 年智能手机革命之初苹果领跑的局面正好相反。这一逆转的部分原因，在于三星选择了把生产放到海外，却没有把生产外包出去。"
@@ -798,5 +770,33 @@
   "x:https://x.com/thenanyu/status/2137988096197378496": {
     "zh_title": "现在可以入手 Luka 了",
     "zh_body": "现在可以入手 Luka 了 https://t.co/sozLo32gp2"
+  },
+  "overseas:https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/": {
+    "zh_title": "AI代理如何重塑美国医疗：从理赔申诉到保险回款",
+    "zh_body": "Commure 的 AI 代理现在撰写并发送了 70% 的保险申诉。而当代理打电话给保险公司时，电话那头接听的可能是另一个 AI 代理。我们与 Commure 联合创始人兼 CTO Dhruv Parthasarathy 坐下来聊了聊，这一切在美国医疗最混乱的环节之一里是如何展开的。\n\n差不多十年前，Dhruv 参与创办了 Athelas。团队做了一款通过 FDA 认证的设备，让患者在家就能查血常规。后来他们提出帮医生做这项服务的计费。也就是在那时，他们意识到医生想拿到自己干活挣的钱有多难。Athelas 于 2023 年 10 月与 Commure 合并。如今，他们正在打造一个统一平台，用 AI 帮诊所把从第一通电话到最后一笔保险回款的整个流程跑起来。\n\n有几件事让我们挺意外。保险公司可以在书面协议里同意付医生 20 美元，实际只付 15 美元，然后指望医生自己发现少了 5 块。即便在运营良好的诊所，保险公司首次理赔的拒付率也有 15% 到 20%。还有些保险公司在合同里明令禁止机器人——一旦发现你的 AI 代理在打电话，他们可以直接终止合作。\n\nDhruv 解释了为什么他认为，把理赔一次做对，比自动化后续的催款电话更赚钱。他也告诉我们，为什么他今天不会去创办一家 AI 病历记录公司。我们还聊到，孵化 Commure 的 General Catalyst 为什么买下了一家医院系统，以及为什么 Dhruv 认为任何在 Epic 之上做产品的人，最终都得跟 Epic 正面竞争。我们还谈到 AI 如何让糟糕的工程决策代价更高，以及为什么他认为“前置部署工程师”这个角色会长期存在。\n\n从家用血检到计费\n\nAthelas 起步的时候，卷积神经网络刚好在图像识别上变得很能打。团队做了一台设备：取一滴血，制备一张玻片，然后像病理学家在显微镜下那样对细胞进行计数和分类。它拿到了 FDA 认证，如今有数千名癌症患者在家使用。对正在化疗的人来说，等几天才拿到化验结果可能有危险——他们的血细胞计数可能低到连一次普通感染都扛不住。\n\n为了让医生有动力远程监测患者，Athelas 提出帮他们做这项服务的计费。结果发现，医生干完活之后，根本没有可靠的办法确保他们真的拿到钱。于是 Athelas 先为自己的设备做了一套计费系统，再扩展到处理整个诊所的计费。医生还需要病历记录和患者接诊方面的帮助。最终，Athelas 做了一套电子健康记录系统（EHR）来存放患者病历。\n\n跳到 Athelas 创业起源的讨论 →\n\n为什么医生拿钱这么难"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/30/helen-toner/": {
+    "zh_title": "Helen Toner：谷歌模型权重若未被盗，应立刻说清楚",
+    "zh_body": "如果谷歌的模型权重没有被盗，他们应该立刻把这件事说得明明白白。目前的公告听起来像是权重可能确实被拿走了，而这将是已知的首例针对领先 AI 公司发生的情况。\n\n—— Helen Toner，回应谷歌那则令人沮丧的含糊公告《Unauthorized exfiltration from a testing environment》\n\n标签：ai-ethics、gemini、google、generative-ai、ai、llms"
+  },
+  "overseas:https://latent.space/p/ainews-gemini-4-breach/": {
+    "zh_title": "AI工程师欧洲大会：2027年的核心主题",
+    "zh_body": "AINews通常专注于每天打造一份可供浏览的“历史初稿”，但每季度我会做一件事：梳理最近几个月最重要的主题，包括一些不那么“性感”、未必能在某一天登上头条、但依然重要的话题。\n\n随着2027年完整议程公布，2027年首届AIE将是我们围绕正在清晰浮现的行业主题聚首的机会：\n\n结果引擎：在AIE CODE今年深入探讨“软件工厂”之后，很明显智能体的下一阶段是拥有结果而非任务的机器人/项目/工作流/引擎。\n\n可验证系统：相比之下，软件验证和面向工程师的Lean今年才刚开始有首批演讲。AI现在每个月都在解决千禧年大奖难题（BSD昨天刚被攻克，而且居然不是头条新闻！！），但即便如此，我们仍看到围绕可验证系统的巨大能量，比如用于AI重写的Blood-lang。\n\n面向欧盟和企业受众，我们正在围绕“主权AI”创建新分会场，因为“拥有自己的智能”的吸引力和可行性正变得越来越经济。\n\n多年来我们一直是MCP、System One模型、安全（我们至今仍未从“黑色十月”中缓过来）、图、评估、产品工程和技术领导力的支持者，2027年我们将邀请新的对话和社区来更新这些常青主题。\n\nAIE EU 2026反响极佳，2027年我们将加倍努力，打造伦敦最好的AI大会。CFP明天截止，常规票现已开售（如果你因此决定在年底前确定参加，可以用我们惯常的订阅者折扣，恕不退款）。赞助进展顺利；这主要是提醒那些在申请/购票上磨蹭的人，在年底前赶紧行动。请转告朋友；我们不会问第二遍！\n\nAI推特回顾\n\nGoogle DeepMind安全漏洞与前沿实验室网络风险\n\nGoogle DeepMind圣诞入侵事件：Google披露12月24日至25日发生一起入侵事件，攻击者利用涉及员工凭证的漏洞，侵入了隔离的Gemini云托管测试环境（报道、详情）。\n\n外泄资产：Google表示攻击者获得了“Gemini 4 Hydrogen和Gemini 4 Carbon版本的代码副本”，并指出还有其他针对其他AI公司的外泄尝试（披露、摘要）。\n\n重大性申报：Alphabet向SEC提交了8-K表格，将该事件定性为对投资者具有“重大性”（申报说明、反应）。\n\n模型权重问题悬而未决：多位工程师和分析师指出，Google的公告并未明确确认训练好的权重是否仍然安全（批评、"
+  },
+  "macro:https://www.project-syndicate.org/commentary/2027-europe-fateful-year-russian-aggression-french-election-debt-crisis-by-joschka-fischer-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "欧洲的关键之年",
+    "zh_body": "未来一年，欧洲恐将迎来一场完美风暴。乌克兰战争可能升级、欧盟内部遭受冲击，再加上一场难以轻易化解的法国主权债务危机，种种迹象已让人看到更大范围崩盘的苗头。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/poland-roadway-buildout-emblematic-of-successful-development-model-by-slawomir-sierakowski-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "波兰会亲手拆掉自己的繁荣之路吗？",
+    "zh_body": "尽管没有本土企业巨头，也没有丰富的自然资源，地缘政治位置更算不上优越，波兰却拥有欧洲最高的经济增长率之一。它的成功部分要归功于一个大多数波兰人叫不出名字的机构——仿佛遵循着一条不成文的规矩：政治越蠢，经济发展越聪明。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/ai-and-financial-risks-demand-post-2008-style-leadership-by-william-r-rhodes-and-stuart-p-m-mackintosh-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "顶层的腐坏必须止住",
+    "zh_body": "当一位领导者觉得自己可以不受法律约束时，他就不会觉得有必要尊重规范或隐性约束。美国总统唐纳德·特朗普如此，英伟达CEO黄仁勋和其他科技巨头也是如此，这可能给大公司和社会带来危险后果。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/making-pension-funds-more-democratic-could-strengthen-corporate-oversight-by-catherine-howarth-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "让储户在企业问责中拥有发言权",
+    "zh_body": "当今的多边体系一直难以对企业权力实现有效的监管，这使得私营实体能够按照自己的意愿塑造跨境经济生活。但劳动人民的退休储蓄可以成为一种制衡力量，前提是储户能在养老基金治理中获得更多发言权。"
   }
 }

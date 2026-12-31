@@ -6,6 +6,40 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 12月31日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2026-12-31</link>
+    <guid isPermaLink="false">qiao-brief-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 08:29:15 +0800</pubDate>
+    <description><![CDATA[<h2>🔵 海外深度洞察</h2>
+<h3>1. AI智能体正在接管医疗账单</h3>
+<p><code>Latent Space</code> · 12-31 06:45 · <a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">阅读原文 ↗</a></p>
+<blockquote><p>Commure 创始人 Dhruv Parthasarathy 在 Latent Space 播客中讲述：通用催化资本（General Catalyst）买下一家价值 5.15 亿美元的医院系统作为试验场，AI 智能体已开始接管医疗账单处理，保险公司也推出自己的智能体反击。</p></blockquote>
+<h3>2. 用语音指挥 AI 建模并打印</h3>
+<p><code>Simon Willison</code> · 12-30 09:28 · <a href="https://simonwillison.net/2026/Dec/30/jarvis/">阅读原文 ↗</a></p>
+<blockquote><p>Simon Willison 用 OpenAI 的 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单 3D 物体，AI 完成建模并发送到打印机。他称这是自己体验过最接近钢铁侠 Jarvis 的场景。</p></blockquote>
+<h3>3. SpaceX 用 Claude 回答训练 Grok</h3>
+<p><code>AIHOT</code> · 12-31 01:35 · <a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/">阅读原文 ↗</a></p>
+<blockquote><p>纽约时报报道，SpaceX 团队花一年多对比 Grok 与 Anthropic 模型回答，有时直接把 Claude 的回复用作 Grok 训练数据，违反 Anthropic 服务条款。被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。</p></blockquote>
+<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. Swyx：AI编程的输入阻塞是反模式</h3>
+<p><code>Swyx</code> · 2026-12-29 · <a href="https://x.com/swyx/status/2138042198377803999">看推文 ↗</a></p>
+<blockquote><p>Swyx 指出，Codex、Claude Code 等工具在等待用户输入时阻塞流程，是过时设计，2027 年应淘汰。对非技术用户来说，这意味着未来 AI 编程会更像“边聊边改”，不用频繁停下来确认，工作流更顺。</p></blockquote>
+<h3>2. Vercel CEO：AI 突破仍靠资深工程师</h3>
+<p><code>Guillermo Rauch</code> · 2026-12-29 · <a href="https://x.com/rauchg/status/2138007487752372594">看推文 ↗</a></p>
+<blockquote><p>Guillermo Rauch 说，他印象最深的 AI 突破几乎都来自每天钻研软件的资深工程师，而非纯新手。对非技术背景的人，这提示：AI 能降低门槛，但想做出真东西，仍需懂业务、懂问题的人深度参与。</p></blockquote>
+<h3>3. YC 总裁：AI 让创业者变多而非消失</h3>
+<p><code>Garry Tan</code> · 2026-12-29 · <a href="https://x.com/garrytan/status/2138039505995419876">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 认为，AI 会承担大量建公司的工作，资源稀缺不再是最大障碍，所以未来创业者会更多。对想转型的专业人士，这是信号：不必等“准备好”，可以先用 AI 把一个小问题做成产品试试。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3583.57</code></td><td>🔴 ▲ +0.59%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3950.52</code></td><td>🔴 ▲ +0.98%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.89</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.06%</code></td><td>🟢 ▼ -0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.277</code></td><td>🟢 ▼ -1.48%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3530.1</code></td><td>🟢 ▼ -0.96%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6597</code></td><td>🔴 ▲ +0.02%</td></tr></tbody></table>
+<h3>1. 日本大行押注印度，美元流向生变</h3>
+<p><code>CNBC Economy</code> · 2026-12-28 · <a href="https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html">看原文 ↗</a></p>
+<blockquote><p>日本三大银行正把数十亿美元投向印度信贷市场，而欧美银行还在观望。这说明全球资金正在寻找美元资产之外的新去处，印度成了热门目的地。对国内投资者来说，美元走弱预期下，资金可能更多流向新兴市场，但印度市场波动大、门槛高，不宜盲目跟风。</p></blockquote>
+<h3>2. 韩国AI热潮重塑芯片与就业格局</h3>
+<p><code>CNBC Economy</code> · 2026-12-28 · <a href="https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html">看原文 ↗</a></p>
+<blockquote><p>韩国靠AI芯片赚得盆满钵满，芯片工人工资大涨，学生抢着读半导体专业，AI还进了公共服务和流行文化。这背后是全球AI算力需求爆发，带动亚洲供应链受益。对中国投资者来说，AI产业链的赚钱效应正在从美国扩散到亚洲，相关板块值得关注，但也要警惕过热回调。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 12月30日</title>
     <link>https://radar.qiao-flow.cn/#brief-2026-12-30</link>
     <guid isPermaLink="false">qiao-brief-2026-12-30</guid>
@@ -468,37 +502,6 @@
 <h3>2. 欧央行跟随美联储加息，全球利率难降</h3>
 <p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html">看原文 ↗</a></p>
 <blockquote><p>欧洲央行跟随美联储加息，并预测通胀到2029年才回到2%目标。这说明全球主要央行短期内不会转向宽松，美元和欧元利率都维持高位。对国内企业和个人来说，海外融资成本继续偏高，资金回流发达市场的压力仍在，人民币资产和出口企业要提前做好汇率和利率波动的准备。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月17日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-17</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-17</guid>
-    <pubDate>Thu, 17 Dec 2026 18:20:07 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. Notebook播客升级：可加音效、10位主播</h3>
-<p><code>Josh Woodward</code> · 2026-12-16 · <a href="https://x.com/joshwoodward/status/2133262953063534669">看推文 ↗</a></p>
-<blockquote><p>Google Notebook 的音频概览功能大升级：能加背景音乐和音效，最多设10位主播，还能给每人分配角色（联合主持、主持+嘉宾等）。做培训课件、播客节目、课程音频时，直接把文档变成多人对话音频，Pro和Ultra用户现在就能用。</p></blockquote>
-<h3>2. Gemini智能体上线一天就能设为默认</h3>
-<p><code>Josh Woodward</code> · 2026-12-17 · <a href="https://x.com/joshwoodward/status/2133435077417943283">看推文 ↗</a></p>
-<blockquote><p>Google 的 Gemini 智能体刚开放，用户就集体要求把它设成默认助手，不到24小时官方就加上了这个开关。说明这个智能体已经能直接接管日常任务，不用每次手动切换。想试AI助手的人可以把它设成默认，先跑一周看看顺不顺手。</p></blockquote>
-<h3>3. Astra 6.3持久模式：能派它干6小时活</h3>
-<p><code>Dan Shipper</code> · 2026-12-16 · <a href="https://x.com/danshipper/status/2133336668480421945">看推文 ↗</a></p>
-<blockquote><p>Dan Shipper 团队实测：Astra 6.3 的持久模式能连续工作数小时，团队开始习惯直接说“这个任务你去跑6小时”。以前AI只能一问一答，现在可以挂长任务，适合写长报告、整理资料、批量处理这类耗时的活。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 【ai教程】：毕业论文从28篇文献到开题大纲</h3>
-<p><code>FredTalk</code> · 12-16 12:00 · <a href="https://www.iesdouyin.com/share/video/7719421669898456360/">看视频 ↗</a></p>
-<blockquote><p>上传28篇文献PDF，7分钟生成按主题分组、标注页码的15页综述文档。</p></blockquote>
-<h3>2. DeepSeek新斩杀线！Harness新手全教程</h3>
-<p><code>FredTalk</code> · 12-16 08:52 · <a href="https://www.iesdouyin.com/share/video/7719698277247077674/">看视频 ↗</a></p>
-<blockquote><p>介绍DeepSeek Harness安装与Agent概念，能读写文件跑命令并自检交付。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3616.04</code></td><td>🟢 ▼ -0.17%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3992.54</code></td><td>🟢 ▼ -0.07%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>137.14</code></td><td>🔴 ▲ +0.08%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.89%</code></td><td>🔴 ▲ +1.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.557</code></td><td>🔴 ▲ +0.15%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3700.0</code></td><td>🔴 ▲ +1.68%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7129</code></td><td>🟢 ▼ -0.07%</td></tr></tbody></table>
-<h3>1. AI股若崩盘，衰退或比2008更凶险</h3>
-<p><code>Project Syndicate</code> · 2026-12-16 · <a href="https://www.project-syndicate.org/commentary/ai-bust-would-it-cause-severe-recession-by-kenneth-rogoff-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家提醒，市场普遍低估了AI泡沫破裂的连锁风险。AI相关股票市值巨大且高度集中，一旦暴跌，财富缩水会迅速传导到消费和信贷，冲击可能超过2001年、接近2008年。对国内投资者来说，这意味着美股科技板块的波动会通过资金流向和风险偏好传导到A股和港股，需提前留好安全垫。</p></blockquote>
-<h3>2. 中国11月数据再走弱，投资拖累明显</h3>
-<p><code>CNBC Economy</code> · 2026-12-15 · <a href="https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html">看原文 ↗</a></p>
-<blockquote><p>11月中国投资继续下滑，多项关键经济指标不及预期，内需修复仍偏慢。对普通人来说，这意味着经济复苏不是一条直线，政策加码的预期会升温。资金层面，弱数据会强化市场对降准降息的押注，人民币和A股短期承压，但也会让资金更关注政策受益方向，比如基建和消费刺激。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

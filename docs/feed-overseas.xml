@@ -6,6 +6,187 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] unkernel：把 Linux 内核编译成 WebAssembly</title>
+    <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+    <guid isPermaLink="false">overseas-60135369e873e930</guid>
+    <pubDate>Fri, 01 Jan 2027 07:47:39 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/31/unkernel/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>unkernel 自称是“一个真正的 Linux 内核，编译成了 WebAssembly”。这是 Pooya Parsa 的新项目，他在开源圈资历很硬，是 Nitro、H3 和 UnJS 的维护者兼创作者。</p>
+<p>我之前用 v86 做过在 WebAssembly 里跑 Linux 的实验，但那个项目模拟的是整台电脑；unkernel 提供的机制更小、更快，系统调用直接由以原生 WASM 运行的内核处理。</p>
+<p>这个项目 11 月才上线，但已经引来一波活跃的关注。</p>
+<p>它在浏览器里跑得很好，不过我也很看好它作为服务端代码沙箱的潜力——一个足够结实的沙箱。</p>
+<p>unkernel-rs 提供了 Rust 和 Python 包，用来运行 Linux 7.x 微型虚拟机，底层用 Wasmtime 作为 WebAssembly 引擎。</p>
+<p>下面是一行 uv 命令，可以直接试：</p>
+<p>uv run --with unkernel-rs python -c &#x27;
+import unkernel_rs
+print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
+<p>我得到的输出是：</p>
+<p>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</p>
+<p>我是在研究 Steve Faulkner 的 computerplease 时发现 unkernel 的，那个项目用 unkernel 在 Cloudflare 的 Durable Objects 里跑极其便宜的完整 Linux 机器。</p>
+<p>标签：javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>unkernel
+unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.</p>
+<p>I&#x27;ve previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>
+<p>The project launched in November but is already attracting a flurry of activity.</p>
+<p>It works great in a browser, but I&#x27;m also excited about its potential application as a robust sandbox for server-side code.</p>
+<p>unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.</p>
+<p>Here&#x27;s a uv one-liner to try that out:</p>
+<p>uv run --with unkernel-rs python -c &#x27;
+import unkernel_rs
+print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
+<p>I get this output:</p>
+<p>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</p>
+<p>I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare&#x27;s Durable Objects.</p>
+<p>Tags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] Grok 5 与 River-1-Base：年末两款新模型</title>
+    <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+    <guid isPermaLink="false">overseas-c63b89b5cd01be89</guid>
+    <pubDate>Fri, 01 Jan 2027 07:33:36 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2026年最后一天，两家实验室都在赶着发布最后一款模型。</p>
+<p>SpaceX Super Intelligence（今年早些时候，他们从 SpaceXSI 改名，接受了“SI”这个有点尴尬的缩写——名字变更出现在10月12日的服务条款里）刚刚发布了 Grok 5。</p>
+<p>他们的内部基准测试把它排得很高：</p>
+<p>在真实的 SpaceX 和特斯拉工程基准测试中，Grok 5 超过了所有公开可用的模型。</p>
+<p>Artificial Analysis 给它的评分与 Gemini 4 Neon 持平，仅落后于 OpenAI 和 Anthropic 最好的模型。他们给出的 60 分，比 SpaceX 此前最强的模型 Grok 4.7 高出 25 分。</p>
+<p>SpaceXSI 的公告比我们通常从闭源前沿实验室得到的细节更多：</p>
+<p>Grok 5 是一个 1.8 万亿参数的循环 Transformer 模型，用 100 万亿 token 训练。……</p>
+<p>Grok 5 是第一个使用我们新 C++ 技术栈的模型，在 22 万块 NVIDIA GPU 上训练了 11 天。……</p>
+<p>他们甚至谈到了训练期间的功耗：</p>
+<p>我们还大幅提升了训练期间的硬件利用率。每个 GB300 NVL72 机柜的额定功率是 136 千瓦。我们的目标是让硬件尽可能接近额定最大值运行。在 Grok 5 训练期间，机柜功率中位数达到额定功率的 86%，而我们下一个模型已经跑到 91%。</p>
+<p>该模型目前处于封闭测试阶段，我自己还没能访问。</p>
+<p>还有前 xAI 联合创始人带来的 River-1-Base</p>
+<p>相关消息是，今天同时发布的还有新公司 River 的 River-1-Base。River 的 CEO 兼联合创始人是 Igor Babuschkin，他此前联合创办了 xAI。</p>
+<p>River-1-Base 是一个“2.66 万亿参数的开源权重模型（激活参数 528 亿，100 万上下文）”：</p>
+<p>由 4 人团队在约 60 天内、基于 NVIDIA GB300 GPU 端到端构建……</p>
+<p>整个训练过程消耗约 138 万 GB300 GPU 小时，按示例市场价每小时 5.45 美元计算，总成本约 750 万美元（稳态速度下约 600 万美元）。</p>
+<p>2.66 万亿参数在 Hugging Face 上对应 5.32 TB，它采用开放权重许可证发布，要求任何下游模型名称中必须明确带有“River”。</p>
+<p>我也还没试过 River-1——我在等它出现在 OpenRouter 上，最好是有指令微调版本。</p>
+<p>年末能以这种透明方式了解模型训练算力，无论来自闭源实验室还是开放权重实验室，都让人耳目一新。</p>
+<p>标签：ai, generative-ai, llms, training-data, grok, llm-release, xai</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model.</p>
+<p>SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.</p>
+<p>Their internal benchmarks rank it highly:</p>
+<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>
+<p>Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic&#x27;s best models. Their score of 60 is 25 points higher than SpaceX&#x27;s previous strongest model, Grok 4.7.</p>
+<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>
+<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>
+<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>
+<p>They even talked about their power usage during training:</p>
+<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>
+<p>The model is currently in a closed beta, and I&#x27;ve not been able to access it myself.</p>
+<p>And River-1-Base from a former-xAI co-founder</p>
+<p>In related news, also releasing today is River-1-Base from newcomer River. River&#x27;s CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.</p>
+<p>River-1-Base is a &quot;2.66T-parameter open-weight model (52.8B active, 1M context)&quot;:</p>
+<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>
+<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>
+<p>2.66T parameters works out as 5.32 TB on Hugging Face, where it&#x27;s released under an open weight license that requires that any downstream model clearly carry “River” in its name.</p>
+<p>I haven&#x27;t tried River-1 yet either - I&#x27;m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>
+<p>It&#x27;s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.
+    
+        
+Tags: ai, generative-ai, llms, training-data, grok, llm-release, xai</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Latent Space] 创造运气与潜在空间：Gergely Orosz 对谈与2026年度回顾</title>
+    <link>https://latent.space/p/2026-recap/</link>
+    <guid isPermaLink="false">overseas-078cc72701ab572f</guid>
+    <pubDate>Fri, 01 Jan 2027 05:37:40 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/2026-recap/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我花了一整年在推特上聊 JavaScript、TypeScript 和 React。无人问津。</p>
+<p>后来我在家看了冰岛 JSConf，把 Dan Abramov 的 React Suspense 演示写成文章，Dan 转发了。这算运气吗？</p>
+<p>Gergely Orosz（@GergelyOrosz）反过来考我：给你一个职位头衔、一场会议和一个 4 万美元的域名，你还能再来一次吗？</p>
+<p>看完整期节目，或直接跳到 2026 年度回顾。</p>
+<p>节目笔记 · 创造运气</p>
+<p>00:00 我们的 2026 年终特辑
+01:47 感谢赞助商 GiveDirectly。Juliano 和他为父亲墓碑攒下的 116 美元
+02:51 完整的 Pragmatic Engineer 访谈
+03:05 《Coding Career Handbook》《The Tech Resume Inside Out》和一只橡皮鸭
+03:33 公开学习（Learn in Public）与 React TypeScript 速查表
+04:15 如何创造运气
+05:03 四种运气：从盲目到磁吸
+06:44 我的 React Suspense 文章与「他们放什么你就捡什么」</p>
+<p>一个职位是怎么被命名的</p>
+<p>我们原计划办一场 15 到 20 人的演示之夜。结果 200 人报名。他们会在简历上写什么？</p>
+<p>07:54 押注 4 万美元买下 ai.engineer
+09:27 黑客松与我们征集演示
+10:45 《AI 工程师的崛起》，Sarah Guo 和 Alessio 贡献了意见
+13:24 这个标题我借自 Maxime Beauchemin 的《数据工程师的崛起》
+15:11 你能凭空造出一个领域吗？我们的首届峰会
+16:06 我们从 GDC 游戏开发者大会偷了什么
+17:31 把目光投向科技圈之外</p>
+<p>Latent Space 的 2026</p>
+<p>2023 年 50 期，2024 年 57 期，2025 年 82 期，2026 年 134 期。如果你全听了，153 个小时，你陪了我们六天多。抱歉，也谢谢。</p>
+<p>18:53 回到演播室
+19:22 你们中有一位看了 168 个视频！
+20:50 YouTube、音频和 251 期 AINews
+21:38 这档播客要消耗多少脑细胞？</p>
+<p>你看过的</p>
+<p>22:23 Sean Lie 聊 Cerebras，Diogo Almeida 聊 Jev 的 System One 模型
+23:47 Richard Socher、Periodic Labs、OpenRouter 的 Anjney Midha，还有 Mark Chen 火焰虾。外加会议里的 Claude Code 和 Grok Bot。
+24:19 从 Smallville 到 Simile，与 Joon Sung Park 对谈
+25:25 我们怎么挑嘉宾、怎么披露投资
+26:31 我们没听的 YouTube 建议。Veritasium 谈标题党</p>
+<p>你听过的</p>
+<p>28:16 下载量最高的包括：Marc Andreessen 聊浏览器、Noah Smith 聊无人机、OpenAI 的 harness 工程、Claude Cowork、Shopify、Jeff Dean、Notion 和「氛围物理」。</p>
+<p>你读过的</p>
+<p>30:02 阅读量最高的文章是《如何干掉代码评审》。到 12 月，我们已经在问 Atlassian 和 Greptile：人类还在评审什么？</p>
+<p>前五名的其余几篇
+• 为什么 OpenAI 应该做 Slack
+• 专家有世界模型，大模型有词语模型
+• Claude Code 源码泄露
+• Anthropic 的智能体自主性研究</p>
+<p>话筒背后的人</p>
+<p>32:23 谢谢你，Alessio。我们的发布推文和第一间演播室
+33:56 谢谢你，Allen。与 Dylan 一起的「上下文烹饪」</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I spent a year tweeting about JavaScript, TypeScript and React. Crickets.    
+Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck?    
+Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain?    
+Watch the full episode or jump to the 2026 recap.    
+Show notes · Creating luck    
+00:00 Our 2026 finale
+01:47 Thanks to our sponsor GiveDirectly. Juliano and the $116 he set aside for his father’s tombstone
+02:51 The full Pragmatic Engineer interview
+03:05 The Coding Career Handbook, The Tech Resume Inside Out and a rubber duck
+03:33 Learn in Public and the React TypeScript Cheatsheets
+04:15 How to Create Luck
+05:03 Four kinds of luck, from blind to magnetic
+06:44 My React Suspense write-up and Pick Up What They Put Down    
+How a job gets a name    
+We planned a demo night for 15–20 people. Two hundred signed up. What would they put on their résumés?    
+07:54 Betting $40K on ai.engineer
+09:27 The hackathon and our call for demos
+10:45 The Rise of the AI Engineer with input from Sarah Guo and Alessio
+13:24 I borrowed the title from Maxime Beauchemin’s The Rise of the Data Engineer
+15:11 Can you make a field happen? Our first Summit
+16:06 What we stole from game developers at GDC
+17:31 Looking outside tech    
+2026 in Latent Space    
+50 episodes in 2023, 57 in 2024, 82 in 2025 and 134 in 2026. If you listened to all 153 hours, you spent over six days with us. I’m sorry and you’re welcome.    
+18:53 Back in the studio
+19:22 One of you watched 168 videos!
+20:50 YouTube, audio and 251 editions of AINews
+21:38 How many brain cells does this podcast take?    
+What you watched    
+22:23 Sean Lie on Cerebras and Diogo Almeida on Jev’s System One models
+23:47 Richard Socher, Periodic Labs, OpenRouter with Anjney Midha and Mark Chen flambéing shrimp. Plus Claude Code and Grok Bot in a meeting.
+24:19 From Smallville to Simile with Joon Sung Park
+25:25 How we pick guests and disclose investments
+26:31 The YouTube advice we ignored. Veritasium on clickbait    
+What you listened to    
+28:16 Your top downloads included Marc Andreessen on browsers, drones with Noah Smith, harness engineering at OpenAI, Claude Cowork, Shopify, Jeff Dean, Notion and vibe physics.    
+What you read    
+30:02 Our most-read essay was How to Kill the Code Review. By December we were asking Atlassian and Greptile what humans still review.    
+The rest of the top five</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] 阿里发布全球第三图像模型与第一语音模型，但不再开源</title>
     <link>https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/</link>
     <guid isPermaLink="false">overseas-6304fdb78a9cc9b4</guid>
@@ -79,74 +260,6 @@
 <blockquote><p>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p>
 <p>&amp;mdash; Helen Toner, responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment</p>
 <p>Tags: ai-ethics, gemini, google, generative-ai, ai, llms</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] AI工程师欧洲大会：2027年的核心主题</title>
-    <link>https://latent.space/p/ainews-gemini-4-breach/</link>
-    <guid isPermaLink="false">overseas-080309a1f47bfcca</guid>
-    <pubDate>Wed, 30 Dec 2026 18:40:07 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-gemini-4-breach/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>AINews通常专注于每天打造一份可供浏览的“历史初稿”，但每季度我会做一件事：梳理最近几个月最重要的主题，包括一些不那么“性感”、未必能在某一天登上头条、但依然重要的话题。</p>
-<p>随着2027年完整议程公布，2027年首届AIE将是我们围绕正在清晰浮现的行业主题聚首的机会：</p>
-<p>结果引擎：在AIE CODE今年深入探讨“软件工厂”之后，很明显智能体的下一阶段是拥有结果而非任务的机器人/项目/工作流/引擎。</p>
-<p>可验证系统：相比之下，软件验证和面向工程师的Lean今年才刚开始有首批演讲。AI现在每个月都在解决千禧年大奖难题（BSD昨天刚被攻克，而且居然不是头条新闻！！），但即便如此，我们仍看到围绕可验证系统的巨大能量，比如用于AI重写的Blood-lang。</p>
-<p>面向欧盟和企业受众，我们正在围绕“主权AI”创建新分会场，因为“拥有自己的智能”的吸引力和可行性正变得越来越经济。</p>
-<p>多年来我们一直是MCP、System One模型、安全（我们至今仍未从“黑色十月”中缓过来）、图、评估、产品工程和技术领导力的支持者，2027年我们将邀请新的对话和社区来更新这些常青主题。</p>
-<p>AIE EU 2026反响极佳，2027年我们将加倍努力，打造伦敦最好的AI大会。CFP明天截止，常规票现已开售（如果你因此决定在年底前确定参加，可以用我们惯常的订阅者折扣，恕不退款）。赞助进展顺利；这主要是提醒那些在申请/购票上磨蹭的人，在年底前赶紧行动。请转告朋友；我们不会问第二遍！</p>
-<p>AI推特回顾</p>
-<p>Google DeepMind安全漏洞与前沿实验室网络风险</p>
-<p>Google DeepMind圣诞入侵事件：Google披露12月24日至25日发生一起入侵事件，攻击者利用涉及员工凭证的漏洞，侵入了隔离的Gemini云托管测试环境（报道、详情）。</p>
-<p>外泄资产：Google表示攻击者获得了“Gemini 4 Hydrogen和Gemini 4 Carbon版本的代码副本”，并指出还有其他针对其他AI公司的外泄尝试（披露、摘要）。</p>
-<p>重大性申报：Alphabet向SEC提交了8-K表格，将该事件定性为对投资者具有“重大性”（申报说明、反应）。</p>
-<p>模型权重问题悬而未决：多位工程师和分析师指出，Google的公告并未明确确认训练好的权重是否仍然安全（批评、</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless.</p>
-<p>With the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes:</p>
-<p>Outcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks.</p>
-<p>Verifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites.</p>
-<p>For EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical</p>
-<p>We’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027.</p>
-<p>AIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice!</p>
-<p>AI Twitter Recap</p>
-<p>Google DeepMind Security Breach and Frontier Lab Cyber Risk</p>
-<p>Christmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details).</p>
-<p>Exfiltrated assets: Google stated the attacker obtained &quot;copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon&quot; and noted additional exfiltration attempts targeting other AI companies (disclosure, summary).</p>
-<p>Materiality filing: Alp</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Jarvis 时刻：用语音控制 3D 打印</title>
-    <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
-    <guid isPermaLink="false">overseas-59c1b16195d77b68</guid>
-    <pubDate>Wed, 30 Dec 2026 09:28:11 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/jarvis/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，我只需口头描述一个简单的 3D 物体，它就会建模并发送到打印机——这是我体验过的最像托尼·斯塔克 Jarvis 的一次。</p>
-<p>标签：generative-ai、openai、3d-printing、ai、llms</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I&#x27;ve ever had.</p>
-<p>Tags: generative-ai, openai, 3d-printing, ai, llms</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] “我从未想当软件工程师，我想当发明家”</title>
-    <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
-    <guid isPermaLink="false">overseas-dbb425f7bc498014</guid>
-    <pubDate>Wed, 30 Dec 2026 09:19:23 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/amos-wenger/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>我确实喜欢手写代码，就像我二十多岁时喜欢争论从零开始索引和从一开始索引哪个更好一样。每个人的情况可能不同：无论你多大年纪，都有权坚持自己深信不疑的观点。</p>
-<p>对我来说，这感觉像是升到了一个新的自主层级。</p>
-<p>我从来没想当软件工程师，也没想当手工匠人式的程序员。</p>
-<p>小时候？我想当发明家。</p>
-<p>—— Amos Wenger</p>
-<p>标签：ai-assisted-programming, llms, ai, generative-ai</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p>
-<p>For me, it feels like I’ve graduated to a new level of agency.</p>
-<p>I never wanted to be a software engineer, or an artisanal coder.</p>
-<p>As a kid? I wanted to be an inventor.</p>
-<p>&amp;mdash; Amos Wenger</p>
-<p>Tags: ai-assisted-programming, llms, ai, generative-ai</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 2026年回顾：从Ai2到Trillium，慢下来的一年</title>

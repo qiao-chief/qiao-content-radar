@@ -1,32 +1,4 @@
 {
-  "macro:https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html": {
-    "zh_title": "中国国债收益率创新低，引发日本式停滞担忧",
-    "zh_body": "居民宁愿存钱也不愿花钱，企业也不愿借贷，投资者正越来越多地把过剩的流动性投入政府债券。"
-  },
-  "x:https://x.com/petergyang/status/2135178547841114533": {
-    "zh_title": "人人都能做App了，但纯软件创业反而更难了？",
-    "zh_body": "我很喜欢现在人人都能随手做出个人应用、发布惊艳的开源工具（没错，还有3D演示）。\n\n但我觉得，如果你是单打独斗的开发者或自力更生的创业团队，想靠纯软件做成一门真正的生意，现在比以往任何时候都更难。\n\n甚至可以说，我看到越来越多的人把软件开源，拿它当分发和获客的渠道，去卖别的东西（比如服务）。\n\n我很希望有人能证明我错了。有没有单打独斗的开发者或自力更生的团队，靠纯软件生意做得风生水起的例子？"
-  },
-  "x:https://x.com/amasad/status/2135163067411640469": {
-    "zh_title": "Swarms 刚刚达到逃逸速度",
-    "zh_body": "Swarms 刚刚达到逃逸速度。https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK"
-  },
-  "x:https://x.com/bcherny/status/2135160429538423287": {
-    "zh_title": "第一张图表的数据来源",
-    "zh_body": "第一张图表的数据来源：\n\nhttps://t.co/drSM4ZbVp7\n\nhttps://t.co/9SvpgeBwJL"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/22/datasette-export-database/": {
-    "zh_title": "datasette-export-database 0.3a3 发布",
-    "zh_body": "发布：datasette-export-database 0.3a3\n\n修复了一个 bug：导出数据库时，如果文件名带有恶意内容，可能触发代码执行。#8\n\n这个问题是我在把该插件集成到另一个项目时，由 Claude Opus 5.6 发现的。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/22/llm-anthropic/": {
-    "zh_title": "llm-anthropic 0.32 版本发布",
-    "zh_body": "发布：llm-anthropic 0.32\n\n新增模型 claude-opus-5.6 和 claude-sonnet-5.6 #110\n\n标签：llm、anthropic、claude"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/22/asgi-gzip/": {
-    "zh_title": "asgi-gzip 0.4 版本发布",
-    "zh_body": "发布：asgi-gzip 0.4\n\n我的 asgi-gzip 库模仿了 Starlette 的 gzip 压缩支持，并用一种抓取技术来提醒我该库的变化。\n\n这个版本跟上了 Starlette 最新的实现，包括在线程中为大型响应运行压缩任务（Pyodide 除外，因为该平台不支持额外的线程）。\n\n标签：starlette、gzip、asgi、pyodide"
-  },
   "overseas:https://openai.com/index/chatgpt-financial-services-updates": {
     "zh_title": "ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强",
     "zh_body": "全新升级的ChatGPT金融服务版现已搭载GPT-6.3 Astra：金融推理能力更强，金融搜索体验更佳，新增公司筛选工具，并扩充了金融数据覆盖范围。"
@@ -798,5 +770,33 @@
   "x:https://x.com/mattturck/status/2138332816811450601": {
     "zh_title": "顶尖机构的自我强化循环",
     "zh_body": "顶尖机构的自我强化循环：\n\n* 常春藤盟校录取的是最已经被验证过的孩子\n\n* 顶级风投挑选的是最容易看懂、最容易讲清楚的创始人\n\n* 顶级投行挑选的是最有可能被收购的公司\n\n早已注定的成功反过来强化了品牌\n\n周而复始，循环往复"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/31/unkernel/": {
+    "zh_title": "unkernel：把 Linux 内核编译成 WebAssembly",
+    "zh_body": "unkernel 自称是“一个真正的 Linux 内核，编译成了 WebAssembly”。这是 Pooya Parsa 的新项目，他在开源圈资历很硬，是 Nitro、H3 和 UnJS 的维护者兼创作者。\n\n我之前用 v86 做过在 WebAssembly 里跑 Linux 的实验，但那个项目模拟的是整台电脑；unkernel 提供的机制更小、更快，系统调用直接由以原生 WASM 运行的内核处理。\n\n这个项目 11 月才上线，但已经引来一波活跃的关注。\n\n它在浏览器里跑得很好，不过我也很看好它作为服务端代码沙箱的潜力——一个足够结实的沙箱。\n\nunkernel-rs 提供了 Rust 和 Python 包，用来运行 Linux 7.x 微型虚拟机，底层用 Wasmtime 作为 WebAssembly 引擎。\n\n下面是一行 uv 命令，可以直接试：\n\nuv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n\n我得到的输出是：\n\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\n\n我是在研究 Steve Faulkner 的 computerplease 时发现 unkernel 的，那个项目用 unkernel 在 Cloudflare 的 Durable Objects 里跑极其便宜的完整 Linux 机器。\n\n标签：javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv"
+  },
+  "overseas:https://simonwillison.net/2026/Dec/31/grok-5-river-1/": {
+    "zh_title": "Grok 5 与 River-1-Base：年末两款新模型",
+    "zh_body": "2026年最后一天，两家实验室都在赶着发布最后一款模型。\n\nSpaceX Super Intelligence（今年早些时候，他们从 SpaceXSI 改名，接受了“SI”这个有点尴尬的缩写——名字变更出现在10月12日的服务条款里）刚刚发布了 Grok 5。\n\n他们的内部基准测试把它排得很高：\n\n在真实的 SpaceX 和特斯拉工程基准测试中，Grok 5 超过了所有公开可用的模型。\n\nArtificial Analysis 给它的评分与 Gemini 4 Neon 持平，仅落后于 OpenAI 和 Anthropic 最好的模型。他们给出的 60 分，比 SpaceX 此前最强的模型 Grok 4.7 高出 25 分。\n\nSpaceXSI 的公告比我们通常从闭源前沿实验室得到的细节更多：\n\nGrok 5 是一个 1.8 万亿参数的循环 Transformer 模型，用 100 万亿 token 训练。……\n\nGrok 5 是第一个使用我们新 C++ 技术栈的模型，在 22 万块 NVIDIA GPU 上训练了 11 天。……\n\n他们甚至谈到了训练期间的功耗：\n\n我们还大幅提升了训练期间的硬件利用率。每个 GB300 NVL72 机柜的额定功率是 136 千瓦。我们的目标是让硬件尽可能接近额定最大值运行。在 Grok 5 训练期间，机柜功率中位数达到额定功率的 86%，而我们下一个模型已经跑到 91%。\n\n该模型目前处于封闭测试阶段，我自己还没能访问。\n\n还有前 xAI 联合创始人带来的 River-1-Base\n\n相关消息是，今天同时发布的还有新公司 River 的 River-1-Base。River 的 CEO 兼联合创始人是 Igor Babuschkin，他此前联合创办了 xAI。\n\nRiver-1-Base 是一个“2.66 万亿参数的开源权重模型（激活参数 528 亿，100 万上下文）”：\n\n由 4 人团队在约 60 天内、基于 NVIDIA GB300 GPU 端到端构建……\n\n整个训练过程消耗约 138 万 GB300 GPU 小时，按示例市场价每小时 5.45 美元计算，总成本约 750 万美元（稳态速度下约 600 万美元）。\n\n2.66 万亿参数在 Hugging Face 上对应 5.32 TB，它采用开放权重许可证发布，要求任何下游模型名称中必须明确带有“River”。\n\n我也还没试过 River-1——我在等它出现在 OpenRouter 上，最好是有指令微调版本。\n\n年末能以这种透明方式了解模型训练算力，无论来自闭源实验室还是开放权重实验室，都让人耳目一新。\n\n标签：ai, generative-ai, llms, training-data, grok, llm-release, xai"
+  },
+  "overseas:https://latent.space/p/2026-recap/": {
+    "zh_title": "创造运气与潜在空间：Gergely Orosz 对谈与2026年度回顾",
+    "zh_body": "我花了一整年在推特上聊 JavaScript、TypeScript 和 React。无人问津。\n\n后来我在家看了冰岛 JSConf，把 Dan Abramov 的 React Suspense 演示写成文章，Dan 转发了。这算运气吗？\n\nGergely Orosz（@GergelyOrosz）反过来考我：给你一个职位头衔、一场会议和一个 4 万美元的域名，你还能再来一次吗？\n\n看完整期节目，或直接跳到 2026 年度回顾。\n\n节目笔记 · 创造运气\n\n00:00 我们的 2026 年终特辑\n01:47 感谢赞助商 GiveDirectly。Juliano 和他为父亲墓碑攒下的 116 美元\n02:51 完整的 Pragmatic Engineer 访谈\n03:05 《Coding Career Handbook》《The Tech Resume Inside Out》和一只橡皮鸭\n03:33 公开学习（Learn in Public）与 React TypeScript 速查表\n04:15 如何创造运气\n05:03 四种运气：从盲目到磁吸\n06:44 我的 React Suspense 文章与「他们放什么你就捡什么」\n\n一个职位是怎么被命名的\n\n我们原计划办一场 15 到 20 人的演示之夜。结果 200 人报名。他们会在简历上写什么？\n\n07:54 押注 4 万美元买下 ai.engineer\n09:27 黑客松与我们征集演示\n10:45 《AI 工程师的崛起》，Sarah Guo 和 Alessio 贡献了意见\n13:24 这个标题我借自 Maxime Beauchemin 的《数据工程师的崛起》\n15:11 你能凭空造出一个领域吗？我们的首届峰会\n16:06 我们从 GDC 游戏开发者大会偷了什么\n17:31 把目光投向科技圈之外\n\nLatent Space 的 2026\n\n2023 年 50 期，2024 年 57 期，2025 年 82 期，2026 年 134 期。如果你全听了，153 个小时，你陪了我们六天多。抱歉，也谢谢。\n\n18:53 回到演播室\n19:22 你们中有一位看了 168 个视频！\n20:50 YouTube、音频和 251 期 AINews\n21:38 这档播客要消耗多少脑细胞？\n\n你看过的\n\n22:23 Sean Lie 聊 Cerebras，Diogo Almeida 聊 Jev 的 System One 模型\n23:47 Richard Socher、Periodic Labs、OpenRouter 的 Anjney Midha，还有 Mark Chen 火焰虾。外加会议里的 Claude Code 和 Grok Bot。\n24:19 从 Smallville 到 Simile，与 Joon Sung Park 对谈\n25:25 我们怎么挑嘉宾、怎么披露投资\n26:31 我们没听的 YouTube 建议。Veritasium 谈标题党\n\n你听过的\n\n28:16 下载量最高的包括：Marc Andreessen 聊浏览器、Noah Smith 聊无人机、OpenAI 的 harness 工程、Claude Cowork、Shopify、Jeff Dean、Notion 和「氛围物理」。\n\n你读过的\n\n30:02 阅读量最高的文章是《如何干掉代码评审》。到 12 月，我们已经在问 Atlassian 和 Greptile：人类还在评审什么？\n\n前五名的其余几篇\n• 为什么 OpenAI 应该做 Slack\n• 专家有世界模型，大模型有词语模型\n• Claude Code 源码泄露\n• Anthropic 的智能体自主性研究\n\n话筒背后的人\n\n32:23 谢谢你，Alessio。我们的发布推文和第一间演播室\n33:56 谢谢你，Allen。与 Dylan 一起的「上下文烹饪」"
+  },
+  "macro:https://www.project-syndicate.org/commentary/asian-middle-powers-must-take-security-into-own-hands-by-thitinan-pongsudhirak-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "亚洲需要自己的集体安全条约",
+    "zh_body": "美国越来越不可靠，中国又在不断扩张，这让亚洲的小国不禁担心：两个超级大国会不会私下达成交易，牺牲它们的利益？一个以日本为核心的地区安全条约，能帮助东南亚国家减少对美国的依赖，并顶住中国的报复。\n\n美国越来越靠不住，中国又步步扩张，亚洲小国开始琢磨：这两个超级大国会不会背着它们做交易，拿它们的利益当筹码？一个围绕日本建立的地区安全条约，能帮东南亚国家少依赖美国一些，也能扛住中国的报复。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/prediction-markets-in-economic-policymaking-by-yasuto-watanabe-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "预测市场如何为经济决策提供参考",
+    "zh_body": "尽管经济决策者永远无法消除不确定性，但他们可以更系统地从错误中学习。如果治理得当的预测市场能够提升预测表现，并让决策者掌握更充分的信息，这或许会被证明是它们最有价值的贡献。"
+  },
+  "macro:https://www.project-syndicate.org/commentary/us-midterm-elections-were-the-most-important-event-of-2026-by-jeffrey-frankel-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "2026年最重要的事件",
+    "zh_body": "美国中期选举证明，美国选民对总统反复无常和腐败的容忍是有限度的，亿万富翁收买政客的能力也是有限度的。鉴于法治和理性对应对全球挑战的重要性，其影响将远远超出美国。"
+  },
+  "macro:https://www.project-syndicate.org/onpoint/what-adam-smith-wanted-in-writing-wealth-of-nations-by-james-k-galbraith-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
+    "zh_title": "《国富论》迎来成熟时代",
+    "zh_body": "人们通常只记得亚当·斯密的几个说法——最著名的就是“看不见的手”——这些说法被放大成了基本原则：自利、小政府、低税收和自由贸易。这让大多数人省去了读他原著的时间，但代价是没能理解他真正的意思。"
   }
 }

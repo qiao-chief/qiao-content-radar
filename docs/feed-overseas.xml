@@ -6,6 +6,68 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Latent Space] Grok 5 超越 Neon，SpaceXSI 重回前沿：综合第三，知识工作与 AI 研究第一</title>
+    <link>https://latent.space/p/ainews-grok-5/</link>
+    <guid isPermaLink="false">overseas-e4def34558283c5b</guid>
+    <pubDate>Fri, 01 Jan 2027 10:03:22 +0800</pubDate>
+    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/ainews-grok-5/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>Grok 4 系列口碑不佳早已是公开的秘密，这引发了内部人事震荡——马斯克以他一贯直白、强调优先级的方式做了调整，Cursor 品牌被砍掉，换成 Grok Build。新的预训练从 12 月 12 日开始，因为基准测试成绩好得多，所以直接跳了大版本号：</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>SpaceX 表示，Grok 5 让它跻身“前三的超级智能公司”，独立基准测试也支持这一说法。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>这个 1.8 万亿参数的循环模型在 Artificial Analysis 智能指数上比 Grok 4.7 高了 25 分，进入了 Gemini 4 Neon 的区间。其他值得注意的评测：</p>
+<p>SemiAnalysis GDPx 排名第三。Grok 从 3.9% 升到 29.9%，略高于 GPT-6.3 Astra（29.3%），而每个任务的价格是 51 美元对 118 美元（按标价算）。Claude Opus 5.6 以 33.7% 夺冠，价格 48 美元，紧随其后的是 GPT-Ada 的 33.6%。</p>
+<p>Mercor APEX-Agents 1.1 排名第二。Grok 第一次尝试就拿到 84%，仅比 Gemini 4 Carbon 的 84.2% 差一点点。</p>
+<p>FrontierRSI 排名第一。在 24 个 AI 研究任务上，Grok 5 得分 83.44（满分 150），Astra 80.41，Opus 5.6 63.45，Gemini 4 Neon 53.76。Astra 在 4 个类别中赢了 3 个！但在 GPU 内核上，Grok 领先 Astra 36 分，而 GPU 内核占了 24 个任务中的 9 个。</p>
+<p>最后这个结果有多少是 #DeClaude 的功劳？</p>
+<p>我们周一写 #DeClaude 时，起因是 Claude Desktop 的隐私事件，Gergely Orosz 因此卸载了它。对训练大模型的人来说，问题早一周就出现了。Anthropic 表示会阻止在新 Opus 上做预训练研究，并把这类请求转到应用里的旧模型上。这是……</p>
+<p>在 FrontierRSI v1.2 上就是这个样子（这个基准之前不太出名，但因为最近的事突然变得相关了）。</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>正如 Puck 所说，“在 Anthropic 那场风波之后，‘没为 AI 工作阉割过’现在成了发布卖点。”</p>
+<p>这次发布还解决了另一个关键争论：SpaceX 到底从 Anthropic 蒸馏了多少数据——这是《纽约时报》报道过的一个（有争议的）故事。现在有了模型，就能看出能力上的差距：</p>
+<p>在 X 上查看帖子 ↗</p>
+<p>AI 推特回顾</p>
+<p>SpaceXSI 在 2026 年底以早期测试版发布 Grok 5 收尾，在独立的智能体、编程、法律和硬件工程基准上，相比 Grok 4.7 实现了巨大的代际飞跃。</p>
+<p>官方测试版发布：SpaceXSI 宣布 Grok 5 进入仅限申请的早期测试版（spacexsi.com/news/grok-5），称该模型在 SpaceX 和特斯拉内部工程基准上超过所有其他前沿模型，让其实验室跻身前三的前沿 AI 公司 @SpaceXSI, @SpaceXSI。</p>
+<p>内部试用与产品铺开：SpaceXSI 领导层确认，数千名 SpaceX 员工在假期期间测试了这个检查点，更广泛的发布、Grok Bot 和 Grok Build 升级计划在解决粗糙问题后推出。</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmarks came in far better, the major version bumped:</p>
+<p>View post on X ↗</p>
+<p>SpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up.</p>
+<p>View post on X ↗</p>
+<p>The 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, putting it in Gemini 4 Neon territory. Other notable evals:</p>
+<p>#3 on SemiAnalysis GDPx. Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%.</p>
+<p>#2 on Mercor APEX-Agents 1.1. Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%.</p>
+<p>#1 on FrontierRSI. On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks.</p>
+<p>How much of that last result is #DeClaude?</p>
+<p>When we wrote about #DeClaude on Monday, it was the Claude Desktop privacy story that got Gergely Orosz to uninstall. For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something</p>
+<p>Here’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events).</p>
+<p>View post on X ↗</p>
+<p>As Puck put it, “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.”</p>
+<p>Another key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times. Now you have the model you can see the disparities in capabilities:</p>
+<p>View post on X ↗</p>
+<p>AI Twitter Recap</p>
+<p>SpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.</p>
+<p>Official beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and p</p></blockquote>]]></description>
+  </item>
+  <item>
+    <title>[Simon Willison] 本·柯林斯：我最好的新年决心</title>
+    <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+    <guid isPermaLink="false">overseas-9ee1f151064623e1</guid>
+    <pubDate>Fri, 01 Jan 2027 09:39:12 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2027/Jan/1/ben-collins/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我这辈子最好的新年决心，是那一年我发誓：只要一篇文章、一首歌、一个笑话、一幅画、一档电视节目、一部电影，或者任何东西，以某种新的、真实的方式打动了我，我就会认真地去联系那个人，告诉对方，它让我的生活变得更好。很多人都回复了我。这总能让他们开心一整天。</p>
+<p>很多人以为，做东西的人整天都被赞美淹没。可最近这个世界其实挺负面的！你真的可能说服某个人继续坚持下去。赞美是免费的，大方地送出去吧。</p>
+<p>——本·柯林斯</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&#x27;d make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.</p>
+<p>A lot of people assume people making stuff are constantly getting drowned in compliments. It&#x27;s actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p>
+<p>&amp;mdash; Ben Collins</p>
+<p>Tags: ben-collins</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] unkernel：把 Linux 内核编译成 WebAssembly</title>
     <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
     <guid isPermaLink="false">overseas-60135369e873e930</guid>
@@ -79,7 +141,7 @@ print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
 <p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>
 <p>They even talked about their power usage during training:</p>
 <p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>
-<p>The model is currently in a closed beta, and I&#x27;ve not been able to access it myself.</p>
+<p>I got access to the Grok-5 beta in Grok Build. Here&#x27;s a transcript for Generate an SVG of a pelican riding a bicycle.</p>
 <p>And River-1-Base from a former-xAI co-founder</p>
 <p>In related news, also releasing today is River-1-Base from newcomer River. River&#x27;s CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.</p>
 <p>River-1-Base is a &quot;2.66T-parameter open-weight model (52.8B active, 1M context)&quot;:</p>
@@ -219,47 +281,6 @@ The rest of the top five</p></blockquote>]]></description>
 <p>Sandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat&#x27;s code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext.</p>
 <p>Zero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29).</p>
 <p>Enterprise impact: Palantir&#x27;s platform reportedly block</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Latent Space] AI代理如何重塑美国医疗：从理赔申诉到保险回款</title>
-    <link>https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/</link>
-    <guid isPermaLink="false">overseas-64911b6546c7f297</guid>
-    <pubDate>Thu, 31 Dec 2026 06:45:31 +0800</pubDate>
-    <description><![CDATA[<p><code>Latent Space</code> · <a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>Commure 的 AI 代理现在撰写并发送了 70% 的保险申诉。而当代理打电话给保险公司时，电话那头接听的可能是另一个 AI 代理。我们与 Commure 联合创始人兼 CTO Dhruv Parthasarathy 坐下来聊了聊，这一切在美国医疗最混乱的环节之一里是如何展开的。</p>
-<p>差不多十年前，Dhruv 参与创办了 Athelas。团队做了一款通过 FDA 认证的设备，让患者在家就能查血常规。后来他们提出帮医生做这项服务的计费。也就是在那时，他们意识到医生想拿到自己干活挣的钱有多难。Athelas 于 2023 年 10 月与 Commure 合并。如今，他们正在打造一个统一平台，用 AI 帮诊所把从第一通电话到最后一笔保险回款的整个流程跑起来。</p>
-<p>有几件事让我们挺意外。保险公司可以在书面协议里同意付医生 20 美元，实际只付 15 美元，然后指望医生自己发现少了 5 块。即便在运营良好的诊所，保险公司首次理赔的拒付率也有 15% 到 20%。还有些保险公司在合同里明令禁止机器人——一旦发现你的 AI 代理在打电话，他们可以直接终止合作。</p>
-<p>Dhruv 解释了为什么他认为，把理赔一次做对，比自动化后续的催款电话更赚钱。他也告诉我们，为什么他今天不会去创办一家 AI 病历记录公司。我们还聊到，孵化 Commure 的 General Catalyst 为什么买下了一家医院系统，以及为什么 Dhruv 认为任何在 Epic 之上做产品的人，最终都得跟 Epic 正面竞争。我们还谈到 AI 如何让糟糕的工程决策代价更高，以及为什么他认为“前置部署工程师”这个角色会长期存在。</p>
-<p>从家用血检到计费</p>
-<p>Athelas 起步的时候，卷积神经网络刚好在图像识别上变得很能打。团队做了一台设备：取一滴血，制备一张玻片，然后像病理学家在显微镜下那样对细胞进行计数和分类。它拿到了 FDA 认证，如今有数千名癌症患者在家使用。对正在化疗的人来说，等几天才拿到化验结果可能有危险——他们的血细胞计数可能低到连一次普通感染都扛不住。</p>
-<p>为了让医生有动力远程监测患者，Athelas 提出帮他们做这项服务的计费。结果发现，医生干完活之后，根本没有可靠的办法确保他们真的拿到钱。于是 Athelas 先为自己的设备做了一套计费系统，再扩展到处理整个诊所的计费。医生还需要病历记录和患者接诊方面的帮助。最终，Athelas 做了一套电子健康记录系统（EHR）来存放患者病历。</p>
-<p>跳到 Athelas 创业起源的讨论 →</p>
-<p>为什么医生拿钱这么难</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>Open video on YouTube ↗</p>
-<p>Commure’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofounder and CTO, to talk about how that plays out in one of the messiest parts of American healthcare.</p>
-<p>Almost ten years ago, Dhruv helped start Athelas. The team built an FDA-cleared device that lets patients check their blood counts at home. Then they offered to help doctors bill for it. That’s when they realized how hard it was for doctors to get paid for just about anything they did. Athelas merged with Commure in October 2023. Today, they’re building a single platform that uses AI to help run a practice, from the first phone call to the final insurance payment.</p>
-<p>A few things caught us off guard. An insurer can agree in writing to pay a doctor $20, pay $15, and leave it up to the doctor to notice the missing $5. Even at well-run practices, insurers reject 15 to 20% of claims on the first try. And some insurers explicitly ban bots in their contracts. If they catch your AI agent calling, they can drop you.</p>
-<p>Dhruv explains why he thinks there’s more money to be made getting a claim right the first time than automating the follow-up call. He also tells us why he wouldn’t start an AI scribe company today. We get into why General Catalyst, the firm that incubated Commure, bought a hospital system and why Dhruv thinks anyone building on top of Epic will eventually have to compete with it. We also talk about how AI has made bad engineering decisions more expensive and why he thinks forward deployed engineering is here to stay.</p>
-<p>From a home blood test to billing</p>
-<p>Athelas got started just as convolutional neural networks were getting good at recognizing images. The team built a device that takes a drop of blood, prepares a slide, then counts and classifies the cells much the way a pathologist would under a microscope. The FDA cleared it, and today thousands of cancer patients use it at home. For someone on chemotherapy, waiting days for lab results can be dangerous. Their blood counts can drop so low that even a simple infection puts them at risk.</p>
-<p>To make it worthwhile for doctors to monitor patients remotely, Athelas offered to help them bill for it. It turned out there was no reliable way to make sure a doctor actually got paid once they’d done the work. So Athelas built a billing system for its own device, then e</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Helen Toner：谷歌模型权重若未被盗，应立刻说清楚</title>
-    <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
-    <guid isPermaLink="false">overseas-739fd312b28ed016</guid>
-    <pubDate>Wed, 30 Dec 2026 20:44:22 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/30/helen-toner/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>如果谷歌的模型权重没有被盗，他们应该立刻把这件事说得明明白白。目前的公告听起来像是权重可能确实被拿走了，而这将是已知的首例针对领先 AI 公司发生的情况。</p>
-<p>—— Helen Toner，回应谷歌那则令人沮丧的含糊公告《Unauthorized exfiltration from a testing environment》</p>
-<p>标签：ai-ethics、gemini、google、generative-ai、ai、llms</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p>
-<p>&amp;mdash; Helen Toner, responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment</p>
-<p>Tags: ai-ethics, gemini, google, generative-ai, ai, llms</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Interconnects] 2026年回顾：从Ai2到Trillium，慢下来的一年</title>

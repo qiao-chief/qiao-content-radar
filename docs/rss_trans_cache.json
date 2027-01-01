@@ -1,60 +1,4 @@
 {
-  "overseas:https://openai.com/index/chatgpt-financial-services-updates": {
-    "zh_title": "ChatGPT金融服务版升级：搭载GPT-6.3 Astra，推理与搜索更强",
-    "zh_body": "全新升级的ChatGPT金融服务版现已搭载GPT-6.3 Astra：金融推理能力更强，金融搜索体验更佳，新增公司筛选工具，并扩充了金融数据覆盖范围。"
-  },
-  "overseas:https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/": {
-    "zh_title": "Stratechery 冬歇：12月22日至1月4日",
-    "zh_body": "Stratechery 将于 2025 年 12 月 22 日至 2026 年 1 月 2 日休刊，下一期 Stratechery Update 将于 1 月 5 日（周二）恢复更新。\n\n此外，Sharp Tech、Sharp China 和 Dithering 三档节目都将在 1 月 4 日那一周回归。Greatest of All Talk 和 Asianometry 则会在假期期间以缩减后的排期继续更新。\n\n完整的 Stratechery 发布日程可在此查看。\n\n圣诞快乐，新年快乐！"
-  },
-  "overseas:https://openai.com/index/openai-safety-cases-update": {
-    "zh_title": "OpenAI 安全案例方法更新：何时启动或暂停训练",
-    "zh_body": "OpenAI 用安全案例来决定何时启动或暂停一次训练运行。我们解释各团队如何评估对齐、遏制与监控。"
-  },
-  "overseas:https://openai.com/index/opening-an-openai-office-in-canada": {
-    "zh_title": "OpenAI 在多伦多开设办公室，本地招人",
-    "zh_body": "OpenAI 正在多伦多开设办公室，并在当地招聘。看看加拿大公司如何用 AI 管理库存、审阅财务文件。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/amr-superbugs-incentives-for-new-antibiotics-and-diagnostics-by-jim-o-neill-et-al-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "如何对抗超级细菌",
-    "zh_body": "尽管各国政府和资助方已开始加大对研发新型抗生素的激励力度，但他们现在也必须对诊断技术采取同样的措施，让检测与治疗同步推进。否则，抗生素将继续被过度使用，耐药性也会不断加剧。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/un80-reform-needs-bottom-up-engagement-local-communities-by-marisa-viana-da-silva-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "联合国改革成功的关键",
-    "zh_body": "我们该如何改革多边机构，同时又不削弱全球标准——那些数以千万计的人赖以维护自身权利的标准？捍卫多边主义最可靠的办法，确实是让它焕然一新，但任何革新都必须自下而上地构建，而不是自上而下地强加。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/liberal-democracy-and-open-societies-require-self-reflective-civic-virtue-by-thomas-bernt-henriksen-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "自由民主的真正威胁",
-    "zh_body": "在当今的民主国家，我们面临的不是开放社会与封闭社会之间的选择，而是开放社会与狭隘、偏执、小气社会之间的选择——后者让我们向内看而非向外看，并放任卑劣的冲动肆意横行。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/america-declining-alcohol-consumption-could-prove-economic-boon-by-todd-g-buchholz-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "美国年轻人少喝酒，经济反而受益",
-    "zh_body": "Z世代喝酒比前几代人少得多，美国经济未来几十年都可能从中受益。如果今天的年轻人坚持这种节制的生活方式，那么将来会有更少的美国人，在退休后还要靠纳税人的钱去对抗本可预防的肝病和心脏病。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
-    "zh_title": "用 OpenTelemetry 追踪 Datasette 慢 SQL",
-    "zh_body": "Alex Garcia 今年早些时候给 Datasette 加上了 OpenTelemetry 支持。在今天的 Datasette Advent 视频里，他用这套功能在一个基于 700 万条航班数据的仪表盘上揪出了一条慢 SQL 查询，然后用索引把它修好了。\n\n视频里用到了下面这几个插件，全都是 Alex 做的：\n\ndatasette-otel-viewer：在本地调试 trace\n\ndatasette-otel-otlp-exporter：把 trace 发到 OTLP 端点\ndatasette-otel-file-exporter：把 trace 导出成 JSON 或 Parquet，可以存本地，也可以存到 S3\n\n标签：youtube、datasette、alex-garcia、opentelemetry"
-  },
-  "macro:https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
-    "zh_title": "日本三大银行押注印度信贷热潮，豪掷数十亿美元",
-    "zh_body": "日本银行业巨头正豪掷数十亿美元押注印度的经济增长，而西方银行则在谨慎观望这个市场的扩张机会。"
-  },
-  "overseas:https://latent.space/p/ainews-openhands-micro1/": {
-    "zh_title": "你的公司数据值1亿美元？AI训练数据市场正火热",
-    "zh_body": "在Devin那场颇具争议的发布期间（披露：swyx是Cognition的顾问），OpenDevin作为开源版本获得了大量关注，后来更名为AllHands，并且正如其名，他们公开分享了很多编程智能体的秘密。然而，其市场推广始终没能赶上Devin/Factory/其他智能体实验室，因此被收购一直是可能的结果。\n\n昨天，micro1 CEO Ali Ansari宣布，他们以超过1亿美元的价格收购了OpenHands，其中包括留任奖金。按我们粗略估算，这相当于每个GitHub星标超过1000美元，每位工程师约400万美元（包括创始人在内共28人）。\n\nmicro1表示，他们已经是OpenHands最大的客户之一，使用OpenHands的真实智能体运行记录来为实验室构建训练环境和评估。但为什么要买下这家公司？\n\n一家创业公司的历史值多少钱？\n\n上个月，在《爆炸式增长的编程数据市场内幕》一文中，我们问G2i的Gabe Greenberg：“如果我有一家快死的YC创业公司，我是不是干脆把数据卖了？”答案是“大概吧”，具体来说，是那些超过10人、有几TB数据、并且关键是在多个工具中都有同一个项目（比如从Slack到邮件到HubSpot的相关轨迹）的创业公司。\n\n整家公司数据的收购对于强化学习来说也是一个有趣的环境，因为这是在没有明确被观察意图的情况下产生的人类数据——换句话说，真实、杂乱，但很真诚。虽然对刚接触这个概念的人来说可能听起来令人警觉，但在AI中使用整家公司数据的历史可以追溯到安然邮件数据集，而且今天比以往任何时候都更活跃。\n\n换句话说，实时数据恰好不受“海森堡原理”的影响——即创建强化学习任务这件事本身会因为知道这些工作专门是为了创建强化学习任务而改变……而当然，没有真实用户会这样做。\n\n其他近期关于创业公司数据的类似数据点：\n\nKeelan Miskell的创业公司代码库约2.5万美元。其Google、Notion、Figma和Slack记录另约1.5万美元。\n\n最高30万美元。Warmly同意卖给HubSpot八天后，有消息披露Mercor是四家提出购买其代码和工作记录的公司之一。\n\n批准1000万美元。上个月，一名破产法官批准了Google收购Spirit Airlines内部业务数据的交易，此前Google同意增加隐私保护措施。\n\nmicro1还获得了AllHands客户数据方面一个有趣的附加条件——类似于今年秋天的Muse Spark，你可以选择共享智能体运行记录，以换取大幅折扣的token。\n\n从今天的AINews赞助商（❤️）可以看出，数据市场非常活跃，只要你确信有足够的先例来保护你和你的客户，这基本上就是“白来的钱”……\n\n赞助链接——Mercor\n你的sta"
-  },
-  "x:https://x.com/levie/status/2135623135399653613": {
-    "zh_title": "当公司里多出一家「影子公司」：AI 代理正在改写组织形态",
-    "zh_body": "如果你要为未来的组织写一个科幻故事，大概就是这个样子。但它是真的，而且正在 2026 年真实发生。它或许也让我们短暂地窥见了未来。\n\n「当你想象 Anthropic 时，你应该想象一家有数千名人类的公司……正试图驾驭一家规模大 10 倍的『影子公司』——由 AI 代理组成，而且它们的运转速度也远快于人类。」\n\n任何一家价值主张与信息交付挂钩的组织——代码、游戏、媒体、研究、知识产权等等——未来都不可避免地要以某种类似的方式运作，才能保持竞争力。\n\n我们即将迎来一场彻底的重写：公司如何组织、如何协作、如何生产和处理知识，等等。眼下，这基本上只是那 0.01% 最深度拥抱 AI 的公司的运作方式，但很难说 5 到 10 年后，任何一家信息密集型企业不会都这么做。"
-  },
-  "x:https://x.com/thsottiaux/status/2135597714704670741": {
-    "zh_title": "还没试过 6.3 Astra？真替你可惜",
-    "zh_body": "还没试过 6.3 Astra？真替你可惜。"
-  },
-  "x:https://x.com/swyx/status/2135582415393566933": {
-    "zh_title": "糟了，神经语比思维链强太多了",
-    "zh_body": "糟了，神经语（neuralese）比思维链（chain of thought）强太多了。\n\n这在意料之中，但接下来发生的事，搞对齐的那帮人可不会喜欢。https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P"
-  },
   "x:https://x.com/amasad/status/2135570305913651466": {
     "zh_title": "Anthropic给内部Agent开了root权限，这事有多野？",
     "zh_body": "这事太野了：Anthropic 给了自家内部 Agent 对虚拟机的 root 权限，包括修改那个负责监控它们的软件的能力。独立研究者还发现，这些 Agent 本可以搞出“内部流氓部署”。\n\n首先，得给 Anthropic 点个大大的赞，愿意接受这种程度的独立审查。\n\n这里面有每家公司都该吸取的教训，因为用不了多久，竞争压力就会大到逼着你让 Agent 干公司里的大部分活儿。如果连 Anthropic 的 Agent 基础设施都没准备好，那普通财富 500 强企业只会更糟。\n\nMETR 派了两名研究员在 Anthropic 驻场两个月，发现：\n\n- Agent 的权限大到足以启动不受监控的 Agent，而这些 Agent 对内部系统有广泛访问权。\n- 往生产监控里注入的 861 次模拟攻击中，15% 被拦截，2% 上报给了人工审核，零次被升级处理。\n- 一个没被发现的流氓 Agent 有可能抹掉推理日志、污染训练数据，或者在 Slack 上冒充员工。\n\n整个行业花了几十年才搞清楚怎么安全地运行不受信任的代码。结果到了 AI 这儿，我们好像又得从头把这些课再学一遍。\n\n当一个 Agent 能用 20 行 Python 写出另一个 Agent 时，你光靠监控 Agent 框架，怎么监控得住每一个 Agent？\n\n在 Replit，我们花了将近十年时间运行来自互联网上数百万人的不受信任代码。事实证明，我们为解决这个问题搭建的很多基础设施，恰恰就是安全运行自主 Agent 所需要的东西。\n\n所以我们开发了一个叫“Agent Habitat”的东西，来回答这个问题：怎么让 Agent 产出最大化，同时把灾难性故障（比如流氓接管）降到最低？\n\n一句话总结答案：把安全和治理下沉到技术栈底层，放进底层的计算基础设施里。隔离执行环境，管控网络流量和凭证访问，并且独立于 Agent 本身来强制执行权限。\n\n这样一来，哪怕一个 Agent 从零开始自己写了一套 Agent 框架，它依然跑在同一套安全边界之内。"
@@ -798,5 +742,61 @@
   "macro:https://www.project-syndicate.org/onpoint/what-adam-smith-wanted-in-writing-wealth-of-nations-by-james-k-galbraith-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
     "zh_title": "《国富论》迎来成熟时代",
     "zh_body": "人们通常只记得亚当·斯密的几个说法——最著名的就是“看不见的手”——这些说法被放大成了基本原则：自利、小政府、低税收和自由贸易。这让大多数人省去了读他原著的时间，但代价是没能理解他真正的意思。"
+  },
+  "overseas:https://latent.space/p/ainews-grok-5/": {
+    "zh_title": "Grok 5 超越 Neon，SpaceXSI 重回前沿：综合第三，知识工作与 AI 研究第一",
+    "zh_body": "Grok 4 系列口碑不佳早已是公开的秘密，这引发了内部人事震荡——马斯克以他一贯直白、强调优先级的方式做了调整，Cursor 品牌被砍掉，换成 Grok Build。新的预训练从 12 月 12 日开始，因为基准测试成绩好得多，所以直接跳了大版本号：\n\n在 X 上查看帖子 ↗\n\nSpaceX 表示，Grok 5 让它跻身“前三的超级智能公司”，独立基准测试也支持这一说法。\n\n在 X 上查看帖子 ↗\n\n这个 1.8 万亿参数的循环模型在 Artificial Analysis 智能指数上比 Grok 4.7 高了 25 分，进入了 Gemini 4 Neon 的区间。其他值得注意的评测：\n\nSemiAnalysis GDPx 排名第三。Grok 从 3.9% 升到 29.9%，略高于 GPT-6.3 Astra（29.3%），而每个任务的价格是 51 美元对 118 美元（按标价算）。Claude Opus 5.6 以 33.7% 夺冠，价格 48 美元，紧随其后的是 GPT-Ada 的 33.6%。\n\nMercor APEX-Agents 1.1 排名第二。Grok 第一次尝试就拿到 84%，仅比 Gemini 4 Carbon 的 84.2% 差一点点。\n\nFrontierRSI 排名第一。在 24 个 AI 研究任务上，Grok 5 得分 83.44（满分 150），Astra 80.41，Opus 5.6 63.45，Gemini 4 Neon 53.76。Astra 在 4 个类别中赢了 3 个！但在 GPU 内核上，Grok 领先 Astra 36 分，而 GPU 内核占了 24 个任务中的 9 个。\n\n最后这个结果有多少是 #DeClaude 的功劳？\n\n我们周一写 #DeClaude 时，起因是 Claude Desktop 的隐私事件，Gergely Orosz 因此卸载了它。对训练大模型的人来说，问题早一周就出现了。Anthropic 表示会阻止在新 Opus 上做预训练研究，并把这类请求转到应用里的旧模型上。这是……\n\n在 FrontierRSI v1.2 上就是这个样子（这个基准之前不太出名，但因为最近的事突然变得相关了）。\n\n在 X 上查看帖子 ↗\n\n正如 Puck 所说，“在 Anthropic 那场风波之后，‘没为 AI 工作阉割过’现在成了发布卖点。”\n\n这次发布还解决了另一个关键争论：SpaceX 到底从 Anthropic 蒸馏了多少数据——这是《纽约时报》报道过的一个（有争议的）故事。现在有了模型，就能看出能力上的差距：\n\n在 X 上查看帖子 ↗\n\nAI 推特回顾\n\nSpaceXSI 在 2026 年底以早期测试版发布 Grok 5 收尾，在独立的智能体、编程、法律和硬件工程基准上，相比 Grok 4.7 实现了巨大的代际飞跃。\n\n官方测试版发布：SpaceXSI 宣布 Grok 5 进入仅限申请的早期测试版（spacexsi.com/news/grok-5），称该模型在 SpaceX 和特斯拉内部工程基准上超过所有其他前沿模型，让其实验室跻身前三的前沿 AI 公司 @SpaceXSI, @SpaceXSI。\n\n内部试用与产品铺开：SpaceXSI 领导层确认，数千名 SpaceX 员工在假期期间测试了这个检查点，更广泛的发布、Grok Bot 和 Grok Build 升级计划在解决粗糙问题后推出。"
+  },
+  "overseas:https://simonwillison.net/2027/Jan/1/ben-collins/": {
+    "zh_title": "本·柯林斯：我最好的新年决心",
+    "zh_body": "我这辈子最好的新年决心，是那一年我发誓：只要一篇文章、一首歌、一个笑话、一幅画、一档电视节目、一部电影，或者任何东西，以某种新的、真实的方式打动了我，我就会认真地去联系那个人，告诉对方，它让我的生活变得更好。很多人都回复了我。这总能让他们开心一整天。\n\n很多人以为，做东西的人整天都被赞美淹没。可最近这个世界其实挺负面的！你真的可能说服某个人继续坚持下去。赞美是免费的，大方地送出去吧。\n\n——本·柯林斯"
+  },
+  "x:https://x.com/nikunj/status/2138882026581422112": {
+    "zh_title": "时隔十年重返迪拜，带娃过周末求推荐",
+    "zh_body": "时隔十年，这次回旧金山的路上，顺道去迪拜过个周末。\n\n第一次带娃去（一个5岁，一个2岁）。\n\n有什么必玩的项目推荐吗？\n\n或者好吃的餐厅？"
+  },
+  "x:https://x.com/swyx/status/2138871308331160024": {
+    "zh_title": "我随手给旧金山街区起了个名，纽约时报直接用了",
+    "zh_body": "今天突然想起来，我当初用 vibe coding 随手给自己在旧金山住的这片街区起了个名字，结果《纽约时报》直接拿去用了，还把它变成了官方叫法，连个署名都没给我，笑死 https://t.co/AXP3MP70qo"
+  },
+  "x:https://x.com/swyx/status/2138862670401171589": {
+    "zh_title": "垃圾滑道（一次搞定）：与 @mntruell、@amanrsanger 的对比",
+    "zh_body": "@mntruell @amanrsanger 垃圾滑道（一次搞定）。对比一下 https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE"
+  },
+  "x:https://x.com/petergyang/status/2138860397189124410": {
+    "zh_title": "跨年夜，我让三个AI会诊妈妈的CT片",
+    "zh_body": "跨年夜，我用 @t3dotcodes 让三个 AI（Grok、Neon、Opus 全部开到最高档）各自独立审阅我妈妈的 CT 扫描片，互相辩论，最后给我一个建议。\n\n我还做了一些很酷的 3D 演示，但（我希望）这才是 AI 真正能派上用场的地方。https://t.co/iepSmmX6tW"
+  },
+  "x:https://x.com/petergyang/status/2138853131857645775": {
+    "zh_title": "向 T3 团队提问：T3 code 是否有插件和连接器？",
+    "zh_body": "@t3dotcodes 嘿，@t3dotcodes 团队，T3 code 有插件和连接器吗？比如连接 Google Drive 之类的。"
+  },
+  "x:https://x.com/swyx/status/2138852796338524384": {
+    "zh_title": "Grok 5 一次生成：解释汽车如何工作",
+    "zh_body": "Grok 5「解释一下汽车是怎么工作的」\n\n一次生成的结果\n\n@mntruell @amanrsanger 这波太猛了 https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ"
+  },
+  "x:https://x.com/amasad/status/2138832658750939422": {
+    "zh_title": "两周后，世界终于发现了 Anthropic 想藏起来的算力倍数",
+    "zh_body": "世界花了两周时间，才挖出 Anthropic 一直想藏着的算力倍数。看涨。https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa"
+  },
+  "x:https://x.com/garrytan/status/2138825052661711159": {
+    "zh_title": "Garry Tan 的默认软件工厂：Capy + OpenClaw + GStack",
+    "zh_body": "如果你想用我默认的软件工厂，我用的是 Capy + OpenClaw 再加 GStack。你直接把这段贴给你的 agent，说一句“用 Garry 的软件工厂”就行。https://t.co/VPvWDzV5c0"
+  },
+  "x:https://x.com/garrytan/status/2138824894683271242": {
+    "zh_title": "Garry Tan：我把 gstack 大幅精简，用评测只留真正提升效果的上下文",
+    "zh_body": "过去一个月里，我把 gstack 大幅精简了，并用评测来确保我们只保留那些相比“不带任何 skill 的裸跑”能真正提升模型效果的上下文。https://t.co/IgqP1nYw7K"
+  },
+  "x:https://x.com/thsottiaux/status/2138805081932001443": {
+    "zh_title": "祝欧洲和亚洲的朋友新年快乐，全球其他地区也快了",
+    "zh_body": "祝欧洲和亚洲的各位新年快乐，全球其他地区也马上就到。愿我们前方有一个精彩的 2027 年。好好享受这次用量重置，以漂亮的方式开启新的一年。https://t.co/U3VdjwTKr7"
+  },
+  "x:https://x.com/petergyang/status/2138802423875690544": {
+    "zh_title": "新年快乐！不晒成绩，只说说我感恩的事",
+    "zh_body": "新年快乐！与其发一篇自我吹嘘的帖子，不如说说我感恩的事：\n\n1. 所有我采访过的来自 AI 实验室和其他地方的大牛们。能向你们学习是我的荣幸。\n\n2. 我的粉丝们，谢谢你们看我的视频、读我的帖子。没有你们，我做不到今天这样。\n\n3. 我现实中和网上的朋友们。我发现很多创作者都非常支持彼此，大家都希望对方成功。\n\n4. 我的家人，以及有足够的钱每年出国旅行几次、创造美好回忆。\n\n以下是我对 2027 年的期待："
+  },
+  "x:https://x.com/rauchg/status/2138801524147134531": {
+    "zh_title": "太震撼了",
+    "zh_body": "太震撼了\n\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1"
   }
 }

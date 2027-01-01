@@ -6,249 +6,197 @@
   <description>14位一线AI掌门人Twitter/X实时动态（中文翻译+原文）</description>
   <language>zh-CN</language>
   <item>
-    <title>[Peter Yang] 喜欢这篇？免费订阅我的通讯，获取最佳 AI 与产品指南</title>
-    <link>https://x.com/petergyang/status/2138490568531669016</link>
-    <guid isPermaLink="false">x-ab7be0c20690d05d</guid>
-    <pubDate>Thu, 31 Dec 2026 12:20:57 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138490568531669016">查看 X 原推文 ↗</a></p>
+    <title>[Nikunj Kothari] 时隔十年重返迪拜，带娃过周末求推荐</title>
+    <link>https://x.com/nikunj/status/2138882026581422112</link>
+    <guid isPermaLink="false">x-703da78561c100d0</guid>
+    <pubDate>Fri, 01 Jan 2027 14:16:28 +0800</pubDate>
+    <description><![CDATA[<p><code>@nikunj</code> · <a href="https://x.com/nikunj/status/2138882026581422112">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>如果这篇内容对你有帮助，欢迎免费订阅我的通讯，我会把最实用的 AI 和产品指南发给你。</p>
-<p>已有 11 万+ 订阅者，点这里加入：
-https://t.co/yz9xcsfrhF</p>
+<p>时隔十年，这次回旧金山的路上，顺道去迪拜过个周末。</p>
+<p>第一次带娃去（一个5岁，一个2岁）。</p>
+<p>有什么必玩的项目推荐吗？</p>
+<p>或者好吃的餐厅？</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides.</p>
-<p>Join 110,000+ subscribers here:
-https://t.co/yz9xcsfrhF</p></blockquote>]]></description>
+<blockquote><p>Heading to Dubai, after a decade, for the weekend on the way back to SF..</p>
+<p>First time with kids (5/2).</p>
+<p>Any recommendations on must do things?</p>
+<p>Or places to eat?</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Thibault Sottiaux] OpenAI高管致歉：我们发布得太密集了</title>
-    <link>https://x.com/thsottiaux/status/2138488687654748540</link>
-    <guid isPermaLink="false">x-a00d15f1d3257204</guid>
-    <pubDate>Thu, 31 Dec 2026 12:13:28 +0800</pubDate>
-    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2138488687654748540">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 我随手给旧金山街区起了个名，纽约时报直接用了</title>
+    <link>https://x.com/swyx/status/2138871308331160024</link>
+    <guid isPermaLink="false">x-277c17f2b1f1452c</guid>
+    <pubDate>Fri, 01 Jan 2027 13:33:52 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138871308331160024">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我想说一声：对不起。</p>
-<p>我们在12月发布的东西太多了，这件事本该更透明一些。GPT-6.3 Astra、原生音视频理解、Codex 的 Persistent 模式、Skydive、GPT-Live-1.2 和 GPT-Ada，全都在几周内上线，确实过于密集了。不管我们当时出于什么理由。</p>
-<p>我们给了你们 Astra 三倍的用量。后来我发现，随着你们使用，这个数字在往下掉，于是我好几次出手干预。</p>
-<p>你们不该为了搞清楚今晚睡前还能不能用，就得去开 X 的通知。我觉得这不对，你们值得更好的开发者体验。</p>
-<p>很多人问这是怎么发生的。在这里，什么时候重置你们的速率限制，是由人来决定的。而这一次，那个人就是我。</p>
-<p>我查过日志，可以确认：在我把它关掉之前，速率限制一直完全按设计运行。</p>
-<p>我知道，当我说“这是今年最后一次重置”时，有些人现在更不信我了。我理解，光靠一句道歉也补不回来。为了完全透明起见：我宣布今年最后一次重置的时候，其实已经排好了下一次。明天见。</p>
+<p>今天突然想起来，我当初用 vibe coding 随手给自己在旧金山住的这片街区起了个名字，结果《纽约时报》直接拿去用了，还把它变成了官方叫法，连个署名都没给我，笑死 https://t.co/AXP3MP70qo</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I want to say that we’re sorry.</p>
-<p>The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.</p>
-<p>We gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.</p>
-<p>You shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.</p>
-<p>Many of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.</p>
-<p>Having reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.</p>
-<p>I know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.</p></blockquote>]]></description>
+<blockquote><p>today i was randomly reminded that i vibe named my own neighborhood of san francisco and the nytimes just rolled with it and made it official without crediting me lol https://t.co/AXP3MP70qo</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 更新安全指南：P-256/Ed25519 正式弃用</title>
-    <link>https://x.com/rauchg/status/2138481898263556439</link>
-    <guid isPermaLink="false">x-e62478aaab4b8d97</guid>
-    <pubDate>Thu, 31 Dec 2026 11:46:30 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138481898263556439">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] 垃圾滑道（一次搞定）：与 @mntruell、@amanrsanger 的对比</title>
+    <link>https://x.com/swyx/status/2138862670401171589</link>
+    <guid isPermaLink="false">x-119940d832267312</guid>
+    <pubDate>Fri, 01 Jan 2027 12:59:33 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138862670401171589">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>已更新 https://t.co/HGcPB1iDyM，加入最新指南。P-256/Ed25519 现已正式弃用。</p>
+<p>@mntruell @amanrsanger 垃圾滑道（一次搞定）。对比一下 https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Updated https://t.co/HGcPB1iDyM with the latest guidance. P-256/Ed25519 now officially deprecated.</p></blockquote>]]></description>
+<blockquote><p>@mntruell @amanrsanger trash chutes (one shot). compare with https://t.co/AWE8IyHAu9 https://t.co/XCVOEwP8WE</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 我预测HBO新版《哈利·波特》最终会比《权力的游戏》更火</title>
-    <link>https://x.com/petergyang/status/2138460521330598397</link>
-    <guid isPermaLink="false">x-d2cfcda1c1b60be9</guid>
-    <pubDate>Thu, 31 Dec 2026 10:21:33 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138460521330598397">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 跨年夜，我让三个AI会诊妈妈的CT片</title>
+    <link>https://x.com/petergyang/status/2138860397189124410</link>
+    <guid isPermaLink="false">x-595c026fb8f2acbf</guid>
+    <pubDate>Fri, 01 Jan 2027 12:50:31 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138860397189124410">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我预测，等HBO新版《哈利·波特》全部播完时，它会比《权力的游戏》更受欢迎（而且他们也没法把结局搞砸，因为结局早就写好了）。</p>
-<p>而且，能有部HBO的剧可以跟孩子们一起看，也挺好的。</p>
+<p>跨年夜，我用 @t3dotcodes 让三个 AI（Grok、Neon、Opus 全部开到最高档）各自独立审阅我妈妈的 CT 扫描片，互相辩论，最后给我一个建议。</p>
+<p>我还做了一些很酷的 3D 演示，但（我希望）这才是 AI 真正能派上用场的地方。https://t.co/iepSmmX6tW</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it&#x27;s all finished (and they can&#x27;t screw up the ending either since it&#x27;s written already).</p>
-<p>It&#x27;s also great to have an HBO show that I can watch with my kids.</p></blockquote>]]></description>
+<blockquote><p>Spending New Year&#x27;s Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom&#x27;s CT scans, debate, and then give me a recommendation.</p>
+<p>I made some cool 3D demos too but this is where (I hope) AI can really make a difference. https://t.co/iepSmmX6tW</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] Pangram误报率高得离谱，别被营销忽悠了</title>
-    <link>https://x.com/swyx/status/2138456364330443216</link>
-    <guid isPermaLink="false">x-b6d167c3460f9914</guid>
-    <pubDate>Thu, 31 Dec 2026 10:05:02 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138456364330443216">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 向 T3 团队提问：T3 code 是否有插件和连接器？</title>
+    <link>https://x.com/petergyang/status/2138853131857645775</link>
+    <guid isPermaLink="false">x-1d002880d432a38c</guid>
+    <pubDate>Fri, 01 Jan 2027 12:21:39 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138853131857645775">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>各位，Pangram 的误报率高得吓人。他们居然在宣传能精确到句子级别的检测！？？！你知道要积累多少信息熵，才能对一个文本“100% 确定”是 AI 写的吗？*</p>
-<p>我真是服了，你们就这么想相信这套说辞，以至于被这种鬼话忽悠，还把一个可怜人逼到低头认错，就为了一个不靠谱的工具**。你们有没有想过，有些人写得实在太多了，以至于 AI 反而像他们，而不是反过来？</p>
-<p>没错，确实有办法“写得像人”，我在自己的写作训练营里也教过。但很多人不会，这也没关系。都给我消停点，去解决真正造成的伤害，别像一群看热闹的闲人那样揪着措辞不放。</p>
-<p>*而且这还得是你提前知道用的是哪个模型。</p>
-<p>**a16z 觉得这是个好生意，可能确实如此，它甚至可能是业界最先进的。但你们也太把营销当回事了，哥们。</p>
+<p>@t3dotcodes 嘿，@t3dotcodes 团队，T3 code 有插件和连接器吗？比如连接 Google Drive 之类的。</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>guys, Pangram has a shockingly high false positive rate. They&#x27;re advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a &quot;100%&quot; confidence its written by ai*?</p>
-<p>i can&#x27;t believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?</p>
-<p>yes, there&#x27;s ways to Write Like A Human, which I have taught in my writing retreat. but many don&#x27;t, and thats fine. Back the fuck off and address the actual harms done, don&#x27;t nitpick messaging like a bunch of peanut gallerians.</p>
-<p>*and that&#x27;s IF you know the model in advance</p>
-<p>**it&#x27;s probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man</p></blockquote>]]></description>
+<blockquote><p>@t3dotcodes Hey @t3dotcodes team, are there plugins and connectors to T3 code? e.g., to Google Drive, etc</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 圣诞礼物：48小时重设计20+人网站</title>
-    <link>https://x.com/zarazhangrui/status/2138455042109985173</link>
-    <guid isPermaLink="false">x-0b5b27c157301ed7</guid>
-    <pubDate>Thu, 31 Dec 2026 09:59:47 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2138455042109985173">查看 X 原推文 ↗</a></p>
+    <title>[Swyx] Grok 5 一次生成：解释汽车如何工作</title>
+    <link>https://x.com/swyx/status/2138852796338524384</link>
+    <guid isPermaLink="false">x-58634e745fca1f3d</guid>
+    <pubDate>Fri, 01 Jan 2027 12:20:19 +0800</pubDate>
+    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138852796338524384">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我们给20多个人重新设计了网站，当作圣诞礼物！全部在短短48小时内完成 https://t.co/JGlHMfD2kq</p>
+<p>Grok 5「解释一下汽车是怎么工作的」</p>
+<p>一次生成的结果</p>
+<p>@mntruell @amanrsanger 这波太猛了 https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>We redesigned 20+ people&#x27;s website as a Christmas gift! All were done in just 48 hours https://t.co/JGlHMfD2kq</p></blockquote>]]></description>
+<blockquote><p>Grok 5 &quot;explain how a car works&quot;</p>
+<p>oneshot output</p>
+<p>@mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] Vercel 为你保驾护航 🔒</title>
-    <link>https://x.com/rauchg/status/2138454083388518872</link>
-    <guid isPermaLink="false">x-bb0fcddece2e62d6</guid>
-    <pubDate>Thu, 31 Dec 2026 09:55:58 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138454083388518872">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] 两周后，世界终于发现了 Anthropic 想藏起来的算力倍数</title>
+    <link>https://x.com/amasad/status/2138832658750939422</link>
+    <guid isPermaLink="false">x-b30b12b4493066d0</guid>
+    <pubDate>Fri, 01 Jan 2027 11:00:18 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2138832658750939422">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>Vercel 为你保驾护航 🔒 https://t.co/iJljdYiky5</p>
+<p>世界花了两周时间，才挖出 Anthropic 一直想藏着的算力倍数。看涨。https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Vercel’s got your back 🔒 https://t.co/iJljdYiky5</p></blockquote>]]></description>
+<blockquote><p>Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Guillermo Rauch] 每一粒沙，都是一个合并的 PR</title>
-    <link>https://x.com/rauchg/status/2138451554386813098</link>
-    <guid isPermaLink="false">x-6aca67b9fb8ada22</guid>
-    <pubDate>Thu, 31 Dec 2026 09:45:55 +0800</pubDate>
-    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138451554386813098">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] Garry Tan 的默认软件工厂：Capy + OpenClaw + GStack</title>
+    <link>https://x.com/garrytan/status/2138825052661711159</link>
+    <guid isPermaLink="false">x-eed2c313f2ed9c17</guid>
+    <pubDate>Fri, 01 Jan 2027 10:30:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2138825052661711159">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>每一粒沙，都是一个合并的 PR。</p>
-<p>2026 年，我们见证了巨大的加速。</p>
-<p>2027 年，只会更快。https://t.co/iB97ZKO3Ls</p>
+<p>如果你想用我默认的软件工厂，我用的是 Capy + OpenClaw 再加 GStack。你直接把这段贴给你的 agent，说一句“用 Garry 的软件工厂”就行。https://t.co/VPvWDzV5c0</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Each grain of sand is a merged PR.
-2026 saw a massive acceleration.
-2027 will be even faster. https://t.co/iB97ZKO3Ls</p></blockquote>]]></description>
+<blockquote><p>If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say &quot;use garry&#x27;s software factory&quot; https://t.co/VPvWDzV5c0</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Peter Yang] 对普通人来说，AI 的「性格」比智商更重要</title>
-    <link>https://x.com/petergyang/status/2138443332359700723</link>
-    <guid isPermaLink="false">x-6a87a3f59c932477</guid>
-    <pubDate>Thu, 31 Dec 2026 09:13:15 +0800</pubDate>
-    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138443332359700723">查看 X 原推文 ↗</a></p>
+    <title>[Garry Tan] Garry Tan：我把 gstack 大幅精简，用评测只留真正提升效果的上下文</title>
+    <link>https://x.com/garrytan/status/2138824894683271242</link>
+    <guid isPermaLink="false">x-efe55eadea62987f</guid>
+    <pubDate>Fri, 01 Jan 2027 10:29:26 +0800</pubDate>
+    <description><![CDATA[<p><code>@garrytan</code> · <a href="https://x.com/garrytan/status/2138824894683271242">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>对大多数普通人来说，我觉得「智能」这个模型属性其实没有大家想的那么重要。</p>
-<p>我认为大多数人更偏爱那种智能够用、但性格特别讨喜的 AI。</p>
+<p>过去一个月里，我把 gstack 大幅精简了，并用评测来确保我们只保留那些相比“不带任何 skill 的裸跑”能真正提升模型效果的上下文。https://t.co/IgqP1nYw7K</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>For most normal people, I don&#x27;t think intelligence is actually as important a model attribute as folks think.</p>
-<p>I think most people prefer an AI with good enough intelligence and an amazing personality.</p></blockquote>]]></description>
+<blockquote><p>I&#x27;ve cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] 2027年首届AIE大会分论坛主题敲定</title>
-    <link>https://x.com/swyx/status/2138431656059109403</link>
-    <guid isPermaLink="false">x-3a473c7000b42417</guid>
-    <pubDate>Thu, 31 Dec 2026 08:26:51 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138431656059109403">查看 X 原推文 ↗</a></p>
+    <title>[Thibault Sottiaux] 祝欧洲和亚洲的朋友新年快乐，全球其他地区也快了</title>
+    <link>https://x.com/thsottiaux/status/2138805081932001443</link>
+    <guid isPermaLink="false">x-c29adb8b888b2abc</guid>
+    <pubDate>Fri, 01 Jan 2027 09:10:43 +0800</pubDate>
+    <description><![CDATA[<p><code>@thsottiaux</code> · <a href="https://x.com/thsottiaux/status/2138805081932001443">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>2027年首届@AIE大会的分论坛主题已经敲定（https://t.co/DyS71jdVe3），涵盖：</p>
-<p>• 评估（Evals）
-• 图（Graphs）
-• 安全
-• 前沿AI
-• 主权AI
-• 上下文（MCP）
-• 结果引擎
-• 可验证系统
-• System One 模型
-• 产品工程
-• 技术领导力</p>
-<p>征稿（CFP）明天截止。
-订阅用户可享最后时刻折扣，详情见</p>
-<p>伦敦见！</p>
+<p>祝欧洲和亚洲的各位新年快乐，全球其他地区也马上就到。愿我们前方有一个精彩的 2027 年。好好享受这次用量重置，以漂亮的方式开启新的一年。https://t.co/U3VdjwTKr7</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:</p>
-<p>• Evals
-• Graphs
-• Security
-• Frontier AI
-• Sovereign AI
-• Context (MCP)
-• Outcome Engines
-• Verifiable Systems
-• System One models
-• Product Engineering
-• Technical Leadership</p>
-<p>CFP closes TOMORROW.
-last min discounts for subscribers within</p>
-<p>see you in London!</p></blockquote>]]></description>
+<blockquote><p>Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Madhu Guru] AI 对医疗的影响，可能先体现在患者提问的质量上</title>
-    <link>https://x.com/realmadhuguru/status/2138414517575107061</link>
-    <guid isPermaLink="false">x-bf216256d6ac5886</guid>
-    <pubDate>Thu, 31 Dec 2026 07:18:45 +0800</pubDate>
-    <description><![CDATA[<p><code>@realmadhuguru</code> · <a href="https://x.com/realmadhuguru/status/2138414517575107061">查看 X 原推文 ↗</a></p>
+    <title>[Peter Yang] 新年快乐！不晒成绩，只说说我感恩的事</title>
+    <link>https://x.com/petergyang/status/2138802423875690544</link>
+    <guid isPermaLink="false">x-8621ff9428df5338</guid>
+    <pubDate>Fri, 01 Jan 2027 09:00:09 +0800</pubDate>
+    <description><![CDATA[<p><code>@petergyang</code> · <a href="https://x.com/petergyang/status/2138802423875690544">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>AI 对医疗健康领域的影响，一个领先指标可能是：患者用 AI 研究自己的病情后，带给医生的问题质量。</p>
-<p>我想知道，医生们是否已经注意到这类对话在深度、广度和严谨性上有所提升——尤其是在那些难以确诊的健康问题上。</p>
-<p>最近我分别看了两位不同的医生，都带上了我用 AI 做的研究。他们觉得其中一些意想不到的假设是合理的，也很欣赏我建议的检查项目所体现的创造力。两位医生都请我分享详细笔记，并后续跟进。</p>
-<p>考虑到我们才刚进入 AI 应用的早期阶段，它的很多影响可能还发生在医疗旅程的前段——患者研究、医患对话和诊断探索。</p>
-<p>对健康结果的大规模影响，还需要更长时间才能衡量。</p>
-<p>很好奇有没有人看到过这方面的数据，或者医生们是否在自己的诊疗实践中普遍观察到了这种现象。</p>
+<p>新年快乐！与其发一篇自我吹嘘的帖子，不如说说我感恩的事：</p>
+<p>1. 所有我采访过的来自 AI 实验室和其他地方的大牛们。能向你们学习是我的荣幸。</p>
+<p>2. 我的粉丝们，谢谢你们看我的视频、读我的帖子。没有你们，我做不到今天这样。</p>
+<p>3. 我现实中和网上的朋友们。我发现很多创作者都非常支持彼此，大家都希望对方成功。</p>
+<p>4. 我的家人，以及有足够的钱每年出国旅行几次、创造美好回忆。</p>
+<p>以下是我对 2027 年的期待：</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>A leading indicator of AI&#x27;s impact on healthcare might be the quality of questions patients bring to their doctors after researching their conditions with AI.</p>
-<p>I wonder if doctors are already noticing an increase in the depth, breadth and rigor of these conversations - esp around hard to pin down health conditions.</p>
-<p>On appointments with two different doctors recently, I brought my AI research and they found some unexpected hypotheses plausible and appreciated the creativity of the suggested tests. Both asked me to share my detailed notes and followed up on them.</p>
-<p>Given how early we are in AI adoption, much of its impact is probably still playing out in the earlier stages of the healthcare journey - patient research, doctor conversations and diagnostic exploration.</p>
-<p>The scaled impact on health outcomes will take longer to measure.</p>
-<p>Curious if anyone has seen data on this or if physicians are observing this broadly in their practice.</p></blockquote>]]></description>
+<blockquote><p>Happy New Year! Rather than share a self-congratulatory post, I&#x27;ll just share what I&#x27;m grateful for:</p>
+<p>1. All the great folks that I&#x27;ve interviewed from the AI labs and other places. It&#x27;s a privilege to learn from you all.</p>
+<p>2. My followers for watching my videos and reading my posts. Couldn&#x27;t have done this without any of you.</p>
+<p>3. My friends both IRL and online. I&#x27;ve found that many creators are very supportive and we want each other to succeed.</p>
+<p>4. My family and having enough money to take a few international trips every year to create great memories.</p>
+<p>Here&#x27;s what I&#x27;m looking forward to in 2027:</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 链接：https://t.co/YrV83bWo1K</title>
-    <link>https://x.com/zarazhangrui/status/2138401420961546547</link>
-    <guid isPermaLink="false">x-385d004aeed7902c</guid>
-    <pubDate>Thu, 31 Dec 2026 06:26:42 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2138401420961546547">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] 太震撼了</title>
+    <link>https://x.com/rauchg/status/2138801524147134531</link>
+    <guid isPermaLink="false">x-13639b55639df7c5</guid>
+    <pubDate>Fri, 01 Jan 2027 08:56:35 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138801524147134531">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>链接：https://t.co/YrV83bWo1K</p>
+<p>太震撼了</p>
+<p>https://t.co/Qytrr078de https://t.co/dX4Y2LO2o1</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Link: https://t.co/YrV83bWo1K</p></blockquote>]]></description>
+<blockquote><p>Incredible
+https://t.co/Qytrr078de https://t.co/dX4Y2LO2o1</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Zara Zhang] 我做了几款可爱的2027年可打印日历！</title>
-    <link>https://x.com/zarazhangrui/status/2138401350375633297</link>
-    <guid isPermaLink="false">x-be2669d956db0e80</guid>
-    <pubDate>Thu, 31 Dec 2026 06:26:26 +0800</pubDate>
-    <description><![CDATA[<p><code>@zarazhangrui</code> · <a href="https://x.com/zarazhangrui/status/2138401350375633297">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] This is huge. First model fami</title>
+    <link>https://x.com/rauchg/status/2138769433577611699</link>
+    <guid isPermaLink="false">x-5e8a0ed9955def35</guid>
+    <pubDate>Fri, 01 Jan 2027 06:49:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138769433577611699">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>我做了几款可爱的2027年可打印日历！https://t.co/GKXQEaC0iN</p>
+<p>This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.</p>
+<p>This feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN</p></blockquote>]]></description>
+<blockquote><p>This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.</p>
+<p>This feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Swyx] Latent Space 在 AI Engineer 悉尼站的演讲与完整幻灯片</title>
-    <link>https://x.com/swyx/status/2138376846370885756</link>
-    <guid isPermaLink="false">x-1aaccf910cc41809</guid>
-    <pubDate>Thu, 31 Dec 2026 04:49:03 +0800</pubDate>
-    <description><![CDATA[<p><code>@swyx</code> · <a href="https://x.com/swyx/status/2138376846370885756">查看 X 原推文 ↗</a></p>
+    <title>[Amjad Masad] Watching a 60 Minutes segment </title>
+    <link>https://x.com/amasad/status/2138763898761490819</link>
+    <guid isPermaLink="false">x-84374c0fe59bf649</guid>
+    <pubDate>Fri, 01 Jan 2027 06:27:04 +0800</pubDate>
+    <description><![CDATA[<p><code>@amasad</code> · <a href="https://x.com/amasad/status/2138763898761490819">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal 在 @latentspace 上有完整的幻灯片，以及 AI Engineer 悉尼站的演讲：https://t.co/mi7xHpHYij</p>
+<p>Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.</p>
+<p>Suddenly I understood how some of our politicians think.</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>@Coding_Career @AIE @Anthropic @vercel @cognition @FireworksAI_HQ @temporal on @latentspace has full slides and the talk at aie sydney https://t.co/mi7xHpHYij</p></blockquote>]]></description>
+<blockquote><p>Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.</p>
+<p>Suddenly I understood how some of our politicians think.</p></blockquote>]]></description>
   </item>
   <item>
-    <title>[Matt Turck] 顶尖机构的自我强化循环</title>
-    <link>https://x.com/mattturck/status/2138332816811450601</link>
-    <guid isPermaLink="false">x-8c1b972eaddd6da9</guid>
-    <pubDate>Thu, 31 Dec 2026 01:54:06 +0800</pubDate>
-    <description><![CDATA[<p><code>@mattturck</code> · <a href="https://x.com/mattturck/status/2138332816811450601">查看 X 原推文 ↗</a></p>
+    <title>[Guillermo Rauch] This is the research that grou</title>
+    <link>https://x.com/rauchg/status/2138762552817615127</link>
+    <guid isPermaLink="false">x-1901ff11f68723ed</guid>
+    <pubDate>Fri, 01 Jan 2027 06:21:43 +0800</pubDate>
+    <description><![CDATA[<p><code>@rauchg</code> · <a href="https://x.com/rauchg/status/2138762552817615127">查看 X 原推文 ↗</a></p>
 <h2>中文翻译</h2>
-<p>顶尖机构的自我强化循环：</p>
-<p>* 常春藤盟校录取的是最已经被验证过的孩子</p>
-<p>* 顶级风投挑选的是最容易看懂、最容易讲清楚的创始人</p>
-<p>* 顶级投行挑选的是最有可能被收购的公司</p>
-<p>早已注定的成功反过来强化了品牌</p>
-<p>周而复始，循环往复</p>
+<p>This is the research that grounds something as simple and beautiful as that visualization. You&#x27;d have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch https://t.co/ZWnCG89EhK</p>
 <hr/><h2>英文原推文</h2>
-<blockquote><p>The self-reinforcing loop of top institutions:</p>
-<p>* Ivy league schools admit the most pre-validated kids</p>
-<p>* Top VCs pick the most legible founders</p>
-<p>* Top investment banks select the companies most likely to be acquired</p>
-<p>Pre-ordained success reinforces the brand</p>
-<p>Rinse &amp;amp; repeat</p></blockquote>]]></description>
+<blockquote><p>This is the research that grounds something as simple and beautiful as that visualization. You&#x27;d have to read 10 papers, 1 book, 1 technical note, a blog post, and have in-depth WebGL / GLSL and audio programming knowledge to build it from scratch https://t.co/ZWnCG89EhK</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>

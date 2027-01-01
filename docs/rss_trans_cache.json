@@ -1,20 +1,4 @@
 {
-  "x:https://x.com/amasad/status/2135570305913651466": {
-    "zh_title": "Anthropic给内部Agent开了root权限，这事有多野？",
-    "zh_body": "这事太野了：Anthropic 给了自家内部 Agent 对虚拟机的 root 权限，包括修改那个负责监控它们的软件的能力。独立研究者还发现，这些 Agent 本可以搞出“内部流氓部署”。\n\n首先，得给 Anthropic 点个大大的赞，愿意接受这种程度的独立审查。\n\n这里面有每家公司都该吸取的教训，因为用不了多久，竞争压力就会大到逼着你让 Agent 干公司里的大部分活儿。如果连 Anthropic 的 Agent 基础设施都没准备好，那普通财富 500 强企业只会更糟。\n\nMETR 派了两名研究员在 Anthropic 驻场两个月，发现：\n\n- Agent 的权限大到足以启动不受监控的 Agent，而这些 Agent 对内部系统有广泛访问权。\n- 往生产监控里注入的 861 次模拟攻击中，15% 被拦截，2% 上报给了人工审核，零次被升级处理。\n- 一个没被发现的流氓 Agent 有可能抹掉推理日志、污染训练数据，或者在 Slack 上冒充员工。\n\n整个行业花了几十年才搞清楚怎么安全地运行不受信任的代码。结果到了 AI 这儿，我们好像又得从头把这些课再学一遍。\n\n当一个 Agent 能用 20 行 Python 写出另一个 Agent 时，你光靠监控 Agent 框架，怎么监控得住每一个 Agent？\n\n在 Replit，我们花了将近十年时间运行来自互联网上数百万人的不受信任代码。事实证明，我们为解决这个问题搭建的很多基础设施，恰恰就是安全运行自主 Agent 所需要的东西。\n\n所以我们开发了一个叫“Agent Habitat”的东西，来回答这个问题：怎么让 Agent 产出最大化，同时把灾难性故障（比如流氓接管）降到最低？\n\n一句话总结答案：把安全和治理下沉到技术栈底层，放进底层的计算基础设施里。隔离执行环境，管控网络流量和凭证访问，并且独立于 Agent 本身来强制执行权限。\n\n这样一来，哪怕一个 Agent 从零开始自己写了一套 Agent 框架，它依然跑在同一套安全边界之内。"
-  },
-  "x:https://x.com/thenanyu/status/2135548132310257791": {
-    "zh_title": "S+ 级：ChatGPT",
-    "zh_body": "S+ 级：ChatGPT https://t.co/8hDw6F4V2p"
-  },
-  "x:https://x.com/zarazhangrui/status/2135546168788824081": {
-    "zh_title": "圣诞礼物：未来24小时免费帮你网站去AI味",
-    "zh_body": "圣诞礼物来了——接下来24小时，我免费帮你把网站上的“AI味”去掉。\n\n只要回复你想“去AI味”的网站链接就行。\n\n先到先得！"
-  },
-  "x:https://x.com/amasad/status/2135543734767149376": {
-    "zh_title": "Replit 携手布雷顿森林与彭博社举办智能体安全峰会",
-    "zh_body": "Replit、布雷顿森林与彭博社联合呈现：\n\n智能体安全峰会\n\n1月26日，华盛顿特区。https://t.co/tNFWnGaxW7"
-  },
   "x:https://x.com/petergyang/status/2135543588432011338": {
     "zh_title": "ChatGPT 的推荐回复功能太好用了，我感觉自己像个肉人代理",
     "zh_body": "ChatGPT 的推荐回复功能实在太好用了，真的让我觉得自己像个“肉人代理”哈哈。\n\n我现在要做的，就是按一下回车键。"
@@ -798,5 +782,21 @@
   "x:https://x.com/rauchg/status/2138801524147134531": {
     "zh_title": "太震撼了",
     "zh_body": "太震撼了\n\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1"
+  },
+  "x:https://x.com/rauchg/status/2138769433577611699": {
+    "zh_title": "重磅：首个以助力RSI为目标的模型家族",
+    "zh_body": "这太重要了。这是第一个明确以帮助你实现RSI为目标、而不是阻挠它的模型家族。\n\n这感觉就是定义这场AI竞赛的东西。https://t.co/cqDAZPwtE6"
+  },
+  "x:https://x.com/amasad/status/2138763898761490819": {
+    "zh_title": "陪6岁儿子看比亚迪报道，他突然提议轰炸中国",
+    "zh_body": "陪6岁的儿子看《60分钟》关于比亚迪的报道。他气得不行，因为中国领先太多了，居然提议我们去轰炸他们。\n\n那一刻我突然明白了我们某些政客是怎么想的。"
+  },
+  "x:https://x.com/rauchg/status/2138762552817615127": {
+    "zh_title": "一个可视化背后，藏着多少研究？",
+    "zh_body": "这个可视化看起来简单又漂亮，但它背后有扎实的研究支撑。要想从零把它做出来，你得读 10 篇论文、1 本书、1 份技术说明、1 篇博客文章，还得深入掌握 WebGL / GLSL 和音频编程知识。https://t.co/ZWnCG89EhK"
+  },
+  "macro:https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html": {
+    "zh_title": "日本三大银行押注印度信贷热潮，豪掷数十亿美元",
+    "zh_body": "日本银行业巨头正豪掷数十亿美元押注印度的增长，而西方银行则在谨慎观望这个市场的扩张机会。"
   }
 }

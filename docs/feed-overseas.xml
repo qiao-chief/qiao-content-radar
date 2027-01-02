@@ -6,6 +6,21 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 当AI让一切变得“简单”</title>
+    <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+    <guid isPermaLink="false">overseas-0b4668b6bbd85e00</guid>
+    <pubDate>Sat, 02 Jan 2027 17:01:52 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2027/Jan/2/trivial/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>我以前常开玩笑说，如果程序员说某件事“简单”，意思是他们知道怎么把它做出来；如果说“不简单”，意思就是他们不知道怎么做。</p>
+<p>可惜这个玩笑现在不太好使了，因为想象力级别的模型几乎让所有事情都变得“简单”了——按这个定义来说。</p>
+<p>标签：编程、编码代理</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>I used to joke that if a programmer said something was &quot;trivial&quot; it meant they knew how to build it, and &quot;non-trivial&quot; meant they did not know how to build it.</p>
+<p>Sadly that joke doesn&#x27;t work so well any more, because imagination-class models make almost everything &quot;trivial&quot; by that definition.</p>
+<p>Tags: programming, coding-agents</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Simon Willison] 2026年大模型：工具循环之年</title>
     <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
     <guid isPermaLink="false">overseas-48c651256a39aa02</guid>
@@ -139,42 +154,6 @@ Donate to pelican rescue!</p>
 <p>A lot of people assume people making stuff are constantly getting drowned in compliments. It&#x27;s actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.</p>
 <p>&amp;mdash; Ben Collins</p>
 <p>Tags: ben-collins</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] unkernel：把 Linux 内核编译成 WebAssembly</title>
-    <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
-    <guid isPermaLink="false">overseas-60135369e873e930</guid>
-    <pubDate>Fri, 01 Jan 2027 07:47:39 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/31/unkernel/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>unkernel 自称是“一个真正的 Linux 内核，编译成了 WebAssembly”。这是 Pooya Parsa 的新项目，他在开源圈资历很硬，是 Nitro、H3 和 UnJS 的维护者兼创作者。</p>
-<p>我之前用 v86 做过在 WebAssembly 里跑 Linux 的实验，但那个项目模拟的是整台电脑；unkernel 提供的机制更小、更快，系统调用直接由以原生 WASM 运行的内核处理。</p>
-<p>这个项目 11 月才上线，但已经引来一波活跃的关注。</p>
-<p>它在浏览器里跑得很好，不过我也很看好它作为服务端代码沙箱的潜力——一个足够结实的沙箱。</p>
-<p>unkernel-rs 提供了 Rust 和 Python 包，用来运行 Linux 7.x 微型虚拟机，底层用 Wasmtime 作为 WebAssembly 引擎。</p>
-<p>下面是一行 uv 命令，可以直接试：</p>
-<p>uv run --with unkernel-rs python -c &#x27;
-import unkernel_rs
-print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
-<p>我得到的输出是：</p>
-<p>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</p>
-<p>我是在研究 Steve Faulkner 的 computerplease 时发现 unkernel 的，那个项目用 unkernel 在 Cloudflare 的 Durable Objects 里跑极其便宜的完整 Linux 机器。</p>
-<p>标签：javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>unkernel
-unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.</p>
-<p>I&#x27;ve previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.</p>
-<p>The project launched in November but is already attracting a flurry of activity.</p>
-<p>It works great in a browser, but I&#x27;m also excited about its potential application as a robust sandbox for server-side code.</p>
-<p>unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.</p>
-<p>Here&#x27;s a uv one-liner to try that out:</p>
-<p>uv run --with unkernel-rs python -c &#x27;
-import unkernel_rs
-print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
-<p>I get this output:</p>
-<p>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</p>
-<p>I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare&#x27;s Durable Objects.</p>
-<p>Tags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 创造运气与潜在空间：Gergely Orosz 对谈与2026年度回顾</title>

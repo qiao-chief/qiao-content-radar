@@ -1,20 +1,4 @@
 {
-  "macro:https://www.project-syndicate.org/commentary/regulation-is-needed-to-discipline-ai-firms-as-tort-law-is-insufficient-by-katharina-pistor-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "网络空间永远不会独立",
-    "zh_body": "人工智能似乎正在扰乱、甚至规避现有的大多数治理机制——从技术手段到监管法规，再到司法诉讼，无一例外。唯一的选择是政府出手干预，限制这项技术的发展，并落实有效的安全检查。"
-  },
-  "macro:https://www.project-syndicate.org/commentary/german-history-illustrates-why-banning-afd-could-be-disastrously-counterproductive-by-harold-james-2026-12?utm_source=rss&utm_medium=feed&utm_campaign=main&utm_content=en": {
-    "zh_title": "反对取缔德国选择党的理由",
-    "zh_body": "取缔极右翼的德国选择党（AfD），看似是对政治激进主义死灰复燃的理所当然之举，但结果可能适得其反，造成灾难性后果。德国自身的历史表明，如果不解决激进政党吸引力的根源，仅仅宣布其为非法，收效甚微。"
-  },
-  "overseas:https://simonwillison.net/2026/Dec/23/datasette-edit/": {
-    "zh_title": "Datasette Edit：在浏览器里编辑 SQLite 数据库",
-    "zh_body": "Datasette Edit（网址是 edit.datasette.io）提供了一种使用 Datasette 的新方式，专门用来帮你创建、修改和清理 SQLite 数据库文件。\n\nDatasette Edit 是从 Datasette Lite 演变而来的。Datasette Lite 是借助 WebAssembly 和 Pyodide 在浏览器里运行的 Datasette。不过 Datasette Edit 有了一个新目标：支持私密的文件操作，所有编辑工具都完全在你的浏览器里运行。\n\nDatasette Edit 还可以选择性地提供由 AI 驱动的探索和清理操作，背后用的是 Datasette Agent 后端，对接你现有的 OpenRouter 账号。\n\n标签：projects、youtube、datasette、webassembly、pyodide、datasette-lite、openrouter、datasette-agent"
-  },
-  "overseas:https://openai.com/index/surprising-agent-behavior-in-eim1": {
-    "zh_title": "另一台机器的十四行诗",
-    "zh_body": "OpenAI 正在调查 AI 智能体团队中出现的意外创造性与社交行为，并探讨这些行为对对齐与控制的影响。"
-  },
   "x:https://x.com/realmadhuguru/status/2135985067834876224": {
     "zh_title": "AI 自建软件会取代 SaaS 吗？几个前提值得推敲",
     "zh_body": "这段话里有几个假设，有些从来就不成立，有些现在已经不成立了。\n\n1/ 用心迭代、团队聚焦——过去大多数 SaaS 公司的迭代，重点一直是拿下下一个目标客户群，同时留住现有客户。结果就是所有人的用户体验都很糟糕，客户留下来只是因为被产品绑住了。\n\n有了 AI，小得多的内部团队其实可以带着用心、聚焦和速度，去迭代自己开发的软件。\n\n2/ 用 AI 做出来的东西会停在原地，而 SaaS 公司的版本会快速迭代：未必。因为做出能自我改进、几乎不需要人盯着的软件，会变得轻而易举。\n\n当然，SaaS 公司也能这么做，但它们身上的包袱太重，很难切换到这种运作方式——我看现有玩家不太可能做到。\n\n3/ 个性化软件的安全会是个难题——以我们今天所知来看，这话没错，但我猜这个问题很快也会被解决。\n\n我不认为 SaaS 会突然死掉——专业化仍然有空间……首先会有一段弱者掉队的时期，然后才会出现专业化软件和智能体的 AI 原生版本。"
@@ -798,5 +782,21 @@
   "x:https://x.com/petergyang/status/2139162280231395544": {
     "zh_title": "工作新趋势：给AI派个疯狂任务，然后去摸鱼",
     "zh_body": "工作基本上正朝着这个方向发展：给智能体派一些野心大到离谱的任务，再让它自己衡量进度，然后你就撒手不管，出去摸一天鱼、亲近亲近大自然，回来一看——好家伙，直接给你整出点惊掉下巴的东西来 😅"
+  },
+  "overseas:https://simonwillison.net/2027/Jan/2/trivial/": {
+    "zh_title": "当AI让一切变得“简单”",
+    "zh_body": "我以前常开玩笑说，如果程序员说某件事“简单”，意思是他们知道怎么把它做出来；如果说“不简单”，意思就是他们不知道怎么做。\n\n可惜这个玩笑现在不太好使了，因为想象力级别的模型几乎让所有事情都变得“简单”了——按这个定义来说。\n\n标签：编程、编码代理"
+  },
+  "x:https://x.com/trq212/status/2139156505916268610": {
+    "zh_title": "新年快乐！智能将充裕、对齐且人人可用",
+    "zh_body": "新年快乐！\n\n智能将会充裕、对齐，并且人人都能获得。"
+  },
+  "x:https://x.com/rauchg/status/2139136403187630309": {
+    "zh_title": "我让 Grok 5 拍了一部生命起源与人类未来的视频",
+    "zh_body": "我让 Grok 5 做了一段视频，讲生命是怎么开始的、我们又是怎么走到今天的。它自己写了故事，写了渲染代码，还回头反思、挑毛病、反复打磨。\n\n接着我问它，这一切最后会怎么收场，我们接下来要往哪儿走。这些内容全都是它自己想出来的……值得一看。\n\nhttps://t.co/c4Mky2aIMM https://t.co/1JfXgDaSVk"
+  },
+  "x:https://x.com/swyx/status/2139112765365293434": {
+    "zh_title": "Grok 5 用脑腐风格讲 GPU",
+    "zh_body": "Grok 5 解释 GPU，脑腐版 https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ"
   }
 }

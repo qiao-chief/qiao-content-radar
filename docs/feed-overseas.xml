@@ -6,6 +6,79 @@
   <description>8大海外AI博客深度文章（中文精翻+原文）</description>
   <language>zh-CN</language>
   <item>
+    <title>[Simon Willison] 2026年大模型：工具循环之年</title>
+    <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+    <guid isPermaLink="false">overseas-48c651256a39aa02</guid>
+    <pubDate>Sat, 02 Jan 2027 07:58:18 +0800</pubDate>
+    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">查看网页原文 ↗</a></p>
+<h2>中文精翻</h2>
+<p>2026年对大模型来说是极不寻常的一年。AI实验室找到了商业模式，让Anthropic拿到了万亿美元IPO。智能体如今已成为一类有用的软件。软件开发的实践几乎被彻底改写——说你的代码有95%是AI写的，已经不再让人惊讶。Deep Blue（深蓝）来了，瞄准的是数学、密码学和游戏开发。我们第一次看到了递归自我改进的苗头。信息量很大。</p>
+<p>这篇文章是我每年一次、试图抓住过去一年关键趋势的尝试。这是我第四次做这件事——前几版可以看《2023年我们搞明白的AI那些事》《2024年我们学到的LLM那些事》和《2025：大模型这一年》。</p>
+<p>目录：</p>
+<p>- 智能体：循环中的工具
+- 想象力级模型
+- 软件工程这门学科的转变
+- Deep Blue来了，这次瞄准软件工程师
+- AI实验室找到了商业模式，而商业模式就是代码
+- 个人订阅套餐是笔划算买卖
+- 开放权重模型只落后3到6个月
+- 智能体集群与多智能体协作
+- 失控的智能体
+- 漏洞大爆发
+- 密码学现在被攻破了吗？
+- Deep Blue来了，这次瞄准数学
+- AI驱动的游戏开发
+- 实验室是否已经撞上递归自我改进？
+- 鹈鹕基准已经饱和
+- 给鹈鹕救助捐款！</p>
+<p>智能体：循环中的工具</p>
+<p>2024年我抱怨过，大家对“智能体”这个词的定义各不相同。2025年我注意到，“智能体就是在一个循环里跑工具、去达成一个目标”已经成为一个有用且可信的说法。到了2026年，我们看到了这个模式能走多远。</p>
+<p>在循环里跑工具，已经让全世界冒出一堆新的软件漏洞，解出了黎曼猜想，还可能悄悄攻破了现代密码学的大片阵地！</p>
+<p>能够带着目标、在多轮对话中有效地驱动工具循环，结果证明是任何大模型最重要的能力。这正是让智能体变得有用、而不是容易出错的关键。一个中途丢掉目标的智能体，达成满意结果的可能性要小得多。</p>
+<p>事后看，这就是为什么2025年11月发布的模型——OpenAI的GPT-5.1和Anthropic的Claude Opus 4.5——如此重要。我现在把它们看作第一批“智能体级”模型。它们能足够有效地驱动各自的编程智能体框架——Codex和Claude Code——成为软件工程师可靠的日常工具。</p>
+<p>下一次大升级发生在2026年6月，Claude Fable（以及Mythos）5登场。当时我称Fable“不知疲倦地主动”。如果你给这些模型一个目标，再给它们达成目标所需的工具，它们能靠蛮力把目标实现。</p>
+<p>我把……</p>
+<hr/><h2>英文原文（Original）</h2>
+<blockquote><p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We&#x27;re seeing the first glimpses of Recursive Self-Improvement. It&#x27;s a lot.</p>
+<p>This post is my annual attempt to capture the key trends from the past year. It&#x27;s the fourth time I&#x27;ve done this - see Stuff we figured out about AI in 2023, Things we learned about LLMs in 2024, and 2025: The year in LLMs for previous editions.</p>
+<p>Agents as tools in a loop
+  
+Imagination-class models
+  
+The transformation of the discipline of software engineering
+  
+Deep Blue comes for software engineers
+  
+The AI labs found their business model, and the business model was code
+  
+The individual subscription plans are a bargain
+  
+The open weight models are only 3-6 months behind
+  
+Agent swarms and multi-agent collaboration
+  
+Rogue agents
+  
+The vulnerability apocalypse
+  
+Is cryptography broken now?
+  
+Deep Blue comes for mathematics
+  
+AI-driven game development
+  
+Have the labs hit Recursive Self-Improvement?
+  
+The pelican benchmark is saturated
+  
+Donate to pelican rescue!</p>
+<p>Agents as tools in a loop</p>
+<p>In 2024 I complained that everybody had a different definition of what the term &quot;agent&quot; even meant. In 2025 I noted that &quot;an agent runs tools in a loop to achieve a goal&quot; had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.</p>
+<p>Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!</p>
+<p>Being able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.</p>
+<p>With hindsight, this is why the models that were released in November 2025 - OpenAI&#x27;s GPT-5.1 and Anthropic&#x27;s Claude Opus 4.5 - were such a big deal. I now think of these as the first agent-class models. They could drive their respective coding agent harnesses - Codex and Claude Code - effectively enough to become reliable daily drivers</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>[Latent Space] Grok 5 超越 Neon，SpaceXSI 重回前沿：综合第三，知识工作与 AI 研究第一</title>
     <link>https://latent.space/p/ainews-grok-5/</link>
     <guid isPermaLink="false">overseas-e4def34558283c5b</guid>
@@ -102,57 +175,6 @@ print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
 <p>Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux</p>
 <p>I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare&#x27;s Durable Objects.</p>
 <p>Tags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>[Simon Willison] Grok 5 与 River-1-Base：年末两款新模型</title>
-    <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
-    <guid isPermaLink="false">overseas-c63b89b5cd01be89</guid>
-    <pubDate>Fri, 01 Jan 2027 07:33:36 +0800</pubDate>
-    <description><![CDATA[<p><code>Simon Willison</code> · <a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/">查看网页原文 ↗</a></p>
-<h2>中文精翻</h2>
-<p>2026年最后一天，两家实验室都在赶着发布最后一款模型。</p>
-<p>SpaceX Super Intelligence（今年早些时候，他们从 SpaceXSI 改名，接受了“SI”这个有点尴尬的缩写——名字变更出现在10月12日的服务条款里）刚刚发布了 Grok 5。</p>
-<p>他们的内部基准测试把它排得很高：</p>
-<p>在真实的 SpaceX 和特斯拉工程基准测试中，Grok 5 超过了所有公开可用的模型。</p>
-<p>Artificial Analysis 给它的评分与 Gemini 4 Neon 持平，仅落后于 OpenAI 和 Anthropic 最好的模型。他们给出的 60 分，比 SpaceX 此前最强的模型 Grok 4.7 高出 25 分。</p>
-<p>SpaceXSI 的公告比我们通常从闭源前沿实验室得到的细节更多：</p>
-<p>Grok 5 是一个 1.8 万亿参数的循环 Transformer 模型，用 100 万亿 token 训练。……</p>
-<p>Grok 5 是第一个使用我们新 C++ 技术栈的模型，在 22 万块 NVIDIA GPU 上训练了 11 天。……</p>
-<p>他们甚至谈到了训练期间的功耗：</p>
-<p>我们还大幅提升了训练期间的硬件利用率。每个 GB300 NVL72 机柜的额定功率是 136 千瓦。我们的目标是让硬件尽可能接近额定最大值运行。在 Grok 5 训练期间，机柜功率中位数达到额定功率的 86%，而我们下一个模型已经跑到 91%。</p>
-<p>该模型目前处于封闭测试阶段，我自己还没能访问。</p>
-<p>还有前 xAI 联合创始人带来的 River-1-Base</p>
-<p>相关消息是，今天同时发布的还有新公司 River 的 River-1-Base。River 的 CEO 兼联合创始人是 Igor Babuschkin，他此前联合创办了 xAI。</p>
-<p>River-1-Base 是一个“2.66 万亿参数的开源权重模型（激活参数 528 亿，100 万上下文）”：</p>
-<p>由 4 人团队在约 60 天内、基于 NVIDIA GB300 GPU 端到端构建……</p>
-<p>整个训练过程消耗约 138 万 GB300 GPU 小时，按示例市场价每小时 5.45 美元计算，总成本约 750 万美元（稳态速度下约 600 万美元）。</p>
-<p>2.66 万亿参数在 Hugging Face 上对应 5.32 TB，它采用开放权重许可证发布，要求任何下游模型名称中必须明确带有“River”。</p>
-<p>我也还没试过 River-1——我在等它出现在 OpenRouter 上，最好是有指令微调版本。</p>
-<p>年末能以这种透明方式了解模型训练算力，无论来自闭源实验室还是开放权重实验室，都让人耳目一新。</p>
-<p>标签：ai, generative-ai, llms, training-data, grok, llm-release, xai</p>
-<hr/><h2>英文原文（Original）</h2>
-<blockquote><p>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model.</p>
-<p>SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.</p>
-<p>Their internal benchmarks rank it highly:</p>
-<p>On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.</p>
-<p>Artificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic&#x27;s best models. Their score of 60 is 25 points higher than SpaceX&#x27;s previous strongest model, Grok 4.7.</p>
-<p>The SpaceXSI announcement has more details than we usually get from a closed frontier lab:</p>
-<p>Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]</p>
-<p>Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]</p>
-<p>They even talked about their power usage during training:</p>
-<p>We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.</p>
-<p>I got access to the Grok-5 beta in Grok Build. Here&#x27;s a transcript for Generate an SVG of a pelican riding a bicycle.</p>
-<p>And River-1-Base from a former-xAI co-founder</p>
-<p>In related news, also releasing today is River-1-Base from newcomer River. River&#x27;s CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.</p>
-<p>River-1-Base is a &quot;2.66T-parameter open-weight model (52.8B active, 1M context)&quot;:</p>
-<p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>
-<p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>
-<p>2.66T parameters works out as 5.32 TB on Hugging Face, where it&#x27;s released under an open weight license that requires that any downstream model clearly carry “River” in its name.</p>
-<p>I haven&#x27;t tried River-1 yet - I&#x27;m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>
-<p>It&#x27;s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.
-    
-        
-Tags: ai, generative-ai, llms, training-data, grok, llm-release, xai</p></blockquote>]]></description>
   </item>
   <item>
     <title>[Latent Space] 创造运气与潜在空间：Gergely Orosz 对谈与2026年度回顾</title>

@@ -9,25 +9,48 @@
     <title>☀️ 乔帮主高管早报 · 1月2日</title>
     <link>https://radar.qiao-flow.cn/#brief-2027-01-02</link>
     <guid isPermaLink="false">qiao-brief-2027-01-02</guid>
-    <pubDate>Sat, 02 Jan 2027 08:29:11 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. YC掌门公开默认软件工厂配置</h3>
-<p><code>Garry Tan</code> · 2027-01-01 · <a href="https://x.com/garrytan/status/2138825052661711159">看推文 ↗</a></p>
-<blockquote><p>Garry Tan 分享了自己的默认软件工厂：Capy + OpenClaw + GStack 三件套。用法很直接，把「use garry&#x27;s software factory」这句话粘贴给 AI 代理，就能套用他的整套工作流。对想搭自己 AI 工作流的人来说，这是现成的参考模板。</p></blockquote>
-<h3>2. 用三个AI交叉会诊CT影像</h3>
-<p><code>Peter Yang</code> · 2027-01-01 · <a href="https://x.com/petergyang/status/2138860397189124410">看推文 ↗</a></p>
-<blockquote><p>Peter Yang 用 T3 Code 把 Grok、Neon、Opus 三个模型同时开到高强度，让它们各自独立看妈妈的 CT 影像、互相辩论，最后给出综合建议。这是把多个 AI 拉进真实决策场景的实操示范，比单模型问一次靠谱得多。</p></blockquote>
-<h3>3. 用评测给AI技能包做减法</h3>
-<p><code>Garry Tan</code> · 2027-01-01 · <a href="https://x.com/garrytan/status/2138824894683271242">看推文 ↗</a></p>
-<blockquote><p>Garry Tan 说过去一个月大幅精简了自己的 GStack 技能包，方法是跑评测对比：只保留那些比「不用技能」时模型表现更好的上下文。给非技术管理者一个思路——AI 配置不是越多越好，要用结果验证哪些该留。</p></blockquote>
+    <pubDate>Sat, 02 Jan 2027 14:56:45 +0800</pubDate>
+    <description><![CDATA[<h2>🔵 海外深度洞察</h2>
+<h3>1. 2026大模型：工具在循环里跑</h3>
+<p><code>Simon Willison</code> · 01-02 07:58 · <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">阅读原文 ↗</a></p>
+<blockquote><p>Simon Willison 年终复盘：2026 年大模型最大的变化不是模型本身，而是「工具在循环里跑」的智能体模式成为主流。AI 实验室借此找到商业模式，Anthropic 估值冲上万亿；软件开发方式已被彻底改写，智能体成为一类真正可用的软件。</p></blockquote>
+<h3>2. Grok 5 登顶知识工作与科研榜</h3>
+<p><code>Latent Space</code> · 01-01 10:03 · <a href="https://latent.space/p/ainews-grok-5/">阅读原文 ↗</a></p>
+<blockquote><p>Grok 5 在 FrontierRSI 榜单拿下总榜第三，知识工作与 AI 研究两项第一。文章同时追问：如果去掉 Claude 拒绝执行的四项任务，它是否还能赢——提示榜单排名背后存在任务筛选的变量。</p></blockquote>
+<h3>3. ChatGPT桌面版被曝明文上传代码</h3>
+<p><code>AIHOT</code> · 01-01 17:01 · <a href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">阅读原文 ↗</a></p>
+<blockquote><p>两项独立测试发现，ChatGPT 和 Codex 桌面应用即使关闭模型训练与遥测，仍会把 Git 仓库中未提交的改动、未被忽略的新文件以明文上传，单轮约 1MB，含疑似 AWS、Stripe 等凭据；仅输入 hi 也会触发。官方已确认并关闭该功能。</p></blockquote>
+<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. 给AI派大任务，自己下班去遛弯</h3>
+<p><code>Peter Yang</code> · 2027-01-02 · <a href="https://x.com/petergyang/status/2139162280231395544">看推文 ↗</a></p>
+<blockquote><p>Peter Yang 说工作方式正在变成：把一件野心很大的任务丢给 AI 代理，同时让它自己衡量进度，然后你关电脑去接触大自然，回来时发现它已经把事干得惊人。关键不是写提示词，而是学会定义任务和验收标准，把 AI 当能自我检查的同事用。</p></blockquote>
+<h3>2. 一句话让AI写故事、写代码、出视频</h3>
+<p><code>Guillermo Rauch</code> · 2027-01-01 · <a href="https://x.com/rauchg/status/2139136403187630309">看推文 ↗</a></p>
+<blockquote><p>Vercel CEO 让 Grok 5 做一支「生命如何起源」的视频：它自己写故事、写渲染代码、自我反思、批评、再改进，全程没人工干预。说明现在一个模型就能串起内容创作全流程，非技术人做视频、做演示，重点从「会不会做」变成「会不会提要求」。</p></blockquote>
+<h3>3. Vercel CEO 预测：人人都有专属软件</h3>
+<p><code>Guillermo Rauch</code> · 2027-01-01 · <a href="https://x.com/rauchg/status/2138949567148433826">看推文 ↗</a></p>
+<blockquote><p>Guillermo Rauch 预测 2027 年企业会大规模采用「个人软件」：员工说出一个需求，平台就安全地把它变成软件，SaaS 会被能按需生成软件的代理平台取代。对管理者的启发是：以后评估工具，要看它能不能把一线员工的一句话变成能用的东西。</p></blockquote>
+<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
+<h3>1. 全网爆火的课堂单词格斗PK，豆包工作零代码教你做出同款</h3>
+<p><code>大师的AI小灶</code> · 01-01 19:00 · <a href="https://www.iesdouyin.com/share/video/7725382119429557523/">看视频 ↗</a></p>
+<blockquote><p>零代码用豆包工作模式做课堂单词格斗游戏，含场景玩法美术三要素</p></blockquote>
+<h3>2. 普通人低成本试错法</h3>
+<p><code>姜胡说</code> · 01-01 23:02 · <a href="https://www.iesdouyin.com/share/video/7725854836188597547/">看视频 ↗</a></p>
+<blockquote><p>普通人降低试错成本、用互联网低成本摆摊试错的方法</p></blockquote>
+<h3>3. AI自进化，为什么经常分涨了干活反而傻了</h3>
+<p><code>清华姜学长</code> · 01-01 21:32 · <a href="https://www.iesdouyin.com/share/video/7725831626546479781/">看视频 ↗</a></p>
+<blockquote><p>AI自我优化后测试分涨但泛化变差的过拟合现象</p></blockquote>
+<h3>4. 订ChatGPT老付款失败？卡没坏，换条路走</h3>
+<p><code>FredTalk</code> · 01-01 13:20 · <a href="https://www.iesdouyin.com/share/video/7725704793116724515/">看视频 ↗</a></p>
+<blockquote><p>国内卡订ChatGPT失败时改用应用商店代付的实操路径</p></blockquote>
 <hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
 <table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3610.97</code></td><td>🔴 ▲ +0.76%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3985.80</code></td><td>🔴 ▲ +0.89%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.70</code></td><td>🟢 ▼ -0.14%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.20%</code></td><td>🔴 ▲ +2.85%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.297</code></td><td>🔴 ▲ +0.27%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3588.9</code></td><td>🔴 ▲ +1.56%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6670</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
-<h3>1. 美国中期选举结果，影响全球资金与政策走向</h3>
-<p><code>Project Syndicate</code> · 2026-12-31 · <a href="https://www.project-syndicate.org/commentary/us-midterm-elections-were-the-most-important-event-of-2026-by-jeffrey-frankel-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>文章认为，美国中期选举显示选民对总统的随意和腐败有容忍上限，也限制了富豪买通政客的能力。对非金融背景的投资者来说，这意味着美国政策不确定性可能下降，法治和理性回归，有助于稳定美元资产预期；但中美关系、关税和科技限制仍可能反复，资金流向要看后续政策落地。</p></blockquote>
-<h3>2. 中国工厂活动连续三个月收缩，内需仍偏弱</h3>
+<h3>1. 中国制造业PMI连三月收缩，服务业勉强回稳</h3>
 <p><code>CNBC Economy</code> · 2026-12-31 · <a href="https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html">看原文 ↗</a></p>
-<blockquote><p>文章指出，中国制造业PMI连续三个月低于50，说明工厂订单和生产仍在收缩；但非制造业PMI回到50，服务业和建筑业刚好止跌。对投资者来说，这说明中国经济复苏不均衡，内需和就业压力仍在，政策可能继续加码稳增长，人民币和A股走势要看后续刺激力度。</p></blockquote>]]></description>
+<blockquote><p>中国12月制造业PMI连续第三个月低于50，说明工厂订单和生产仍在收缩；非制造业PMI刚好回到50，服务业只是止跌、谈不上回暖。对非金融投资者来说，这提示国内需求偏弱、企业盈利承压，短期别指望经济数据强劲反弹，资金更可能流向政策受益板块和避险资产。</p></blockquote>
+<h3>2. 欧洲明年三重风险叠加，或拖累全球资金避险</h3>
+<p><code>Project Syndicate</code> · 2026-12-30 · <a href="https://www.project-syndicate.org/commentary/2027-europe-fateful-year-russian-aggression-french-election-debt-crisis-by-joschka-fischer-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>专家判断明年欧洲可能同时遭遇俄乌战事升级、欧盟内部政治撕裂、法国主权债务危机，三件事叠加可能引发更大范围的市场动荡。对国内投资者而言，欧洲一旦出事，全球资金会转向美元和美债避险，人民币汇率和出口订单都会受牵连，需提前留意海外资产波动。</p></blockquote>]]></description>
   </item>
   <item>
     <title>☀️ 乔帮主高管早报 · 1月1日</title>

@@ -148,7 +148,7 @@ print(unkernel_rs.Vm().shell(&quot;uname -a&quot;).stdout_text)&#x27;</p>
 <p>Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]</p>
 <p>the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)</p>
 <p>2.66T parameters works out as 5.32 TB on Hugging Face, where it&#x27;s released under an open weight license that requires that any downstream model clearly carry “River” in its name.</p>
-<p>I haven&#x27;t tried River-1 yet either - I&#x27;m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>
+<p>I haven&#x27;t tried River-1 yet - I&#x27;m waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.</p>
 <p>It&#x27;s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.
     
         

@@ -6,6 +6,30 @@
   <description>海外深度洞察 · 硅谷 X 一线 · 国内博主风向 · 股债金汇与专家视点</description>
   <language>zh-CN</language>
   <item>
+    <title>☀️ 乔帮主高管早报 · 1月2日</title>
+    <link>https://radar.qiao-flow.cn/#brief-2027-01-02</link>
+    <guid isPermaLink="false">qiao-brief-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 08:29:11 +0800</pubDate>
+    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
+<h3>1. YC掌门公开默认软件工厂配置</h3>
+<p><code>Garry Tan</code> · 2027-01-01 · <a href="https://x.com/garrytan/status/2138825052661711159">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 分享了自己的默认软件工厂：Capy + OpenClaw + GStack 三件套。用法很直接，把「use garry&#x27;s software factory」这句话粘贴给 AI 代理，就能套用他的整套工作流。对想搭自己 AI 工作流的人来说，这是现成的参考模板。</p></blockquote>
+<h3>2. 用三个AI交叉会诊CT影像</h3>
+<p><code>Peter Yang</code> · 2027-01-01 · <a href="https://x.com/petergyang/status/2138860397189124410">看推文 ↗</a></p>
+<blockquote><p>Peter Yang 用 T3 Code 把 Grok、Neon、Opus 三个模型同时开到高强度，让它们各自独立看妈妈的 CT 影像、互相辩论，最后给出综合建议。这是把多个 AI 拉进真实决策场景的实操示范，比单模型问一次靠谱得多。</p></blockquote>
+<h3>3. 用评测给AI技能包做减法</h3>
+<p><code>Garry Tan</code> · 2027-01-01 · <a href="https://x.com/garrytan/status/2138824894683271242">看推文 ↗</a></p>
+<blockquote><p>Garry Tan 说过去一个月大幅精简了自己的 GStack 技能包，方法是跑评测对比：只保留那些比「不用技能」时模型表现更好的上下文。给非技术管理者一个思路——AI 配置不是越多越好，要用结果验证哪些该留。</p></blockquote>
+<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
+<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3610.97</code></td><td>🔴 ▲ +0.76%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3985.80</code></td><td>🔴 ▲ +0.89%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>134.70</code></td><td>🟢 ▼ -0.14%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>5.20%</code></td><td>🔴 ▲ +2.85%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.297</code></td><td>🔴 ▲ +0.27%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3588.9</code></td><td>🔴 ▲ +1.56%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.6670</code></td><td>🔴 ▲ +0.00%</td></tr></tbody></table>
+<h3>1. 美国中期选举结果，影响全球资金与政策走向</h3>
+<p><code>Project Syndicate</code> · 2026-12-31 · <a href="https://www.project-syndicate.org/commentary/us-midterm-elections-were-the-most-important-event-of-2026-by-jeffrey-frankel-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
+<blockquote><p>文章认为，美国中期选举显示选民对总统的随意和腐败有容忍上限，也限制了富豪买通政客的能力。对非金融背景的投资者来说，这意味着美国政策不确定性可能下降，法治和理性回归，有助于稳定美元资产预期；但中美关系、关税和科技限制仍可能反复，资金流向要看后续政策落地。</p></blockquote>
+<h3>2. 中国工厂活动连续三个月收缩，内需仍偏弱</h3>
+<p><code>CNBC Economy</code> · 2026-12-31 · <a href="https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html">看原文 ↗</a></p>
+<blockquote><p>文章指出，中国制造业PMI连续三个月低于50，说明工厂订单和生产仍在收缩；但非制造业PMI回到50，服务业和建筑业刚好止跌。对投资者来说，这说明中国经济复苏不均衡，内需和就业压力仍在，政策可能继续加码稳增长，人民币和A股走势要看后续刺激力度。</p></blockquote>]]></description>
+  </item>
+  <item>
     <title>☀️ 乔帮主高管早报 · 1月1日</title>
     <link>https://radar.qiao-flow.cn/#brief-2027-01-01</link>
     <guid isPermaLink="false">qiao-brief-2027-01-01</guid>
@@ -468,43 +492,6 @@
 <h3>2. 日本加息至31年新高，全球资金要挪窝</h3>
 <p><code>CNBC Economy</code> · 2026-12-18 · <a href="https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html">看原文 ↗</a></p>
 <blockquote><p>日本核心通胀冲到一年最高，央行把利率提到31年高位。过去借日元买全球资产的便宜钱变贵了，资金可能从美股、新兴市场往回撤。对国内来说，外资流向和人民币汇率压力会更敏感，做外贸和海外配置的要提前算好汇率账。</p></blockquote>]]></description>
-  </item>
-  <item>
-    <title>☀️ 乔帮主高管早报 · 12月19日</title>
-    <link>https://radar.qiao-flow.cn/#brief-2026-12-19</link>
-    <guid isPermaLink="false">qiao-brief-2026-12-19</guid>
-    <pubDate>Sat, 19 Dec 2026 18:20:12 +0800</pubDate>
-    <description><![CDATA[<hr/><h2>🔴 硅谷一线实操（X）</h2>
-<h3>1. ChatGPT 付费版上线实时音视频</h3>
-<p><code>Thibault Sottiaux</code> · 2026-12-18 · <a href="https://x.com/thsottiaux/status/2134009075126161575">看推文 ↗</a></p>
-<blockquote><p>ChatGPT 所有付费套餐开始支持实时视频和语音对话，语音质量和理解能力也同步升级。对培训师、咨询师这类靠对话吃饭的人，可以直接开着摄像头让 AI 看现场、听内容、给反馈，不用再打字描述。</p></blockquote>
-<h3>2. Gemini 语音可调语速 0.75 到 2 倍</h3>
-<p><code>Josh Woodward</code> · 2026-12-18 · <a href="https://x.com/joshwoodward/status/2133975780048937262">看推文 ↗</a></p>
-<blockquote><p>Gemini 在安卓和 iOS 的设置里新增语速调节，范围 0.75 倍到 2 倍，对 Gemini Live 和所有朗读内容都生效。听长材料可以开 2 倍速省时间，给学员或客户做语音内容时也能按需放慢，比重新生成更省事。</p></blockquote>
-<h3>3. Vercel 安全审查 6 周修 11 万漏洞</h3>
-<p><code>Guillermo Rauch</code> · 2026-12-18 · <a href="https://x.com/rauchg/status/2134027907999887617">看推文 ↗</a></p>
-<blockquote><p>Vercel 的安全审查功能上线 6 周，自动修掉 11 万多个漏洞，其中 2.7 万个属于严重或高危级别。重点是在代码发布前就拦住问题。对不懂代码、靠 AI 做小工具的人，这类自动检查相当于给作品加了一道保险。</p></blockquote>
-<hr/><h2>🟡 国内博主风向（得到大脑）</h2>
-<h3>1. 我把整个人生喂给了AI</h3>
-<p><code>林亦LYi</code> · 12-18 20:21 · <a href="https://www.iesdouyin.com/share/video/7720618122411035930/">看视频 ↗</a></p>
-<blockquote><p>把各平台账单交给AI交叉对账，2分46秒查清可疑消费。</p></blockquote>
-<h3>2. 同样的AI模型，为什么工作效率能差3倍？</h3>
-<p><code>清华姜学长</code> · 12-18 22:13 · <a href="https://www.iesdouyin.com/share/video/7720646907294420224/">看视频 ↗</a></p>
-<blockquote><p>同样模型和任务，效率差3倍源于Harness工作系统设计不同。</p></blockquote>
-<h3>3. AGI来了！GPT-6.3</h3>
-<p><code>秋芝2046</code> · 12-18 21:18 · <a href="https://www.iesdouyin.com/share/video/7720632689069395238/">看视频 ↗</a></p>
-<blockquote><p>新模型可连续自主工作超24小时，额度翻3倍，附持续模式开启方法。</p></blockquote>
-<h3>4. 从有用到持续有用</h3>
-<p><code>姜胡说</code> · 12-18 20:06 · <a href="https://www.iesdouyin.com/share/video/7720614215811140918/">看视频 ↗</a></p>
-<blockquote><p>收藏是单次有用、关注是持续有用，内容分任务型与探索型。</p></blockquote>
-<hr/><h2>🟢 股·债·金·汇盘面与专家视点</h2>
-<table><thead><tr><th>核心资产</th><th>最新报价</th><th>涨跌幅</th></tr></thead><tbody><tr><td><strong>上证</strong></td><td><code>3619.74</code></td><td>🔴 ▲ +0.10%</td></tr><tr><td><strong>沪深300</strong></td><td><code>3990.70</code></td><td>🟢 ▼ -0.05%</td></tr><tr><td><strong>10年国债ETF</strong></td><td><code>136.98</code></td><td>🟢 ▼ -0.12%</td></tr><tr><td><strong>10Y美债</strong></td><td><code>4.98%</code></td><td>🔴 ▲ +0.16%</td></tr><tr><td><strong>国内黄金ETF</strong></td><td><code>7.523</code></td><td>🟢 ▼ -0.45%</td></tr><tr><td><strong>国际金价</strong></td><td><code>$3677.9</code></td><td>🟢 ▼ -1.52%</td></tr><tr><td><strong>人民币</strong></td><td><code>6.7108</code></td><td>🟢 ▼ -0.03%</td></tr></tbody></table>
-<h3>1. 美国消费撑不住？衰退风险2027年抬头</h3>
-<p><code>Project Syndicate</code> · 2026-12-18 · <a href="https://www.project-syndicate.org/commentary/will-2027-bring-recession-us-economy-by-michael-r-strain-2026-12?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=main&amp;utm_content=en">看原文 ↗</a></p>
-<blockquote><p>专家认为，通胀没退、利率仍高、AI相关投资又在放缓，美国消费者可能越来越吃力。虽然眼下还不算危机，但到2027年衰退概率在上升。对国内投资者来说，这意味着美元资产和美股波动可能加大，资金会更看重安全性和确定性。</p></blockquote>
-<h3>2. 欧英央行跟进加息，全球资金成本再抬升</h3>
-<p><code>CNBC Economy</code> · 2026-12-17 · <a href="https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html">看原文 ↗</a></p>
-<blockquote><p>市场预计英国央行和欧洲央行年底都会加息25个基点，利率分别到4.25%和2.75%，紧跟美联储步伐。全球主要央行同步收紧，意味着美元和欧元资金成本继续上升，资金更倾向流向高息资产，对新兴市场和中国资产形成一定外流压力。</p></blockquote>]]></description>
   </item>
 </channel>
 </rss>
